@@ -1,0 +1,220 @@
+{
+  "format": "snack-world-translation-overlay-v1",
+  "checkpoint": "FINAL POLISH 029 — UI consistency",
+  "base_commit": "61e45ec57a3d602b947e057cc7fa4694abfae5c6",
+  "base_dataset": "QA049_FULL_32067.jsonl",
+  "requires_prior_overlay": "qa049_overlay.json",
+  "instructions": "Áp dụng guard ID/source/raw_hex/old_vi như overlay QA049. Giữ nguyên nếu xung đột. Chỉ sửa vi. Không sửa binary.",
+  "stats": {
+    "rows": 32067,
+    "ui_groups_resolved": 9,
+    "ui_changed_ids": 12,
+    "base": 7,
+    "update": 5,
+    "total_changes_both_overlays": 129,
+    "exact_source_variant_groups_after_both_overlays": 171,
+    "qa": {
+      "crc_verified": true,
+      "prior_guards_match": true,
+      "unique_ids": true,
+      "tag_number_escape_newline_signature_unchanged": true,
+      "nfc_modified_rows": true
+    }
+  },
+  "patch": [
+    {
+      "id": "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool000002a0",
+      "raw_hex": "5be9809ae4bfa12fe381a4e38186e38197e382935de38397e383ace382a4e38292e38199e3828b5be79bb8e6898b2fe38182e38184e381a65de381a8e381af5c6e3c43523ee38397e383ace382a4e383a4e383bce381ae5be5908de5898d2fe381aae381bee381885d5c6ee381aae3818be38288e38197e38396e38383e382afefbc9ae381b2e381a8e38193e381a8e382b3e383a1e383b3e383883c2f433e5c6ee381ae5be98081e4bfa12fe3819de38186e38197e382935de383bb5be58f97e4bfa12fe38198e38285e38197e382935de38292e38199e3828be38288e38082",
+      "source": "[通信/つうしん]プレイをする[相手/あいて]とは\\n<CR>プレイヤーの[名前/なまえ]\\nなかよしブック：ひとことコメント</C>\\nの[送信/そうしん]・[受信/じゅしん]をするよ。",
+      "old_vi": "Khi chơi cùng người khác,\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>\\nsẽ được gửi và nhận giữa hai bên.",
+      "vi": "Khi chơi cùng người khác,\\nbạn sẽ gửi và nhận:\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000381",
+      "raw_hex": "e38388e383ace383bce38389e38292e38199e3828b5be79bb8e6898b2fe38182e38184e381a65de381a8e381af5c6e3c43523ee38397e383ace382a4e383a4e383bce381ae5be5908de5898d2fe381aae381bee381885d5c6ee381aae3818be38288e38197e38396e38383e382afefbc9ae381b2e381a8e38193e381a8e382b3e383a1e383b3e383883c2f433e5c6ee381ae5be98081e4bfa12fe3819de38186e38197e382935de383bb5be58f97e4bfa12fe38198e38285e38197e382935de38292e38199e3828be38288e38082",
+      "source": "トレードをする[相手/あいて]とは\\n<CR>プレイヤーの[名前/なまえ]\\nなかよしブック：ひとことコメント</C>\\nの[送信/そうしん]・[受信/じゅしん]をするよ。",
+      "old_vi": "Khi trao đổi với người khác,\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>\\nsẽ được gửi và nhận giữa hai bên.",
+      "vi": "Khi trao đổi với người khác,\\nbạn sẽ gửi và nhận:\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool0000049b",
+      "raw_hex": "e38388e383ace383bce38389e38292e38199e3828b5be79bb8e6898b2fe38182e38184e381a65de381a8e381af5c6e3c43523ee38397e383ace382a4e383a4e383bce381ae5be5908de5898d2fe381aae381bee381885d5c6ee381aae3818be38288e38197e38396e38383e382afefbc9ae381b2e381a8e38193e381a8e382b3e383a1e383b3e383883c2f433e5c6ee381ae5be98081e4bfa12fe3819de38186e38197e382935de383bb5be58f97e4bfa12fe38198e38285e38197e382935de38292e38199e3828be38288e38082",
+      "source": "トレードをする[相手/あいて]とは\\n<CR>プレイヤーの[名前/なまえ]\\nなかよしブック：ひとことコメント</C>\\nの[送信/そうしん]・[受信/じゅしん]をするよ。",
+      "old_vi": "Khi trao đổi với người\\nkhác, bạn sẽ gửi và nhận:\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>",
+      "vi": "Khi trao đổi với người khác,\\nbạn sẽ gửi và nhận:\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000450",
+      "raw_hex": "efbc93efbca4efbcb35be69cace4bd932fe381bbe38293e3819fe381845de381ae5be784a1e7b79a2fe38280e3819be382935d5be9809ae4bfa12fe381a4e38186e38197e382935de3818cefbcafefbca6efbca6e381ab5c6ee381aae381a3e381a6e38184e3828be3819fe382815be9809ae4bfa12fe381a4e38186e38197e382935de381a7e3818de381bee3819be38293e380825c6e5be784a1e7b79a2fe38280e3819be382935d5be9809ae4bfa12fe381a4e38186e38197e382935de38292efbcafefbcaee381abe38197e381a6e3818fe381a0e38195e38184e38082",
+      "source": "３ＤＳ[本体/ほんたい]の[無線/むせん][通信/つうしん]がＯＦＦに\\nなっているため[通信/つうしん]できません。\\n[無線/むせん][通信/つうしん]をＯＮにしてください。",
+      "old_vi": "Mạng không dây trên 3DS đang tắt,\\nnên không thể kết nối.\\nHãy bật lại mạng không dây nhé.",
+      "vi": "Không thể kết nối vì mạng\\nkhông dây trên 3DS đang tắt.\\nHãy bật lại mạng không dây nhé.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool000002ef",
+      "raw_hex": "efbc88e381945be6b3a8e6848f2fe381a1e38285e38186e381845defbc895c6e3c43523eefbc93efbca4efbcb35be69cace4bd932fe381bbe38293e3819fe381845de3818c5be5a489e69bb42fe381b8e38293e38193e381865de38195e3828ce381a6e38184e381bee38199e380823c2f433e5c6ee38193e381aee381bee381bee382b2e383bce383a0e382925be9968be5a78b2fe3818be38184e381975de381a7e3818de381bee38199e3818c5c6ee382bbe383bce38396e382925be8a18c2fe3818ae38193e381aa5de38186e381a8e38080e38388e383ace383b3e38389e381aae381a95c6e5be4b880e983a82fe38184e381a1e381b65de381ae5be6a99fe883bd2fe3818de381aee381865de381ab5be588b6e999902fe3819be38184e38192e382935de3818ce3818be3818be3828ae381bee38199e380825c6e3c43523ee280bb5be588b6e999902fe3819be38184e38192e382935de381afefbc91efbd9eefbc925be697a52fe381abe381a15d5be4bba5e586852fe38184e381aae381845de381a75be8a7a3e999a42fe3818be38184e38198e382875de38195e3828ce381bee38199e380823c2f433e",
+      "source": "（ご[注意/ちゅうい]）\\n<CR>３ＤＳ[本体/ほんたい]が[変更/へんこう]されています。</C>\\nこのままゲームを[開始/かいし]できますが\\nセーブを[行/おこな]うと　トレンドなど\\n[一部/いちぶ]の[機能/きのう]に[制限/せいげん]がかかります。\\n<CR>※[制限/せいげん]は１～２[日/にち][以内/いない]で[解除/かいじょ]されます。</C>",
+      "old_vi": "(Lưu ý)\\n<CR>Máy 3DS đã thay đổi.</C>\\nBạn vẫn có thể chơi,\\nnhưng khi lưu, một số tính năng\\nnhư xu hướng sẽ bị hạn chế.\\n<CR>※ Hạn chế sẽ được gỡ trong vòng 1–2 ngày.</C>",
+      "vi": "(Lưu ý)\\n<CR>Máy 3DS đã thay đổi.</C>\\nBạn vẫn có thể bắt đầu chơi,\\nnhưng khi lưu, một số tính năng\\nnhư xu hướng sẽ bị hạn chế.\\n<CR>※ Hạn chế sẽ được gỡ trong vòng 1–2 ngày.</C>",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool00000694",
+      "raw_hex": "efbcb3efbca4e382abe383bce38389e3818c5be8aa8de8ad982fe381abe38293e38197e3818d5de381a7e3818de381bee3819be38293e380825c6ee38199e3828ce381a1e3818ce381845be7ad892fe381a8e381865de381aee38387e383bce382bfe382925be4bd9ce688902fe38195e3818fe3819be381845de38199e3828b5be5a0b4e590882fe381b0e38182e381845de381af5c6e5be99bbbe6ba902fe381a7e38293e38192e382935de382925be588872fe3818d5de381a3e381a6efbcb3efbca4e382abe383bce38389e382925c6e5be7a2bae8aa8d2fe3818be3818fe381abe382935de38197e381a65be4b88b2fe3818fe381a05de38195e38184e38082",
+      "source": "ＳＤカードが[認識/にんしき]できません。\\nすれちがい[等/とう]のデータを[作成/さくせい]する[場合/ばあい]は\\n[電源/でんげん]を[切/き]ってＳＤカードを\\n[確認/かくにん]して[下/くだ]さい。",
+      "old_vi": "Không nhận diện được thẻ SD.\\nNếu muốn tạo dữ liệu StreetPass,\\nhãy tắt máy\\nvà kiểm tra thẻ SD.",
+      "vi": "Không nhận diện được thẻ SD.\\nĐể tạo dữ liệu như StreetPass,\\nhãy tắt máy rồi kiểm tra\\nthẻ SD.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool0000049f",
+      "raw_hex": "efbcb3efbca4e382abe383bce38389e3818c5be8aa8de8ad982fe381abe38293e38197e3818d5de381a7e3818de381bee3819be38293e380825c6ee38199e3828ce381a1e3818ce381845be7ad892fe381a8e381865de381aee38387e383bce382bfe382925be4bd9ce688902fe38195e3818fe3819be381845de38199e3828b5be5a0b4e590882fe381b0e38182e381845de381af5c6e5be99bbbe6ba902fe381a7e38293e38192e382935de382925be588872fe3818d5de381a3e381a6efbcb3efbca4e382abe383bce38389e382925c6e5be7a2bae8aa8d2fe3818be3818fe381abe382935de38197e381a65be4b88b2fe3818fe381a05de38195e38184e38082",
+      "source": "ＳＤカードが[認識/にんしき]できません。\\nすれちがい[等/とう]のデータを[作成/さくせい]する[場合/ばあい]は\\n[電源/でんげん]を[切/き]ってＳＤカードを\\n[確認/かくにん]して[下/くだ]さい。",
+      "old_vi": "Không nhận diện được thẻ SD.\\nNếu muốn tạo dữ liệu\\nStreetPass, hãy tắt\\nmáy và kiểm tra thẻ SD.",
+      "vi": "Không nhận diện được thẻ SD.\\nĐể tạo dữ liệu như StreetPass,\\nhãy tắt máy rồi kiểm tra\\nthẻ SD.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool000009f4",
+      "raw_hex": "5be8bfbde58aa02fe381a4e38184e3818b5de38387e383bce382bfe3818c5be5a38a2fe38193e3828f5de3828ce381a6e38184e381bee38199e380825c6ee38199e3828ce381a1e3818ce381845be7ad892fe381a8e381865de381aee38387e383bce382bfe382925be588a9e794a82fe3828ae38288e381865de381a7e3818de381bee3819be38293e380825c6e5be5a38a2fe38193e3828f5de3828ce3819f5be8bfbde58aa02fe381a4e38184e3818b5de38387e383bce382bfe381af5be69cace4bd932fe381bbe38293e3819fe381845d5be8a8ade5ae9a2fe3819be381a3e381a6e381845de381a75c6e5be5898ae999a42fe38195e3818fe38198e382875de38199e3828be38193e381a8e3818ce381a7e3818de381bee38199e38082",
+      "source": "[追加/ついか]データが[壊/こわ]れています。\\nすれちがい[等/とう]のデータを[利用/りよう]できません。\\n[壊/こわ]れた[追加/ついか]データは[本体/ほんたい][設定/せってい]で\\n[削除/さくじょ]することができます。",
+      "old_vi": "Dữ liệu bổ sung đã bị hỏng.\\nKhông thể dùng dữ liệu StreetPass và tương tự.\\nBạn có thể xóa dữ liệu bổ sung bị hỏng\\ntrong cài đặt hệ thống.",
+      "vi": "Dữ liệu bổ sung bị hỏng.\\nKhông thể dùng dữ liệu như StreetPass.\\nBạn có thể xóa dữ liệu hỏng\\ntrong cài đặt hệ thống.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool000006a9",
+      "raw_hex": "5be8bfbde58aa02fe381a4e38184e3818b5de38387e383bce382bfe3818c5be5a38a2fe38193e3828f5de3828ce381a6e38184e381bee38199e380825c6ee38199e3828ce381a1e3818ce381845be7ad892fe381a8e381865de381aee38387e383bce382bfe382925be588a9e794a82fe3828ae38288e381865de381a7e3818de381bee3819be38293e380825c6e5be5a38a2fe38193e3828f5de3828ce3819f5be8bfbde58aa02fe381a4e38184e3818b5de38387e383bce382bfe381af5be69cace4bd932fe381bbe38293e3819fe381845d5be8a8ade5ae9a2fe3819be381a3e381a6e381845de381a75c6e5be5898ae999a42fe38195e3818fe38198e382875de38199e3828be38193e381a8e3818ce381a7e3818de381bee38199e38082",
+      "source": "[追加/ついか]データが[壊/こわ]れています。\\nすれちがい[等/とう]のデータを[利用/りよう]できません。\\n[壊/こわ]れた[追加/ついか]データは[本体/ほんたい][設定/せってい]で\\n[削除/さくじょ]することができます。",
+      "old_vi": "Dữ liệu bổ sung bị hỏng nên không thể\\ndùng các tính năng như StreetPass.\\nBạn có thể xóa dữ liệu hỏng\\ntrong cài đặt hệ thống.",
+      "vi": "Dữ liệu bổ sung bị hỏng.\\nKhông thể dùng dữ liệu như StreetPass.\\nBạn có thể xóa dữ liệu hỏng\\ntrong cài đặt hệ thống.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool000001fa",
+      "raw_hex": "e382b8e383a3e383a9e38284e382b9e3838ae38383e382afe382925c6ee383a2e38390e382a4e383abe383aae383bce38380e383bce383a9e382a4e382bfe383bce381ab5c6ee382bfe38383e38381e38197e381a6e381adefbc81",
+      "source": "ジャラやスナックを\\nモバイルリーダーライターに\\nタッチしてね！",
+      "old_vi": "Chạm Jara\\nhoặc Snack vào\\nđầu đọc/ghi di động nhé!",
+      "vi": "Hãy chạm Jara hoặc Snack\\nvào đầu đọc/ghi\\ndi động nhé!",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool0000033f",
+      "raw_hex": "e280bbe38387e383bce382bf5be69bb82fe3818b5de3818de38193e381bf5be4b8ad2fe381a1e38285e381865de381a7e38199e380825be5bcb72fe381a4e382885de3818f5be68abc2fe3818a5de381975be4bb982fe381a45de38191e3819fe3828a5c6ee38193e38199e381a3e3819fe3828ae3819be3819ae381abe382bfe38383e38381e381975be7b69a2fe381a4e381a55de38191e381a6e3818fe381a0e38195e38184e38082",
+      "source": "※データ[書/か]きこみ[中/ちゅう]です。[強/つよ]く[押/お]し[付/つ]けたり\\nこすったりせずにタッチし[続/つづ]けてください。",
+      "old_vi": "※ Đang ghi dữ liệu.\\nHãy giữ nguyên, không ấn mạnh hay chà xát.",
+      "vi": "※ Đang ghi dữ liệu. Hãy tiếp tục\\ngiữ nguyên, không ấn mạnh hay chà xát.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool000013be",
+      "raw_hex": "5be8b5a4e5a496e7b79ae9809ae4bfa12fe3819be3818de3818ce38184e3819be38293e381a4e38186e38197e382935de381ab5be5a4b1e695972fe38197e381a3e381b1e381845de38197e381bee38197e3819fe380825c6e5be4b880e5baa62fe38184e381a1e381a95de380805be69cace4bd932fe381bbe38293e3819fe381845de381ae5be99bbbe6ba902fe381a7e38293e38192e382935de382925be588872fe3818d5de381a3e381a65c6e5be5868de5baa62fe38195e38184e381a95de38080e38284e3828a5be79bb42fe381aae3818a5de38197e381a6e3818fe381a0e38195e38184e38082",
+      "source": "[赤外線通信/せきがいせんつうしん]に[失敗/しっぱい]しました。\\n[一度/いちど]　[本体/ほんたい]の[電源/でんげん]を[切/き]って\\n[再度/さいど]　やり[直/なお]してください。",
+      "old_vi": "Kết nối hồng ngoại\\nthất bại. Hãy tắt nguồn\\nmáy rồi thử lại.",
+      "vi": "Kết nối hồng ngoại thất bại.\\nHãy tắt nguồn máy\\nrồi thử lại.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    }
+  ],
+  "resolved_groups": [
+    {
+      "source": "[通信/つうしん]プレイをする[相手/あいて]とは\\n<CR>プレイヤーの[名前/なまえ]\\nなかよしブック：ひとことコメント</C>\\nの[送信/そうしん]・[受信/じゅしん]をするよ。",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool000002a0",
+        "update::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool000003ba"
+      ],
+      "vi": "Khi chơi cùng người khác,\\nbạn sẽ gửi và nhận:\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>"
+    },
+    {
+      "source": "トレードをする[相手/あいて]とは\\n<CR>プレイヤーの[名前/なまえ]\\nなかよしブック：ひとことコメント</C>\\nの[送信/そうしん]・[受信/じゅしん]をするよ。",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000381",
+        "update::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool0000049b"
+      ],
+      "vi": "Khi trao đổi với người khác,\\nbạn sẽ gửi và nhận:\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>"
+    },
+    {
+      "source": "３ＤＳ[本体/ほんたい]の[無線/むせん][通信/つうしん]がＯＦＦに\\nなっているため[通信/つうしん]できません。\\n[無線/むせん][通信/つうしん]をＯＮにしてください。",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000450",
+        "update::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool0000056a"
+      ],
+      "vi": "Không thể kết nối vì mạng\\nkhông dây trên 3DS đang tắt.\\nHãy bật lại mạng không dây nhé."
+    },
+    {
+      "source": "（ご[注意/ちゅうい]）\\n<CR>３ＤＳ[本体/ほんたい]が[変更/へんこう]されています。</C>\\nこのままゲームを[開始/かいし]できますが\\nセーブを[行/おこな]うと　トレンドなど\\n[一部/いちぶ]の[機能/きのう]に[制限/せいげん]がかかります。\\n<CR>※[制限/せいげん]は１～２[日/にち][以内/いない]で[解除/かいじょ]されます。</C>",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool000004e4",
+        "update::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool000002ef"
+      ],
+      "vi": "(Lưu ý)\\n<CR>Máy 3DS đã thay đổi.</C>\\nBạn vẫn có thể bắt đầu chơi,\\nnhưng khi lưu, một số tính năng\\nnhư xu hướng sẽ bị hạn chế.\\n<CR>※ Hạn chế sẽ được gỡ trong vòng 1–2 ngày.</C>"
+    },
+    {
+      "source": "ＳＤカードが[認識/にんしき]できません。\\nすれちがい[等/とう]のデータを[作成/さくせい]する[場合/ばあい]は\\n[電源/でんげん]を[切/き]ってＳＤカードを\\n[確認/かくにん]して[下/くだ]さい。",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool00000694",
+        "update::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool0000049f"
+      ],
+      "vi": "Không nhận diện được thẻ SD.\\nĐể tạo dữ liệu như StreetPass,\\nhãy tắt máy rồi kiểm tra\\nthẻ SD."
+    },
+    {
+      "source": "[追加/ついか]データが[壊/こわ]れています。\\nすれちがい[等/とう]のデータを[利用/りよう]できません。\\n[壊/こわ]れた[追加/ついか]データは[本体/ほんたい][設定/せってい]で\\n[削除/さくじょ]することができます。",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool000009f4",
+        "update::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool000006a9"
+      ],
+      "vi": "Dữ liệu bổ sung bị hỏng.\\nKhông thể dùng dữ liệu như StreetPass.\\nBạn có thể xóa dữ liệu hỏng\\ntrong cài đặt hệ thống."
+    },
+    {
+      "source": "ジャラやスナックを\\nモバイルリーダーライターに\\nタッチしてね！",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool000001fa",
+        "update::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool0000018a"
+      ],
+      "vi": "Hãy chạm Jara hoặc Snack\\nvào đầu đọc/ghi\\ndi động nhé!"
+    },
+    {
+      "source": "※データ[書/か]きこみ[中/ちゅう]です。[強/つよ]く[押/お]し[付/つ]けたり\\nこすったりせずにタッチし[続/つづ]けてください。",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool000003af",
+        "update::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool0000033f"
+      ],
+      "vi": "※ Đang ghi dữ liệu. Hãy tiếp tục\\ngiữ nguyên, không ấn mạnh hay chà xát."
+    },
+    {
+      "source": "[赤外線通信/せきがいせんつうしん]に[失敗/しっぱい]しました。\\n[一度/いちど]　[本体/ほんたい]の[電源/でんげん]を[切/き]って\\n[再度/さいど]　やり[直/なお]してください。",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool000013be",
+        "update::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool00000d01"
+      ],
+      "vi": "Kết nối hồng ngoại thất bại.\\nHãy tắt nguồn máy\\nrồi thử lại."
+    }
+  ]
+}
