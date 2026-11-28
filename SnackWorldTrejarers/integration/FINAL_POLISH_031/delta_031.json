@@ -1,0 +1,188 @@
+{
+  "format": "snack-world-translation-delta-v1",
+  "checkpoint": "FINAL POLISH 031",
+  "base_commit": "134d0d79a30f9a8b4240a084d2f9cba161c6daba",
+  "requires": "QA049 + FINAL POLISH 029–030",
+  "stats": {
+    "modified_ids": 16,
+    "groups": 13
+  },
+  "patch": [
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000052",
+      "source": "Misunderstanding, schmisunderstanding! \\nI'll see the guards\\nget you this time!",
+      "raw_hex": "4d6973756e6465727374616e64696e672c207363686d6973756e6465727374616e64696e6721205c6e49276c6c2073656520746865206775617264735c6e67657420796f7520746869732074696d6521",
+      "old_vi": "Hiểu lầm cái gì!\\nLần này ta sẽ gọi lính gác bắt cậu!",
+      "vi": "Hiểu lầm cái gì mà hiểu lầm!\\nLần này ta sẽ gọi lính gác bắt cậu!",
+      "reason": [
+        "Khôi phục lối nhại schmisunderstanding, giữ ngôi ta–cậu."
+      ],
+      "group": 7
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000326",
+      "source": "Alright then, let's call it water under the \\nbridge.I still don't quite trust \\nyou though, young man!",
+      "raw_hex": "416c7269676874207468656e2c206c657427732063616c6c20697420776174657220756e64657220746865205c6e6272696467652e49207374696c6c20646f6e2774207175697465207472757374205c6e796f752074686f7567682c20796f756e67206d616e21",
+      "old_vi": "Được rồi, coi như bỏ qua chuyện cũ.\\nNhưng ta vẫn chưa tin cậu đâu,\\nchàng trai trẻ!",
+      "vi": "Được rồi, coi như bỏ qua chuyện cũ.\\nNhưng ta vẫn chưa tin hẳn cậu đâu,\\nchàng trai trẻ!",
+      "reason": [
+        "Khôi phục mức độ chưa hoàn toàn tin tưởng."
+      ],
+      "group": 11
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_3450_ja.cfg.bin@pool00000000",
+      "source": "Cl-Cluuuuuuck!",
+      "raw_hex": "436c2d436c757575757575636b21",
+      "old_vi": "Cục... cục... cục!",
+      "vi": "C-cục tácaaa!",
+      "reason": [
+        "Giữ tiếng gà kéo dài và nói lắp từ nguồn."
+      ],
+      "group": 16
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000000",
+      "source": "<PV#cv004100_p04>You have completed \\nthe sword trial!",
+      "raw_hex": "3c50562363763030343130305f7030343e596f75206861766520636f6d706c65746564205c6e7468652073776f726420747269616c21",
+      "old_vi": "<PV#cv004100_p04>Cậu đã vượt qua\\nthử thách kiếm!",
+      "vi": "<PV#cv004100_p04>Cậu đã vượt qua\\nthử thách kiếm thuật!",
+      "reason": [
+        "Thống nhất thuật ngữ sword trial, giữ PV và xuống dòng."
+      ],
+      "group": 17
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev22_2900_ja.cfg.bin@pool000003df",
+      "source": "You <EBI>BEAST</E>!",
+      "raw_hex": "596f75203c4542493e42454153543c2f453e21",
+      "old_vi": "Đồ <EBI>VÔ TÂM</E>!",
+      "vi": "Đồ <EBI>QUÁI THÚ</E>!",
+      "reason": [
+        "Câu cửa miệng BEAST của Genie; câu trước đã nói vô tâm, không lặp ý."
+      ],
+      "group": 25
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_0500_ja.cfg.bin@pool00000737",
+      "source": "<PV#cv001800_p03>Genie fabulace! ♥",
+      "raw_hex": "3c50562363763030313830305f7030333e47656e696520666162756c6163652120e299a5",
+      "old_vi": "<PV#cv001800_p03>Genie Fabulace! ♥",
+      "vi": "<PV#cv001800_p03>Genie tuyệt đỉnh! ♥",
+      "reason": [
+        "Cùng mã thoại và câu cửa miệng, thống nhất một cách dịch."
+      ],
+      "group": 34
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_0200_ja.cfg.bin@pool0000073b",
+      "source": "<PV#cv001800_p03>Genie fabulace! ♥",
+      "raw_hex": "3c50562363763030313830305f7030333e47656e696520666162756c6163652120e299a5",
+      "old_vi": "<PV#cv001800_p03>Genie tuyệt trần! ♥",
+      "vi": "<PV#cv001800_p03>Genie tuyệt đỉnh! ♥",
+      "reason": [
+        "Cùng mã thoại và câu cửa miệng, thống nhất một cách dịch."
+      ],
+      "group": 34
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_0750_ja.cfg.bin@pool00000000",
+      "source": "<PV#cv001800_p03>Genie fabulace! ♥",
+      "raw_hex": "3c50562363763030313830305f7030333e47656e696520666162756c6163652120e299a5",
+      "old_vi": "<PV#cv001800_p03>Genie tuyệt sắc! ♥",
+      "vi": "<PV#cv001800_p03>Genie tuyệt đỉnh! ♥",
+      "reason": [
+        "Cùng mã thoại và câu cửa miệng, thống nhất một cách dịch."
+      ],
+      "group": 34
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_8900_ja.cfg.bin@pool00000624",
+      "source": "Oh, you <EBI>BEAST</E>! ♥",
+      "raw_hex": "4f682c20796f75203c4542493e42454153543c2f453e2120e299a5",
+      "old_vi": "Đúng là đồ <EBI>QUỶ SỨ</E>! ♥",
+      "vi": "Đúng là đồ <EBI>QUÁI THÚ</E>! ♥",
+      "reason": [
+        "Giữ từ khóa BEAST xuyên suốt câu cửa miệng, không ép đại từ giống nhau."
+      ],
+      "group": 35
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4080_ja.cfg.bin@pool0000006f",
+      "source": "Don't leave us hanging\\nlike this, <PNAME>! \\nGive it to us! Quick!",
+      "raw_hex": "446f6e2774206c656176652075732068616e67696e675c6e6c696b6520746869732c203c504e414d453e21205c6e4769766520697420746f2075732120517569636b21",
+      "old_vi": "Đừng để bọn ta chờ lâu thế, <PNAME>!\\nĐưa đây! Mau nào!",
+      "vi": "Đừng để bọn chị chờ lâu thế, <PNAME>!\\nĐưa đây! Mau nào!",
+      "reason": [
+        "Cảnh ev07_4500 và ev90_4080 có các câu lân cận và pool offset trùng nhau; đồng nhất ngôi bọn chị."
+      ],
+      "group": 41
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_3040_ja.cfg.bin@pool0000001f",
+      "source": "No! Get off me, you rotter!",
+      "raw_hex": "4e6f2120476574206f6666206d652c20796f7520726f7474657221",
+      "old_vi": "Không! Bỏ ta ra, đồ thối tha!",
+      "vi": "Không! Bỏ tôi ra, đồ thối tha!",
+      "reason": [
+        "Cảnh ev09_5300 và ev90_3040 trùng trước/sau và pool offset; thống nhất ngôi tôi."
+      ],
+      "group": 42
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool00000348",
+      "source": "We need an A-1 performance \\nhere if we're gonna win, buddy! \\nI need that sumptuous sirloin!",
+      "raw_hex": "5765206e65656420616e20412d3120706572666f726d616e6365205c6e6865726520696620776527726520676f6e6e612077696e2c20627564647921205c6e49206e65656420746861742073756d7074756f7573207369726c6f696e21",
+      "old_vi": "Muốn thắng phải thi hết sức nhé!\\nTớ phải có được Sumptuous Sirloin!",
+      "vi": "Muốn thắng phải thi thật xuất sắc nhé!\\nTớ phải có được Sumptuous Sirloin!",
+      "reason": [
+        "A-1 performance nhấn mạnh thành tích xuất sắc, không chỉ cố gắng."
+      ],
+      "group": 50
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_2500_ja.cfg.bin@pool0000007f",
+      "source": "Which means you've reached the end of my \\nspecial tutoria— Ahem! My special training.",
+      "raw_hex": "5768696368206d65616e7320796f7527766520726561636865642074686520656e64206f66206d79205c6e7370656369616c207475746f726961e28094204168656d21204d79207370656369616c20747261696e696e672e",
+      "old_vi": "Tức là cậu đã hoàn thành phần hướng dẫn đặc\\nbi— Khụ! Khóa huấn luyện đặc biệt của ta.",
+      "vi": "Vậy là cậu đã học xong phần hướng dẫ—\\nKhụ! Khóa huấn luyện đặc biệt của ta.",
+      "reason": [
+        "Ngắt đúng từ tutorial trong trò đùa tự sửa lời; không tách giữa từ đặc biệt."
+      ],
+      "group": 60
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/battle/hackslash_special_technic_desc_text_ja.cfg.bin@pool000019dd",
+      "source": "ウチらの[内/うち]の[誰/だれ]が\\n[出/で]るかはヒミツよん♡",
+      "raw_hex": "e382a6e38381e38289e381ae5be586852fe38186e381a15de381ae5be8aab02fe381a0e3828c5de3818c5c6e5be587ba2fe381a75de3828be3818be381afe38392e3839fe38384e38288e38293e299a1",
+      "old_vi": "Ai trong hội tụi em sẽ xuất hiện\\nthì bí mật nha cưng ♡",
+      "vi": "Ai trong hội bọn chị xuất hiện\\nthì bí mật nha cưng ♡",
+      "reason": [
+        "Hai mô tả cùng lời Genie; dùng bọn chị–cưng như các cảnh nói với người chơi."
+      ],
+      "group": 71
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/battle/hackslash_technic_desc_text_ja.cfg.bin@pool0000557a",
+      "source": "ウチらの[内/うち]の[誰/だれ]が\\n[出/で]るかはヒミツよん♡",
+      "raw_hex": "e382a6e38381e38289e381ae5be586852fe38186e381a15de381ae5be8aab02fe381a0e3828c5de3818c5c6e5be587ba2fe381a75de3828be3818be381afe38392e3839fe38384e38288e38293e299a1",
+      "old_vi": "Ai trong nhóm tụi tớ\\nsẽ xuất hiện thì bí mật nha ♡",
+      "vi": "Ai trong hội bọn chị xuất hiện\\nthì bí mật nha cưng ♡",
+      "reason": [
+        "Hai mô tả cùng lời Genie; giữ một xuống dòng và ký hiệu tim."
+      ],
+      "group": 71
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/qu130500_quest_text.cfg.bin@pool0000006a",
+      "source": "We want to give \\nyou a lecture!",
+      "raw_hex": "57652077616e7420746f2067697665205c6e796f752061206c65637475726521",
+      "old_vi": "Bọn tớ muốn lên lớp hai cậu một trận!",
+      "vi": "Bọn tớ muốn lên lớp cậu một trận!",
+      "reason": [
+        "Không tự thêm số lượng hai; Quest nhắc Aldante và phase tương ứng dùng cậu."
+      ],
+      "group": 106
+    }
+  ]
+}

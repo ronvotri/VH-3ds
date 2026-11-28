@@ -1,0 +1,2155 @@
+{
+  "format": "snack-world-translation-overlay-v1",
+  "checkpoint": "QA049 + FINAL POLISH 029–031 — consolidated overlay",
+  "base_commit": "61e45ec57a3d602b947e057cc7fa4694abfae5c6",
+  "base_dataset": "QA049_FULL_32067.jsonl",
+  "base_dataset_sha256_from_snapshot_readme": "77c11605dc8e6b8b2b452892652afdc38a2b215ba7620acce44c07d98e191809",
+  "source_overlay_commit": "134d0d79a30f9a8b4240a084d2f9cba161c6daba",
+  "source_overlays": [
+    "FINAL_POLISH_029/qa049_overlay.json",
+    "FINAL_POLISH_029/ui_consistency_overlay.json",
+    "FINAL_POLISH_030/qa049_overlay.json",
+    "FINAL_POLISH_031/delta_031.json"
+  ],
+  "instructions": "Apply only to exact original QA049_FULL_32067.jsonl using FINAL_POLISH_030/apply_consolidated.py --overlay <this file>. Reject mismatches on base SHA-256, ID, source, raw_hex and old_vi. Do not apply individual overlays first. POLISH 028 still not recovered. Not a playable patch.",
+  "stats": {
+    "total_ids": 32067,
+    "modified_ids": 212,
+    "prior_modified_ids": 196,
+    "new_modified_ids": 16,
+    "new_overlap_ids": 0,
+    "base": 136,
+    "update": 76,
+    "variant_groups_before_031": 109,
+    "variant_groups_remaining": 105,
+    "corrected_groups": 13,
+    "acceptable_groups": 93,
+    "deferred_groups": 3
+  },
+  "patch": [
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool000000ae",
+      "raw_hex": "e38193e381ae5be585882fe38195e3818d5de381abe38182e3828b5be5a4a72fe3818ae3818a5de3818de381aa5be5a1942fe381a8e381865de3818c5c6ee38393e3838de382ace383bce38391e383ace382b9e381aae38293e381a0efbc81",
+      "source": "この[先/さき]にある[大/おお]きな[塔/とう]が\\nビネガーパレスなんだ！",
+      "old_vi": "Tòa tháp lớn phía trước chính là Vinegar Palace đấy!",
+      "vi": "Tòa tháp lớn phía trước chính là The Distillery đấy!",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool000002e2",
+      "raw_hex": "e38182e381ae5be5bbbae789a92fe3819fe381a6e38282e381ae5de381afe3808ee38393e3838de382ace383bce38391e383ace382b9e3808fe280a65c6ee38393e3838de382ace383bce382a8e383b3e382bfe383bce38397e383a9e382a4e382ba5be69cace7a4be2fe381bbe38293e38197e382835de38195",
+      "source": "あの[建物/たてもの]は『ビネガーパレス』…\\nビネガーエンタープライズ[本社/ほんしゃ]さ",
+      "old_vi": "Đó là Vinegar Palace... trụ sở chính của Vinegar Enterprise đấy.",
+      "vi": "Đó là The Distillery... trụ sở chính của Vinegar Enterprise đấy.",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000465",
+      "raw_hex": "e3818ae381b0e38182e381a1e38283e38293e3818ce380805be4bd8f2fe381995de38293e381a7e3828b5c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381ab5be8a18c2fe381845de3818fe381aee3818be381aae38182",
+      "source": "おばあちゃんが　[住/す]んでる\\nフレンチトースターに[行/い]くのかなあ",
+      "old_vi": "Có đi tới French Toaster, nơi bà mình sống không ta?",
+      "vi": "Có đi tới Tutti-Frutti, nơi bà mình sống không ta?",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c02_0.00.00.cfg.bin@pool000000ae",
+      "raw_hex": "e38193e381ae5be585882fe38195e3818d5de381abe38182e3828b5be5a4a72fe3818ae3818a5de3818de381aa5be5a1942fe381a8e381865de3818c5c6ee38393e3838de382ace383bce38391e383ace382b9e381aae38293e381a0efbc81",
+      "source": "この[先/さき]にある[大/おお]きな[塔/とう]が\\nビネガーパレスなんだ！",
+      "old_vi": "Tòa tháp lớn phía trước chính là Vinegar Palace đấy!",
+      "vi": "Tòa tháp lớn phía trước chính là The Distillery đấy!",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c05_0.00.00.cfg.bin@pool000000ae",
+      "raw_hex": "e38193e381ae5be585882fe38195e3818d5de381abe38182e3828b5be5a4a72fe3818ae3818a5de3818de381aa5be5a1942fe381a8e381865de3818c5c6ee38393e3838de382ace383bce38391e383ace382b9e381aae38293e381a0efbc81",
+      "source": "この[先/さき]にある[大/おお]きな[塔/とう]が\\nビネガーパレスなんだ！",
+      "old_vi": "Tòa tháp lớn phía trước chính là Vinegar Palace đấy!",
+      "vi": "Tòa tháp lớn phía trước chính là The Distillery đấy!",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool000002e2",
+      "raw_hex": "e38182e381ae5be5bbbae789a92fe3819fe381a6e38282e381ae5de381afe3808ee38393e3838de382ace383bce38391e383ace382b9e3808fe280a65c6ee38393e3838de382ace383bce382a8e383b3e382bfe383bce38397e383a9e382a4e382ba5be69cace7a4be2fe381bbe38293e38197e382835de38195",
+      "source": "あの[建物/たてもの]は『ビネガーパレス』…\\nビネガーエンタープライズ[本社/ほんしゃ]さ",
+      "old_vi": "Đó là Vinegar Palace... trụ sở chính của Vinegar Enterprise đấy.",
+      "vi": "Đó là The Distillery... trụ sở chính của Vinegar Enterprise đấy.",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000465",
+      "raw_hex": "e3818ae381b0e38182e381a1e38283e38293e3818ce380805be4bd8f2fe381995de38293e381a7e3828b5c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381ab5be8a18c2fe381845de3818fe381aee3818be381aae38182",
+      "source": "おばあちゃんが　[住/す]んでる\\nフレンチトースターに[行/い]くのかなあ",
+      "old_vi": "Có đi tới French Toaster, nơi bà mình sống không ta?",
+      "vi": "Có đi tới Tutti-Frutti, nơi bà mình sống không ta?",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool000002e2",
+      "raw_hex": "e38182e381ae5be5bbbae789a92fe3819fe381a6e38282e381ae5de381afe3808ee38393e3838de382ace383bce38391e383ace382b9e3808fe280a65c6ee38393e3838de382ace383bce382a8e383b3e382bfe383bce38397e383a9e382a4e382ba5be69cace7a4be2fe381bbe38293e38197e382835de38195",
+      "source": "あの[建物/たてもの]は『ビネガーパレス』…\\nビネガーエンタープライズ[本社/ほんしゃ]さ",
+      "old_vi": "Đó là Vinegar Palace... trụ sở chính của Vinegar Enterprise đấy.",
+      "vi": "Đó là The Distillery... trụ sở chính của Vinegar Enterprise đấy.",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000465",
+      "raw_hex": "e3818ae381b0e38182e381a1e38283e38293e3818ce380805be4bd8f2fe381995de38293e381a7e3828b5c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381ab5be8a18c2fe381845de3818fe381aee3818be381aae38182",
+      "source": "おばあちゃんが　[住/す]んでる\\nフレンチトースターに[行/い]くのかなあ",
+      "old_vi": "Có đi tới French Toaster, nơi bà mình sống không ta?",
+      "vi": "Có đi tới Tutti-Frutti, nơi bà mình sống không ta?",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool000002e2",
+      "raw_hex": "e38182e381ae5be5bbbae789a92fe3819fe381a6e38282e381ae5de381afe3808ee38393e3838de382ace383bce38391e383ace382b9e3808fe280a65c6ee38393e3838de382ace383bce382a8e383b3e382bfe383bce38397e383a9e382a4e382ba5be69cace7a4be2fe381bbe38293e38197e382835de38195",
+      "source": "あの[建物/たてもの]は『ビネガーパレス』…\\nビネガーエンタープライズ[本社/ほんしゃ]さ",
+      "old_vi": "Đó là Vinegar Palace... trụ sở chính của Vinegar Enterprise đấy.",
+      "vi": "Đó là The Distillery... trụ sở chính của Vinegar Enterprise đấy.",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000465",
+      "raw_hex": "e3818ae381b0e38182e381a1e38283e38293e3818ce380805be4bd8f2fe381995de38293e381a7e3828b5c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381ab5be8a18c2fe381845de3818fe381aee3818be381aae38182",
+      "source": "おばあちゃんが　[住/す]んでる\\nフレンチトースターに[行/い]くのかなあ",
+      "old_vi": "Có đi tới French Toaster, nơi bà mình sống không ta?",
+      "vi": "Có đi tới Tutti-Frutti, nơi bà mình sống không ta?",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c03_0.00.00.cfg.bin@pool000000ae",
+      "raw_hex": "e38193e381ae5be585882fe38195e3818d5de381abe38182e3828b5be5a4a72fe3818ae3818a5de3818de381aa5be5a1942fe381a8e381865de3818c5c6ee38393e3838de382ace383bce38391e383ace382b9e381aae38293e381a0efbc81",
+      "source": "この[先/さき]にある[大/おお]きな[塔/とう]が\\nビネガーパレスなんだ！",
+      "old_vi": "Tòa tháp lớn phía trước chính là Vinegar Palace đấy!",
+      "vi": "Tòa tháp lớn phía trước chính là The Distillery đấy!",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c04_0.00.00.cfg.bin@pool000000ae",
+      "raw_hex": "e38193e381ae5be585882fe38195e3818d5de381abe38182e3828b5be5a4a72fe3818ae3818a5de3818de381aa5be5a1942fe381a8e381865de3818c5c6ee38393e3838de382ace383bce38391e383ace382b9e381aae38293e381a0efbc81",
+      "source": "この[先/さき]にある[大/おお]きな[塔/とう]が\\nビネガーパレスなんだ！",
+      "old_vi": "Tòa tháp lớn phía trước chính là Vinegar Palace đấy!",
+      "vi": "Tòa tháp lớn phía trước chính là The Distillery đấy!",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool0000007e",
+      "raw_hex": "e38393e3838de382ace383bce38391e383ace382b9e381afe38080e381a9e38186e38199e3828be38293e381a0e3828defbc9f5c6e5be99bbbe6b0972fe381a7e38293e3818d5de381afe381a4e38184e3819fe381bee381bee381bfe3819fe38184e381a0e38191e381a9e280a6",
+      "source": "ビネガーパレスは　どうするんだろ？\\n[電気/でんき]はついたままみたいだけど…",
+      "old_vi": "Không biết Vinegar Palace sẽ ra sao nhỉ?\\nĐèn trong đó hình như vẫn sáng...",
+      "vi": "Không biết The Distillery sẽ ra sao nhỉ?\\nĐèn trong đó hình như vẫn sáng...",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool000002dd",
+      "raw_hex": "e3818ae381b0e38182e381a1e38283e38293e3818ce380805be4bd8f2fe381995de38293e381a7e3828b5c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381ab5be8a18c2fe381845de3818fe381aeefbc81",
+      "source": "おばあちゃんが　[住/す]んでる\\nフレンチトースターに[行/い]くの！",
+      "old_vi": "Rồi đến French Toaster thăm bà!",
+      "vi": "Rồi đến Tutti-Frutti thăm bà!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool000002e2",
+      "raw_hex": "e38182e381ae5be5bbbae789a92fe3819fe381a6e38282e381ae5de381afe3808ee38393e3838de382ace383bce38391e383ace382b9e3808fe280a65c6ee38393e3838de382ace383bce382a8e383b3e382bfe383bce38397e383a9e382a4e382ba5be69cace7a4be2fe381bbe38293e38197e382835de38195",
+      "source": "あの[建物/たてもの]は『ビネガーパレス』…\\nビネガーエンタープライズ[本社/ほんしゃ]さ",
+      "old_vi": "Đó là Vinegar Palace... trụ sở chính của Vinegar Enterprise đấy.",
+      "vi": "Đó là The Distillery... trụ sở chính của Vinegar Enterprise đấy.",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000465",
+      "raw_hex": "e3818ae381b0e38182e381a1e38283e38293e3818ce380805be4bd8f2fe381995de38293e381a7e3828b5c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381ab5be8a18c2fe381845de3818fe381aee3818be381aae38182",
+      "source": "おばあちゃんが　[住/す]んでる\\nフレンチトースターに[行/い]くのかなあ",
+      "old_vi": "Có đi tới French Toaster, nơi bà mình sống không ta?",
+      "vi": "Có đi tới Tutti-Frutti, nơi bà mình sống không ta?",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000bd0",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be59f8ee4b88be794ba2fe38198e38287e38186e3818be381bee381a15d",
+      "source": "フレンチトースター[城下町/じょうかまち]",
+      "old_vi": "French Toaster",
+      "vi": "Tutti-Frutti",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000c0a",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3",
+      "source": "キングオイスターシティ",
+      "old_vi": "King Oyster City",
+      "vi": "Metrufflis",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c11_0.00.00.cfg.bin@pool000001eb",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381abe382825c6ee38184e381a4e3818be380805be5a4aae999bd2fe3819fe38184e38288e381865de3818c5be688bb2fe38282e381a95de381a3e381a6e381bbe38197e38184e3828f",
+      "source": "キングオイスターシティにも\\nいつか　[太陽/たいよう]が[戻/もど]ってほしいわ",
+      "old_vi": "Mong một ngày nào đó mặt trời cũng trở lại với King Oyster City.",
+      "vi": "Mong một ngày nào đó mặt trời cũng trở lại với Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c09_0.00.00.cfg.bin@pool000000ef",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381abe381af5c6e5be8a18c2fe381845de381a3e3819fe38193e381a8e38080e38182e3828be3818be38197e38289efbc9f",
+      "source": "キングオイスターシティには\\n[行/い]ったこと　あるかしら？",
+      "old_vi": "Cậu từng tới King Oyster City chưa?",
+      "vi": "Cậu từng tới Metrufflis chưa?",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c07_0.00.00.cfg.bin@pool000000ef",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381abe381af5c6e5be8a18c2fe381845de381a3e3819fe38193e381a8e38080e38182e3828be3818be38197e38289efbc9f",
+      "source": "キングオイスターシティには\\n[行/い]ったこと　あるかしら？",
+      "old_vi": "Cậu từng tới King Oyster City chưa?",
+      "vi": "Cậu từng tới Metrufflis chưa?",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c10_0.00.00.cfg.bin@pool000000ef",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381abe381af5c6e5be8a18c2fe381845de381a3e3819fe38193e381a8e38080e38182e3828be3818be38197e38289efbc9f",
+      "source": "キングオイスターシティには\\n[行/い]ったこと　あるかしら？",
+      "old_vi": "Cậu từng tới King Oyster City chưa?",
+      "vi": "Cậu từng tới Metrufflis chưa?",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c08_0.00.00.cfg.bin@pool000000ef",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381abe381af5c6e5be8a18c2fe381845de381a3e3819fe38193e381a8e38080e38182e3828be3818be38197e38289efbc9f",
+      "source": "キングオイスターシティには\\n[行/い]ったこと　あるかしら？",
+      "old_vi": "Cậu từng tới King Oyster City chưa?",
+      "vi": "Cậu từng tới Metrufflis chưa?",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c06_0.00.00.cfg.bin@pool000000ef",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381abe381af5c6e5be8a18c2fe381845de381a3e3819fe38193e381a8e38080e38182e3828be3818be38197e38289efbc9f",
+      "source": "キングオイスターシティには\\n[行/い]ったこと　あるかしら？",
+      "old_vi": "Cậu từng tới King Oyster City chưa?",
+      "vi": "Cậu từng tới Metrufflis chưa?",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001b5f",
+      "raw_hex": "5be697a9e9809f2fe38195e381a3e3819de3818f5de38393e3838de382ace383bce38391e383ace382b9e381ab5c6e5be590912fe382805de3818be381a3e381a6e381bbe38197e38184e38396e383aae280a6efbc81efbc81",
+      "source": "[早速/さっそく]ビネガーパレスに\\n[向/む]かってほしいブリ…！！",
+      "old_vi": "Mau đến Vinegar Palace giúp tôi nhé, buri...!!",
+      "vi": "Mau đến The Distillery giúp tôi nhé, buri...!!",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001ef2",
+      "raw_hex": "3c43473ee382b5e383a9e3839f5be88d92e9878e2fe38193e38186e382845d3c2f433ee381ab5befbca7efbcaf2fe382b4e383bc5defbc815befbca7efbcaf2fe382b4e383bc5defbc81",
+      "source": "<CG>サラミ[荒野/こうや]</C>に[ＧＯ/ゴー]！[ＧＯ/ゴー]！",
+      "old_vi": "Đến <CG>Salami Wasteland</C> nào! GO! GO!",
+      "vi": "Đến <CG>Butterscorch Barrens</C> nào! GO! GO!",
+      "reason": [
+        "Salami Wasteland → Butterscorch Barrens"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00003f9c",
+      "raw_hex": "e382aae383ace3818c5be688a62fe3819fe3819fe3818b5de38188e3828be381aee382925be4bfa12fe38197e382935de38198e381ade38187e381aae38289e280a6e380805be58a9be6af942fe381a1e3818be38289e3818fe382895de381b9e381a0efbc815c6e3c43523ee383ace382a4e38388e383bce382a4e382ab3c2f433ee382925be585882fe38195e3818d5de381ab5be580922fe3819fe3818a5de38197e3819fe381bbe38186e381ae5be58b9d2fe3818b5de381a1efbc815c6ee383a4e38384e381af3c43473ee382bfe383a9e38390e383b3e383bbe382ace3838be382a2e383b35be6b49ee7aa9f2fe381a9e38186e3818fe381a45d3c2f433ee381abe38184e3828be380825c6e5be4bb8a2fe38184e381be5de381afe38184e381a4e38282e38288e3828ae380805be586b7e6b0972fe3828ce38184e3818d5de3818c5be5bcb72fe381a4e382885de3818fe381aae381a3e381a6e3828be381a3e381a6e38288efbc81",
+      "source": "オレが[戦/たたか]えるのを[信/しん]じねぇなら…　[力比/ちからくら]べだ！\\n<CR>レイトーイカ</C>を[先/さき]に[倒/たお]したほうの[勝/か]ち！\\nヤツは<CG>タラバン・ガニアン[洞窟/どうくつ]</C>にいる。\\n[今/いま]はいつもより　[冷気/れいき]が[強/つよ]くなってるってよ！",
+      "old_vi": "Không tin tôi chiến đấu được à? Đọ sức đi!\\nAi hạ <CR>Coldimari</C> trước thì thắng!\\nHắn ở <CG>Taraban Ganian Cave</C>.\\nNghe nói chỗ đó giờ lạnh hơn bình thường đấy!",
+      "vi": "Không tin tôi chiến đấu được à? Đọ sức đi!\\nAi hạ <CR>Coldimari</C> trước thì thắng!\\nHắn ở <CG>Gumbo Grotto</C>.\\nNghe nói chỗ đó giờ lạnh hơn bình thường đấy!",
+      "reason": [
+        "Taraban Ganian Cave → Gumbo Grotto"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00004109",
+      "raw_hex": "e382a6e38381e381ae5be5a4a7e588872fe3819fe38184e3819be381a45de381aa5be5aea22fe3818de38283e3818f5de3819fe381a1e3818ce38080e38195e38289e3828fe3828ce381a1e381bee381a3e3819fe38293e381a0efbc815c6ee3808e5be59cb0e5ba95e78e8be59bbd2fe381a1e381a6e38184e3818ae38186e38193e3818f5de381ae5be78e8b2fe3818ae381865de3808fe381a85be5908de4b9972fe381aae381ae5de3828b5be78aafe4baba2fe381afe38293e381abe382935de381afe38080e381a9e38186e38284e382895c6e3c43473ee383ade382b9e38388e38393e383bce383955be59d91e981932fe38193e38186e381a9e381865d3c2f433ee381ab5be7ab8b2fe3819f5de381a6e38193e38282e381a3e381a6e3828be38289e38197e38184e380825c6ee38184e381a3e38197e38287e381abe380805be4babae8b3aa2fe381b2e381a8e38198e381a15de382925be58aa92fe3819fe381995de38191e381abe38184e381a3e381a6e3818fe3828ce381aae38184e3818be38184efbc9f",
+      "source": "ウチの[大切/たいせつ]な[客/きゃく]たちが　さらわれちまったんだ！\\n『[地底王国/ちていおうこく]の[王/おう]』と[名乗/なの]る[犯人/はんにん]は　どうやら\\n<CG>ロストビーフ[坑道/こうどう]</C>に[立/た]てこもってるらしい。\\nいっしょに　[人質/ひとじち]を[助/たす]けにいってくれないかい？",
+      "old_vi": "Những vị khách quý của tôi bị bắt cóc rồi!\\nThủ phạm tự xưng là vua vương quốc dưới lòng đất,\\nnghe nói đang cố thủ ở <CG>Roast Beef Mine</C>.\\nCậu đi cứu con tin cùng tôi được không?",
+      "vi": "Những vị khách quý của tôi bị bắt cóc rồi!\\nThủ phạm tự xưng là vua vương quốc dưới lòng đất,\\nnghe nói đang cố thủ ở <CG>Minestrone Mines</C>.\\nCậu đi cứu con tin cùng tôi được không?",
+      "reason": [
+        "Roast Beef Mine → Minestrone Mines"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool0000158d",
+      "raw_hex": "5be697a9e9809f2fe38195e381a3e3819de3818f5de38393e3838de382ace383bce38391e383ace382b9e381ab5c6e5be590912fe382805de3818be381a3e381a6e381bbe38197e38184e38396e383aae280a6efbc81efbc81",
+      "source": "[早速/さっそく]ビネガーパレスに\\n[向/む]かってほしいブリ…！！",
+      "old_vi": "Mau đến Vinegar Palace giúp tôi nhé, buri...!!",
+      "vi": "Mau đến The Distillery giúp tôi nhé, buri...!!",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001920",
+      "raw_hex": "3c43473ee382b5e383a9e3839f5be88d92e9878e2fe38193e38186e382845d3c2f433ee381ab5befbca7efbcaf2fe382b4e383bc5defbc815befbca7efbcaf2fe382b4e383bc5defbc81",
+      "source": "<CG>サラミ[荒野/こうや]</C>に[ＧＯ/ゴー]！[ＧＯ/ゴー]！",
+      "old_vi": "Đến <CG>Salami Wasteland</C> nào! GO! GO!",
+      "vi": "Đến <CG>Butterscorch Barrens</C> nào! GO! GO!",
+      "reason": [
+        "Salami Wasteland → Butterscorch Barrens"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000815f",
+      "raw_hex": "e382aae383ace3818c5be688a62fe3819fe3819fe3818b5de38188e3828be381aee382925be4bfa12fe38197e382935de38198e381ade38187e381aae38289e280a6e380805be58a9be6af942fe381a1e3818be38289e3818fe382895de381b9e381a0efbc815c6e3c43523ee383ace382a4e38388e383bce382a4e382ab3c2f433ee382925be585882fe38195e3818d5de381ab5be580922fe3819fe3818a5de38197e3819fe381bbe38186e381ae5be58b9d2fe3818b5de381a1efbc815c6ee383a4e38384e381af3c43473ee382bfe383a9e38390e383b3e383bbe382ace3838be382a2e383b35be6b49ee7aa9f2fe381a9e38186e3818fe381a45d3c2f433ee381abe38184e3828be380825c6e5be4bb8a2fe38184e381be5de381afe38184e381a4e38282e38288e3828ae380805be586b7e6b0972fe3828ce38184e3818d5de3818c5be5bcb72fe381a4e382885de3818fe381aae381a3e381a6e3828be381a3e381a6e38288efbc81",
+      "source": "オレが[戦/たたか]えるのを[信/しん]じねぇなら…　[力比/ちからくら]べだ！\\n<CR>レイトーイカ</C>を[先/さき]に[倒/たお]したほうの[勝/か]ち！\\nヤツは<CG>タラバン・ガニアン[洞窟/どうくつ]</C>にいる。\\n[今/いま]はいつもより　[冷気/れいき]が[強/つよ]くなってるってよ！",
+      "old_vi": "Không tin tôi chiến đấu được à? Đọ sức đi!\\nAi hạ <CR>Coldimari</C> trước thì thắng!\\nHắn ở <CG>Taraban Ganian Cave</C>.\\nNghe nói chỗ đó giờ lạnh hơn bình thường đấy!",
+      "vi": "Không tin tôi chiến đấu được à? Đọ sức đi!\\nAi hạ <CR>Coldimari</C> trước thì thắng!\\nHắn ở <CG>Gumbo Grotto</C>.\\nNghe nói chỗ đó giờ lạnh hơn bình thường đấy!",
+      "reason": [
+        "Taraban Ganian Cave → Gumbo Grotto"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool000082cc",
+      "raw_hex": "e382a6e38381e381ae5be5a4a7e588872fe3819fe38184e3819be381a45de381aa5be5aea22fe3818de38283e3818f5de3819fe381a1e3818ce38080e38195e38289e3828fe3828ce381a1e381bee381a3e3819fe38293e381a0efbc815c6ee3808e5be59cb0e5ba95e78e8be59bbd2fe381a1e381a6e38184e3818ae38186e38193e3818f5de381ae5be78e8b2fe3818ae381865de3808fe381a85be5908de4b9972fe381aae381ae5de3828b5be78aafe4baba2fe381afe38293e381abe382935de381afe38080e381a9e38186e38284e382895c6e3c43473ee383ade382b9e38388e38393e383bce383955be59d91e981932fe38193e38186e381a9e381865d3c2f433ee381ab5be7ab8b2fe3819f5de381a6e38193e38282e381a3e381a6e3828be38289e38197e38184e380825c6ee38184e381a3e38197e38287e381abe380805be4babae8b3aa2fe381b2e381a8e38198e381a15de382925be58aa92fe3819fe381995de38191e381abe38184e381a3e381a6e3818fe3828ce381aae38184e3818be38184efbc9f",
+      "source": "ウチの[大切/たいせつ]な[客/きゃく]たちが　さらわれちまったんだ！\\n『[地底王国/ちていおうこく]の[王/おう]』と[名乗/なの]る[犯人/はんにん]は　どうやら\\n<CG>ロストビーフ[坑道/こうどう]</C>に[立/た]てこもってるらしい。\\nいっしょに　[人質/ひとじち]を[助/たす]けにいってくれないかい？",
+      "old_vi": "Những vị khách quý của tôi bị bắt cóc rồi!\\nThủ phạm tự xưng là vua vương quốc dưới lòng đất,\\nnghe nói đang cố thủ ở <CG>Roast Beef Mine</C>.\\nCậu đi cứu con tin cùng tôi được không?",
+      "vi": "Những vị khách quý của tôi bị bắt cóc rồi!\\nThủ phạm tự xưng là vua vương quốc dưới lòng đất,\\nnghe nói đang cố thủ ở <CG>Minestrone Mines</C>.\\nCậu đi cứu con tin cùng tôi được không?",
+      "reason": [
+        "Roast Beef Mine → Minestrone Mines"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool00001c52",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool00001bc5",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool000007fc",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　お[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Tôi vừa nhận thư của vợ chồng con gái ở King Oyster City.",
+      "vi": "Tôi vừa nhận thư của vợ chồng con gái ở Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00001e30",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00002a2f",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool000007fc",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　お[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Tôi vừa nhận thư của vợ chồng con gái ở King Oyster City.",
+      "vi": "Tôi vừa nhận thư của vợ chồng con gái ở Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00001e30",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00002a2f",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00000504",
+      "raw_hex": "e383ade382b9e38388e38393e383bce383955be59d91e981932fe38193e38186e381a9e381865de381ab5c6e5be8a18c2fe381845de38191e381b0e38184e38184e381aeefbc9f",
+      "source": "ロストビーフ[坑道/こうどう]に\\n[行/い]けばいいの？",
+      "old_vi": "Tới Roast Beef Mine là được đúng không?",
+      "vi": "Tới Minestrone Mines là được đúng không?",
+      "reason": [
+        "Roast Beef Mine → Minestrone Mines"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00006364",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6ee38284e381a3e381a6e3818de3819fe38288e3818ae3818ae3818ae38186e381a3efbc81",
+      "source": "キングオイスターシティから\\nやってきたよおおおうっ！",
+      "old_vi": "…King Oyster City tới đây đóooo!",
+      "vi": "Từ Metrufflis tới đây đóooo!",
+      "reason": [
+        "King Oyster City → Metrufflis",
+        "Khôi phục nghĩa xuất phát từ địa danh (から)"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool00001ab0",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000588",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　お[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Tôi vừa nhận thư của vợ chồng con gái ở King Oyster City.",
+      "vi": "Tôi vừa nhận thư của vợ chồng con gái ở Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool000017b1",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool0000271a",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool00001a6a",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool00001da8",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool000007fc",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　お[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Tôi vừa nhận thư của vợ chồng con gái ở King Oyster City.",
+      "vi": "Tôi vừa nhận thư của vợ chồng con gái ở Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00001e30",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00002a2f",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00000560",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e381bee3819fe3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　またお[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Vợ chồng con gái tôi ở King Oyster City lại gửi thư về nè.",
+      "vi": "Vợ chồng con gái tôi ở Metrufflis lại gửi thư về nè.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00002abb",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000034b0",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool000007fc",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　お[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Tôi vừa nhận thư của vợ chồng con gái ở King Oyster City.",
+      "vi": "Tôi vừa nhận thư của vợ chồng con gái ở Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00001e30",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00002a2f",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m122o01/m122o01_npc_text_a.cfg.bin@pool00000176",
+      "raw_hex": "e382b4e382a8e383a2e383b3e381af5c6e3c43473ee38395e382a7e3838be38383e382afe382b9e381ae5be9a3be2fe3818be381965de3828a5be7bebd2fe381b0e381ad5d3c2f433ee382925be6898b2fe381a65de381ab5be585a52fe381845de3828ce3819fefbc81",
+      "source": "ゴエモンは\\n<CG>フェニックスの[飾/かざ]り[羽/ばね]</C>を[手/て]に[入/い]れた！",
+      "old_vi": "Goemon đã nhận được\\n<CG>Phoenix Feather Ornament</C>!",
+      "vi": "Anny Smith đã nhận được\\n<CG>Fearnix Feather</C>!",
+      "reason": [
+        "Goemon → Anny Smith",
+        "Phoenix Feather Ornament → Fearnix Feather"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/help/help_text_ja.cfg.bin@pool000005da",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381a7e380805be4b880e795aa2fe38184e381a1e381b0e382935de381ae5be6ada6e599a8e5b18b2fe381b6e3818de382845de280a65c6ee3819de3828ce3818ce38080e38193e381aee383afe382b7e381ae3c43523e5be6ada6e599a8e5b18b2fe381b6e3818de382845de382abe383abe3839ce3838ae383bce383a93c2f433ee381a0efbc81",
+      "source": "フレンチトースターで　[一番/いちばん]の[武器屋/ぶきや]…\\nそれが　このワシの<CR>[武器屋/ぶきや]カルボナーラ</C>だ！",
+      "old_vi": "Tiệm vũ khí số một French Toaster…\\nchính là <CR>Gelatto's Weapon Parlor</C> của ta đây!",
+      "vi": "Tiệm vũ khí số một Tutti-Frutti…\\nchính là <CR>Gelatto's Weapon Parlor</C> của ta đây!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001400",
+      "raw_hex": "5be69c80e7b582e6b1bae688a62f20e38195e38184e38197e38285e38186e38191e381a3e3819be382935defbc81e38393e3838de382ace383bce38391e383ace382b9",
+      "source": "[最終決戦/ さいしゅうけっせん]！ビネガーパレス",
+      "old_vi": "Quyết chiến tại Vinegar Palace!",
+      "vi": "Quyết chiến tại The Distillery!",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool00000f25",
+      "raw_hex": "5be6ba96e582992fe38198e38285e38293e381b35de381afe381a7e3818de3819fe3818be381aeefbc9fe380805be9a0bc2fe3819fe381ae5de38280e3819eefbc815c6ee3839fe382b9e382bfe383bc5befbcae2fe382a8e3838c5de381ae5be9878ee69c9b2fe38284e381bce381865de38292e3818fe38198e3818fe381aee38198e38283efbc81",
+      "source": "[準備/じゅんび]はできたかの？　[頼/たの]むぞ！\\nミスター[Ｎ/エヌ]の[野望/やぼう]をくじくのじゃ！",
+      "old_vi": "Chuẩn bị xong chưa? Ta trông cậy vào ngươi!\\nHãy phá tan tham vọng của Mister N!",
+      "vi": "Chuẩn bị xong chưa? Ta trông cậy vào ngươi!\\nHãy phá tan tham vọng của Mister E. Mignon!",
+      "reason": [
+        "Mister N → Mister E. Mignon"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool00001503",
+      "raw_hex": "e38393e3838de382ace383bce38391e383ace382b9e381aee381a9e381a3e3818be381ab5c6ee38182e3828be3818be38282e381a0e3818be38289e38080e38288e3828de38197e3818fe381adefbd9ee299aa",
+      "source": "ビネガーパレスのどっかに\\nあるかもだから　よろしくね～♪",
+      "old_vi": "Có khi nó nằm đâu đó trong Vinegar Palace, nhờ bạn nha~♪",
+      "vi": "Có khi nó nằm đâu đó trong The Distillery, nhờ bạn nha~♪",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool000017cb",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be280a65c6e5be7a7812fe3828fe3819fe381975de382825be4b880e5baa62fe38184e381a1e381a95de380805be8a18c2fe381845de381a3e381a6e381bfe3819fe38184e38288",
+      "source": "キングオイスターシティか…\\n[私/わたし]も[一度/いちど]　[行/い]ってみたいよ",
+      "old_vi": "King Oyster City à… Tôi cũng muốn đến đó một lần.",
+      "vi": "Metrufflis à… Tôi cũng muốn đến đó một lần.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00008084",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be78e8be59bbd2fe3818ae38186e38193e3818f5de381a75c6e5be6b581e9809a2fe3828ae38285e38186e381a4e381865de38197e381a6e38184e3828b5be989842fe381a6e381a45de381aee3818be381b6e381a8e380825c6ee38184e38196e381a8e38184e38186e381a8e3818de381ab5be5bdb92fe38284e3818f5de381ab5be7ab8b2fe3819f5de381a4e38082",
+      "source": "フレンチトースター[王国/おうこく]で\\n[流通/りゅうつう]している[鉄/てつ]のかぶと。\\nいざというときに[役/やく]に[立/た]つ。",
+      "old_vi": "Mũ sắt lưu hành tại vương quốc French Toaster. Hữu dụng khi có chuyện bất ngờ.",
+      "vi": "Mũ sắt lưu hành tại vương quốc Tutti-Frutti. Hữu dụng khi có chuyện bất ngờ.",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0000d988",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be78e8be59bbd2fe3818ae38186e38193e3818f5de381a75c6e5be6b581e9809a2fe3828ae38285e38186e381a4e381865de38197e381a6e38184e3828b5be4b880e888ace79a842fe38184e381a3e381b1e38293e381a6e3818d5de381aae383a1e382a4e383abe380825c6e5be9a3bd2fe381825de3818de381aee38193e381aae38184e38387e382b6e382a4e383b3e38082",
+      "source": "フレンチトースター[王国/おうこく]で\\n[流通/りゅうつう]している[一般的/いっぱんてき]なメイル。\\n[飽/あ]きのこないデザイン。",
+      "old_vi": "Giáp phổ thông lưu hành\\ntại vương quốc French Toaster.\\nThiết kế nhìn hoài không chán.",
+      "vi": "Giáp phổ thông lưu hành\\ntại vương quốc Tutti-Frutti.\\nThiết kế nhìn hoài không chán.",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001ae1b",
+      "raw_hex": "e383ace382a4e38388e383bce382a4e382abe3818be382895be585a5e6898b2fe381abe38285e38186e38197e382855de381a7e3818de3828be380805be4bd8ee6b8a92fe381a6e38184e3818ae382935de381ae5be4bf9de6b9bf2fe381bbe38197e381a45de382afe383aae383bce383a0e380825c6ee381b2e38293e38284e3828ae38197e3819f5be8828c2fe381afe381a05de38196e3828fe3828ae3818ce380805be5a48fe5a0b42fe381aae381a4e381b05de381aee3839ee38380e383a0e381ab5be5a4a7e4babae6b0972fe381a0e38184e381abe38293e3818d5de38082",
+      "source": "レイトーイカから[入手/にゅうしゅ]できる　[低温/ていおん]の[保湿/ほしつ]クリーム。\\nひんやりした[肌/はだ]ざわりが　[夏場/なつば]のマダムに[大人気/だいにんき]。",
+      "old_vi": "Kem dưỡng ẩm mát lạnh lấy từ Frozen Squid. Cảm giác mát\\nkhi chạm vào được các quý bà đặc biệt yêu thích vào mùa hè.",
+      "vi": "Kem dưỡng ẩm mát lạnh lấy từ Coldimari. Cảm giác mát\\nkhi chạm vào được các quý bà đặc biệt yêu thích vào mùa hè.",
+      "reason": [
+        "Frozen Squid → Coldimari"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001aeff",
+      "raw_hex": "e383ace382a4e38388e383bce382a4e382abe381ae5be586b7e6b0972fe3828ce38184e3818d5de381a7e380805be58d81e588862fe38198e38285e38186e381b6e382935de381ab5be586b72fe381b25de38188e3819f5be4bf9de6b9bf2fe381bbe38197e381a45de382afe383aae383bce383a0e380825c6e5be98a80e889b22fe3818ee38293e38184e3828d5de381ae5be7b292e5ad902fe3828ae38285e38186e381975de3818ce38080e3818a5be8828c2fe381afe381a05de382925be7be8e2fe38186e381a4e3818f5de38197e3818fe382b3e383bce38386e382a3e383b3e382b0e38199e3828be38082",
+      "source": "レイトーイカの[冷気/れいき]で　[十分/じゅうぶん]に[冷/ひ]えた[保湿/ほしつ]クリーム。\\n[銀色/ぎんいろ]の[粒子/りゅうし]が　お[肌/はだ]を[美/うつく]しくコーティングする。",
+      "old_vi": "Kem dưỡng ẩm được làm lạnh kỹ bằng hơi lạnh của Frozen Squid.\\nNhững hạt bạc phủ lên da một lớp óng đẹp.",
+      "vi": "Kem dưỡng ẩm được làm lạnh kỹ bằng hơi lạnh của Coldimari.\\nNhững hạt bạc phủ lên da một lớp óng đẹp.",
+      "reason": [
+        "Frozen Squid → Coldimari"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001d88d",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381a75be6b581e8a18c2fe3828ae38285e38186e38193e381865de38197e3819fe38392e383bce383ade383bce38395e382a3e382aee383a5e382a2e380825c6e5be78fbee59ca82fe38192e38293e38196e381845de381ae5be5b882e5a0b4e4bea1e580a42fe38197e38198e38287e38186e3818be381a15de381afe38080e38397e383ace3839fe382a2e3818ce381a4e3818fe381bbe381a9e381a0e381a8e38184e38186e38082",
+      "source": "フレンチトースターで[流行/りゅうこう]したヒーローフィギュア。\\n[現在/げんざい]の[市場価値/しじょうかち]は　プレミアがつくほどだという。",
+      "old_vi": "Mô hình người hùng từng thịnh hành ở French Toaster.\\nNghe nói giá thị trường hiện nay đã tăng vọt vì độ hiếm.",
+      "vi": "Mô hình người hùng từng thịnh hành ở Tutti-Frutti.\\nNghe nói giá thị trường hiện nay đã tăng vọt vì độ hiếm.",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002213d",
+      "raw_hex": "5be5a4a7e999b8e6a8aae696ade98984e981932fe3819fe38184e3828ae3818fe3818ae38186e381a0e38293e381a6e381a4e381a9e381865de381ab5be4b9972fe381ae5de381a3e381a65c6ee382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381abe380805be8a18c2fe381845de3818fe38193e381a8e3818ce381a7e3818de3828b",
+      "source": "[大陸横断鉄道/たいりくおうだんてつどう]に[乗/の]って\\nキングオイスターシティに　[行/い]くことができる",
+      "old_vi": "Có thể đi tàu xuyên lục địa\\nđến King Oyster City.",
+      "vi": "Có thể đi tàu xuyên lục địa\\nđến Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool00000948",
+      "raw_hex": "5be5a4a7e999b82fe3819fe38184e3828ae3818f5de382925be7899be880b32fe3818ee38285e38186e381985de3828b5be682aa2fe38182e3818f5de381ae5be5a4a7e59586e4baba2fe381a0e38184e38197e38287e38186e381abe382935de380825c6ee38393e3838de382ace383bce38391e383ace382b9e381a7e381af5c6e5be4be8de5a5b32fe38198e38198e382875de3819fe381a1e38292e381afe381b9e38289e3819be381a6e38184e3828be380825c6e5be887aae7a4be2fe38198e38197e382835de381ae5be8a385e58299e593812fe3819de38186e381b3e381b2e382935de382925be6b581e9809a2fe3828ae38285e38186e381a4e381865de38195e3819be3828be3819fe382815c6ee383a2e383b3e382b9e382bfe383bce382925be588a9e794a82fe3828ae38288e381865de38199e3828b5be7ad96e795a5e5aeb62fe38195e3818fe3828ae38283e3818fe3818b5de38082",
+      "source": "[大陸/たいりく]を[牛耳/ぎゅうじ]る[悪/あく]の[大商人/だいしょうにん]。\\nビネガーパレスでは\\n[侍女/じじょ]たちをはべらせている。\\n[自社/じしゃ]の[装備品/そうびひん]を[流通/りゅうつう]させるため\\nモンスターを[利用/りよう]する[策略家/さくりゃくか]。",
+      "old_vi": "Đại thương gia độc ác thao túng lục địa.\\nỞ Vinegar Palace, hắn luôn\\nđược các thị nữ vây quanh.\\nMột kẻ mưu mô lợi dụng quái vật\\nđể đẩy mạnh tiêu thụ trang bị của hãng mình.",
+      "vi": "Đại thương gia độc ác thao túng lục địa.\\nỞ The Distillery, hắn luôn\\nđược các thị nữ vây quanh.\\nMột kẻ mưu mô lợi dụng quái vật\\nđể đẩy mạnh tiêu thụ trang bị của hãng mình.",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool00000bb8",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381ae5be794ba2fe381bee381a15de381abe38182e3828b5c6e5be6ada6e599a8e5b18b2fe381b6e3818de382845de382abe383abe3839ce3838ae383bce383a9e381ae5be5ba97e995b72fe381a6e38293e381a1e38287e381865de380825c6ee3818a5be987912fe3818be381ad5de381abe3818ce38281e381a4e3818fe38080e382b9e382ade38182e38289e381b05c6ee38199e38190e381abe38398e383b3e38386e382b3e381aae38282e381aee382925c6e5be5a3b22fe381865de3828ae381a4e38191e38288e38186e381a8e38199e3828be38082",
+      "source": "フレンチトースターの[町/まち]にある\\n[武器屋/ぶきや]カルボナーラの[店長/てんちょう]。\\nお[金/かね]にがめつく　スキあらば\\nすぐにヘンテコなものを\\n[売/う]りつけようとする。",
+      "old_vi": "Chủ tiệm vũ khí Gelatto\\nở thị trấn French Toaster.\\nCực kỳ mê tiền,\\nhễ có cơ hội là tìm cách\\nchèo kéo khách mua đồ kỳ quặc.",
+      "vi": "Chủ tiệm vũ khí Gelatto\\nở thị trấn Tutti-Frutti.\\nCực kỳ mê tiền,\\nhễ có cơ hội là tìm cách\\nchèo kéo khách mua đồ kỳ quặc.",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool00001b48",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381ae5be78987e99a852fe3818be3819fe38199e381bf5de381a75c6ee382b8e383a3e383a9e38284e382b9e3838ae38383e382afe381ae5be58a9b2fe381a1e3818be382895de382925c6e5be8aaad2fe382885de381bf5be58f962fe381a85de381a3e381a6e3818fe3828ce3828be382aae38390e38390e380825c6e5be9a1942fe3818be3818a5de381aee382a4e383b3e38391e382afe38388e3818c5be5bcb72fe381a4e382885de3818f5c6e5be4b880e5baa62fe38184e381a1e381a95d5be8a68b2fe381bf5de3828be381a85be5bf982fe3828fe381995de3828ce38289e3828ce381aae38184e38082",
+      "source": "フレンチトースターの[片隅/かたすみ]で\\nジャラやスナックの[力/ちから]を\\n[読/よ]み[取/と]ってくれるオババ。\\n[顔/かお]のインパクトが[強/つよ]く\\n[一度/いちど][見/み]ると[忘/わす]れられない。",
+      "old_vi": "Bà cụ ở một góc French Toaster\\ncó thể đọc được sức mạnh\\ncủa Jara và Snack.\\nGương mặt ấn tượng đến mức\\ngặp một lần là nhớ cả đời.",
+      "vi": "Bà cụ ở một góc Tutti-Frutti\\ncó thể đọc được sức mạnh\\ncủa Jara và Snack.\\nGương mặt ấn tượng đến mức\\ngặp một lần là nhớ cả đời.",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000221d",
+      "raw_hex": "5be69caae8a7a3e6b1ba2fe381bfe3818be38184e38191e381a45de381ae5be4ba8be4bbb62fe38198e38191e382935de381ab5be682a92fe381aae382845de38293e381a7e38184e3828b5c6ee382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ae5be58891e4ba8b2fe38191e38184e381985de380825c6ee382b8e383a0e381a75be4bd932fe3818be38289e381a05de382925be98d9b2fe3818de3819f5de38188e381a6e38184e381a65c6e5be69c8d2fe381b5e3818f5de382925be884b12fe381ac5de38184e381a7e38080e3839de383bce382b8e383b3e382b0e38197e3819fe3828a5c6e5be7ad8be882892fe3818de38293e381abe3818f5de38292e382a2e38394e383bce383abe38197e3819fe3818ce3828be38082",
+      "source": "[未解決/みかいけつ]の[事件/じけん]に[悩/なや]んでいる\\nキングオイスターシティの[刑事/けいじ]。\\nジムで[体/からだ]を[鍛/きた]えていて\\n[服/ふく]を[脱/ぬ]いで　ポージングしたり\\n[筋肉/きんにく]をアピールしたがる。",
+      "old_vi": "Thám tử King Oyster City\\nđang đau đầu vì án chưa phá được.\\nThường tập luyện ở phòng gym,\\nthích cởi áo tạo dáng\\nkhoe cơ bắp với thiên hạ.",
+      "vi": "Thám tử Metrufflis\\nđang đau đầu vì án chưa phá được.\\nThường tập luyện ở phòng gym,\\nthích cởi áo tạo dáng\\nkhoe cơ bắp với thiên hạ.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool00001c4c",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool00001bc5",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool000007fc",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　お[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Tôi vừa nhận thư của vợ chồng con gái ở King Oyster City.",
+      "vi": "Tôi vừa nhận thư của vợ chồng con gái ở Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00001e30",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00002a32",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool000007fc",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　お[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Tôi vừa nhận thư của vợ chồng con gái ở King Oyster City.",
+      "vi": "Tôi vừa nhận thư của vợ chồng con gái ở Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00001e30",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00002a32",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00000504",
+      "raw_hex": "e383ade382b9e38388e38393e383bce383955be59d91e981932fe38193e38186e381a9e381865de381ab5c6e5be8a18c2fe381845de38191e381b0e38184e38184e381aeefbc9f",
+      "source": "ロストビーフ[坑道/こうどう]に\\n[行/い]けばいいの？",
+      "old_vi": "Tới Roast Beef Mine là được đúng không?",
+      "vi": "Tới Minestrone Mines là được đúng không?",
+      "reason": [
+        "Roast Beef Mine → Minestrone Mines"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00006f3a",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6ee38284e381a3e381a6e3818de3819fe38288e3818ae3818ae3818ae38186e381a3efbc81",
+      "source": "キングオイスターシティから\\nやってきたよおおおうっ！",
+      "old_vi": "…King Oyster City tới đây đóooo!",
+      "vi": "Từ Metrufflis tới đây đóooo!",
+      "reason": [
+        "King Oyster City → Metrufflis",
+        "Khôi phục nghĩa xuất phát từ địa danh (から)"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool00001aaa",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000588",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　お[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Tôi vừa nhận thư của vợ chồng con gái ở King Oyster City.",
+      "vi": "Tôi vừa nhận thư của vợ chồng con gái ở Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool000017b1",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool0000271a",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool00001a64",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool00001da8",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool000007fc",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　お[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Tôi vừa nhận thư của vợ chồng con gái ở King Oyster City.",
+      "vi": "Tôi vừa nhận thư của vợ chồng con gái ở Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00001e30",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00002a32",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00000560",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e381bee3819fe3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　またお[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Vợ chồng con gái tôi ở King Oyster City lại gửi thư về nè.",
+      "vi": "Vợ chồng con gái tôi ở Metrufflis lại gửi thư về nè.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00002abb",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000034b3",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool000007fc",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ab5be4bd8f2fe381995de382805c6e5be5a898e5a4abe5a9a62fe38280e38199e38281e381b5e38186e381b55de3818be38289e38080e3818a5be6898be7b4992fe381a6e3818ce381bf5de3818c5be69da52fe3818d5de3819fe381ae",
+      "source": "キングオイスターシティに[住/す]む\\n[娘夫婦/むすめふうふ]から　お[手紙/てがみ]が[来/き]たの",
+      "old_vi": "Tôi vừa nhận thư của vợ chồng con gái ở King Oyster City.",
+      "vi": "Tôi vừa nhận thư của vợ chồng con gái ở Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00001e30",
+      "raw_hex": "e38193e38193e381abe38182e3828be38282e381aee381afe38080e3819ce38293e381b65c6ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be794a32fe38195e382935de38195efbc81",
+      "source": "ここにあるものは　ぜんぶ\\nフレンチトースター[産/さん]さ！",
+      "old_vi": "Đồ ở đây đều là hàng sản xuất tại French Toaster đấy!",
+      "vi": "Đồ ở đây đều là hàng sản xuất tại Tutti-Frutti đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00002a32",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be382895c6e5be4bb95e4ba8b2fe38197e38194e381a85de381a7e380805be69da52fe3818d5de3819fe38293e381a0e3818ce280a6",
+      "source": "キングオイスターシティから\\n[仕事/しごと]で　[来/き]たんだが…",
+      "old_vi": "Tôi từ King Oyster City tới đây công tác…",
+      "vi": "Tôi từ Metrufflis tới đây công tác…",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m122o01/m122o01_npc_text_a.cfg.bin@pool0000029c",
+      "raw_hex": "e382b4e382a8e383a2e383b3e381af5c6e3c43473ee38395e382a7e3838be38383e382afe382b9e381ae5be9a3be2fe3818be381965de3828a5be7bebd2fe381b0e381ad5d3c2f433ee382925be6898b2fe381a65de381ab5be585a52fe381845de3828ce3819fefbc81",
+      "source": "ゴエモンは\\n<CG>フェニックスの[飾/かざ]り[羽/ばね]</C>を[手/て]に[入/い]れた！",
+      "old_vi": "Goemon đã nhận được\\n<CG>Phoenix Feather Ornament</C>!",
+      "vi": "Anny Smith đã nhận được\\n<CG>Fearnix Feather</C>!",
+      "reason": [
+        "Goemon → Anny Smith",
+        "Phoenix Feather Ornament → Fearnix Feather"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/help/help_text_ja.cfg.bin@pool000005da",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381a7e380805be4b880e795aa2fe38184e381a1e381b0e382935de381ae5be6ada6e599a8e5b18b2fe381b6e3818de382845de280a65c6ee3819de3828ce3818ce38080e38193e381aee383afe382b7e381ae3c43523e5be6ada6e599a8e5b18b2fe381b6e3818de382845de382abe383abe3839ce3838ae383bce383a93c2f433ee381a0efbc81",
+      "source": "フレンチトースターで　[一番/いちばん]の[武器屋/ぶきや]…\\nそれが　このワシの<CR>[武器屋/ぶきや]カルボナーラ</C>だ！",
+      "old_vi": "Tiệm vũ khí số một French Toaster…\\nchính là <CR>Gelatto's Weapon Parlor</C> của ta đây!",
+      "vi": "Tiệm vũ khí số một Tutti-Frutti…\\nchính là <CR>Gelatto's Weapon Parlor</C> của ta đây!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/help/help_text_ja.cfg.bin@pool00009ca9",
+      "raw_hex": "5be696b02fe38197e382935de382b9e38388e383bce383aae383bce381af3c43473ee3808ee38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be59f8e2fe38198e38287e381865de3808f3c2f433ee381ab5c6e5be8a18c2fe381845de38191e381b0e380805be5a78b2fe381afe381985de381bee3828be381bfe3819fe38184e381a0e38288efbc81",
+      "source": "[新/しん]ストーリーは<CG>『フレンチトースター[城/じょう]』</C>に\\n[行/い]けば　[始/はじ]まるみたいだよ！",
+      "old_vi": "Cốt truyện mới hình như bắt đầu khi cậu đến\\n<CG>French Toaster Castle</C> đấy!",
+      "vi": "Cốt truyện mới hình như bắt đầu khi cậu đến\\n<CG>Tutti-Frutti Castle</C> đấy!",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool000013a3",
+      "raw_hex": "5be6ba96e582992fe38198e38285e38293e381b35de381afe381a7e3818de3819fe3818be381aeefbc9fe380805be9a0bc2fe3819fe381ae5de38280e3819eefbc815c6ee3839fe382b9e382bfe383bc5befbcae2fe382a8e3838c5de381ae5be9878ee69c9b2fe38284e381bce381865de38292e3818fe38198e3818fe381aee38198e38283efbc81",
+      "source": "[準備/じゅんび]はできたかの？　[頼/たの]むぞ！\\nミスター[Ｎ/エヌ]の[野望/やぼう]をくじくのじゃ！",
+      "old_vi": "Chuẩn bị xong chưa? Ta trông cậy vào ngươi!\\nHãy phá tan tham vọng của Mister N!",
+      "vi": "Chuẩn bị xong chưa? Ta trông cậy vào ngươi!\\nHãy phá tan tham vọng của Mister E. Mignon!",
+      "reason": [
+        "Mister N → Mister E. Mignon"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool00001d34",
+      "raw_hex": "e38393e3838de382ace383bce38391e383ace382b9e381aee381a9e381a3e3818be381ab5c6ee38182e3828be3818be38282e381a0e3818be38289e38080e38288e3828de38197e3818fe381adefbd9ee299aa",
+      "source": "ビネガーパレスのどっかに\\nあるかもだから　よろしくね～♪",
+      "old_vi": "Có khi nó nằm đâu đó trong Vinegar Palace, nhờ bạn nha~♪",
+      "vi": "Có khi nó nằm đâu đó trong The Distillery, nhờ bạn nha~♪",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool000021c1",
+      "raw_hex": "e382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e3818be280a65c6e5be7a7812fe3828fe3819fe381975de382825be4b880e5baa62fe38184e381a1e381a95de380805be8a18c2fe381845de381a3e381a6e381bfe3819fe38184e38288",
+      "source": "キングオイスターシティか…\\n[私/わたし]も[一度/いちど]　[行/い]ってみたいよ",
+      "old_vi": "King Oyster City à… Tôi cũng muốn đến đó một lần.",
+      "vi": "Metrufflis à… Tôi cũng muốn đến đó một lần.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0000b4a7",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be78e8be59bbd2fe3818ae38186e38193e3818f5de381a75c6e5be6b581e9809a2fe3828ae38285e38186e381a4e381865de38197e381a6e38184e3828b5be989842fe381a6e381a45de381aee3818be381b6e381a8e380825c6ee38184e38196e381a8e38184e38186e381a8e3818de381ab5be5bdb92fe38284e3818f5de381ab5be7ab8b2fe3819f5de381a4e38082",
+      "source": "フレンチトースター[王国/おうこく]で\\n[流通/りゅうつう]している[鉄/てつ]のかぶと。\\nいざというときに[役/やく]に[立/た]つ。",
+      "old_vi": "Mũ sắt lưu hành tại vương quốc French Toaster. Hữu dụng khi có chuyện bất ngờ.",
+      "vi": "Mũ sắt lưu hành tại vương quốc Tutti-Frutti. Hữu dụng khi có chuyện bất ngờ.",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001369c",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bc5be78e8be59bbd2fe3818ae38186e38193e3818f5de381a75c6e5be6b581e9809a2fe3828ae38285e38186e381a4e381865de38197e381a6e38184e3828b5be4b880e888ace79a842fe38184e381a3e381b1e38293e381a6e3818d5de381aae383a1e382a4e383abe380825c6e5be9a3bd2fe381825de3818de381aee38193e381aae38184e38387e382b6e382a4e383b3e38082",
+      "source": "フレンチトースター[王国/おうこく]で\\n[流通/りゅうつう]している[一般的/いっぱんてき]なメイル。\\n[飽/あ]きのこないデザイン。",
+      "old_vi": "Giáp phổ thông lưu hành\\ntại vương quốc French Toaster.\\nThiết kế nhìn hoài không chán.",
+      "vi": "Giáp phổ thông lưu hành\\ntại vương quốc Tutti-Frutti.\\nThiết kế nhìn hoài không chán.",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00022e7e",
+      "raw_hex": "e383ace382a4e38388e383bce382a4e382abe3818be382895be585a5e6898b2fe381abe38285e38186e38197e382855de381a7e3818de3828be380805be4bd8ee6b8a92fe381a6e38184e3818ae382935de381ae5be4bf9de6b9bf2fe381bbe38197e381a45de382afe383aae383bce383a0e380825c6ee381b2e38293e38284e3828ae38197e3819f5be8828c2fe381afe381a05de38196e3828fe3828ae3818ce380805be5a48fe5a0b42fe381aae381a4e381b05de381aee3839ee38380e383a0e381ab5be5a4a7e4babae6b0972fe381a0e38184e381abe38293e3818d5de38082",
+      "source": "レイトーイカから[入手/にゅうしゅ]できる　[低温/ていおん]の[保湿/ほしつ]クリーム。\\nひんやりした[肌/はだ]ざわりが　[夏場/なつば]のマダムに[大人気/だいにんき]。",
+      "old_vi": "Kem dưỡng ẩm mát lạnh lấy từ Frozen Squid. Cảm giác mát\\nkhi chạm vào được các quý bà đặc biệt yêu thích vào mùa hè.",
+      "vi": "Kem dưỡng ẩm mát lạnh lấy từ Coldimari. Cảm giác mát\\nkhi chạm vào được các quý bà đặc biệt yêu thích vào mùa hè.",
+      "reason": [
+        "Frozen Squid → Coldimari"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00022f62",
+      "raw_hex": "e383ace382a4e38388e383bce382a4e382abe381ae5be586b7e6b0972fe3828ce38184e3818d5de381a7e380805be58d81e588862fe38198e38285e38186e381b6e382935de381ab5be586b72fe381b25de38188e3819f5be4bf9de6b9bf2fe381bbe38197e381a45de382afe383aae383bce383a0e380825c6e5be98a80e889b22fe3818ee38293e38184e3828d5de381ae5be7b292e5ad902fe3828ae38285e38186e381975de3818ce38080e3818a5be8828c2fe381afe381a05de382925be7be8e2fe38186e381a4e3818f5de38197e3818fe382b3e383bce38386e382a3e383b3e382b0e38199e3828be38082",
+      "source": "レイトーイカの[冷気/れいき]で　[十分/じゅうぶん]に[冷/ひ]えた[保湿/ほしつ]クリーム。\\n[銀色/ぎんいろ]の[粒子/りゅうし]が　お[肌/はだ]を[美/うつく]しくコーティングする。",
+      "old_vi": "Kem dưỡng ẩm được làm lạnh kỹ bằng hơi lạnh của Frozen Squid.\\nNhững hạt bạc phủ lên da một lớp óng đẹp.",
+      "vi": "Kem dưỡng ẩm được làm lạnh kỹ bằng hơi lạnh của Coldimari.\\nNhững hạt bạc phủ lên da một lớp óng đẹp.",
+      "reason": [
+        "Frozen Squid → Coldimari"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00023052",
+      "raw_hex": "e383ace382a4e38388e383bce382a4e382abe381aee38080e382ade383b3e382ade383b3e381ab5be586b72fe381b25de38188e3819f5be4bf9de6b9bf2fe381bbe38197e381a45de382afe383aae383bce383a0e380825c6e5be586b72fe381a4e382815de3819fe381845be5bc952fe381b25de3818d5be7b7a02fe381975de382815be58ab9e69e9c2fe38193e38186e3818b5de381a7e38080e3818a5be5aea2e6a798e6ba80e8b6b3e5baa62fe3818de38283e3818fe38195e381bee381bee38293e3819ee3818fe381a95de3838ae383b3e38390e383bce383afe383b3efbc81",
+      "source": "レイトーイカの　キンキンに[冷/ひ]えた[保湿/ほしつ]クリーム。\\n[冷/つめ]たい[引/ひ]き[締/し]め[効果/こうか]で　お[客様満足度/きゃくさままんぞくど]ナンバーワン！",
+      "old_vi": "Kem dưỡng ẩm lạnh buốt của Frozen Squid. Nhờ hiệu quả\\nlàm săn da bằng hơi lạnh mà độ hài lòng khách hàng đứng đầu!",
+      "vi": "Kem dưỡng ẩm lạnh buốt của Coldimari. Nhờ hiệu quả\\nlàm săn da bằng hơi lạnh mà độ hài lòng khách hàng đứng đầu!",
+      "reason": [
+        "Frozen Squid → Coldimari"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000273d0",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381a75be6b581e8a18c2fe3828ae38285e38186e38193e381865de38197e3819fe38392e383bce383ade383bce38395e382a3e382aee383a5e382a2e380825c6e5be78fbee59ca82fe38192e38293e38196e381845de381ae5be5b882e5a0b4e4bea1e580a42fe38197e38198e38287e38186e3818be381a15de381afe38080e38397e383ace3839fe382a2e3818ce381a4e3818fe381bbe381a9e381a0e381a8e38184e38186e38082",
+      "source": "フレンチトースターで[流行/りゅうこう]したヒーローフィギュア。\\n[現在/げんざい]の[市場価値/しじょうかち]は　プレミアがつくほどだという。",
+      "old_vi": "Mô hình người hùng từng thịnh hành ở French Toaster.\\nNghe nói giá thị trường hiện nay đã tăng vọt vì độ hiếm.",
+      "vi": "Mô hình người hùng từng thịnh hành ở Tutti-Frutti.\\nNghe nói giá thị trường hiện nay đã tăng vọt vì độ hiếm.",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002e8af",
+      "raw_hex": "5be5a4a7e999b8e6a8aae696ade98984e981932fe3819fe38184e3828ae3818fe3818ae38186e381a0e38293e381a6e381a4e381a9e381865de381ab5be4b9972fe381ae5de381a3e381a65c6ee382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381abe380805be8a18c2fe381845de3818fe38193e381a8e3818ce381a7e3818de3828b",
+      "source": "[大陸横断鉄道/たいりくおうだんてつどう]に[乗/の]って\\nキングオイスターシティに　[行/い]くことができる",
+      "old_vi": "Có thể đi tàu xuyên lục địa\\nđến King Oyster City.",
+      "vi": "Có thể đi tàu xuyên lục địa\\nđến Metrufflis.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool00000a86",
+      "raw_hex": "5be5a4a7e999b82fe3819fe38184e3828ae3818f5de382925be7899be880b32fe3818ee38285e38186e381985de3828b5be682aa2fe38182e3818f5de381ae5be5a4a7e59586e4baba2fe381a0e38184e38197e38287e38186e381abe382935de380825c6ee38393e3838de382ace383bce38391e383ace382b9e381a7e381af5c6e5be4be8de5a5b32fe38198e38198e382875de3819fe381a1e38292e381afe381b9e38289e3819be381a6e38184e3828be380825c6e5be887aae7a4be2fe38198e38197e382835de381ae5be8a385e58299e593812fe3819de38186e381b3e381b2e382935de382925be6b581e9809a2fe3828ae38285e38186e381a4e381865de38195e3819be3828be3819fe382815c6ee383a2e383b3e382b9e382bfe383bce382925be588a9e794a82fe3828ae38288e381865de38199e3828b5be7ad96e795a5e5aeb62fe38195e3818fe3828ae38283e3818fe3818b5de38082",
+      "source": "[大陸/たいりく]を[牛耳/ぎゅうじ]る[悪/あく]の[大商人/だいしょうにん]。\\nビネガーパレスでは\\n[侍女/じじょ]たちをはべらせている。\\n[自社/じしゃ]の[装備品/そうびひん]を[流通/りゅうつう]させるため\\nモンスターを[利用/りよう]する[策略家/さくりゃくか]。",
+      "old_vi": "Đại thương gia độc ác thao túng lục địa.\\nỞ Vinegar Palace, hắn luôn\\nđược các thị nữ vây quanh.\\nMột kẻ mưu mô lợi dụng quái vật\\nđể đẩy mạnh tiêu thụ trang bị của hãng mình.",
+      "vi": "Đại thương gia độc ác thao túng lục địa.\\nỞ The Distillery, hắn luôn\\nđược các thị nữ vây quanh.\\nMột kẻ mưu mô lợi dụng quái vật\\nđể đẩy mạnh tiêu thụ trang bị của hãng mình.",
+      "reason": [
+        "Vinegar Palace → The Distillery"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool00000cf6",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381ae5be794ba2fe381bee381a15de381abe38182e3828b5c6e5be6ada6e599a8e5b18b2fe381b6e3818de382845de382abe383abe3839ce3838ae383bce383a9e381ae5be5ba97e995b72fe381a6e38293e381a1e38287e381865de380825c6ee3818a5be987912fe3818be381ad5de381abe3818ce38281e381a4e3818fe38080e382b9e382ade38182e38289e381b05c6ee38199e38190e381abe38398e383b3e38386e382b3e381aae38282e381aee382925c6e5be5a3b22fe381865de3828ae381a4e38191e38288e38186e381a8e38199e3828be38082",
+      "source": "フレンチトースターの[町/まち]にある\\n[武器屋/ぶきや]カルボナーラの[店長/てんちょう]。\\nお[金/かね]にがめつく　スキあらば\\nすぐにヘンテコなものを\\n[売/う]りつけようとする。",
+      "old_vi": "Chủ tiệm vũ khí Gelatto\\nở thị trấn French Toaster.\\nCực kỳ mê tiền,\\nhễ có cơ hội là tìm cách\\nchèo kéo khách mua đồ kỳ quặc.",
+      "vi": "Chủ tiệm vũ khí Gelatto\\nở thị trấn Tutti-Frutti.\\nCực kỳ mê tiền,\\nhễ có cơ hội là tìm cách\\nchèo kéo khách mua đồ kỳ quặc.",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool00001c86",
+      "raw_hex": "e38395e383ace383b3e38381e38388e383bce382b9e382bfe383bce381ae5be78987e99a852fe3818be3819fe38199e381bf5de381a75c6ee382b8e383a3e383a9e38284e382b9e3838ae38383e382afe381ae5be58a9b2fe381a1e3818be382895de382925c6e5be8aaad2fe382885de381bf5be58f962fe381a85de381a3e381a6e3818fe3828ce3828be382aae38390e38390e380825c6e5be9a1942fe3818be3818a5de381aee382a4e383b3e38391e382afe38388e3818c5be5bcb72fe381a4e382885de3818f5c6e5be4b880e5baa62fe38184e381a1e381a95d5be8a68b2fe381bf5de3828be381a85be5bf982fe3828fe381995de3828ce38289e3828ce381aae38184e38082",
+      "source": "フレンチトースターの[片隅/かたすみ]で\\nジャラやスナックの[力/ちから]を\\n[読/よ]み[取/と]ってくれるオババ。\\n[顔/かお]のインパクトが[強/つよ]く\\n[一度/いちど][見/み]ると[忘/わす]れられない。",
+      "old_vi": "Bà cụ ở một góc French Toaster\\ncó thể đọc được sức mạnh\\ncủa Jara và Snack.\\nGương mặt ấn tượng đến mức\\ngặp một lần là nhớ cả đời.",
+      "vi": "Bà cụ ở một góc Tutti-Frutti\\ncó thể đọc được sức mạnh\\ncủa Jara và Snack.\\nGương mặt ấn tượng đến mức\\ngặp một lần là nhớ cả đời.",
+      "reason": [
+        "French Toaster → Tutti-Frutti"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000259e",
+      "raw_hex": "5be69caae8a7a3e6b1ba2fe381bfe3818be38184e38191e381a45de381ae5be4ba8be4bbb62fe38198e38191e382935de381ab5be682a92fe381aae382845de38293e381a7e38184e3828b5c6ee382ade383b3e382b0e382aae382a4e382b9e382bfe383bce382b7e38386e382a3e381ae5be58891e4ba8b2fe38191e38184e381985de380825c6ee382b8e383a0e381a75be4bd932fe3818be38289e381a05de382925be98d9b2fe3818de3819f5de38188e381a6e38184e381a65c6e5be69c8d2fe381b5e3818f5de382925be884b12fe381ac5de38184e381a7e38080e3839de383bce382b8e383b3e382b0e38197e3819fe3828a5c6e5be7ad8be882892fe3818de38293e381abe3818f5de38292e382a2e38394e383bce383abe38197e3819fe3818ce3828be38082",
+      "source": "[未解決/みかいけつ]の[事件/じけん]に[悩/なや]んでいる\\nキングオイスターシティの[刑事/けいじ]。\\nジムで[体/からだ]を[鍛/きた]えていて\\n[服/ふく]を[脱/ぬ]いで　ポージングしたり\\n[筋肉/きんにく]をアピールしたがる。",
+      "old_vi": "Thám tử King Oyster City\\nđang đau đầu vì án chưa phá được.\\nThường tập luyện ở phòng gym,\\nthích cởi áo tạo dáng\\nkhoe cơ bắp với thiên hạ.",
+      "vi": "Thám tử Metrufflis\\nđang đau đầu vì án chưa phá được.\\nThường tập luyện ở phòng gym,\\nthích cởi áo tạo dáng\\nkhoe cơ bắp với thiên hạ.",
+      "reason": [
+        "King Oyster City → Metrufflis"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m102i01/m102i01_npc_text_a.cfg.bin@pool0000083b",
+      "raw_hex": "5be8a68b2fe381bf5de381a8e3828cefbc81e38080e382b4e382a8e383a2e383b3e381afe3818de381a3e381a85c6e5be69c80e9ab982fe38195e38184e38193e381865de381ae5be98d9be586b6e5b8ab2fe3818be38198e381975de381abe381aae3828be3819eefbc81",
+      "source": "[見/み]とれ！　ゴエモンはきっと\\n[最高/さいこう]の[鍛冶師/かじし]になるぞ！",
+      "old_vi": "Cứ chờ xem! Goemon chắc chắn\\nsẽ trở thành thợ rèn giỏi nhất!",
+      "vi": "Cứ chờ xem! Anny Smith chắc chắn\\nsẽ trở thành thợ rèn giỏi nhất!",
+      "reason": [
+        "Goemon → Anny Smith"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool000002a0",
+      "raw_hex": "5be9809ae4bfa12fe381a4e38186e38197e382935de38397e383ace382a4e38292e38199e3828b5be79bb8e6898b2fe38182e38184e381a65de381a8e381af5c6e3c43523ee38397e383ace382a4e383a4e383bce381ae5be5908de5898d2fe381aae381bee381885d5c6ee381aae3818be38288e38197e38396e38383e382afefbc9ae381b2e381a8e38193e381a8e382b3e383a1e383b3e383883c2f433e5c6ee381ae5be98081e4bfa12fe3819de38186e38197e382935de383bb5be58f97e4bfa12fe38198e38285e38197e382935de38292e38199e3828be38288e38082",
+      "source": "[通信/つうしん]プレイをする[相手/あいて]とは\\n<CR>プレイヤーの[名前/なまえ]\\nなかよしブック：ひとことコメント</C>\\nの[送信/そうしん]・[受信/じゅしん]をするよ。",
+      "old_vi": "Khi chơi cùng người khác,\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>\\nsẽ được gửi và nhận giữa hai bên.",
+      "vi": "Khi chơi cùng người khác,\\nbạn sẽ gửi và nhận:\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000381",
+      "raw_hex": "e38388e383ace383bce38389e38292e38199e3828b5be79bb8e6898b2fe38182e38184e381a65de381a8e381af5c6e3c43523ee38397e383ace382a4e383a4e383bce381ae5be5908de5898d2fe381aae381bee381885d5c6ee381aae3818be38288e38197e38396e38383e382afefbc9ae381b2e381a8e38193e381a8e382b3e383a1e383b3e383883c2f433e5c6ee381ae5be98081e4bfa12fe3819de38186e38197e382935de383bb5be58f97e4bfa12fe38198e38285e38197e382935de38292e38199e3828be38288e38082",
+      "source": "トレードをする[相手/あいて]とは\\n<CR>プレイヤーの[名前/なまえ]\\nなかよしブック：ひとことコメント</C>\\nの[送信/そうしん]・[受信/じゅしん]をするよ。",
+      "old_vi": "Khi trao đổi với người khác,\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>\\nsẽ được gửi và nhận giữa hai bên.",
+      "vi": "Khi trao đổi với người khác,\\nbạn sẽ gửi và nhận:\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool0000049b",
+      "raw_hex": "e38388e383ace383bce38389e38292e38199e3828b5be79bb8e6898b2fe38182e38184e381a65de381a8e381af5c6e3c43523ee38397e383ace382a4e383a4e383bce381ae5be5908de5898d2fe381aae381bee381885d5c6ee381aae3818be38288e38197e38396e38383e382afefbc9ae381b2e381a8e38193e381a8e382b3e383a1e383b3e383883c2f433e5c6ee381ae5be98081e4bfa12fe3819de38186e38197e382935de383bb5be58f97e4bfa12fe38198e38285e38197e382935de38292e38199e3828be38288e38082",
+      "source": "トレードをする[相手/あいて]とは\\n<CR>プレイヤーの[名前/なまえ]\\nなかよしブック：ひとことコメント</C>\\nの[送信/そうしん]・[受信/じゅしん]をするよ。",
+      "old_vi": "Khi trao đổi với người\\nkhác, bạn sẽ gửi và nhận:\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>",
+      "vi": "Khi trao đổi với người khác,\\nbạn sẽ gửi và nhận:\\n<CR>Tên người chơi\\nSổ bạn bè: Lời giới thiệu</C>",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000450",
+      "raw_hex": "efbc93efbca4efbcb35be69cace4bd932fe381bbe38293e3819fe381845de381ae5be784a1e7b79a2fe38280e3819be382935d5be9809ae4bfa12fe381a4e38186e38197e382935de3818cefbcafefbca6efbca6e381ab5c6ee381aae381a3e381a6e38184e3828be3819fe382815be9809ae4bfa12fe381a4e38186e38197e382935de381a7e3818de381bee3819be38293e380825c6e5be784a1e7b79a2fe38280e3819be382935d5be9809ae4bfa12fe381a4e38186e38197e382935de38292efbcafefbcaee381abe38197e381a6e3818fe381a0e38195e38184e38082",
+      "source": "３ＤＳ[本体/ほんたい]の[無線/むせん][通信/つうしん]がＯＦＦに\\nなっているため[通信/つうしん]できません。\\n[無線/むせん][通信/つうしん]をＯＮにしてください。",
+      "old_vi": "Mạng không dây trên 3DS đang tắt,\\nnên không thể kết nối.\\nHãy bật lại mạng không dây nhé.",
+      "vi": "Không thể kết nối vì mạng\\nkhông dây trên 3DS đang tắt.\\nHãy bật lại mạng không dây nhé.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool000002ef",
+      "raw_hex": "efbc88e381945be6b3a8e6848f2fe381a1e38285e38186e381845defbc895c6e3c43523eefbc93efbca4efbcb35be69cace4bd932fe381bbe38293e3819fe381845de3818c5be5a489e69bb42fe381b8e38293e38193e381865de38195e3828ce381a6e38184e381bee38199e380823c2f433e5c6ee38193e381aee381bee381bee382b2e383bce383a0e382925be9968be5a78b2fe3818be38184e381975de381a7e3818de381bee38199e3818c5c6ee382bbe383bce38396e382925be8a18c2fe3818ae38193e381aa5de38186e381a8e38080e38388e383ace383b3e38389e381aae381a95c6e5be4b880e983a82fe38184e381a1e381b65de381ae5be6a99fe883bd2fe3818de381aee381865de381ab5be588b6e999902fe3819be38184e38192e382935de3818ce3818be3818be3828ae381bee38199e380825c6e3c43523ee280bb5be588b6e999902fe3819be38184e38192e382935de381afefbc91efbd9eefbc925be697a52fe381abe381a15d5be4bba5e586852fe38184e381aae381845de381a75be8a7a3e999a42fe3818be38184e38198e382875de38195e3828ce381bee38199e380823c2f433e",
+      "source": "（ご[注意/ちゅうい]）\\n<CR>３ＤＳ[本体/ほんたい]が[変更/へんこう]されています。</C>\\nこのままゲームを[開始/かいし]できますが\\nセーブを[行/おこな]うと　トレンドなど\\n[一部/いちぶ]の[機能/きのう]に[制限/せいげん]がかかります。\\n<CR>※[制限/せいげん]は１～２[日/にち][以内/いない]で[解除/かいじょ]されます。</C>",
+      "old_vi": "(Lưu ý)\\n<CR>Máy 3DS đã thay đổi.</C>\\nBạn vẫn có thể chơi,\\nnhưng khi lưu, một số tính năng\\nnhư xu hướng sẽ bị hạn chế.\\n<CR>※ Hạn chế sẽ được gỡ trong vòng 1–2 ngày.</C>",
+      "vi": "(Lưu ý)\\n<CR>Máy 3DS đã thay đổi.</C>\\nBạn vẫn có thể bắt đầu chơi,\\nnhưng khi lưu, một số tính năng\\nnhư xu hướng sẽ bị hạn chế.\\n<CR>※ Hạn chế sẽ được gỡ trong vòng 1–2 ngày.</C>",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool00000694",
+      "raw_hex": "efbcb3efbca4e382abe383bce38389e3818c5be8aa8de8ad982fe381abe38293e38197e3818d5de381a7e3818de381bee3819be38293e380825c6ee38199e3828ce381a1e3818ce381845be7ad892fe381a8e381865de381aee38387e383bce382bfe382925be4bd9ce688902fe38195e3818fe3819be381845de38199e3828b5be5a0b4e590882fe381b0e38182e381845de381af5c6e5be99bbbe6ba902fe381a7e38293e38192e382935de382925be588872fe3818d5de381a3e381a6efbcb3efbca4e382abe383bce38389e382925c6e5be7a2bae8aa8d2fe3818be3818fe381abe382935de38197e381a65be4b88b2fe3818fe381a05de38195e38184e38082",
+      "source": "ＳＤカードが[認識/にんしき]できません。\\nすれちがい[等/とう]のデータを[作成/さくせい]する[場合/ばあい]は\\n[電源/でんげん]を[切/き]ってＳＤカードを\\n[確認/かくにん]して[下/くだ]さい。",
+      "old_vi": "Không nhận diện được thẻ SD.\\nNếu muốn tạo dữ liệu StreetPass,\\nhãy tắt máy\\nvà kiểm tra thẻ SD.",
+      "vi": "Không nhận diện được thẻ SD.\\nĐể tạo dữ liệu như StreetPass,\\nhãy tắt máy rồi kiểm tra\\nthẻ SD.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool0000049f",
+      "raw_hex": "efbcb3efbca4e382abe383bce38389e3818c5be8aa8de8ad982fe381abe38293e38197e3818d5de381a7e3818de381bee3819be38293e380825c6ee38199e3828ce381a1e3818ce381845be7ad892fe381a8e381865de381aee38387e383bce382bfe382925be4bd9ce688902fe38195e3818fe3819be381845de38199e3828b5be5a0b4e590882fe381b0e38182e381845de381af5c6e5be99bbbe6ba902fe381a7e38293e38192e382935de382925be588872fe3818d5de381a3e381a6efbcb3efbca4e382abe383bce38389e382925c6e5be7a2bae8aa8d2fe3818be3818fe381abe382935de38197e381a65be4b88b2fe3818fe381a05de38195e38184e38082",
+      "source": "ＳＤカードが[認識/にんしき]できません。\\nすれちがい[等/とう]のデータを[作成/さくせい]する[場合/ばあい]は\\n[電源/でんげん]を[切/き]ってＳＤカードを\\n[確認/かくにん]して[下/くだ]さい。",
+      "old_vi": "Không nhận diện được thẻ SD.\\nNếu muốn tạo dữ liệu\\nStreetPass, hãy tắt\\nmáy và kiểm tra thẻ SD.",
+      "vi": "Không nhận diện được thẻ SD.\\nĐể tạo dữ liệu như StreetPass,\\nhãy tắt máy rồi kiểm tra\\nthẻ SD.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool000009f4",
+      "raw_hex": "5be8bfbde58aa02fe381a4e38184e3818b5de38387e383bce382bfe3818c5be5a38a2fe38193e3828f5de3828ce381a6e38184e381bee38199e380825c6ee38199e3828ce381a1e3818ce381845be7ad892fe381a8e381865de381aee38387e383bce382bfe382925be588a9e794a82fe3828ae38288e381865de381a7e3818de381bee3819be38293e380825c6e5be5a38a2fe38193e3828f5de3828ce3819f5be8bfbde58aa02fe381a4e38184e3818b5de38387e383bce382bfe381af5be69cace4bd932fe381bbe38293e3819fe381845d5be8a8ade5ae9a2fe3819be381a3e381a6e381845de381a75c6e5be5898ae999a42fe38195e3818fe38198e382875de38199e3828be38193e381a8e3818ce381a7e3818de381bee38199e38082",
+      "source": "[追加/ついか]データが[壊/こわ]れています。\\nすれちがい[等/とう]のデータを[利用/りよう]できません。\\n[壊/こわ]れた[追加/ついか]データは[本体/ほんたい][設定/せってい]で\\n[削除/さくじょ]することができます。",
+      "old_vi": "Dữ liệu bổ sung đã bị hỏng.\\nKhông thể dùng dữ liệu StreetPass và tương tự.\\nBạn có thể xóa dữ liệu bổ sung bị hỏng\\ntrong cài đặt hệ thống.",
+      "vi": "Dữ liệu bổ sung bị hỏng.\\nKhông thể dùng dữ liệu như StreetPass.\\nBạn có thể xóa dữ liệu hỏng\\ntrong cài đặt hệ thống.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool000006a9",
+      "raw_hex": "5be8bfbde58aa02fe381a4e38184e3818b5de38387e383bce382bfe3818c5be5a38a2fe38193e3828f5de3828ce381a6e38184e381bee38199e380825c6ee38199e3828ce381a1e3818ce381845be7ad892fe381a8e381865de381aee38387e383bce382bfe382925be588a9e794a82fe3828ae38288e381865de381a7e3818de381bee3819be38293e380825c6e5be5a38a2fe38193e3828f5de3828ce3819f5be8bfbde58aa02fe381a4e38184e3818b5de38387e383bce382bfe381af5be69cace4bd932fe381bbe38293e3819fe381845d5be8a8ade5ae9a2fe3819be381a3e381a6e381845de381a75c6e5be5898ae999a42fe38195e3818fe38198e382875de38199e3828be38193e381a8e3818ce381a7e3818de381bee38199e38082",
+      "source": "[追加/ついか]データが[壊/こわ]れています。\\nすれちがい[等/とう]のデータを[利用/りよう]できません。\\n[壊/こわ]れた[追加/ついか]データは[本体/ほんたい][設定/せってい]で\\n[削除/さくじょ]することができます。",
+      "old_vi": "Dữ liệu bổ sung bị hỏng nên không thể\\ndùng các tính năng như StreetPass.\\nBạn có thể xóa dữ liệu hỏng\\ntrong cài đặt hệ thống.",
+      "vi": "Dữ liệu bổ sung bị hỏng.\\nKhông thể dùng dữ liệu như StreetPass.\\nBạn có thể xóa dữ liệu hỏng\\ntrong cài đặt hệ thống.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool000001fa",
+      "raw_hex": "e382b8e383a3e383a9e38284e382b9e3838ae38383e382afe382925c6ee383a2e38390e382a4e383abe383aae383bce38380e383bce383a9e382a4e382bfe383bce381ab5c6ee382bfe38383e38381e38197e381a6e381adefbc81",
+      "source": "ジャラやスナックを\\nモバイルリーダーライターに\\nタッチしてね！",
+      "old_vi": "Chạm Jara\\nhoặc Snack vào\\nđầu đọc/ghi di động nhé!",
+      "vi": "Hãy chạm Jara hoặc Snack\\nvào đầu đọc/ghi\\ndi động nhé!",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool0000033f",
+      "raw_hex": "e280bbe38387e383bce382bf5be69bb82fe3818b5de3818de38193e381bf5be4b8ad2fe381a1e38285e381865de381a7e38199e380825be5bcb72fe381a4e382885de3818f5be68abc2fe3818a5de381975be4bb982fe381a45de38191e3819fe3828a5c6ee38193e38199e381a3e3819fe3828ae3819be3819ae381abe382bfe38383e38381e381975be7b69a2fe381a4e381a55de38191e381a6e3818fe381a0e38195e38184e38082",
+      "source": "※データ[書/か]きこみ[中/ちゅう]です。[強/つよ]く[押/お]し[付/つ]けたり\\nこすったりせずにタッチし[続/つづ]けてください。",
+      "old_vi": "※ Đang ghi dữ liệu.\\nHãy giữ nguyên, không ấn mạnh hay chà xát.",
+      "vi": "※ Đang ghi dữ liệu. Hãy tiếp tục\\ngiữ nguyên, không ấn mạnh hay chà xát.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/nfc_access_menu_text.cfg.bin@pool000013be",
+      "raw_hex": "5be8b5a4e5a496e7b79ae9809ae4bfa12fe3819be3818de3818ce38184e3819be38293e381a4e38186e38197e382935de381ab5be5a4b1e695972fe38197e381a3e381b1e381845de38197e381bee38197e3819fe380825c6e5be4b880e5baa62fe38184e381a1e381a95de380805be69cace4bd932fe381bbe38293e3819fe381845de381ae5be99bbbe6ba902fe381a7e38293e38192e382935de382925be588872fe3818d5de381a3e381a65c6e5be5868de5baa62fe38195e38184e381a95de38080e38284e3828a5be79bb42fe381aae3818a5de38197e381a6e3818fe381a0e38195e38184e38082",
+      "source": "[赤外線通信/せきがいせんつうしん]に[失敗/しっぱい]しました。\\n[一度/いちど]　[本体/ほんたい]の[電源/でんげん]を[切/き]って\\n[再度/さいど]　やり[直/なお]してください。",
+      "old_vi": "Kết nối hồng ngoại\\nthất bại. Hãy tắt nguồn\\nmáy rồi thử lại.",
+      "vi": "Kết nối hồng ngoại thất bại.\\nHãy tắt nguồn máy\\nrồi thử lại.",
+      "reason": [
+        "Đồng nhất UI Base/Update: cùng nguồn và file"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000000",
+      "raw_hex": "476f20746f20746f776e20776974682074686520746f776e206d617021",
+      "source": "Go to town with the town map!",
+      "old_vi": "Vi vu khắp phố với bản đồ!",
+      "vi": "Dạo phố bằng bản đồ thị trấn!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool0000001e",
+      "raw_hex": "53636f726573206f662073746f72657320746f206772616220676f6f6469657321",
+      "source": "Scores of stores to grab goodies!",
+      "old_vi": "Tha hồ mua sắm tại các cửa hàng!",
+      "vi": "Tha hồ săn đồ xịn ở các cửa hàng!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000040",
+      "raw_hex": "44726f7020696e206f6e2047656c6174746f2065766572792073696e676c652064617921",
+      "source": "Drop in on Gelatto every single day!",
+      "old_vi": "Ghé Gelatto mỗi ngày nhé!",
+      "vi": "Ghé Gelatto mỗi ngày!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool00000065",
+      "raw_hex": "436f6c6c61626f726174652077697468206f7468657220637261776c65727321",
+      "source": "Collaborate with other crawlers!",
+      "old_vi": "Hợp tác cùng các nhà thám hiểm!",
+      "vi": "Lập đội cùng các nhà thám hiểm!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000000aa",
+      "raw_hex": "5461636b6c696e672071756573747320776974682074726176656c65727321",
+      "source": "Tackling quests with travelers!",
+      "old_vi": "Làm Quest cùng các lữ khách!",
+      "vi": "Làm Quest cùng lữ khách!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000000cb",
+      "raw_hex": "4a756d626f206a617261206d6167696320776974682053616d20576974636821",
+      "source": "Jumbo jara magic with Sam Witch!",
+      "old_vi": "Phép Jara cỡ lớn của Sam Witch!",
+      "vi": "Phép thuật Jumbo Jara của Sam Witch!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool0000010a",
+      "raw_hex": "4d616b656f766572206d61646e6573732120412077686f6c65206e657720796f7521",
+      "source": "Makeover madness! A whole new you!",
+      "old_vi": "Lột xác với Makeover Magic!",
+      "vi": "Lột xác! Diện mạo hoàn toàn mới!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool0000012d",
+      "raw_hex": "476574206f6e20746865207269676874206765617221",
+      "source": "Get on the right gear!",
+      "old_vi": "Mặc đúng đồ, đánh đúng bài!",
+      "vi": "Chọn trang bị phù hợp!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000144",
+      "raw_hex": "53616d6520676561722c20646966666572656e74206162696c697469657321",
+      "source": "Same gear, different abilities!",
+      "old_vi": "Cùng trang bị, khác khả năng!",
+      "vi": "Cùng trang bị, khác Ability!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000164",
+      "raw_hex": "4661627269636174696f6e20666f722066616220646566656e736521",
+      "source": "Fabrication for fab defense!",
+      "old_vi": "Chế đồ xịn để thủ vững!",
+      "vi": "Fabrication: chế đồ tăng phòng thủ!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000001c1",
+      "raw_hex": "4b65657020616e20657965206f6e2063757272656e742066617368696f6e207472656e647321",
+      "source": "Keep an eye on current fashion trends!",
+      "old_vi": "Theo dõi xu hướng thời trang!",
+      "vi": "Bắt trend thời trang!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000001be",
+      "raw_hex": "4b65657020616e20657965206f6e2063757272656e742066617368696f6e207472656e647321",
+      "source": "Keep an eye on current fashion trends!",
+      "old_vi": "Bắt trend thời trang hiện tại!",
+      "vi": "Bắt trend thời trang!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000001e5",
+      "raw_hex": "50657266656374696e6720757365206f662074686520506f7274616c20617070",
+      "source": "Perfecting use of the Portal app",
+      "old_vi": "Dùng ứng dụng Portal như cao thủ",
+      "vi": "Dùng thành thạo app Portal",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool00000209",
+      "raw_hex": "506c6179696e6720776974682074686520467269656e647320617070",
+      "source": "Playing with the Friends app",
+      "old_vi": "Khám phá app Friends",
+      "vi": "Làm quen với app Friends",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000206",
+      "raw_hex": "506c6179696e6720776974682074686520467269656e647320617070",
+      "source": "Playing with the Friends app",
+      "old_vi": "Làm quen với ứng dụng Friends",
+      "vi": "Làm quen với app Friends",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool00000247",
+      "raw_hex": "506172747920736e61636b733a2057686f20746f20696e7669746521",
+      "source": "Party snacks: Who to invite!",
+      "old_vi": "Party Snack: mời ai vào đội?",
+      "vi": "Party Snack: Mời ai vào đội?",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000002ec",
+      "raw_hex": "4175746f2d65717569703a2044756e67656f6e20637261776c696e67206d616465206561737921",
+      "source": "Auto-equip: Dungeon crawling made easy!",
+      "old_vi": "Auto-equip: Đi dungeon nhàn tênh!",
+      "vi": "Auto-equip: khám phá Dungeon dễ hơn!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool0000031e",
+      "raw_hex": "446f6e2774206469732074686520647265737320636f6465206f6e2071756573747321",
+      "source": "Don't dis the dress code on quests!",
+      "old_vi": "Đừng quên dress code của Quest!",
+      "vi": "Đi Quest nhớ mặc đúng dress code!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000338",
+      "raw_hex": "54616b6520726571756573747320666f72207375622d717565737420616374696f6e21",
+      "source": "Take requests for sub-quest action!",
+      "old_vi": "Nhận yêu cầu làm Quest phụ!",
+      "vi": "Nhận yêu cầu Sub-Quest!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool0000035c",
+      "raw_hex": "416363657074207468652073696465207175657374206368616c6c656e676521",
+      "source": "Accept the side quest challenge!",
+      "old_vi": "Nhận thử thách Quest phụ!",
+      "vi": "Thử sức với Side Quest!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool00000387",
+      "raw_hex": "436f6e71756572207175657374696e672062617369637321",
+      "source": "Conquer questing basics!",
+      "old_vi": "Kiến thức Quest cơ bản!",
+      "vi": "Nắm vững kiến thức Quest cơ bản!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000396",
+      "raw_hex": "426174746c652079696e2d79616e673a204f6666656e736520616e6420646566656e7365",
+      "source": "Battle yin-yang: Offense and defense",
+      "old_vi": "Âm dương chiến đấu: Công và thủ",
+      "vi": "Chiến đấu: tấn công và phòng thủ",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000003c5",
+      "raw_hex": "4a696720796f7572206a61726120746f206d6174636820746865206f70706f736974696f6e21",
+      "source": "Jig your jara to match the opposition!",
+      "old_vi": "Đổi Jara phù hợp với đối thủ!",
+      "vi": "Đổi Jara cho hợp đối thủ!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000003ef",
+      "raw_hex": "546f6e6963732c20636f6c6f676e65732c20616e642074686569722065666665637473",
+      "source": "Tonics, colognes, and their effects",
+      "old_vi": "Tonic, Cologne và hiệu quả",
+      "vi": "Tonic, Cologne và hiệu ứng",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000413",
+      "raw_hex": "4272696e672066616c6c656e20616c6c696573206261636b2066726f6d20746865206272696e6b21",
+      "source": "Bring fallen allies back from the brink!",
+      "old_vi": "Cứu đồng đội gục ngã trở lại trận!",
+      "vi": "Cứu đồng đội bị gục!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool0000047c",
+      "raw_hex": "50686f746f206f70706f7274756e69746965733a20536e61636b2073686f7473",
+      "source": "Photo opportunities: Snack shots",
+      "old_vi": "Cơ hội chụp hình: Snack Shot",
+      "vi": "Chụp ảnh: Snack Shot",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000004ec",
+      "raw_hex": "52616e646f6d2064756e67656f6e733f205261646963616c21",
+      "source": "Random dungeons? Radical!",
+      "old_vi": "Dungeon ngẫu nhiên, khám phá thôi!",
+      "vi": "Dungeon ngẫu nhiên? Quá đã!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000004d3",
+      "raw_hex": "54686520756c74696d6174652064726167286f6e29206765617221",
+      "source": "The ultimate drag(on) gear!",
+      "old_vi": "Trang bị rồng đỉnh của chóp!",
+      "vi": "Trang bị Dragon tối thượng!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool0000053b",
+      "raw_hex": "5761746368206f757420666f722077696c7920747261707321",
+      "source": "Watch out for wily traps!",
+      "old_vi": "Coi chừng bẫy hiểm!",
+      "vi": "Coi chừng bẫy hiểm hóc!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000508",
+      "raw_hex": "5761746368206f757420666f722077696c7920747261707321",
+      "source": "Watch out for wily traps!",
+      "old_vi": "Coi chừng mấy cái bẫy hiểm hóc!",
+      "vi": "Coi chừng bẫy hiểm hóc!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_0600_ja.cfg.bin@pool0000099f",
+      "raw_hex": "3c50562363763030323230305f7030373e3c4542493e4e455645523c2f453e207374616e6420626568696e64206d6521",
+      "source": "<PV#cv002200_p07><EBI>NEVER</E> stand behind me!",
+      "old_vi": "<PV#cv002200_p07><EBI>TUYỆT ĐỐI ĐỪNG</E> đứng sau lưng tôi!",
+      "vi": "<PV#cv002200_p07><EBI>ĐỪNG BAO GIỜ</E> đứng sau lưng tôi!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool000000dd",
+      "raw_hex": "4865792c206261636b206d6520757020686572652c5c6e776f756c642079613f3c53454c383033312f303e",
+      "source": "Hey, back me up here,\\nwould ya?<SEL8031/0>",
+      "old_vi": "Này, giúp tôi nói một câu đi chứ!<SEL8031/0>",
+      "vi": "Này, nói đỡ tôi một câu đi chứ!<SEL8031/0>",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool0000016e",
+      "raw_hex": "3c504e414d452d4341503e2c20666f72207468652077696e21205c6e596f7520726f636b21",
+      "source": "<PNAME-CAP>, for the win! \\nYou rock!",
+      "old_vi": "<PNAME-CAP> cứu nguy rồi!\\nCậu tuyệt lắm!",
+      "vi": "<PNAME-CAP> đúng là cứu tinh!\\nCậu tuyệt thật!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000194",
+      "raw_hex": "596f75207468696e6b20736f2c20746f6f2c20646f20796f753f205c6e52696768742c2049276d207265706f7274696e675c6e796f75207468697320696e7374616e7421",
+      "source": "You think so, too, do you? \\nRight, I'm reporting\\nyou this instant!",
+      "old_vi": "Cháu cũng nghĩ vậy à?\\nĐược, ta đi báo lính gác ngay!",
+      "vi": "Cháu cũng bênh cậu ta à?\\nĐược, ta đi báo lính gác ngay!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool00000645",
+      "raw_hex": "596f75206a75737420776169742c20796f756e67206d616e21",
+      "source": "You just wait, young man!",
+      "old_vi": "Cậu cứ đợi đấy!",
+      "vi": "Cậu cứ chờ đấy, chàng trai trẻ!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000088",
+      "raw_hex": "3c50562363763030303830305f7030313e536f2c20502d676e6f636368692d302c206427796f75206b656570205c6e7468696e67732072756e6e696e2720736d6f6f74686c7920666f72205c6e6d65207768696c6520492077617320676f6e652c2075683f",
+      "source": "<PV#cv000800_p01>So, P-gnocchi-0, d'you keep \\nthings runnin' smoothly for \\nme while I was gone, uh?",
+      "old_vi": "<PV#cv000800_p01>Này P-gnocchi-0, lúc tôi vắng mặt\\ncậu vẫn lo mọi việc ổn thỏa chứ?",
+      "vi": "<PV#cv000800_p01>Này P-gnocchi-0, lúc ta đi vắng\\ncậu trông nom cửa hàng ổn cả chứ?",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev09_0450_ja.cfg.bin@pool000000fa",
+      "raw_hex": "4920696e7465726163746564207769746820736f206d616e7920637573746f6d6572732c205c6e6d79206261747465727927732061626f757420746f20646965213c53454c393435322f303e",
+      "source": "I interacted with so many customers, \\nmy battery's about to die!<SEL9452/0>",
+      "old_vi": "Tôi phục vụ nhiều khách đến mức\\npin sắp cạn sạch rồi!<SEL9452/0>",
+      "vi": "Tôi tiếp nhiều khách đến nỗi\\npin sắp cạn luôn!<SEL9452/0>",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000147",
+      "raw_hex": "3c50562363763030313130305f7031353e536865206a7573742075707065642061206772656174205c6e73686f74206f662068657273656c6620776974682068657220686169725c6e696e206120706f6e797461696c2e",
+      "source": "<PV#cv001100_p15>She just upped a great \\nshot of herself with her hair\\nin a ponytail.",
+      "old_vi": "<PV#cv001100_p15>Cô ấy vừa đăng một tấm ảnh rất đẹp,\\ntóc buộc đuôi ngựa đấy!",
+      "vi": "<PV#cv001100_p15>Cô ấy vừa đăng một tấm ảnh\\nbuộc tóc đuôi ngựa đẹp tuyệt!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool0000019f",
+      "raw_hex": "49276d20616c6c2061626f757420746865206865656c206d7973656c662c205c6e62757420746865206e617065206f6620686572206e65636b206b696e64205c6e6f6620646f657320697420666f72206d6520746f6f21",
+      "source": "I'm all about the heel myself, \\nbut the nape of her neck kind \\nof does it for me too!",
+      "old_vi": "Tôi vốn mê gót chân,\\nnhưng gáy cô ấy cũng quyến rũ thật!",
+      "vi": "Tôi thì mê gót chân nhất, nhưng\\nnhìn gáy cô ấy cũng thấy rung rinh!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000264",
+      "raw_hex": "3c50562363763030303830305f7030343e416e6420796f752073617920796f757220626174746572792773205c6e61626f757420746f206469652c206875683f2049206b6e6f77207768617420796f75277665205c6e6265656e20646f696e272c20796f75206c6974746c65207363616d6d657221",
+      "source": "<PV#cv000800_p04>And you say your battery's \\nabout to die, huh? I know what you've \\nbeen doin', you little scammer!",
+      "old_vi": "<PV#cv000800_p04>Thế mà bảo pin sắp cạn hả?\\nTôi biết cậu đã làm gì rồi, đồ láu cá!",
+      "vi": "<PV#cv000800_p04>Thế mà bảo pin sắp cạn hả?\\nTa biết cậu lén làm gì rồi, đồ ranh!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool000002da",
+      "raw_hex": "436f6d65206f6e2c2073686f77206d6520796f7572205c6e62726f7773696e6720686973746f727921",
+      "source": "Come on, show me your \\nbrowsing history!",
+      "old_vi": "Nào, mở lịch sử duyệt web ra xem!",
+      "vi": "Đưa lịch sử duyệt web đây coi!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000304",
+      "raw_hex": "3c50562363763030313130305f7031323e566f6963652d7265636f676e6974696f6e2d6661696c7572652e205c6e556e61626c652d746f2d636f6d707574652d73656e74656e63652d6d65616e696e672e",
+      "source": "<PV#cv001100_p12>Voice-recognition-failure. \\nUnable-to-compute-sentence-meaning.",
+      "old_vi": "<PV#cv001100_p12>Nhận-diện-giọng-nói-thất-bại.\\nKhông-thể-hiểu-nội-dung-câu-nói.",
+      "vi": "<PV#cv001100_p12>Nhận-diện-giọng-nói-thất-bại.\\nKhông-thể-xử-lý-ý-nghĩa-câu-nói.",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_0300_ja.cfg.bin@pool00000381",
+      "raw_hex": "3c50562363763030313130305f7031323e566f6963652d7265636f676e6974696f6e2d6661696c7572652e205c6e556e61626c652d746f2d636f6d707574652d73656e74656e63652d6d65616e696e672e",
+      "source": "<PV#cv001100_p12>Voice-recognition-failure. \\nUnable-to-compute-sentence-meaning.",
+      "old_vi": "<PV#cv001100_p12>Nhận-diện-giọng-nói-thất-bại.\\nKhông-thể-xử-lý-nghĩa-của-câu.",
+      "vi": "<PV#cv001100_p12>Nhận-diện-giọng-nói-thất-bại.\\nKhông-thể-xử-lý-ý-nghĩa-câu-nói.",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_4900_ja.cfg.bin@pool00000465",
+      "raw_hex": "446f2069742120476f206f6e21",
+      "source": "Do it! Go on!",
+      "old_vi": "Làm đi! Nhanh!",
+      "vi": "Làm đi! Nhanh nào!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4080_ja.cfg.bin@pool00000032",
+      "raw_hex": "486168682e2e2e686168682e2e2e205c6e54686f73652074656e7461636c65732e2e2e5c6e4f6f682c2074686f73652074656e7461636c65732e2e2e",
+      "source": "Hahh...hahh... \\nThose tentacles...\\nOoh, those tentacles...",
+      "old_vi": "Hà... hà...\\nMấy cái xúc tu ấy...\\nÔi, xúc tu...",
+      "vi": "Hộc... hộc...\\nMấy cái xúc tu ấy...\\nÔi, xúc tu...",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev09_5300_ja.cfg.bin@pool00000000",
+      "raw_hex": "54696d6520746f206661636520746865206d757369632c20646561647921",
+      "source": "Time to face the music, deady!",
+      "old_vi": "Đến giờ đối mặt với hậu quả rồi, Deady!",
+      "vi": "Đến lúc trả giá rồi, Deady!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool00000134",
+      "raw_hex": "416e6420746865206772616e64207072697a6520746869732074696d6520697320737465616b21205c6e44696420796f75206b6e6f772049206c6f766520737465616b3f205c6e4920646f2e2049206c6f76652069742e204d6d6d2c20737465616b2e2e2e",
+      "source": "And the grand prize this time is steak! \\nDid you know I love steak? \\nI do. I love it. Mmm, steak...",
+      "old_vi": "Giải nhất lần này là bít tết!\\nCậu biết tớ mê bít tết chứ?\\nMê lắm luôn. Mmm, bít tết...",
+      "vi": "Giải nhất lần này là steak!\\nCậu biết tớ mê steak không?\\nMê lắm! Mmm... steak...",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool0000019a",
+      "raw_hex": "416e64206e6f74206a75737420616e7920737465616b2c5c6e6569746865722e20546865792064657363726962652069745c6e6173206120e2809c73756d7074756f7573207369726c6f696ee2809d21",
+      "source": "And not just any steak,\\neither. They describe it\\nas a “sumptuous sirloin”!",
+      "old_vi": "Mà đâu phải bít tết thường!\\nHọ gọi nó là “Sumptuous Sirloin” cơ!",
+      "vi": "Mà không phải steak thường đâu!\\nHọ gọi nó là “Sumptuous Sirloin”!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool000001eb",
+      "raw_hex": "4927766520676f7474612077696e21205c6e4927766520676f7474612068617665207468617420737465616b21",
+      "source": "I've gotta win! \\nI've gotta have that steak!",
+      "old_vi": "Tớ phải thắng!\\nTớ phải có miếng bít tết ấy!",
+      "vi": "Tớ phải thắng!\\nPhải ăn được miếng steak đó!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool00000219",
+      "raw_hex": "6974277320676f696e6720646f776e20696e2074686174205c6e6d6f7574682d7761746572696e672064756e67656f6e2e2e2e",
+      "source": "it's going down in that \\nmouth-watering dungeon...",
+      "old_vi": "Cuộc thi diễn ra trong dungeon\\nngon đến chảy nước miếng này...",
+      "vi": "Cuộc thi diễn ra ở cái dungeon\\nnghe tên đã chảy nước miếng...",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool00000269",
+      "raw_hex": "536f204920776173207468696e6b696e67206d6179626520796f7520636f756c645c6e6265206f6e206d79207465616d3f205768616464617961207361793f205c6e476f206f6e2c20626520612073706f727421",
+      "source": "So I was thinking maybe you could\\nbe on my team? Whaddaya say? \\nGo on, be a sport!",
+      "old_vi": "Thế nên tớ muốn rủ cậu cùng đội.\\nSao nào? Giúp tớ nhé!",
+      "vi": "Tớ muốn rủ cậu vào đội.\\nSao nào? Tham gia với tớ nhé!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool000002be",
+      "raw_hex": "5265616c6c793f205c6e596f75276c6c20646f2069743f",
+      "source": "Really? \\nYou'll do it?",
+      "old_vi": "Thật à? Cậu đồng ý sao?",
+      "vi": "Thật á? Cậu đồng ý sao?",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool000003a6",
+      "raw_hex": "4c657427732067657420726561647920746f5c6e2873746f70206d792062656c6c79292072756d626c65212121",
+      "source": "Let's get ready to\\n(stop my belly) rumble!!!",
+      "old_vi": "Sẵn sàng xung trận nào!!!\\n(Bụng ơi, đừng réo nữa!)",
+      "vi": "Sẵn sàng chiến đấu...\\ncho cái bụng khỏi réo nào!!!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool000003d4",
+      "raw_hex": "4f682e2e2e205c6e4f682c2077656c6c2e",
+      "source": "Oh... \\nOh, well.",
+      "old_vi": "Ồ... vậy à.",
+      "vi": "Ồ... Ừ thì thôi vậy.",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool000003e6",
+      "raw_hex": "4c6574206d65206b6e6f7720696620796f75206368616e6765205c6e796f7572206d696e642074686f7567682c20776f6e277420796f753f",
+      "source": "Let me know if you change \\nyour mind though, won't you?",
+      "old_vi": "Nếu đổi ý thì báo tớ nhé!",
+      "vi": "Nếu đổi ý thì nhớ báo tớ nhé!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev09_5100_ja.cfg.bin@pool00000020",
+      "raw_hex": "49207468696e6b2077652073686f756c64206c6f6f6b20696e20706c61636573205c6e77697468206120676f6f64207669657720746f20737461727420776974682e",
+      "source": "I think we should look in places \\nwith a good view to start with.",
+      "old_vi": "Tôi nghĩ nên bắt đầu tìm\\nở những nơi có tầm nhìn thoáng.",
+      "vi": "Tôi nghĩ trước tiên nên tìm\\nở những nơi có tầm nhìn rộng.",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_3960_ja.cfg.bin@pool00000033",
+      "raw_hex": "4e6f772773206f7572206368616e636521",
+      "source": "Now's our chance!",
+      "old_vi": "Cơ hội tới rồi!",
+      "vi": "Cơ hội đây rồi!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_2500_ja.cfg.bin@pool00000000",
+      "raw_hex": "4f6b61792c20717565737420636f6d706c657465213c50473e596f752772652061742074686520706f696e74205c6e6f6620656e746572696e672074686520476f72676f6e7a6f6c61205275696e73206174206c61737420616e64205c6e6e65757472616c697a696e6720746865206d697373696f6e207461726765742e",
+      "source": "Okay, quest complete!<PG>You're at the point \\nof entering the Gorgonzola Ruins at last and \\nneutralizing the mission target.",
+      "old_vi": "Rồi, hoàn thành Quest!<PG>Cuối cùng cậu cũng có thể\\nvào Gorgonzola Ruins\\nvà vô hiệu hóa mục tiêu nhiệm vụ.",
+      "vi": "Rồi, Quest hoàn thành!<PG>Cuối cùng cậu cũng đã tới lúc\\nvào Gorgonzola Ruins\\nvà hạ mục tiêu nhiệm vụ.",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_2500_ja.cfg.bin@pool000000d8",
+      "raw_hex": "596f75276c6c20626520676f696e6720696e20746f2066616365204d616475736120776974686f7574206d6521",
+      "source": "You'll be going in to face Madusa without me!",
+      "old_vi": "Cậu sẽ phải vào đối mặt với Madusa mà không có ta!",
+      "vi": "Cậu sẽ tự vào đối đầu Madusa mà không có ta!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool0000056f",
+      "raw_hex": "52696768742c206e6f772049276d207265616c6c79206d616421205c6e49276d207265706f7274696e6720796f752073747261696768745c6e746f20746865206b696e67277320677561726420616761696e21",
+      "source": "Right, now I'm really mad! \\nI'm reporting you straight\\nto the king's guard again!",
+      "old_vi": "Đủ rồi, lần này ta tức thật đấy! Ta sẽ báo thẳng cho lính gác nhà vua!",
+      "vi": "Đủ rồi, lần này ta tức thật đấy! Ta sẽ lại báo thẳng cho lính gác nhà vua!",
+      "reason": [
+        "Khôi phục ý again bị thiếu"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/qu060400_quest_text.cfg.bin@pool00000053",
+      "raw_hex": "4578616d696e6520746865207a6f6f6d73746f6e6521",
+      "source": "Examine the zoomstone!",
+      "old_vi": "Kiểm tra Zoomstone!",
+      "vi": "Kiểm tra zoomstone!",
+      "reason": [
+        "Thống nhất cách viết zoomstone trong mục tiêu Quest"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/qu090600_quest_text.cfg.bin@pool0000001d",
+      "raw_hex": "446566656174207468652061747461636b696e6720676f62626c696e272067616e6721",
+      "source": "Defeat the attacking gobblin' gang!",
+      "old_vi": "Đánh bại băng Gobblin đang tấn công!",
+      "vi": "Đánh bại đám Gobblin' đang tấn công!",
+      "reason": [
+        "Giữ nguyên Gobblin' theo câu nguồn"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/qu110200_quest_text.cfg.bin@pool00000000",
+      "raw_hex": "4465666561742074686520476f444956417320696e2074686520646565706573742064657074687321",
+      "source": "Defeat the GoDIVAs in the deepest depths!",
+      "old_vi": "Đánh bại GoDIVAs ở nơi sâu nhất!",
+      "vi": "Hạ GoDIVAs ở khu vực sâu nhất!",
+      "reason": [
+        "Thống nhất mục tiêu Quest đánh bại GoDIVAs"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00003ddd",
+      "raw_hex": "4465666561742046616c676f6e21",
+      "source": "Defeat Falgon!",
+      "old_vi": "Hạ Falgon!",
+      "vi": "Đánh bại Falgon!",
+      "reason": [
+        "Đồng nhất mục tiêu Quest và menu"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000615b",
+      "raw_hex": "446566656174204461726b2046616c6772696d21",
+      "source": "Defeat Dark Falgrim!",
+      "old_vi": "Hạ Dark Falgrim!",
+      "vi": "Đánh bại Dark Falgrim!",
+      "reason": [
+        "Đồng nhất mục tiêu Quest và menu"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool000016e5",
+      "raw_hex": "5be5a4a9e78b97e78e8b2fe381a6e38293e38190e3818ae381865d",
+      "source": "[天狗王/てんぐおう]",
+      "old_vi": "Schnozzle Schemozzles",
+      "vi": "Schnozzle Schemozzle",
+      "reason": [
+        "Tên boss số ít khớp tên trong mục tiêu Quest tiếng Anh"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/music_app_menu_text.cfg.bin@pool00000994",
+      "raw_hex": "e38395e382a7e382a2e383aae383bce382a8e383ace382afe38388e383ade3838be382afe382b9",
+      "source": "フェアリーエレクトロニクス",
+      "old_vi": "Fairy Pon Electronics",
+      "vi": "Fairy Electronics",
+      "reason": [
+        "Tên thương hiệu theo system_text và tài liệu 3DS: Fairy Electronics"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000052",
+      "raw_hex": "4d6973756e6465727374616e64696e672c207363686d6973756e6465727374616e64696e6721205c6e49276c6c2073656520746865206775617264735c6e67657420796f7520746869732074696d6521",
+      "source": "Misunderstanding, schmisunderstanding! \\nI'll see the guards\\nget you this time!",
+      "old_vi": "Hiểu lầm cái gì!\\nLần này ta sẽ gọi lính gác bắt cậu!",
+      "vi": "Hiểu lầm cái gì mà hiểu lầm!\\nLần này ta sẽ gọi lính gác bắt cậu!",
+      "reason": [
+        "Khôi phục lối nhại schmisunderstanding, giữ ngôi ta–cậu."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000326",
+      "raw_hex": "416c7269676874207468656e2c206c657427732063616c6c20697420776174657220756e64657220746865205c6e6272696467652e49207374696c6c20646f6e2774207175697465207472757374205c6e796f752074686f7567682c20796f756e67206d616e21",
+      "source": "Alright then, let's call it water under the \\nbridge.I still don't quite trust \\nyou though, young man!",
+      "old_vi": "Được rồi, coi như bỏ qua chuyện cũ.\\nNhưng ta vẫn chưa tin cậu đâu,\\nchàng trai trẻ!",
+      "vi": "Được rồi, coi như bỏ qua chuyện cũ.\\nNhưng ta vẫn chưa tin hẳn cậu đâu,\\nchàng trai trẻ!",
+      "reason": [
+        "Khôi phục mức độ chưa hoàn toàn tin tưởng."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_3450_ja.cfg.bin@pool00000000",
+      "raw_hex": "436c2d436c757575757575636b21",
+      "source": "Cl-Cluuuuuuck!",
+      "old_vi": "Cục... cục... cục!",
+      "vi": "C-cục tácaaa!",
+      "reason": [
+        "Giữ tiếng gà kéo dài và nói lắp từ nguồn."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000000",
+      "raw_hex": "3c50562363763030343130305f7030343e596f75206861766520636f6d706c65746564205c6e7468652073776f726420747269616c21",
+      "source": "<PV#cv004100_p04>You have completed \\nthe sword trial!",
+      "old_vi": "<PV#cv004100_p04>Cậu đã vượt qua\\nthử thách kiếm!",
+      "vi": "<PV#cv004100_p04>Cậu đã vượt qua\\nthử thách kiếm thuật!",
+      "reason": [
+        "Thống nhất thuật ngữ sword trial, giữ PV và xuống dòng."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev22_2900_ja.cfg.bin@pool000003df",
+      "raw_hex": "596f75203c4542493e42454153543c2f453e21",
+      "source": "You <EBI>BEAST</E>!",
+      "old_vi": "Đồ <EBI>VÔ TÂM</E>!",
+      "vi": "Đồ <EBI>QUÁI THÚ</E>!",
+      "reason": [
+        "Câu cửa miệng BEAST của Genie; câu trước đã nói vô tâm, không lặp ý."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_0500_ja.cfg.bin@pool00000737",
+      "raw_hex": "3c50562363763030313830305f7030333e47656e696520666162756c6163652120e299a5",
+      "source": "<PV#cv001800_p03>Genie fabulace! ♥",
+      "old_vi": "<PV#cv001800_p03>Genie Fabulace! ♥",
+      "vi": "<PV#cv001800_p03>Genie tuyệt đỉnh! ♥",
+      "reason": [
+        "Cùng mã thoại và câu cửa miệng, thống nhất một cách dịch."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_0200_ja.cfg.bin@pool0000073b",
+      "raw_hex": "3c50562363763030313830305f7030333e47656e696520666162756c6163652120e299a5",
+      "source": "<PV#cv001800_p03>Genie fabulace! ♥",
+      "old_vi": "<PV#cv001800_p03>Genie tuyệt trần! ♥",
+      "vi": "<PV#cv001800_p03>Genie tuyệt đỉnh! ♥",
+      "reason": [
+        "Cùng mã thoại và câu cửa miệng, thống nhất một cách dịch."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_0750_ja.cfg.bin@pool00000000",
+      "raw_hex": "3c50562363763030313830305f7030333e47656e696520666162756c6163652120e299a5",
+      "source": "<PV#cv001800_p03>Genie fabulace! ♥",
+      "old_vi": "<PV#cv001800_p03>Genie tuyệt sắc! ♥",
+      "vi": "<PV#cv001800_p03>Genie tuyệt đỉnh! ♥",
+      "reason": [
+        "Cùng mã thoại và câu cửa miệng, thống nhất một cách dịch."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_8900_ja.cfg.bin@pool00000624",
+      "raw_hex": "4f682c20796f75203c4542493e42454153543c2f453e2120e299a5",
+      "source": "Oh, you <EBI>BEAST</E>! ♥",
+      "old_vi": "Đúng là đồ <EBI>QUỶ SỨ</E>! ♥",
+      "vi": "Đúng là đồ <EBI>QUÁI THÚ</E>! ♥",
+      "reason": [
+        "Giữ từ khóa BEAST xuyên suốt câu cửa miệng, không ép đại từ giống nhau."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4080_ja.cfg.bin@pool0000006f",
+      "raw_hex": "446f6e2774206c656176652075732068616e67696e675c6e6c696b6520746869732c203c504e414d453e21205c6e4769766520697420746f2075732120517569636b21",
+      "source": "Don't leave us hanging\\nlike this, <PNAME>! \\nGive it to us! Quick!",
+      "old_vi": "Đừng để bọn ta chờ lâu thế, <PNAME>!\\nĐưa đây! Mau nào!",
+      "vi": "Đừng để bọn chị chờ lâu thế, <PNAME>!\\nĐưa đây! Mau nào!",
+      "reason": [
+        "Cảnh ev07_4500 và ev90_4080 có các câu lân cận và pool offset trùng nhau; đồng nhất ngôi bọn chị."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_3040_ja.cfg.bin@pool0000001f",
+      "raw_hex": "4e6f2120476574206f6666206d652c20796f7520726f7474657221",
+      "source": "No! Get off me, you rotter!",
+      "old_vi": "Không! Bỏ ta ra, đồ thối tha!",
+      "vi": "Không! Bỏ tôi ra, đồ thối tha!",
+      "reason": [
+        "Cảnh ev09_5300 và ev90_3040 trùng trước/sau và pool offset; thống nhất ngôi tôi."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool00000348",
+      "raw_hex": "5765206e65656420616e20412d3120706572666f726d616e6365205c6e6865726520696620776527726520676f6e6e612077696e2c20627564647921205c6e49206e65656420746861742073756d7074756f7573207369726c6f696e21",
+      "source": "We need an A-1 performance \\nhere if we're gonna win, buddy! \\nI need that sumptuous sirloin!",
+      "old_vi": "Muốn thắng phải thi hết sức nhé!\\nTớ phải có được Sumptuous Sirloin!",
+      "vi": "Muốn thắng phải thi thật xuất sắc nhé!\\nTớ phải có được Sumptuous Sirloin!",
+      "reason": [
+        "A-1 performance nhấn mạnh thành tích xuất sắc, không chỉ cố gắng."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_2500_ja.cfg.bin@pool0000007f",
+      "raw_hex": "5768696368206d65616e7320796f7527766520726561636865642074686520656e64206f66206d79205c6e7370656369616c207475746f726961e28094204168656d21204d79207370656369616c20747261696e696e672e",
+      "source": "Which means you've reached the end of my \\nspecial tutoria— Ahem! My special training.",
+      "old_vi": "Tức là cậu đã hoàn thành phần hướng dẫn đặc\\nbi— Khụ! Khóa huấn luyện đặc biệt của ta.",
+      "vi": "Vậy là cậu đã học xong phần hướng dẫ—\\nKhụ! Khóa huấn luyện đặc biệt của ta.",
+      "reason": [
+        "Ngắt đúng từ tutorial trong trò đùa tự sửa lời; không tách giữa từ đặc biệt."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/battle/hackslash_special_technic_desc_text_ja.cfg.bin@pool000019dd",
+      "raw_hex": "e382a6e38381e38289e381ae5be586852fe38186e381a15de381ae5be8aab02fe381a0e3828c5de3818c5c6e5be587ba2fe381a75de3828be3818be381afe38392e3839fe38384e38288e38293e299a1",
+      "source": "ウチらの[内/うち]の[誰/だれ]が\\n[出/で]るかはヒミツよん♡",
+      "old_vi": "Ai trong hội tụi em sẽ xuất hiện\\nthì bí mật nha cưng ♡",
+      "vi": "Ai trong hội bọn chị xuất hiện\\nthì bí mật nha cưng ♡",
+      "reason": [
+        "Hai mô tả cùng lời Genie; dùng bọn chị–cưng như các cảnh nói với người chơi."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/battle/hackslash_technic_desc_text_ja.cfg.bin@pool0000557a",
+      "raw_hex": "e382a6e38381e38289e381ae5be586852fe38186e381a15de381ae5be8aab02fe381a0e3828c5de3818c5c6e5be587ba2fe381a75de3828be3818be381afe38392e3839fe38384e38288e38293e299a1",
+      "source": "ウチらの[内/うち]の[誰/だれ]が\\n[出/で]るかはヒミツよん♡",
+      "old_vi": "Ai trong nhóm tụi tớ\\nsẽ xuất hiện thì bí mật nha ♡",
+      "vi": "Ai trong hội bọn chị xuất hiện\\nthì bí mật nha cưng ♡",
+      "reason": [
+        "Hai mô tả cùng lời Genie; giữ một xuống dòng và ký hiệu tim."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/qu130500_quest_text.cfg.bin@pool0000006a",
+      "raw_hex": "57652077616e7420746f2067697665205c6e796f752061206c65637475726521",
+      "source": "We want to give \\nyou a lecture!",
+      "old_vi": "Bọn tớ muốn lên lớp hai cậu một trận!",
+      "vi": "Bọn tớ muốn lên lớp cậu một trận!",
+      "reason": [
+        "Không tự thêm số lượng hai; Quest nhắc Aldante và phase tương ứng dùng cậu."
+      ]
+    }
+  ]
+}

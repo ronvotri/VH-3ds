@@ -1,0 +1,2196 @@
+{
+  "checkpoint": "FINAL POLISH 031",
+  "base_commit": "134d0d79a30f9a8b4240a084d2f9cba161c6daba",
+  "stats": {
+    "total_ids": 32067,
+    "modified_ids": 212,
+    "prior_modified_ids": 196,
+    "new_modified_ids": 16,
+    "new_overlap_ids": 0,
+    "base": 136,
+    "update": 76,
+    "variant_groups_before_031": 109,
+    "variant_groups_remaining": 105,
+    "corrected_groups": 13,
+    "acceptable_groups": 93,
+    "deferred_groups": 3
+  },
+  "qa": {
+    "dataset_sha256": "77c11605dc8e6b8b2b452892652afdc38a2b215ba7620acce44c07d98e191809",
+    "integrated_js_jsonl_sha256": "54dabdf93f3b9b8efe69048067710ef2435882f5a31fd23a6eaf18a830b549b9",
+    "integrated_js_jsonl_bytes": 33650751,
+    "unique_ids": 32067,
+    "metadata_and_id_order_preserved": true,
+    "unmodified_jsonl_lines_preserved": true,
+    "new_delta_token_signature_unchanged": true,
+    "actual_changed_lines": 212,
+    "scope": "Applied cumulative overlay in-memory to real QA049 data and parsed result. Existing Python applier not executed in this runtime; output hash refers to this in-memory serialization only.",
+    "layout": "Old VI line-break patterns retained; pre-existing source/VI mismatches not automatically repaired."
+  },
+  "remaining": [
+    "POLISH 028 ZIP not recovered; its 173 local edits are not assumed merged.",
+    "Emily, Glace and Doran mappings remain unverified.",
+    "Prior flagged structure/renderer cases require runtime or source-format validation.",
+    "Original Base/Update game assets, font, CFG/ARC0 import and 3DS runtime tests not completed."
+  ],
+  "review": [
+    {
+      "group": 1,
+      "source": "Haah...",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev02_5900_ja.cfg.bin@pool000002d3",
+        "base::data/txt/ja/gamedata/ev/ev06_2400_ja.cfg.bin@pool0000005f",
+        "base::data/txt/ja/gamedata/ev/ev06_2900_ja.cfg.bin@pool00000203"
+      ],
+      "variants": [
+        "Haizzz...",
+        "Haiz..."
+      ],
+      "status": "acceptable",
+      "reason": "Khác mức kéo dài tiếng thở dài.",
+      "after_variants": [
+        "Haizzz...",
+        "Haiz..."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 2,
+      "source": "Hey, you really came! \\nThanks.",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7100_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev10_2400_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "Này, cậu đến thật à! Cảm ơn nhé.",
+        "Cậu tới thật này! Cảm ơn nhé."
+      ],
+      "status": "acceptable",
+      "reason": "Hai cách nói tự nhiên, cùng nghĩa.",
+      "after_variants": [
+        "Này, cậu đến thật à! Cảm ơn nhé.",
+        "Cậu tới thật này! Cảm ơn nhé."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 3,
+      "source": "Okay, let's go find some apples!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7100_ja.cfg.bin@pool00000020",
+        "base::data/txt/ja/gamedata/ev/ev10_2400_ja.cfg.bin@pool00000020"
+      ],
+      "variants": [
+        "Đi tìm táo thôi nào!",
+        "Được rồi, đi tìm táo thôi!"
+      ],
+      "status": "acceptable",
+      "reason": "Hai cách rủ đi tìm táo.",
+      "after_variants": [
+        "Đi tìm táo thôi nào!",
+        "Được rồi, đi tìm táo thôi!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 4,
+      "source": "Gwoooaaargh!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev10_8300_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev21_5900_ja.cfg.bin@pool000002e5",
+        "base::data/txt/ja/gamedata/ev/ev10_3820_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "Gừừừ... GRAAA!",
+        "Gừừừ!",
+        "Gừừừừ!"
+      ],
+      "status": "acceptable",
+      "reason": "Tiếng gầm diễn cảm theo cảnh.",
+      "after_variants": [
+        "Gừừừ... GRAAA!",
+        "Gừừừ!",
+        "Gừừừừ!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 5,
+      "source": "Actually...",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev02_6900_ja.cfg.bin@pool000002c2",
+        "base::data/txt/ja/gamedata/ev/ev51_4800_ja.cfg.bin@pool000005f3"
+      ],
+      "variants": [
+        "Thật ra thì...",
+        "Thật ra..."
+      ],
+      "status": "acceptable",
+      "reason": "Khác hư từ, không sai nghĩa.",
+      "after_variants": [
+        "Thật ra thì...",
+        "Thật ra..."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 6,
+      "source": "Wait! Listen, that was all\\na misunderstandin', okay?",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool0000001c",
+        "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool0000001c"
+      ],
+      "variants": [
+        "Khoan! Nghe tôi nói đã, tất cả chỉ là hiểu lầm thôi mà!",
+        "Khoan! Nghe tôi nói đã,\\nchỉ là hiểu lầm thôi mà!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng ý hiểu lầm; giữ cách dàn dòng hiện tại.",
+      "after_variants": [
+        "Khoan! Nghe tôi nói đã, tất cả chỉ là hiểu lầm thôi mà!",
+        "Khoan! Nghe tôi nói đã,\\nchỉ là hiểu lầm thôi mà!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 7,
+      "source": "Misunderstanding, schmisunderstanding! \\nI'll see the guards\\nget you this time!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000052",
+        "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool00000052"
+      ],
+      "variants": [
+        "Hiểu lầm cái gì!\\nLần này ta sẽ gọi lính gác bắt cậu!",
+        "Hiểu lầm cái gì mà hiểu lầm!\\nLần này ta gọi lính gác\\nbắt cậu cho xem!"
+      ],
+      "status": "corrected",
+      "reason": "Khôi phục lối nhại schmisunderstanding, giữ ngôi ta–cậu.",
+      "after_variants": [
+        "Hiểu lầm cái gì mà hiểu lầm!\\nLần này ta sẽ gọi lính gác bắt cậu!",
+        "Hiểu lầm cái gì mà hiểu lầm!\\nLần này ta gọi lính gác\\nbắt cậu cho xem!"
+      ],
+      "edited_ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000052"
+      ]
+    },
+    {
+      "group": 8,
+      "source": "Aw man! Why does\\nnobody around here\\never listen to me!?",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool000000a3",
+        "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool000000a3"
+      ],
+      "variants": [
+        "Trời ơi! Sao ở đây chẳng ai chịu nghe tôi giải thích vậy!?",
+        "Trời ơi! Sao ở đây chẳng ai\\nchịu nghe tôi giải thích vậy!?"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng ý, khác bố cục thoại.",
+      "after_variants": [
+        "Trời ơi! Sao ở đây chẳng ai chịu nghe tôi giải thích vậy!?",
+        "Trời ơi! Sao ở đây chẳng ai\\nchịu nghe tôi giải thích vậy!?"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 9,
+      "source": "Hm... Well, you seem like a\\nlevel-headed youngster, at least.\\nI suppose I should hear the man out.",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000109",
+        "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool00000109"
+      ],
+      "variants": [
+        "Ừm... Ít ra cháu có vẻ biết suy nghĩ. Thôi được, ta sẽ nghe cậu ta giải thích.",
+        "Ừm... Ít ra cháu cũng biết điều.\\nThôi được, ta sẽ nghe\\ncậu ta giải thích."
+      ],
+      "status": "acceptable",
+      "reason": "Cùng lời nhận xét và ngôi xưng, khác diễn đạt.",
+      "after_variants": [
+        "Ừm... Ít ra cháu có vẻ biết suy nghĩ. Thôi được, ta sẽ nghe cậu ta giải thích.",
+        "Ừm... Ít ra cháu cũng biết điều.\\nThôi được, ta sẽ nghe\\ncậu ta giải thích."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 10,
+      "source": "Hm... Why do I get the feeling I'm being \\nduped here? Oh well, I suppose that \\ndoes make up for it.",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool000002c0",
+        "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool000002c0"
+      ],
+      "variants": [
+        "Ừm... Sao ta cứ thấy như bị lừa nhỉ?\\nThôi, vậy cũng xem như đền bù rồi.",
+        "Ừm... Sao ta có cảm giác\\nbị lừa thế nhỉ? Thôi, thế này\\ncũng xem như đền bù rồi."
+      ],
+      "status": "acceptable",
+      "reason": "Cùng ý nghi bị lừa và được đền bù; giữ bố cục.",
+      "after_variants": [
+        "Ừm... Sao ta cứ thấy như bị lừa nhỉ?\\nThôi, vậy cũng xem như đền bù rồi.",
+        "Ừm... Sao ta có cảm giác\\nbị lừa thế nhỉ? Thôi, thế này\\ncũng xem như đền bù rồi."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 11,
+      "source": "Alright then, let's call it water under the \\nbridge.I still don't quite trust \\nyou though, young man!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000326",
+        "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool00000326"
+      ],
+      "variants": [
+        "Được rồi, coi như bỏ qua chuyện cũ.\\nNhưng ta vẫn chưa tin cậu đâu,\\nchàng trai trẻ!",
+        "Được rồi, coi như chuyện cũ bỏ qua.\\nNhưng ta vẫn chưa tin cậu\\nhoàn toàn đâu, chàng trai!"
+      ],
+      "status": "corrected",
+      "reason": "Khôi phục mức độ chưa hoàn toàn tin tưởng.",
+      "after_variants": [
+        "Được rồi, coi như bỏ qua chuyện cũ.\\nNhưng ta vẫn chưa tin hẳn cậu đâu,\\nchàng trai trẻ!",
+        "Được rồi, coi như chuyện cũ bỏ qua.\\nNhưng ta vẫn chưa tin cậu\\nhoàn toàn đâu, chàng trai!"
+      ],
+      "edited_ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000326"
+      ]
+    },
+    {
+      "group": 12,
+      "source": "Whew, I'm sure glad that's over. \\nI can sleep easy tonight without\\nworryin' about—",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool0000046c",
+        "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool0000046c"
+      ],
+      "variants": [
+        "Phù, may mà xong rồi. Tối nay\\ntôi có thể ngủ ngon, không còn phải lo—",
+        "Phù, cuối cùng cũng xong!\\nTối nay được ngủ ngon,\\nkhông còn phải lo—"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng ý nhẹ nhõm; giữ bố cục.",
+      "after_variants": [
+        "Phù, may mà xong rồi. Tối nay\\ntôi có thể ngủ ngon, không còn phải lo—",
+        "Phù, cuối cùng cũng xong!\\nTối nay được ngủ ngon,\\nkhông còn phải lo—"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 13,
+      "source": "Look what's happened to me! \\nThis is because I ate one of\\nthose apples you gave me!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool000004f1",
+        "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool000004f1"
+      ],
+      "variants": [
+        "Nhìn xem ta ra nông nỗi gì đây!\\nTất cả là vì ta đã ăn một quả táo\\ncậu đưa đấy!",
+        "Nhìn xem ta thành ra thế nào đây!\\nTại ta ăn một quả táo\\ncậu đưa đấy!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng ý và quan hệ, khác diễn đạt.",
+      "after_variants": [
+        "Nhìn xem ta ra nông nỗi gì đây!\\nTất cả là vì ta đã ăn một quả táo\\ncậu đưa đấy!",
+        "Nhìn xem ta thành ra thế nào đây!\\nTại ta ăn một quả táo\\ncậu đưa đấy!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 14,
+      "source": "Right, now I'm really mad! \\nI'm reporting you straight\\nto the king's guard again!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool0000056f",
+        "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool0000056f"
+      ],
+      "variants": [
+        "Đủ rồi, lần này ta tức thật đấy! Ta sẽ lại báo thẳng cho lính gác nhà vua!",
+        "Đủ rồi, ta tức thật rồi đấy!\\nTa sẽ lại báo cho lính gác\\ncủa nhà vua ngay!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng ý báo lính nhà vua; giữ bố cục.",
+      "after_variants": [
+        "Đủ rồi, lần này ta tức thật đấy! Ta sẽ lại báo thẳng cho lính gác nhà vua!",
+        "Đủ rồi, ta tức thật rồi đấy!\\nTa sẽ lại báo cho lính gác\\ncủa nhà vua ngay!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 15,
+      "source": "Wait! What? Hey! No! \\nWhy does this keep\\nhappenin' to me!?",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool000005c3",
+        "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool000005c3"
+      ],
+      "variants": [
+        "Khoan! Hả? Này! Đừng! Sao chuyện này cứ đổ lên đầu tôi mãi vậy!?",
+        "Khoan! Hả? Này! Đừng!\\nSao chuyện này cứ xảy đến\\nvới tôi mãi thế!?"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng lời than, khác bố cục.",
+      "after_variants": [
+        "Khoan! Hả? Này! Đừng! Sao chuyện này cứ đổ lên đầu tôi mãi vậy!?",
+        "Khoan! Hả? Này! Đừng!\\nSao chuyện này cứ xảy đến\\nvới tôi mãi thế!?"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 16,
+      "source": "Cl-Cluuuuuuck!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev04_3450_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev09_6200_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "Cục... cục... cục!",
+        "C-cục tácaaa!"
+      ],
+      "status": "corrected",
+      "reason": "Giữ tiếng gà kéo dài và nói lắp từ nguồn.",
+      "after_variants": [
+        "C-cục tácaaa!"
+      ],
+      "edited_ids": [
+        "base::data/txt/ja/gamedata/ev/ev04_3450_ja.cfg.bin@pool00000000"
+      ]
+    },
+    {
+      "group": 17,
+      "source": "<PV#cv004100_p04>You have completed \\nthe sword trial!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev09_0450_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "<PV#cv004100_p04>Cậu đã hoàn thành thử thách kiếm thuật!",
+        "<PV#cv004100_p04>Cậu đã vượt qua\\nthử thách kiếm!"
+      ],
+      "status": "corrected",
+      "reason": "Thống nhất thuật ngữ sword trial, giữ PV và xuống dòng.",
+      "after_variants": [
+        "<PV#cv004100_p04>Cậu đã hoàn thành thử thách kiếm thuật!",
+        "<PV#cv004100_p04>Cậu đã vượt qua\\nthử thách kiếm thuật!"
+      ],
+      "edited_ids": [
+        "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000000"
+      ]
+    },
+    {
+      "group": 18,
+      "source": "<PV#cv001100_p09>I'm not sure what that is, \\nbut... congratulations!<SEL9451/0>",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev09_0450_ja.cfg.bin@pool00000037",
+        "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000037"
+      ],
+      "variants": [
+        "<PV#cv001100_p09>Tôi chưa rõ đó là gì, nhưng...\\nchúc mừng nhé!<SEL9451/0>",
+        "<PV#cv001100_p09>Tôi chẳng rõ vụ đó lắm, nhưng... chúc mừng nhé!<SEL9451/0>"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng ý, giữ PV/SEL và bố cục hiện hữu.",
+      "after_variants": [
+        "<PV#cv001100_p09>Tôi chưa rõ đó là gì, nhưng...\\nchúc mừng nhé!<SEL9451/0>",
+        "<PV#cv001100_p09>Tôi chẳng rõ vụ đó lắm, nhưng... chúc mừng nhé!<SEL9451/0>"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 19,
+      "source": "<PV#cv001100_p14>I was so switched on, \\nI saved the same image \\nlike a thousand times!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev09_0450_ja.cfg.bin@pool000001f7",
+        "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool000001f7"
+      ],
+      "variants": [
+        "<PV#cv001100_p14>Tôi phấn khích quá, lưu cùng\\nmột tấm ảnh đến cả nghìn lần!",
+        "<PV#cv001100_p14>Tôi phấn khích quá nên lưu cùng một tấm cả ngàn lần!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng ý phấn khích và lưu ảnh nghìn lần, khác bố cục.",
+      "after_variants": [
+        "<PV#cv001100_p14>Tôi phấn khích quá, lưu cùng\\nmột tấm ảnh đến cả nghìn lần!",
+        "<PV#cv001100_p14>Tôi phấn khích quá nên lưu cùng một tấm cả ngàn lần!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 20,
+      "source": "Oh! Um...",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev09_0450_ja.cfg.bin@pool0000025a",
+        "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool0000025a"
+      ],
+      "variants": [
+        "Ơ! Ừm...",
+        "Ôi! Ơ..."
+      ],
+      "status": "acceptable",
+      "reason": "Thán từ theo cảnh.",
+      "after_variants": [
+        "Ơ! Ừm...",
+        "Ôi! Ơ..."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 21,
+      "source": "<EBI>NOOOOOOOOO!!!</E>",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev10_6900_ja.cfg.bin@pool000001e5",
+        "base::data/txt/ja/gamedata/ev/ev08_4900_ja.cfg.bin@pool00000201",
+        "base::data/txt/ja/gamedata/ev/ev11_0600_ja.cfg.bin@pool000004bf"
+      ],
+      "variants": [
+        "<EBI>KHÔÔÔÔÔNG!!!</E>",
+        "<EBI>KHÔÔÔNG!!!</E>",
+        "<EBI>KHÔNGGGGGGG!!!</E>"
+      ],
+      "status": "acceptable",
+      "reason": "Tiếng hét kéo dài khác nhau; giữ EBI.",
+      "after_variants": [
+        "<EBI>KHÔÔÔÔÔNG!!!</E>",
+        "<EBI>KHÔÔÔNG!!!</E>",
+        "<EBI>KHÔNGGGGGGG!!!</E>"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 22,
+      "source": "Ah ha ha hah! \\nYes! Join the club!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev10_6900_ja.cfg.bin@pool00000417",
+        "base::data/txt/ja/gamedata/ev/ev08_4900_ja.cfg.bin@pool00000441"
+      ],
+      "variants": [
+        "Ha ha ha! Đúng rồi! Gia nhập hội thất tình đi!",
+        "Ha ha ha! Phải đấy!\\nGia nhập hội thất tình đi!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng câu đùa hội thất tình, khác bố cục.",
+      "after_variants": [
+        "Ha ha ha! Đúng rồi! Gia nhập hội thất tình đi!",
+        "Ha ha ha! Phải đấy!\\nGia nhập hội thất tình đi!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 23,
+      "source": "<MK_OW>Oink!<MK_CW>",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev21_0200_ja.cfg.bin@pool00000098",
+        "base::data/txt/ja/gamedata/ev/ev21_0600_ja.cfg.bin@pool00000069",
+        "base::data/txt/ja/gamedata/ev/ev21_3950_ja.cfg.bin@pool000000c5",
+        "base::data/txt/ja/gamedata/ev/ev21_3400_ja.cfg.bin@pool0000001f",
+        "base::data/txt/ja/gamedata/ev/ev21_0400_ja.cfg.bin@pool00000038",
+        "base::data/txt/ja/gamedata/ev/ev90_5070_ja.cfg.bin@pool00000020",
+        "update::data/txt/ja/gamedata/ev/ev23_2150_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "<MK_OW>Ụt ịt!<MK_CW>",
+        "<MK_OW>Ụt!<MK_CW>"
+      ],
+      "status": "acceptable",
+      "reason": "Tiếng lợn theo cảnh, giữ mã MK.",
+      "after_variants": [
+        "<MK_OW>Ụt ịt!<MK_CW>",
+        "<MK_OW>Ụt!<MK_CW>"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 24,
+      "source": "Oh, you <EBI>BEAST</E>!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_5000_ja.cfg.bin@pool00000188",
+        "base::data/txt/ja/gamedata/ev/ev04_4200_ja.cfg.bin@pool00000045",
+        "base::data/txt/ja/gamedata/ev/ev03_5900_ja.cfg.bin@pool00000246",
+        "base::data/txt/ja/gamedata/ev/ev07_4000_ja.cfg.bin@pool00000220",
+        "update::data/txt/ja/gamedata/ev/ev12_8900_ja.cfg.bin@pool00000500",
+        "update::data/txt/ja/gamedata/ev/ev12_8000_ja.cfg.bin@pool00000548",
+        "update::data/txt/ja/gamedata/ev/ev12_8700_ja.cfg.bin@pool0000004d"
+      ],
+      "variants": [
+        "Ôi, đồ <EBI>QUÁI THÚ</E>!",
+        "Ôi, cưng đúng là <EBI>QUÁI THÚ</E>!",
+        "Ôi, anh <EBI>QUÁI THÚ</E> này!"
+      ],
+      "status": "acceptable",
+      "reason": "Câu cửa miệng QUÁI THÚ đã thống nhất từ khóa; đại từ anh/cưng/đồ thay theo cảnh.",
+      "after_variants": [
+        "Ôi, đồ <EBI>QUÁI THÚ</E>!",
+        "Ôi, cưng đúng là <EBI>QUÁI THÚ</E>!",
+        "Ôi, anh <EBI>QUÁI THÚ</E> này!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 25,
+      "source": "You <EBI>BEAST</E>!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev03_5000_ja.cfg.bin@pool000003e5",
+        "base::data/txt/ja/gamedata/ev/ev04_4000_ja.cfg.bin@pool00000429",
+        "base::data/txt/ja/gamedata/ev/ev07_4000_ja.cfg.bin@pool00000414",
+        "update::data/txt/ja/gamedata/ev/ev12_8100_ja.cfg.bin@pool00000082",
+        "update::data/txt/ja/gamedata/ev/ev22_2900_ja.cfg.bin@pool000003df"
+      ],
+      "variants": [
+        "Đồ <EBI>QUÁI THÚ</E>!",
+        "Ôi, đồ <EBI>QUÁI THÚ</E>!",
+        "Đồ <EBI>VÔ TÂM</E>!"
+      ],
+      "status": "corrected",
+      "reason": "Câu cửa miệng BEAST của Genie; câu trước đã nói vô tâm, không lặp ý.",
+      "after_variants": [
+        "Đồ <EBI>QUÁI THÚ</E>!",
+        "Ôi, đồ <EBI>QUÁI THÚ</E>!"
+      ],
+      "edited_ids": [
+        "update::data/txt/ja/gamedata/ev/ev22_2900_ja.cfg.bin@pool000003df"
+      ]
+    },
+    {
+      "group": 26,
+      "source": "Ah ha ha hah!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev60_0350_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev60_0360_ja.cfg.bin@pool00000000",
+        "update::data/txt/ja/gamedata/ev/ev60_0370_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "Ha ha ha ha!",
+        "A ha ha ha!"
+      ],
+      "status": "acceptable",
+      "reason": "Tiếng cười diễn cảm.",
+      "after_variants": [
+        "Ha ha ha ha!",
+        "A ha ha ha!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 27,
+      "source": "Hahah!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev60_0700_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev60_0710_ja.cfg.bin@pool00000000",
+        "update::data/txt/ja/gamedata/ev/ev60_0720_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "Ha ha ha!",
+        "Ha ha!"
+      ],
+      "status": "acceptable",
+      "reason": "Tiếng cười diễn cảm.",
+      "after_variants": [
+        "Ha ha ha!",
+        "Ha ha!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 28,
+      "source": "Really?",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev05_5900_ja.cfg.bin@pool000002f8",
+        "update::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool000008da"
+      ],
+      "variants": [
+        "Thật sao?",
+        "Thật hả?"
+      ],
+      "status": "acceptable",
+      "reason": "Hỏi lại cùng nghĩa, sắc thái khác.",
+      "after_variants": [
+        "Thật sao?",
+        "Thật hả?"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 29,
+      "source": "So...",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev09_4100_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev06_0700_ja.cfg.bin@pool00000302",
+        "base::data/txt/ja/gamedata/ev/ev04_0500_ja.cfg.bin@pool0000005d"
+      ],
+      "variants": [
+        "Giờ thì...",
+        "Vậy thì..."
+      ],
+      "status": "acceptable",
+      "reason": "Câu chuyển ý phụ thuộc tình huống.",
+      "after_variants": [
+        "Giờ thì...",
+        "Vậy thì..."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 30,
+      "source": "Hee hee hee hee! Ha ha ha ha!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev60_0750_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev60_0760_ja.cfg.bin@pool00000000",
+        "update::data/txt/ja/gamedata/ev/ev60_0770_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "Hí hí hí hí! Ha ha ha ha!",
+        "Hí hí hí! Ha ha ha!"
+      ],
+      "status": "acceptable",
+      "reason": "Tiếng cười diễn cảm.",
+      "after_variants": [
+        "Hí hí hí hí! Ha ha ha ha!",
+        "Hí hí hí! Ha ha ha!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 31,
+      "source": "Hya ha ha ha haaah!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev60_0750_ja.cfg.bin@pool0000001e",
+        "base::data/txt/ja/gamedata/ev/ev60_0760_ja.cfg.bin@pool0000001e",
+        "update::data/txt/ja/gamedata/ev/ev60_0770_ja.cfg.bin@pool0000001e"
+      ],
+      "variants": [
+        "Há há há há!",
+        "Hya ha ha haaaa!",
+        "Ha ha ha ha háaaa!"
+      ],
+      "status": "acceptable",
+      "reason": "Tiếng cười diễn cảm.",
+      "after_variants": [
+        "Há há há há!",
+        "Hya ha ha haaaa!",
+        "Ha ha ha ha háaaa!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 32,
+      "source": "What do you mean?",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev02_6500_ja.cfg.bin@pool000000b9",
+        "update::data/txt/ja/gamedata/ev/ev22_2900_ja.cfg.bin@pool00000756",
+        "update::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool000006f4"
+      ],
+      "variants": [
+        "Ý anh là sao?",
+        "Ý cậu là sao?"
+      ],
+      "status": "acceptable",
+      "reason": "Đại từ anh/cậu tùy người nghe.",
+      "after_variants": [
+        "Ý anh là sao?",
+        "Ý cậu là sao?"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 33,
+      "source": "Ha ha ha hah!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev60_0300_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev60_0310_ja.cfg.bin@pool00000000",
+        "update::data/txt/ja/gamedata/ev/ev60_0320_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "Ha ha ha!",
+        "Ha ha ha ha!",
+        "Ha ha ha há!"
+      ],
+      "status": "acceptable",
+      "reason": "Tiếng cười diễn cảm.",
+      "after_variants": [
+        "Ha ha ha!",
+        "Ha ha ha ha!",
+        "Ha ha ha há!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 34,
+      "source": "<PV#cv001800_p03>Genie fabulace! ♥",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev05_0500_ja.cfg.bin@pool00000737",
+        "base::data/txt/ja/gamedata/ev/ev08_0200_ja.cfg.bin@pool0000073b",
+        "base::data/txt/ja/gamedata/ev/ev02_0750_ja.cfg.bin@pool00000000",
+        "update::data/txt/ja/gamedata/ev/ev12_0900_ja.cfg.bin@pool0000015e"
+      ],
+      "variants": [
+        "<PV#cv001800_p03>Genie Fabulace! ♥",
+        "<PV#cv001800_p03>Genie tuyệt trần! ♥",
+        "<PV#cv001800_p03>Genie tuyệt sắc! ♥",
+        "<PV#cv001800_p03>Genie tuyệt đỉnh! ♥"
+      ],
+      "status": "corrected",
+      "reason": "Cùng mã thoại và câu cửa miệng, thống nhất một cách dịch.",
+      "after_variants": [
+        "<PV#cv001800_p03>Genie tuyệt đỉnh! ♥"
+      ],
+      "edited_ids": [
+        "base::data/txt/ja/gamedata/ev/ev05_0500_ja.cfg.bin@pool00000737",
+        "base::data/txt/ja/gamedata/ev/ev08_0200_ja.cfg.bin@pool0000073b",
+        "base::data/txt/ja/gamedata/ev/ev02_0750_ja.cfg.bin@pool00000000"
+      ]
+    },
+    {
+      "group": 35,
+      "source": "Oh, you <EBI>BEAST</E>! ♥",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev07_4900_ja.cfg.bin@pool000001ff",
+        "update::data/txt/ja/gamedata/ev/ev13_8900_ja.cfg.bin@pool00000624",
+        "update::data/txt/ja/gamedata/ev/ev12_8000_ja.cfg.bin@pool00000490"
+      ],
+      "variants": [
+        "Ôi, đồ <EBI>QUÁI THÚ</E>! ♥",
+        "Đúng là đồ <EBI>QUỶ SỨ</E>! ♥",
+        "Ôi, cưng đúng là <EBI>QUÁI THÚ</E>! ♥"
+      ],
+      "status": "corrected",
+      "reason": "Giữ từ khóa BEAST xuyên suốt câu cửa miệng, không ép đại từ giống nhau.",
+      "after_variants": [
+        "Ôi, đồ <EBI>QUÁI THÚ</E>! ♥",
+        "Đúng là đồ <EBI>QUÁI THÚ</E>! ♥",
+        "Ôi, cưng đúng là <EBI>QUÁI THÚ</E>! ♥"
+      ],
+      "edited_ids": [
+        "update::data/txt/ja/gamedata/ev/ev13_8900_ja.cfg.bin@pool00000624"
+      ]
+    },
+    {
+      "group": 36,
+      "source": "Heh heh heh...",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev10_1820_ja.cfg.bin@pool00000036",
+        "base::data/txt/ja/gamedata/ev/ev11_0500_ja.cfg.bin@pool00000269",
+        "base::data/txt/ja/gamedata/ev/ev07_0550_ja.cfg.bin@pool0000003c",
+        "update::data/txt/ja/gamedata/ev/ev51_5000_ja.cfg.bin@pool0000022e"
+      ],
+      "variants": [
+        "Hê hê hê...",
+        "He he he..."
+      ],
+      "status": "acceptable",
+      "reason": "Tiếng cười diễn cảm.",
+      "after_variants": [
+        "Hê hê hê...",
+        "He he he..."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 37,
+      "source": "[敵/てき]が[分裂/ぶんれつ]しよったぞい！\\n[本物/ほんもの]を[探/さが]し[出/だ]すのじゃ！",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev90_4700_ja.cfg.bin@pool0000004b",
+        "base::data/txt/ja/gamedata/ev/ev91_0700_ja.cfg.bin@pool00000048"
+      ],
+      "variants": [
+        "Kẻ địch phân thân rồi!\\nMau tìm ra bản thể thật!",
+        "Kẻ địch phân thân rồi!\\nHãy tìm ra bản thể thật!"
+      ],
+      "status": "acceptable",
+      "reason": "Mau/Hãy đều là mệnh lệnh tìm bản thể thật.",
+      "after_variants": [
+        "Kẻ địch phân thân rồi!\\nMau tìm ra bản thể thật!",
+        "Kẻ địch phân thân rồi!\\nHãy tìm ra bản thể thật!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 38,
+      "source": "Yes...",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev07_7900_ja.cfg.bin@pool000003e0",
+        "base::data/txt/ja/gamedata/ev/ev05_0700_ja.cfg.bin@pool000000a2"
+      ],
+      "variants": [
+        "Phải...",
+        "Vâng..."
+      ],
+      "status": "acceptable",
+      "reason": "Phải/Vâng phụ thuộc vai và ngữ cảnh.",
+      "after_variants": [
+        "Phải...",
+        "Vâng..."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 39,
+      "source": "Whew, looks like we managed to see \\nthose goons off, huh?",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev05_2300_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev05_6250_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "Phù, có vẻ bọn mình đã đuổi được lũ tay sai ấy rồi nhỉ?",
+        "Phù, xem ra bọn mình\\nđã đuổi được đám lâu la ấy rồi nhỉ?"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng ý đuổi tay sai, khác dàn dòng.",
+      "after_variants": [
+        "Phù, có vẻ bọn mình đã đuổi được lũ tay sai ấy rồi nhỉ?",
+        "Phù, xem ra bọn mình\\nđã đuổi được đám lâu la ấy rồi nhỉ?"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 40,
+      "source": "Ah, it's over! \\nThe looong wait is finally over!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev07_4500_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev90_4080_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "A, hết rồi!\\nCuối cùng cũng hết phải chờ\\ndài cả cổ rồi!",
+        "A, cuối cùng cũng xong! Đợi dài cả cổ luôn!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng lời than đợi lâu, khác bố cục.",
+      "after_variants": [
+        "A, hết rồi!\\nCuối cùng cũng hết phải chờ\\ndài cả cổ rồi!",
+        "A, cuối cùng cũng xong! Đợi dài cả cổ luôn!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 41,
+      "source": "Don't leave us hanging\\nlike this, <PNAME>! \\nGive it to us! Quick!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev07_4500_ja.cfg.bin@pool0000006f",
+        "base::data/txt/ja/gamedata/ev/ev90_4080_ja.cfg.bin@pool0000006f"
+      ],
+      "variants": [
+        "Đừng để bọn chị chờ nữa, <PNAME>!\\nĐưa cho bọn chị đi!\\nNhanh nào!",
+        "Đừng để bọn ta chờ lâu thế, <PNAME>!\\nĐưa đây! Mau nào!"
+      ],
+      "status": "corrected",
+      "reason": "Cảnh ev07_4500 và ev90_4080 có các câu lân cận và pool offset trùng nhau; đồng nhất ngôi bọn chị.",
+      "after_variants": [
+        "Đừng để bọn chị chờ nữa, <PNAME>!\\nĐưa cho bọn chị đi!\\nNhanh nào!",
+        "Đừng để bọn chị chờ lâu thế, <PNAME>!\\nĐưa đây! Mau nào!"
+      ],
+      "edited_ids": [
+        "base::data/txt/ja/gamedata/ev/ev90_4080_ja.cfg.bin@pool0000006f"
+      ]
+    },
+    {
+      "group": 42,
+      "source": "No! Get off me, you rotter!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev09_5300_ja.cfg.bin@pool0000001f",
+        "base::data/txt/ja/gamedata/ev/ev90_3040_ja.cfg.bin@pool0000001f"
+      ],
+      "variants": [
+        "Không! Bỏ tôi ra, đồ thối tha!",
+        "Không! Bỏ ta ra, đồ thối tha!"
+      ],
+      "status": "corrected",
+      "reason": "Cảnh ev09_5300 và ev90_3040 trùng trước/sau và pool offset; thống nhất ngôi tôi.",
+      "after_variants": [
+        "Không! Bỏ tôi ra, đồ thối tha!"
+      ],
+      "edited_ids": [
+        "base::data/txt/ja/gamedata/ev/ev90_3040_ja.cfg.bin@pool0000001f"
+      ]
+    },
+    {
+      "group": 43,
+      "source": "Watch out, <PNAME>!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev02_3840_ja.cfg.bin@pool0000001f",
+        "base::data/txt/ja/gamedata/ev/ev01_3850_ja.cfg.bin@pool00000028"
+      ],
+      "variants": [
+        "Coi chừng, <PNAME>!",
+        "Cẩn thận, <PNAME>!"
+      ],
+      "status": "acceptable",
+      "reason": "Cảnh báo cẩn thận/coi chừng cùng nghĩa.",
+      "after_variants": [
+        "Coi chừng, <PNAME>!",
+        "Cẩn thận, <PNAME>!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 44,
+      "source": "<PNAME-CAP>, <PNAME>!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "<PNAME-CAP>! <PNAME>!",
+        "<PNAME-CAP>, <PNAME>!"
+      ],
+      "status": "acceptable",
+      "reason": "Dấu câu gọi người chơi khác nhau; placeholder giữ nguyên.",
+      "after_variants": [
+        "<PNAME-CAP>! <PNAME>!",
+        "<PNAME-CAP>, <PNAME>!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 45,
+      "source": "it's the Cuisino Royale! \\nYou wanna enter with me?",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool00000016",
+        "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool00000016"
+      ],
+      "variants": [
+        "Cuisino Royale sắp diễn ra rồi!\\nCậu tham gia cùng tớ không?",
+        "Cuisino Royale đó! Cậu thi cùng tớ không?"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng lời rủ thi Cuisino Royale, khác bố cục.",
+      "after_variants": [
+        "Cuisino Royale sắp diễn ra rồi!\\nCậu tham gia cùng tớ không?",
+        "Cuisino Royale đó! Cậu thi cùng tớ không?"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 46,
+      "source": "Oh, maybe you haven't heard of\\nit before. I should explain.",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool0000004a",
+        "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool0000004a"
+      ],
+      "variants": [
+        "Ồ, có lẽ cậu chưa nghe tới.\\nĐể tớ giải thích nhé.",
+        "À, chắc cậu chưa nghe bao giờ. Để tớ giải thích."
+      ],
+      "status": "acceptable",
+      "reason": "Cùng lời giải thích, khác bố cục.",
+      "after_variants": [
+        "Ồ, có lẽ cậu chưa nghe tới.\\nĐể tớ giải thích nhé.",
+        "À, chắc cậu chưa nghe bao giờ. Để tớ giải thích."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 47,
+      "source": "it's a contest where food-lovers from \\nall over compete for the ultimate cuisine.",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool00000087",
+        "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool00000087"
+      ],
+      "variants": [
+        "Đó là cuộc thi quy tụ các tín đồ\\nẩm thực khắp nơi, tranh tài\\nđể giành món ngon tuyệt đỉnh.",
+        "Đó là cuộc thi quy tụ những người mê ăn\\nkhắp nơi, tranh tài vì món ăn thượng hạng."
+      ],
+      "status": "acceptable",
+      "reason": "Cùng giới thiệu cuộc thi ăn, giữ cách diễn đạt hiện hữu.",
+      "after_variants": [
+        "Đó là cuộc thi quy tụ các tín đồ\\nẩm thực khắp nơi, tranh tài\\nđể giành món ngon tuyệt đỉnh.",
+        "Đó là cuộc thi quy tụ những người mê ăn\\nkhắp nơi, tranh tài vì món ăn thượng hạng."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 48,
+      "source": "Not cooking. Eating! \\nI've gotta warn you, though, \\neveryone takes it pretty seriously.",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool000000da",
+        "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool000000da"
+      ],
+      "variants": [
+        "Không phải thi nấu, mà thi ĂN!\\nBáo trước nhé, ai cũng thi rất nghiêm túc.",
+        "Không phải thi nấu. Thi ăn cơ!\\nNhưng nói trước nhé, ai cũng thi\\nrất nghiêm túc đấy."
+      ],
+      "status": "acceptable",
+      "reason": "Cùng phân biệt ăn và nấu, khác diễn đạt/bố cục.",
+      "after_variants": [
+        "Không phải thi nấu, mà thi ĂN!\\nBáo trước nhé, ai cũng thi rất nghiêm túc.",
+        "Không phải thi nấu. Thi ăn cơ!\\nNhưng nói trước nhé, ai cũng thi\\nrất nghiêm túc đấy."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 49,
+      "source": "Aw, you've got a big heart, you\\nknow that? As big as my appetite!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool000002d6",
+        "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool000002d6"
+      ],
+      "variants": [
+        "Ôi, cậu tốt bụng quá!\\nTấm lòng cậu rộng\\nnhư sức ăn của tớ vậy!",
+        "Ôi, tấm lòng cậu rộng thật đấy!\\nRộng chẳng kém sức ăn của tớ!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng so sánh hài hước với sức ăn.",
+      "after_variants": [
+        "Ôi, cậu tốt bụng quá!\\nTấm lòng cậu rộng\\nnhư sức ăn của tớ vậy!",
+        "Ôi, tấm lòng cậu rộng thật đấy!\\nRộng chẳng kém sức ăn của tớ!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 50,
+      "source": "We need an A-1 performance \\nhere if we're gonna win, buddy! \\nI need that sumptuous sirloin!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool00000348",
+        "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool00000348"
+      ],
+      "variants": [
+        "Muốn thắng phải thi hết sức nhé!\\nTớ phải có được Sumptuous Sirloin!",
+        "Muốn thắng phải thi thật xuất sắc,\\ncậu bạn ơi! Tớ nhất định phải có\\nSumptuous Sirloin!"
+      ],
+      "status": "corrected",
+      "reason": "A-1 performance nhấn mạnh thành tích xuất sắc, không chỉ cố gắng.",
+      "after_variants": [
+        "Muốn thắng phải thi thật xuất sắc nhé!\\nTớ phải có được Sumptuous Sirloin!",
+        "Muốn thắng phải thi thật xuất sắc,\\ncậu bạn ơi! Tớ nhất định phải có\\nSumptuous Sirloin!"
+      ],
+      "edited_ids": [
+        "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool00000348"
+      ]
+    },
+    {
+      "group": 51,
+      "source": "What a <EBI>BEAST</E>!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev04_4400_ja.cfg.bin@pool000000d0",
+        "update::data/txt/ja/gamedata/ev/ev12_8600_ja.cfg.bin@pool0000005b"
+      ],
+      "variants": [
+        "Đúng là <EBI>QUÁI THÚ</E>!",
+        "Ôi, đúng là <EBI>QUÁI THÚ</E>!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng từ khóa QUÁI THÚ; thán từ thay theo cảnh.",
+      "after_variants": [
+        "Đúng là <EBI>QUÁI THÚ</E>!",
+        "Ôi, đúng là <EBI>QUÁI THÚ</E>!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 52,
+      "source": "<PV#cv004100_p07>Well...",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev11_0100_ja.cfg.bin@pool00000226",
+        "base::data/txt/ja/gamedata/ev/ev09_0550_ja.cfg.bin@pool00000295"
+      ],
+      "variants": [
+        "<PV#cv004100_p07>Chuyện là...",
+        "<PV#cv004100_p07>Ừm..."
+      ],
+      "status": "acceptable",
+      "reason": "Well là từ đệm chuyển ý theo cảnh.",
+      "after_variants": [
+        "<PV#cv004100_p07>Chuyện là...",
+        "<PV#cv004100_p07>Ừm..."
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 53,
+      "source": "Sorry...",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev09_5900_ja.cfg.bin@pool0000009f",
+        "base::data/txt/ja/gamedata/phs/c07_phase_text.cfg.bin@pool00000061",
+        "update::data/txt/ja/gamedata/chat/chat_text_ja.cfg.bin@pool00000028"
+      ],
+      "variants": [
+        "Dạ, bọn con xin lỗi...",
+        "Xin lỗi...",
+        "Xin lỗi…"
+      ],
+      "status": "acceptable",
+      "reason": "Ngôi xưng phụ thuộc vai; câu chat ngắn hơn.",
+      "after_variants": [
+        "Dạ, bọn con xin lỗi...",
+        "Xin lỗi...",
+        "Xin lỗi…"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 54,
+      "source": "Thank you, <PNAME>!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev10_8900_ja.cfg.bin@pool00000542",
+        "base::data/txt/ja/gamedata/ev/ev10_7600_ja.cfg.bin@pool00000070"
+      ],
+      "variants": [
+        "Cảm ơn con, <PNAME>!",
+        "Cảm ơn cậu, <PNAME>!"
+      ],
+      "status": "acceptable",
+      "reason": "Con/cậu tùy người nói và quan hệ.",
+      "after_variants": [
+        "Cảm ơn con, <PNAME>!",
+        "Cảm ơn cậu, <PNAME>!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 55,
+      "source": "You guys up there in the\\nthird-tier seating are\\non fire now!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev02_8500_ja.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/ev/ev21_1100_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "Các bạn trên khán đài tầng ba\\nđang cháy hết mình rồi kìa!",
+        "Các bạn trên khán đài tầng ba đang cháy hết mình rồi kìa!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng lời khuấy động khán đài, khác bố cục.",
+      "after_variants": [
+        "Các bạn trên khán đài tầng ba\\nđang cháy hết mình rồi kìa!",
+        "Các bạn trên khán đài tầng ba đang cháy hết mình rồi kìa!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 56,
+      "source": "<EBI>YEEEAAAH</E>! \\nI am <EBI>SO</E> into this!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev02_8500_ja.cfg.bin@pool0000003f",
+        "base::data/txt/ja/gamedata/ev/ev21_1100_ja.cfg.bin@pool0000003f"
+      ],
+      "variants": [
+        "<EBI>YEEEAAAH</E>!\\nTôi đang <EBI>CỰC KỲ</E> phấn khích đây!",
+        "<EBI>YEAHHH</E>! Tôi <EBI>SIÊU</E> phấn khích luôn!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng tiếng hò reo và nhấn mạnh, khác cường độ/bố cục.",
+      "after_variants": [
+        "<EBI>YEEEAAAH</E>!\\nTôi đang <EBI>CỰC KỲ</E> phấn khích đây!",
+        "<EBI>YEAHHH</E>! Tôi <EBI>SIÊU</E> phấn khích luôn!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 57,
+      "source": "But we can still do better,\\nright, people?",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev02_8500_ja.cfg.bin@pool00000070",
+        "base::data/txt/ja/gamedata/ev/ev21_1100_ja.cfg.bin@pool00000070"
+      ],
+      "variants": [
+        "Nhưng còn có thể reo to hơn nữa,\\nđúng không mọi người?",
+        "Nhưng chúng ta còn quẩy sung hơn được nữa, đúng không mọi người?"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng lời kích hoạt không khí khán đài.",
+      "after_variants": [
+        "Nhưng còn có thể reo to hơn nữa,\\nđúng không mọi người?",
+        "Nhưng chúng ta còn quẩy sung hơn được nữa, đúng không mọi người?"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 58,
+      "source": "クエストを[選/えら]んだら\\n[下画面/したがめん]が[切/き]り[替/か]わるはずじゃ！",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev00_0100_ja.cfg.bin@pool000002d9",
+        "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool0000011a",
+        "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool0000011a"
+      ],
+      "variants": [
+        "Chọn Quest xong,\\nmàn hình dưới sẽ chuyển giao diện!",
+        "Sau khi chọn Quest,\\nmàn hình dưới sẽ chuyển giao diện!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng hướng dẫn chọn Quest và đổi màn hình.",
+      "after_variants": [
+        "Chọn Quest xong,\\nmàn hình dưới sẽ chuyển giao diện!",
+        "Sau khi chọn Quest,\\nmàn hình dưới sẽ chuyển giao diện!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 59,
+      "source": "[準備/じゅんび]ができたら<CR>『クエスト[出発/しゅっぱつ]』</C>！\\nどうじゃ！　カンタンじゃろ！",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev00_0100_ja.cfg.bin@pool00000348",
+        "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool00000189",
+        "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool00000189"
+      ],
+      "variants": [
+        "Chuẩn bị xong thì chọn <CR>Start Quest</C>!\\nThấy chưa, đơn giản mà!",
+        "Chuẩn bị xong thì chọn <CR>Xuất phát</C>!\\nThấy chưa, dễ lắm phải không!"
+      ],
+      "status": "deferred",
+      "reason": "Nhãn Start Quest/Xuất phát chưa tìm thấy dạng button chính xác trong text UI; có thể là tài nguyên hình. Giữ nguyên đến khi kiểm tra UI.",
+      "after_variants": [
+        "Chuẩn bị xong thì chọn <CR>Start Quest</C>!\\nThấy chưa, đơn giản mà!",
+        "Chuẩn bị xong thì chọn <CR>Xuất phát</C>!\\nThấy chưa, dễ lắm phải không!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 60,
+      "source": "Which means you've reached the end of my \\nspecial tutoria— Ahem! My special training.",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev01_2500_ja.cfg.bin@pool0000007f",
+        "base::data/txt/ja/gamedata/ev/ev05_6350_ja.cfg.bin@pool0000007f"
+      ],
+      "variants": [
+        "Tức là cậu đã hoàn thành phần hướng dẫn đặc\\nbi— Khụ! Khóa huấn luyện đặc biệt của ta.",
+        "Vậy là cậu đã học xong\\nphần hướng dẫ— Khụ!\\nKhóa huấn luyện đặc biệt của ta."
+      ],
+      "status": "corrected",
+      "reason": "Ngắt đúng từ tutorial trong trò đùa tự sửa lời; không tách giữa từ đặc biệt.",
+      "after_variants": [
+        "Vậy là cậu đã học xong phần hướng dẫ—\\nKhụ! Khóa huấn luyện đặc biệt của ta.",
+        "Vậy là cậu đã học xong\\nphần hướng dẫ— Khụ!\\nKhóa huấn luyện đặc biệt của ta."
+      ],
+      "edited_ids": [
+        "base::data/txt/ja/gamedata/ev/ev01_2500_ja.cfg.bin@pool0000007f"
+      ]
+    },
+    {
+      "group": 61,
+      "source": "Thank you!",
+      "ids": [
+        "base::data/txt/ja/gamedata/ev/ev21_5000_ja.cfg.bin@pool000001bb",
+        "base::data/txt/ja/gamedata/phs/c03_phase_text.cfg.bin@pool0000003e",
+        "update::data/txt/ja/gamedata/ev/ev23_1000_ja.cfg.bin@pool0000025d",
+        "update::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool00000d0f"
+      ],
+      "variants": [
+        "Cảm ơn cậu!",
+        "Cảm ơn nhé!"
+      ],
+      "status": "acceptable",
+      "reason": "Lời cảm ơn có hoặc không gọi người nghe.",
+      "after_variants": [
+        "Cảm ơn cậu!",
+        "Cảm ơn nhé!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 62,
+      "source": "[店長/てんちょう]",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000e63",
+        "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool00000458"
+      ],
+      "variants": [
+        "Quản lý cửa hàng",
+        "Chủ tiệm"
+      ],
+      "status": "acceptable",
+      "reason": "Nhãn vai trò trong Friendbook và tên gọi NPC.",
+      "after_variants": [
+        "Quản lý cửa hàng",
+        "Chủ tiệm"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 63,
+      "source": "やれやれ…",
+      "ids": [
+        "base::data/txt/ja/gamedata/map/m121d02/m121d02_npc_text_a.cfg.bin@pool0000001c",
+        "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00000642",
+        "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00000642"
+      ],
+      "variants": [
+        "Haiz, thiệt tình…",
+        "Haiz…"
+      ],
+      "status": "acceptable",
+      "reason": "Mức độ than thở phụ thuộc tình huống.",
+      "after_variants": [
+        "Haiz, thiệt tình…",
+        "Haiz…"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 64,
+      "source": "３[階/かい]へ",
+      "ids": [
+        "base::data/txt/ja/gamedata/map/m102i04/m102i04_npc_text_a.cfg.bin@pool00000592",
+        "base::data/txt/ja/gamedata/map/m102i05/m102i05_npc_text_a.cfg.bin@pool00000293",
+        "update::data/txt/ja/gamedata/map/m102i05/m102i05_npc_text_a.cfg.bin@pool00000369"
+      ],
+      "variants": [
+        "Lên tầng 3",
+        "Đến tầng 3"
+      ],
+      "status": "acceptable",
+      "reason": "Hướng di chuyển lên/đến phụ thuộc tầng hiện tại.",
+      "after_variants": [
+        "Lên tầng 3",
+        "Đến tầng 3"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 65,
+      "source": "１[階/かい]へ",
+      "ids": [
+        "base::data/txt/ja/gamedata/map/m102i06/m102i06_npc_text_a.cfg.bin@pool00000286",
+        "base::data/txt/ja/gamedata/map/m102i05/m102i05_npc_text_a.cfg.bin@pool00000280",
+        "update::data/txt/ja/gamedata/map/m102i05/m102i05_npc_text_a.cfg.bin@pool00000356"
+      ],
+      "variants": [
+        "Xuống tầng 1",
+        "Đến tầng 1"
+      ],
+      "status": "acceptable",
+      "reason": "Hướng di chuyển xuống/đến phụ thuộc tầng hiện tại.",
+      "after_variants": [
+        "Xuống tầng 1",
+        "Đến tầng 1"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 66,
+      "source": "Take out the monsters!",
+      "ids": [
+        "base::data/txt/ja/gamedata/quest/qu020600_quest_text.cfg.bin@pool00000033",
+        "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000000e8"
+      ],
+      "variants": [
+        "Tiêu diệt lũ quái vật!",
+        "Hạ lũ quái vật!"
+      ],
+      "status": "acceptable",
+      "reason": "Hai câu mục tiêu hạ quái vật tương đương.",
+      "after_variants": [
+        "Tiêu diệt lũ quái vật!",
+        "Hạ lũ quái vật!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 67,
+      "source": "Infiltrate the Distillery and rescue Pigsy!",
+      "ids": [
+        "base::data/txt/ja/gamedata/quest/qu060200_quest_text.cfg.bin@pool00000000",
+        "base::data/txt/ja/gamedata/pps/phase_purpose_text_c08_ja.cfg.bin@pool00000000"
+      ],
+      "variants": [
+        "Đột nhập The Distillery\\nvà giải cứu Pigsy!",
+        "Đột nhập The Distillery và giải cứu Pigsy!"
+      ],
+      "status": "acceptable",
+      "reason": "Quest title và phase objective, giữ xuống dòng riêng.",
+      "after_variants": [
+        "Đột nhập The Distillery\\nvà giải cứu Pigsy!",
+        "Đột nhập The Distillery và giải cứu Pigsy!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 68,
+      "source": "What are you angling for?",
+      "ids": [
+        "base::data/txt/ja/gamedata/quest/qu050300_quest_text.cfg.bin@pool0000012b",
+        "base::data/txt/ja/gamedata/phs/c05_phase_text.cfg.bin@pool000002cb"
+      ],
+      "variants": [
+        "Cậu đang nhắm tới cái gì vậy?",
+        "Các chị đang nhắm tới gì đây?"
+      ],
+      "status": "acceptable",
+      "reason": "Đại từ tùy người nhận câu hỏi, không ép đồng nhất.",
+      "after_variants": [
+        "Cậu đang nhắm tới cái gì vậy?",
+        "Các chị đang nhắm tới gì đây?"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 69,
+      "source": "Head to the Black Forest!",
+      "ids": [
+        "base::data/txt/ja/gamedata/quest/qu030100_quest_text.cfg.bin@pool00000000",
+        "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000051"
+      ],
+      "variants": [
+        "Tiến đến Black Forest!",
+        "Đến Black Forest!"
+      ],
+      "status": "acceptable",
+      "reason": "Mục tiêu Quest và nhãn chung, cùng địa danh.",
+      "after_variants": [
+        "Tiến đến Black Forest!",
+        "Đến Black Forest!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 70,
+      "source": "Thanks!",
+      "ids": [
+        "base::data/txt/ja/gamedata/phs/c07_phase_text.cfg.bin@pool00000137",
+        "base::data/txt/ja/gamedata/phs/c01_phase_text.cfg.bin@pool000000bd",
+        "update::data/txt/ja/gamedata/chat/chat_text_ja.cfg.bin@pool00000004"
+      ],
+      "variants": [
+        "Cảm ơn nhé!",
+        "Cảm ơn!"
+      ],
+      "status": "acceptable",
+      "reason": "Chat và hội thoại có mức độ thân mật khác nhau.",
+      "after_variants": [
+        "Cảm ơn nhé!",
+        "Cảm ơn!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 71,
+      "source": "ウチらの[内/うち]の[誰/だれ]が\\n[出/で]るかはヒミツよん♡",
+      "ids": [
+        "base::data/txt/ja/gamedata/battle/hackslash_special_technic_desc_text_ja.cfg.bin@pool000019dd",
+        "base::data/txt/ja/gamedata/battle/hackslash_technic_desc_text_ja.cfg.bin@pool0000557a"
+      ],
+      "variants": [
+        "Ai trong hội tụi em sẽ xuất hiện\\nthì bí mật nha cưng ♡",
+        "Ai trong nhóm tụi tớ\\nsẽ xuất hiện thì bí mật nha ♡"
+      ],
+      "status": "corrected",
+      "reason": "Hai mô tả cùng lời Genie; dùng bọn chị–cưng như các cảnh nói với người chơi. Hai mô tả cùng lời Genie; giữ một xuống dòng và ký hiệu tim.",
+      "after_variants": [
+        "Ai trong hội bọn chị xuất hiện\\nthì bí mật nha cưng ♡"
+      ],
+      "edited_ids": [
+        "base::data/txt/ja/gamedata/battle/hackslash_special_technic_desc_text_ja.cfg.bin@pool000019dd",
+        "base::data/txt/ja/gamedata/battle/hackslash_technic_desc_text_ja.cfg.bin@pool0000557a"
+      ]
+    },
+    {
+      "group": 72,
+      "source": "[何/なに]かお[困/こま]りですか？",
+      "ids": [
+        "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00000305",
+        "update::data/txt/ja/gamedata/map/m102i01/m102i01_npc_text_a.cfg.bin@pool000000b7"
+      ],
+      "variants": [
+        "Cậu có chuyện gì cần giúp không?",
+        "Bạn đang gặp khó khăn gì à?"
+      ],
+      "status": "acceptable",
+      "reason": "Đại từ NPC thay theo đối tượng.",
+      "after_variants": [
+        "Cậu có chuyện gì cần giúp không?",
+        "Bạn đang gặp khó khăn gì à?"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 73,
+      "source": "Alright!",
+      "ids": [
+        "update::data/txt/ja/gamedata/ev/ev22_1400_ja.cfg.bin@pool0000000a",
+        "update::data/txt/ja/gamedata/chat/chat_text_ja.cfg.bin@pool00000016"
+      ],
+      "variants": [
+        "Được rồi!",
+        "Được luôn!"
+      ],
+      "status": "acceptable",
+      "reason": "Chat và lời thoại có sắc thái khác nhau.",
+      "after_variants": [
+        "Được rồi!",
+        "Được luôn!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 74,
+      "source": "？？？",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000e40",
+        "base::data/txt/ja/gamedata/menu/movie_app_menu_text.cfg.bin@pool0000059a",
+        "base::data/txt/ja/gamedata/menu/music_app_menu_text.cfg.bin@pool00000a98",
+        "base::data/txt/ja/gamedata/system_text.cfg.bin@pool00003021",
+        "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool0000036e",
+        "update::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000abf",
+        "update::data/txt/ja/gamedata/menu/movie_app_menu_text.cfg.bin@pool000002ca",
+        "update::data/txt/ja/gamedata/menu/music_app_menu_text.cfg.bin@pool00000684",
+        "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002397"
+      ],
+      "variants": [
+        "？？？",
+        "???"
+      ],
+      "status": "deferred",
+      "reason": "Full-width và ASCII question marks: chưa kiểm chứng font/renderer; không thay ký tự chỉ để đồng nhất.",
+      "after_variants": [
+        "？？？",
+        "???"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 75,
+      "source": "ローズ",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/chara_make_menu_text.cfg.bin@pool0000064d",
+        "base::data/txt/ja/gamedata/chara/chara_nickname_text.cfg.bin@pool00002774"
+      ],
+      "variants": [
+        "Hồng hoa hồng",
+        "Pinkie"
+      ],
+      "status": "acceptable",
+      "reason": "Tên màu và biệt danh nhân vật.",
+      "after_variants": [
+        "Hồng hoa hồng",
+        "Pinkie"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 76,
+      "source": "チェリー",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/chara_make_menu_text.cfg.bin@pool00000657",
+        "base::data/txt/ja/gamedata/chara/chara_nickname_text.cfg.bin@pool000026f7"
+      ],
+      "variants": [
+        "Đỏ cherry",
+        "Dazs"
+      ],
+      "status": "acceptable",
+      "reason": "Tên màu và biệt danh nhân vật.",
+      "after_variants": [
+        "Đỏ cherry",
+        "Dazs"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 77,
+      "source": "ハニー",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/chara_make_menu_text.cfg.bin@pool0000068b",
+        "base::data/txt/ja/gamedata/chara/chara_nickname_text.cfg.bin@pool00001f1f"
+      ],
+      "variants": [
+        "Vàng mật ong",
+        "Busy BB"
+      ],
+      "status": "acceptable",
+      "reason": "Tên màu và biệt danh nhân vật.",
+      "after_variants": [
+        "Vàng mật ong",
+        "Busy BB"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 78,
+      "source": "エメラルド",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/chara_make_menu_text.cfg.bin@pool000006cf",
+        "base::data/txt/ja/gamedata/chara/chara_nickname_text.cfg.bin@pool0000254b"
+      ],
+      "variants": [
+        "Xanh ngọc lục bảo",
+        "Iggy Pep"
+      ],
+      "status": "acceptable",
+      "reason": "Tên màu và biệt danh nhân vật.",
+      "after_variants": [
+        "Xanh ngọc lục bảo",
+        "Iggy Pep"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 79,
+      "source": "[記録/きろく]が[完了/かんりょう]したよ！",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/save_load_menu_text.cfg.bin@pool000002fb",
+        "base::data/txt/ja/gamedata/system_text.cfg.bin@pool00001443"
+      ],
+      "variants": [
+        "Đã lưu xong tiến độ phiêu lưu!",
+        "Đã lưu game thành công!"
+      ],
+      "status": "acceptable",
+      "reason": "Thông báo lưu tiến độ ở các ngữ cảnh UI khác nhau.",
+      "after_variants": [
+        "Đã lưu xong tiến độ phiêu lưu!",
+        "Đã lưu game thành công!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 80,
+      "source": "クラーケン",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/movie_app_menu_text.cfg.bin@pool000001ab",
+        "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool000014b3"
+      ],
+      "variants": [
+        "The Krapen",
+        "Krapen"
+      ],
+      "status": "acceptable",
+      "reason": "Tên phim/boss có mạo từ và tên nhân vật không mạo từ.",
+      "after_variants": [
+        "The Krapen",
+        "Krapen"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 81,
+      "source": "フェニックス",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/movie_app_menu_text.cfg.bin@pool000002b8",
+        "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool000014fb"
+      ],
+      "variants": [
+        "The Fearnix",
+        "Fearnix"
+      ],
+      "status": "acceptable",
+      "reason": "Tên phim/boss có mạo từ và tên nhân vật không mạo từ.",
+      "after_variants": [
+        "The Fearnix",
+        "Fearnix"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 82,
+      "source": "[朱雀/すざく]",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/movie_app_menu_text.cfg.bin@pool000002f0",
+        "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool0000150e"
+      ],
+      "variants": [
+        "The 'Ire Bird",
+        "'Ire Bird"
+      ],
+      "status": "acceptable",
+      "reason": "Tên phim/boss có mạo từ và tên nhân vật không mạo từ.",
+      "after_variants": [
+        "The 'Ire Bird",
+        "'Ire Bird"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 83,
+      "source": "[魔王竜/まおうりゅう]スカードン",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/movie_app_menu_text.cfg.bin@pool0000056c",
+        "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool000015db"
+      ],
+      "variants": [
+        "The Deodragon, Smörg Åsbord",
+        "Smörg Åsbord"
+      ],
+      "status": "acceptable",
+      "reason": "Tên phim/boss có danh hiệu đầy đủ và tên nhân vật ngắn.",
+      "after_variants": [
+        "The Deodragon, Smörg Åsbord",
+        "Smörg Åsbord"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 84,
+      "source": "ノーブランド",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/music_app_menu_text.cfg.bin@pool000009cc",
+        "base::data/txt/ja/gamedata/system_text.cfg.bin@pool000030c4"
+      ],
+      "variants": [
+        "No Brand",
+        "Không thương hiệu"
+      ],
+      "status": "acceptable",
+      "reason": "Tên bản nhạc và nhãn trạng thái không thương hiệu.",
+      "after_variants": [
+        "No Brand",
+        "Không thương hiệu"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 85,
+      "source": "アンデッド",
+      "ids": [
+        "base::data/txt/ja/gamedata/menu/music_app_menu_text.cfg.bin@pool00000a4d",
+        "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool00000c75"
+      ],
+      "variants": [
+        "The Undeadids",
+        "Reincarny"
+      ],
+      "status": "acceptable",
+      "reason": "Tên bản nhạc và tên nhân vật.",
+      "after_variants": [
+        "The Undeadids",
+        "Reincarny"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 86,
+      "source": "メラメラアップ",
+      "ids": [
+        "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00022a12",
+        "base::data/txt/ja/gamedata/battle/hackslash_technic_text_ja.cfg.bin@pool00002774"
+      ],
+      "variants": [
+        "Tóc dựng như ngọn lửa",
+        "Mane Talisman"
+      ],
+      "status": "acceptable",
+      "reason": "Kiểu tóc trong Item và tên kỹ thuật chiến đấu.",
+      "after_variants": [
+        "Tóc dựng như ngọn lửa",
+        "Mane Talisman"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 87,
+      "source": "ザラード",
+      "ids": [
+        "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00024702",
+        "base::data/txt/ja/gamedata/chara/chara_nickname_text.cfg.bin@pool00002520"
+      ],
+      "variants": [
+        "Zalard Knife",
+        "Britney Spear"
+      ],
+      "status": "acceptable",
+      "reason": "Tên Item và biệt danh nhân vật.",
+      "after_variants": [
+        "Zalard Knife",
+        "Britney Spear"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 88,
+      "source": "レッド",
+      "ids": [
+        "base::data/txt/ja/gamedata/system_text.cfg.bin@pool0000303e",
+        "base::data/txt/ja/gamedata/chara/chara_nickname_text.cfg.bin@pool00001dff"
+      ],
+      "variants": [
+        "Đỏ",
+        "Red"
+      ],
+      "status": "acceptable",
+      "reason": "Màu đỏ và biệt danh Red.",
+      "after_variants": [
+        "Đỏ",
+        "Red"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 89,
+      "source": "[自爆/じばく]",
+      "ids": [
+        "base::data/txt/ja/gamedata/system_text.cfg.bin@pool00003b42",
+        "base::data/txt/ja/gamedata/battle/hackslash_technic_text_ja.cfg.bin@pool00001644"
+      ],
+      "variants": [
+        "Seppuku",
+        "Self-Destruct"
+      ],
+      "status": "acceptable",
+      "reason": "Nhãn trait/trạng thái trong system và kỹ thuật chiến đấu; không tự ép đổi tên.",
+      "after_variants": [
+        "Seppuku",
+        "Self-Destruct"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 90,
+      "source": "ドラン",
+      "ids": [
+        "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool00000604",
+        "base::data/txt/ja/gamedata/chara/chara_nickname_text.cfg.bin@pool00001be3"
+      ],
+      "variants": [
+        "Doran",
+        "Lizzy"
+      ],
+      "status": "deferred",
+      "reason": "Doran là tên nhân vật, Lizzy nằm trong bảng nickname. Chưa có mapping đủ chắc để quyết định tên chính thức.",
+      "after_variants": [
+        "Doran",
+        "Lizzy"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 91,
+      "source": "ダメージアップ",
+      "ids": [
+        "base::data/txt/ja/gamedata/battle/hackslash_technic_text_ja.cfg.bin@pool0000179b",
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool00003e7d"
+      ],
+      "variants": [
+        "Dmg Boost",
+        "Damage up"
+      ],
+      "status": "acceptable",
+      "reason": "Tên kỹ thuật hackslash và tên Skill, giữ quy ước hiện có.",
+      "after_variants": [
+        "Dmg Boost",
+        "Damage up"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 92,
+      "source": "まもりアップ",
+      "ids": [
+        "base::data/txt/ja/gamedata/battle/hackslash_technic_text_ja.cfg.bin@pool000017d3",
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool000000ef"
+      ],
+      "variants": [
+        "Defense Boost",
+        "Defense up"
+      ],
+      "status": "acceptable",
+      "reason": "Tên kỹ thuật hackslash và tên Skill, giữ quy ước hiện có.",
+      "after_variants": [
+        "Defense Boost",
+        "Defense up"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 93,
+      "source": "スピードアップ",
+      "ids": [
+        "base::data/txt/ja/gamedata/battle/hackslash_technic_text_ja.cfg.bin@pool00001837",
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool00003e45"
+      ],
+      "variants": [
+        "Speed Boost",
+        "Speed up"
+      ],
+      "status": "acceptable",
+      "reason": "Tên kỹ thuật hackslash và tên Skill, giữ quy ước hiện có.",
+      "after_variants": [
+        "Speed Boost",
+        "Speed up"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 94,
+      "source": "[魔力/まりょく]+５",
+      "ids": [
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool00000173",
+        "base::data/txt/ja/gamedata/skill/skill_desc_text_ja.cfg.bin@pool0000047c"
+      ],
+      "variants": [
+        "Magic + 5",
+        "Tăng phép thuật thêm 5"
+      ],
+      "status": "acceptable",
+      "reason": "Tên chỉ số/Skill tiếng Anh và mô tả tiếng Việt, cùng giá trị 5.",
+      "after_variants": [
+        "Magic + 5",
+        "Tăng phép thuật thêm 5"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 95,
+      "source": "[魔力/まりょく]+１０",
+      "ids": [
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool0000018d",
+        "base::data/txt/ja/gamedata/skill/skill_desc_text_ja.cfg.bin@pool00000496"
+      ],
+      "variants": [
+        "Magic + 10",
+        "Tăng phép thuật thêm 10"
+      ],
+      "status": "acceptable",
+      "reason": "Tên chỉ số/Skill tiếng Anh và mô tả tiếng Việt, cùng giá trị 10.",
+      "after_variants": [
+        "Magic + 10",
+        "Tăng phép thuật thêm 10"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 96,
+      "source": "[魔力/まりょく]+１５",
+      "ids": [
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool000001aa",
+        "base::data/txt/ja/gamedata/skill/skill_desc_text_ja.cfg.bin@pool000004b3"
+      ],
+      "variants": [
+        "Magic + 15",
+        "Tăng phép thuật thêm 15"
+      ],
+      "status": "acceptable",
+      "reason": "Tên chỉ số/Skill tiếng Anh và mô tả tiếng Việt, cùng giá trị 15.",
+      "after_variants": [
+        "Magic + 15",
+        "Tăng phép thuật thêm 15"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 97,
+      "source": "[魔力/まりょく]+２０",
+      "ids": [
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool000001c7",
+        "base::data/txt/ja/gamedata/skill/skill_desc_text_ja.cfg.bin@pool000004d0"
+      ],
+      "variants": [
+        "Magic + 20",
+        "Tăng phép thuật thêm 20"
+      ],
+      "status": "acceptable",
+      "reason": "Tên chỉ số/Skill tiếng Anh và mô tả tiếng Việt, cùng giá trị 20.",
+      "after_variants": [
+        "Magic + 20",
+        "Tăng phép thuật thêm 20"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 98,
+      "source": "[魔力/まりょく]+２５",
+      "ids": [
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool000001e4",
+        "base::data/txt/ja/gamedata/skill/skill_desc_text_ja.cfg.bin@pool000004ed"
+      ],
+      "variants": [
+        "Magic + 25",
+        "Tăng phép thuật thêm 25"
+      ],
+      "status": "acceptable",
+      "reason": "Tên chỉ số/Skill tiếng Anh và mô tả tiếng Việt, cùng giá trị 25.",
+      "after_variants": [
+        "Magic + 25",
+        "Tăng phép thuật thêm 25"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 99,
+      "source": "[魔法/まほう]ぼうぎょ+５",
+      "ids": [
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool00000229",
+        "base::data/txt/ja/gamedata/skill/skill_desc_text_ja.cfg.bin@pool00000623"
+      ],
+      "variants": [
+        "Magic defense + 5",
+        "Tăng kháng phép thêm 5"
+      ],
+      "status": "acceptable",
+      "reason": "Tên chỉ số/Skill tiếng Anh và mô tả tiếng Việt, cùng giá trị 5.",
+      "after_variants": [
+        "Magic defense + 5",
+        "Tăng kháng phép thêm 5"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 100,
+      "source": "[魔法/まほう]ぼうぎょ+１０",
+      "ids": [
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool0000024c",
+        "base::data/txt/ja/gamedata/skill/skill_desc_text_ja.cfg.bin@pool00000646"
+      ],
+      "variants": [
+        "Magic defense + 10",
+        "Tăng kháng phép thêm 10"
+      ],
+      "status": "acceptable",
+      "reason": "Tên chỉ số/Skill tiếng Anh và mô tả tiếng Việt, cùng giá trị 10.",
+      "after_variants": [
+        "Magic defense + 10",
+        "Tăng kháng phép thêm 10"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 101,
+      "source": "[魔法/まほう]ぼうぎょ+１５",
+      "ids": [
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool00000272",
+        "base::data/txt/ja/gamedata/skill/skill_desc_text_ja.cfg.bin@pool0000066c"
+      ],
+      "variants": [
+        "Magic defense + 15",
+        "Tăng kháng phép thêm 15"
+      ],
+      "status": "acceptable",
+      "reason": "Tên chỉ số/Skill tiếng Anh và mô tả tiếng Việt, cùng giá trị 15.",
+      "after_variants": [
+        "Magic defense + 15",
+        "Tăng kháng phép thêm 15"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 102,
+      "source": "[魔法/まほう]ぼうぎょ+２０",
+      "ids": [
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool00000298",
+        "base::data/txt/ja/gamedata/skill/skill_desc_text_ja.cfg.bin@pool00000692"
+      ],
+      "variants": [
+        "Magic defense + 20",
+        "Tăng kháng phép thêm 20"
+      ],
+      "status": "acceptable",
+      "reason": "Tên chỉ số/Skill tiếng Anh và mô tả tiếng Việt, cùng giá trị 20.",
+      "after_variants": [
+        "Magic defense + 20",
+        "Tăng kháng phép thêm 20"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 103,
+      "source": "[魔法/まほう]ぼうぎょ+２５",
+      "ids": [
+        "base::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool000002be",
+        "base::data/txt/ja/gamedata/skill/skill_desc_text_ja.cfg.bin@pool000006b8"
+      ],
+      "variants": [
+        "Magic defense + 25",
+        "Tăng kháng phép thêm 25"
+      ],
+      "status": "acceptable",
+      "reason": "Tên chỉ số/Skill tiếng Anh và mô tả tiếng Việt, cùng giá trị 25.",
+      "after_variants": [
+        "Magic defense + 25",
+        "Tăng kháng phép thêm 25"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 104,
+      "source": "アイツら…[変身/へんしん]だの[第/だい]４[形態/けいたい]だの\\nいったい[私/わたし]に[何/なに]を[求/もと]めているのだ…",
+      "ids": [
+        "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool000008ad",
+        "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00002324"
+      ],
+      "variants": [
+        "Lũ đó… hết biến hình rồi tới dạng thứ 4. Rốt cuộc chúng muốn ta làm gì đây…",
+        "Bọn chúng… nào biến hình, nào hình dạng thứ 4…\\nRốt cuộc muốn ta làm gì chứ…"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng lời than về biến hình và dạng 4, khác bố cục.",
+      "after_variants": [
+        "Lũ đó… hết biến hình rồi tới dạng thứ 4. Rốt cuộc chúng muốn ta làm gì đây…",
+        "Bọn chúng… nào biến hình, nào hình dạng thứ 4…\\nRốt cuộc muốn ta làm gì chứ…"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 105,
+      "source": "Time to fight!",
+      "ids": [
+        "update::data/txt/ja/gamedata/quest/qu130400_quest_text.cfg.bin@pool000000b6",
+        "update::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool000009bc"
+      ],
+      "variants": [
+        "Đến giờ chiến rồi!",
+        "Đến giờ chiến đấu rồi!"
+      ],
+      "status": "acceptable",
+      "reason": "Cùng ý bắt đầu chiến đấu; độ dài theo ngữ cảnh.",
+      "after_variants": [
+        "Đến giờ chiến rồi!",
+        "Đến giờ chiến đấu rồi!"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 106,
+      "source": "We want to give \\nyou a lecture!",
+      "ids": [
+        "update::data/txt/ja/gamedata/quest/qu130500_quest_text.cfg.bin@pool0000006a",
+        "update::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool00000bd1"
+      ],
+      "variants": [
+        "Bọn tớ muốn lên lớp hai cậu một trận!",
+        "Bọn tớ muốn lên lớp\\ncậu một trận!"
+      ],
+      "status": "corrected",
+      "reason": "Không tự thêm số lượng hai; Quest nhắc Aldante và phase tương ứng dùng cậu.",
+      "after_variants": [
+        "Bọn tớ muốn lên lớp cậu một trận!",
+        "Bọn tớ muốn lên lớp\\ncậu một trận!"
+      ],
+      "edited_ids": [
+        "update::data/txt/ja/gamedata/quest/qu130500_quest_text.cfg.bin@pool0000006a"
+      ]
+    },
+    {
+      "group": 107,
+      "source": "Smart",
+      "ids": [
+        "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002f511",
+        "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024ab"
+      ],
+      "variants": [
+        "Thông minh",
+        "Smart"
+      ],
+      "status": "acceptable",
+      "reason": "Tên kiểu mắt/tính cách trong Item khác nhãn phong cách hệ thống.",
+      "after_variants": [
+        "Thông minh",
+        "Smart"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 108,
+      "source": "Cool",
+      "ids": [
+        "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002f517",
+        "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002f574",
+        "update::data/txt/ja/gamedata/system_text.cfg.bin@pool0000249f"
+      ],
+      "variants": [
+        "Lạnh lùng",
+        "Cool"
+      ],
+      "status": "acceptable",
+      "reason": "Tên kiểu mắt/tính cách trong Item khác nhãn phong cách hệ thống.",
+      "after_variants": [
+        "Lạnh lùng",
+        "Cool"
+      ],
+      "edited_ids": []
+    },
+    {
+      "group": 109,
+      "source": "JP recovery",
+      "ids": [
+        "update::data/txt/ja/gamedata/skill/skill_text_ja.cfg.bin@pool00001e97",
+        "update::data/txt/ja/gamedata/skill/skill_desc_text_ja.cfg.bin@pool00004377"
+      ],
+      "variants": [
+        "JP recovery",
+        "Hồi JP"
+      ],
+      "status": "acceptable",
+      "reason": "Tên Skill JP recovery và mô tả Hồi JP.",
+      "after_variants": [
+        "JP recovery",
+        "Hồi JP"
+      ],
+      "edited_ids": []
+    }
+  ]
+}
