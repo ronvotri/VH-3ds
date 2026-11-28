@@ -1,0 +1,71 @@
+{
+  "checkpoint": "FINAL POLISH 032",
+  "base_commit": "6386caf3fb9c06a72f216c43123da68778c9df20",
+  "base_dataset_sha256_from_snapshot_readme": "77c11605dc8e6b8b2b452892652afdc38a2b215ba7620acce44c07d98e191809",
+  "stats": {
+    "modified_ids": 6,
+    "overlap_with_029_031": 0
+  },
+  "patch": [
+    {
+      "id": "base::data/txt/ja/gamedata/map/m126o01/m126o01_npc_text_a.cfg.bin@pool0000006f",
+      "raw_hex": "e382b9e383bce38391e383bce3839de38386e38388e280a6efbc9f",
+      "source": "スーパーポテト…？",
+      "old_vi": "super spud…?",
+      "vi": "Super Spud…?",
+      "reason": [
+        "Tên Item Super Spud đã xác minh ở item_text Base và Update."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m126o01/m126o01_npc_text_a.cfg.bin@pool0000008b",
+      "raw_hex": "e38396e382bf5be5ad902fe381935de381af5c6e3c43473ee382b9e383bce38391e383bce3839de38386e383883c2f433ee382925be6898b2fe381a65de381ab5be585a52fe381845de3828ce3819fefbc81",
+      "source": "ブタ[子/こ]は\\n<CG>スーパーポテト</C>を[手/て]に[入/い]れた！",
+      "old_vi": "Pigsy đã nhận được\\n<CG>super spud</C>!",
+      "vi": "Pigsy đã nhận được\\n<CG>Super Spud</C>!",
+      "reason": [
+        "Thống nhất tên Item Super Spud; giữ tag và dòng."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00002d69",
+      "raw_hex": "436f6d706c65746520736c69707065722063616d7021",
+      "source": "Complete slipper camp!",
+      "old_vi": "Hoàn thành slipper camp!",
+      "vi": "Hoàn thành khóa huấn luyện dép!",
+      "reason": [
+        "Dịch mục tiêu Quest theo cụm đã dùng trong hội thoại Ciderfella."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_0500_ja.cfg.bin@pool0000062c",
+      "raw_hex": "49276c6c20626520747261696e696e6720796f75207570207768696c65207765277265206f6e5c6e746865206d6f76652e20546861742773207269676874212054686572652773206e6f5c6e6c65742d757020696e206d7920736c69707065722063616d702c207072697661746521",
+      "source": "I'll be training you up while we're on\\nthe move. That's right! There's no\\nlet-up in my slipper camp, private!",
+      "old_vi": "Ta sẽ huấn luyện cậu ngay trên đường đi.\\nĐúng vậy! Trại huấn luyện giày thủy tinh\\ncủa ta không có giờ nghỉ đâu, binh nhì!",
+      "vi": "Ta sẽ huấn luyện cậu ngay trên đường đi.\\nĐúng vậy! Khóa huấn luyện dép\\ncủa ta không có giờ nghỉ đâu, binh nhì!",
+      "reason": [
+        "Thống nhất slipper camp với các lời thoại và Quest khác; không thêm vật liệu giày ngoài nguồn."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_6500_ja.cfg.bin@pool00000000",
+      "raw_hex": "436f6d6d616e6465722c20492e2e2e",
+      "source": "Commander, I...",
+      "old_vi": "Commander, em...",
+      "vi": "Chỉ huy, em...",
+      "reason": [
+        "Dịch danh xưng đứng riêng trong thoại; giữ nguyên tên đầy đủ Commander Ciderfella ở các chỗ khác."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_4400_ja.cfg.bin@pool0000000d",
+      "raw_hex": "476e617368612c20477561726469616e206f6620746865204c61676f6f6e21",
+      "source": "Gnasha, Guardian of the Lagoon!",
+      "old_vi": "Gnasha, Guardian of the Lagoon!",
+      "vi": "Gnasha, hộ vệ đầm phá!",
+      "reason": [
+        "Giữ tên quái Gnasha theo movie app; Việt hóa phần danh xưng mô tả trong thoại."
+      ]
+    }
+  ]
+}

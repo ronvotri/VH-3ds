@@ -1,0 +1,2209 @@
+{
+  "checkpoint": "FINAL POLISH 032",
+  "base_commit": "6386caf3fb9c06a72f216c43123da68778c9df20",
+  "stats": {
+    "total_ids": 32067,
+    "modified_ids": 218,
+    "prior_modified_ids": 212,
+    "new_modified_ids": 6,
+    "new_overlap_ids": 0,
+    "base": 140,
+    "update": 78
+  },
+  "qa": {
+    "original_dataset_sha256": "77c11605dc8e6b8b2b452892652afdc38a2b215ba7620acce44c07d98e191809",
+    "first_zip_entry_crc32": "verified",
+    "unique_ids": 32067,
+    "applied_prior_overlay": 212,
+    "applied_total": 218,
+    "metadata_and_id_order_preserved": true,
+    "new_delta_token_and_linebreak_signature_unchanged": true,
+    "angle_tag_sequence_mismatch_after": 0,
+    "replacement_character_ids": 0,
+    "source_vs_vi_linebreak_signature_differences": 8447,
+    "scope": "In-memory parse, guarded merge and comparison on actual QA049 rows. Full ZIP archive and runtime not checked; Python export not run."
+  },
+  "scan": {
+    "japanese_residual_ids": 37,
+    "japanese_disposition": "All are existing source placeholders, tests, undecided entries or explicitly unused. Six temporary event captions contain meaningful words but require runtime confirmation before replacing source placeholder strings.",
+    "source_equals_vi_after": 3845,
+    "ascii_vi_with_letters_after": 6679,
+    "visible_latin_dialogue_candidates_before": 201,
+    "visible_latin_ui_candidates_before": 92,
+    "scope": "Heuristic inventory, not all-English detection or full manual linguistic review. Name pools (item/chara/battle/skill), NFC Mana and music names not mass-translated."
+  },
+  "decisions": [
+    "Cutie-cutie is Spicy Galz catchphrase, confirmed by repeated stage/fan dialogue; preserve.",
+    "Commander Ciderfella is established full character title; preserve full form. Translate only standalone generic Commander in the specified line.",
+    "Shake It, Baby!! is an established attack name; matching shouted catchphrase preserved.",
+    "Preserve Gracias, amigo! (code-switching), Gobble sound, vocalizations, proper names and technical labels unless runtime/context proves otherwise.",
+    "NFC Mana labels and track titles are treated as names; not mass-translated.",
+    "Emily/Glace/Doran, Start Quest and full-width punctuation unresolved; no speculative mapping or renderer edits."
+  ],
+  "japanese_inventory": [
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4050_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト\\nev90_4050_010",
+      "vi": "[仮/かり]テキスト\\nev90_4050_010",
+      "status": "cho_qa_text_tam",
+      "qa_note": "CP012: chờ QA ngữ cảnh/giới hạn hiển thị/font trên 3DS",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4050_ja.cfg.bin@pool00000028",
+      "source": "[仮/かり]テキスト\\nev90_4050_020",
+      "vi": "[仮/かり]テキスト\\nev90_4050_020",
+      "status": "cho_qa_text_tam",
+      "qa_note": "CP012: chờ QA ngữ cảnh/giới hạn hiển thị/font trên 3DS",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4020_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト\\nev90_4020_010",
+      "vi": "[仮/かり]テキスト\\nev90_4020_010",
+      "status": "source_placeholder_giu_nguyen",
+      "qa_note": "Cần QA ngôi xưng, font/linewrap/byte trên 3DS; tag giữ nguyên theo nguồn.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4020_ja.cfg.bin@pool00000028",
+      "source": "[仮/かり]テキスト\\nev90_4020_020",
+      "vi": "[仮/かり]テキスト\\nev90_4020_020",
+      "status": "source_placeholder_giu_nguyen",
+      "qa_note": "Cần QA ngôi xưng, font/linewrap/byte trên 3DS; tag giữ nguyên theo nguồn.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4020_ja.cfg.bin@pool00000050",
+      "source": "[仮/かり]テキスト\\nev90_4020_030",
+      "vi": "[仮/かり]テキスト\\nev90_4020_030",
+      "status": "source_placeholder_giu_nguyen",
+      "qa_note": "Cần QA ngôi xưng, font/linewrap/byte trên 3DS; tag giữ nguyên theo nguồn.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4020_ja.cfg.bin@pool00000078",
+      "source": "[仮/かり]テキスト\\nev90_4020_040",
+      "vi": "[仮/かり]テキスト\\nev90_4020_040",
+      "status": "source_placeholder_giu_nguyen",
+      "qa_note": "Cần QA ngôi xưng, font/linewrap/byte trên 3DS; tag giữ nguyên theo nguồn.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev06_4450_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト□□□□■□□\\nロストビーフへの[道/みち]　[解放/かいほう]！",
+      "vi": "[仮/かり]テキスト□□□□■□□\\nロストビーフへの[道/みち]　[解放/かいほう]！",
+      "status": "giu_nguyen_placeholder",
+      "qa_note": "Đã QA tag tĩnh; chưa QA ngữ cảnh, giới hạn byte, font, CIA.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev06_4450_ja.cfg.bin@pool0000006f",
+      "source": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "vi": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "status": "giu_nguyen_placeholder",
+      "qa_note": "Đã QA tag tĩnh; chưa QA ngữ cảnh, giới hạn byte, font, CIA.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_2350_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト□□□□■□□\\n[古墳/こふん]への[道/みち]がひらけた…！",
+      "vi": "[仮/かり]テキスト□□□□■□□\\n[古墳/こふん]への[道/みち]がひらけた…！",
+      "status": "placeholder_chua_dich",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_2350_ja.cfg.bin@pool00000069",
+      "source": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "vi": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "status": "placeholder_chua_dich",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4030_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト\\nev90_4030_010",
+      "vi": "[仮/かり]テキスト\\nev90_4030_010",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Chờ kiểm tra tên người nói, glyph, byte budget và hiển thị 3DS.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4030_ja.cfg.bin@pool00000028",
+      "source": "[仮/かり]テキスト\\nev90_4030_020",
+      "vi": "[仮/かり]テキスト\\nev90_4030_020",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Chờ kiểm tra tên người nói, glyph, byte budget và hiển thị 3DS.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4060_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト\\nev90_4060_010",
+      "vi": "[仮/かり]テキスト\\nev90_4060_010",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Chờ kiểm tra tên người nói, glyph, byte budget và hiển thị 3DS.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4060_ja.cfg.bin@pool00000028",
+      "source": "[仮/かり]テキスト\\nev90_4060_020",
+      "vi": "[仮/かり]テキスト\\nev90_4060_020",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Chờ kiểm tra tên người nói, glyph, byte budget và hiển thị 3DS.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev07_2350_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト□□□□■□□\\nチリペッパー[警部/けいぶ]の[裏切/うらぎ]り",
+      "vi": "[仮/かり]テキスト□□□□■□□\\nチリペッパー[警部/けいぶ]の[裏切/うらぎ]り",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder tiếng Nhật trong nguồn: giữ nguyên chờ đối chiếu runtime.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev07_2350_ja.cfg.bin@pool0000006c",
+      "source": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "vi": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder tiếng Nhật trong nguồn: giữ nguyên chờ đối chiếu runtime.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_1500_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "vi": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder tiếng Nhật trong nguồn: giữ nguyên chờ đối chiếu runtime.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_7600_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト□□□□■□□\\nマウンテンゴリラ[撃破/げきは]",
+      "vi": "[仮/かり]テキスト□□□□■□□\\nマウンテンゴリラ[撃破/げきは]",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Text thử nghiệm/placeholder, giữ nguyên chờ xác minh runtime.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_7600_ja.cfg.bin@pool0000005a",
+      "source": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "vi": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Text thử nghiệm/placeholder, giữ nguyên chờ xác minh runtime.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_1350_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト□□□□■□□\\nミネストフォレスト　[解放/かいほう]！",
+      "vi": "[仮/かり]テキスト□□□□■□□\\nミネストフォレスト　[解放/かいほう]！",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder nguồn, giữ nguyên chờ xác minh runtime.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_1350_ja.cfg.bin@pool00000066",
+      "source": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "vi": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder nguồn, giữ nguyên chờ xác minh runtime.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev91_0200_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト\\nev91_0200_010",
+      "vi": "[仮/かり]テキスト\\nev91_0200_010",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder nguồn, giữ nguyên chờ xác minh runtime.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev91_0200_ja.cfg.bin@pool00000028",
+      "source": "[仮/かり]テキスト\\nev91_0200_020",
+      "vi": "[仮/かり]テキスト\\nev91_0200_020",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder nguồn, giữ nguyên chờ xác minh runtime.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_1600_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト□□□□■□□\\nダークドラゴン[撃破/げきは]！",
+      "vi": "[仮/かり]テキスト□□□□■□□\\nダークドラゴン[撃破/げきは]！",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder kiểm thử từ nguồn, giữ nguyên.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_1600_ja.cfg.bin@pool0000005a",
+      "source": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "vi": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder kiểm thử từ nguồn, giữ nguyên.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4040_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト\\nev90_4040_010",
+      "vi": "[仮/かり]テキスト\\nev90_4040_010",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder kiểm thử từ nguồn, giữ nguyên.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4040_ja.cfg.bin@pool00000028",
+      "source": "[仮/かり]テキスト\\nev90_4040_020",
+      "vi": "[仮/かり]テキスト\\nev90_4040_020",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder kiểm thử từ nguồn, giữ nguyên.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_2350_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト□□□□■□□\\nいざ　ミネストフォレストへ！",
+      "vi": "[仮/かり]テキスト□□□□■□□\\nいざ　ミネストフォレストへ！",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder kiểm thử từ nguồn, giữ nguyên.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_2350_ja.cfg.bin@pool0000005a",
+      "source": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "vi": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder kiểm thử từ nguồn, giữ nguyên.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_1500_ja.cfg.bin@pool00000000",
+      "source": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "vi": "[仮/かり]テキスト□□□□■□□\\n[最大/さいだい]１２[文字/もじ]□□□■□□",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Placeholder kiểm thử từ nguồn, giữ nguyên.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/t01g01/t01g01_npc_text_a.cfg.bin@pool00000000",
+      "source": "テキストテスト",
+      "vi": "テキストテスト",
+      "status": "source_placeholder_chua_dich",
+      "qa_note": "Chờ QA font, độ rộng dòng, byte budget và ngữ cảnh trên 3DS. Chuỗi thử nghiệm nguồn, giữ nguyên.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i05/m102i05_npc_text_a.cfg.bin@pool00000000",
+      "source": "フェーズ\\n110020～",
+      "vi": "フェーズ\\n110020～",
+      "status": "preserve_source_technical_not_translation",
+      "qa_note": "QA022: preserve original bytes; technical phase/test string or undecided placeholder; not a translated string.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i05/m102i05_npc_text_a.cfg.bin@pool00000018",
+      "source": "[仮/かり]テキスト□□□□■□□□□■□\\n[最大/さいだい]１６[文字/もじ]×２[行/ぎょう]■□□□□■□",
+      "vi": "[仮/かり]テキスト□□□□■□□□□■□\\n[最大/さいだい]１６[文字/もじ]×２[行/ぎょう]■□□□□■□",
+      "status": "preserve_source_technical_not_translation",
+      "qa_note": "QA022: preserve original bytes; technical phase/test string or undecided placeholder; not a translated string.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00001694",
+      "source": "[説明/せつめい]する■□□□□■□□□□\\n□□□□■□□□□■□□□□\\n□□□□■□□□□■□□□□",
+      "vi": "[説明/せつめい]する■□□□□■□□□□\\n□□□□■□□□□■□□□□\\n□□□□■□□□□■□□□□",
+      "status": "preserve_source_technical_not_translation",
+      "qa_note": "QA022: preserve original bytes; technical phase/test string or undecided placeholder; not a translated string.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002548b",
+      "source": "[未定/みてい]",
+      "vi": "[未定/みてい]",
+      "status": "preserve_source_technical_not_translation",
+      "qa_note": "QA022: preserve original bytes; technical phase/test string or undecided placeholder; not a translated string.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000258d1",
+      "source": "[未定/ミテイ]",
+      "vi": "[未定/ミテイ]",
+      "status": "preserve_source_technical_not_translation",
+      "qa_note": "QA022: preserve original bytes; technical phase/test string or undecided placeholder; not a translated string.",
+      "disposition": "preserve pending runtime"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/battle/hackslash_technic_text_ja.cfg.bin@pool00002dcf",
+      "source": "※Unused　翻訳の必要なし",
+      "vi": "※Unused　翻訳の必要なし",
+      "status": "giu_nguyen_theo_quy_tac",
+      "qa_note": "Ghi chú nguồn Nhật: không sử dụng, không cần dịch.",
+      "disposition": "preserve pending runtime"
+    }
+  ],
+  "visible_latin_dialogue_inventory": [
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool00000265",
+      "source": "にゃ～ん",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool000003a2",
+      "source": "ぐはぁははは～",
+      "vi_after": "Gwahahaha~!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool000012f5",
+      "source": "にゃ～ん",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c02_0.00.00.cfg.bin@pool00000265",
+      "source": "にゃ～ん",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c02_0.00.00.cfg.bin@pool000003a2",
+      "source": "ぐはぁははは～",
+      "vi_after": "Gwahahaha~!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c05_0.00.00.cfg.bin@pool00000265",
+      "source": "にゃ～ん",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c05_0.00.00.cfg.bin@pool000003a2",
+      "source": "ぐはぁははは～",
+      "vi_after": "Gwahahaha~!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool000012f5",
+      "source": "にゃ～ん",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool000012f5",
+      "source": "にゃ～ん",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool000012f5",
+      "source": "にゃ～ん",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c03_0.00.00.cfg.bin@pool00000265",
+      "source": "にゃ～ん",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c03_0.00.00.cfg.bin@pool000003a2",
+      "source": "ぐはぁははは～",
+      "vi_after": "Gwahahaha~!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c04_0.00.00.cfg.bin@pool00000265",
+      "source": "にゃ～ん",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c04_0.00.00.cfg.bin@pool000003a2",
+      "source": "ぐはぁははは～",
+      "vi_after": "Gwahahaha~!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool000014ae",
+      "source": "にゃ～ん",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool000012f5",
+      "source": "にゃ～ん",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev07_8900_ja.cfg.bin@pool00000528",
+      "source": "Whipper!",
+      "vi_after": "Whipper!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_0400_ja.cfg.bin@pool0000017a",
+      "source": "<CG>Peter Pancake</C>!",
+      "vi_after": "<CG>Peter Pancake</C>!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_5900_ja.cfg.bin@pool000002d3",
+      "source": "Haah...",
+      "vi_after": "Haizzz...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_3800_ja.cfg.bin@pool00000000",
+      "source": "<EBI>MEGA-GiGA-TERABYTES</E>!",
+      "vi_after": "<EBI>MEGA-GiGA-TERABYTES</E>!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1700_ja.cfg.bin@pool00000000",
+      "source": "Falgon!?",
+      "vi_after": "Falgon!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev06_0600_ja.cfg.bin@pool00000000",
+      "source": "Pie-Pie!",
+      "vi_after": "Pie-Pie!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev07_0300_ja.cfg.bin@pool0000034e",
+      "source": "<MK_OW>Ring, ring<MK_CW>",
+      "vi_after": "<MK_OW>Reng, reng<MK_CW>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_0010_ja.cfg.bin@pool00000038",
+      "source": "Hahaha! Ha ha ha!",
+      "vi_after": "Ha ha ha! Ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_5000_ja.cfg.bin@pool00000550",
+      "source": "<MK_OW><EBI>WAAAAAAH!</E><MK_CW>\\n<MK_OW>Boohoo!<MK_CW>",
+      "vi_after": "<MK_OW><EBI>OAAAAA!</E><MK_CW>\\n<MK_OW>Hu hu!<MK_CW>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev60_0350_ja.cfg.bin@pool00000000",
+      "source": "Ah ha ha hah!",
+      "vi_after": "Ha ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev60_0700_ja.cfg.bin@pool00000000",
+      "source": "Hahah!",
+      "vi_after": "Ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_6500_ja.cfg.bin@pool00000000",
+      "source": "Commander, I...",
+      "vi_after": "Chỉ huy, em...",
+      "decision": "edited"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev60_0300_ja.cfg.bin@pool00000000",
+      "source": "Ha ha ha hah!",
+      "vi_after": "Ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_0500_ja.cfg.bin@pool00000b59",
+      "source": "<V#eb001500_b00>Uwoooaaargh!",
+      "vi_after": "<V#eb001500_b00>Uooooàaaa!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_8700_ja.cfg.bin@pool0000003e",
+      "source": "<EBI>WAHOO! \\nYEEEAAAH!</E>",
+      "vi_after": "<EBI>WAHOO!\\nYEEEAAAH!</E>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_8700_ja.cfg.bin@pool000000a7",
+      "source": "<EBI>YEEEAAAH!</E>",
+      "vi_after": "<EBI>YEEEAH!</E>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_8700_ja.cfg.bin@pool000000ba",
+      "source": "<EBI>WAHOOOOOO!</E>",
+      "vi_after": "<EBI>YAHOOOOOO!</E>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev10_3600_ja.cfg.bin@pool0000006d",
+      "source": "Vinegar!",
+      "vi_after": "Vinegar!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev11_9400_ja.cfg.bin@pool00000000",
+      "source": "Gyah ha ha ha hah!",
+      "vi_after": "Gya ha ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev11_9400_ja.cfg.bin@pool00000013",
+      "source": "Wait...Vinegar!?",
+      "vi_after": "Khoan... Vinegar!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_3200_ja.cfg.bin@pool00000000",
+      "source": "Pigsiiieee!",
+      "vi_after": "Pigsiiiiieee!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_0600_ja.cfg.bin@pool00000000",
+      "source": "<PV#cb000110_p2000><EBI>Vinegaaaaaarrr!</E>",
+      "vi_after": "<PV#cb000110_p2000><EBI>Vinegaaaaaarrr!</E>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_0600_ja.cfg.bin@pool00000155",
+      "source": "<PV#cv000500_p06>Hwa ha ha ha ha hah!",
+      "vi_after": "<PV#cv000500_p06>Ha ha ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev06_2400_ja.cfg.bin@pool0000005f",
+      "source": "Haah...",
+      "vi_after": "Haiz...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_6950_ja.cfg.bin@pool000002bf",
+      "source": "Michael.<SEL8011/0>",
+      "vi_after": "Michael!<SEL8011/0>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev11_0300_ja.cfg.bin@pool00000106",
+      "source": "<PV#cv001300_p0600>Falgon!",
+      "vi_after": "<PV#cv001300_p0600>Falgon!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_0200_ja.cfg.bin@pool000001f3",
+      "source": "<CR>Chup</C>!<SEL9202/0>",
+      "vi_after": "<CR>Chup</C>!<SEL9202/0>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_0600_ja.cfg.bin@pool0000004b",
+      "source": "<PV#cb000110_p0800><PNAME-CAP>! Vel!",
+      "vi_after": "<PV#cb000110_p0800><PNAME-CAP>! Vel!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev06_5830_ja.cfg.bin@pool00000000",
+      "source": "Hah hah hah haah!",
+      "vi_after": "Ha ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_8000_ja.cfg.bin@pool000001f2",
+      "source": "But maybe you, <PNAME>...",
+      "vi_after": "Hay là, <PNAME> này...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev06_0500_ja.cfg.bin@pool00000000",
+      "source": "<V#ec002600_a00p>Wolfy!",
+      "vi_after": "<V#ec002600_a00p>Wolfy!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev10_0360_ja.cfg.bin@pool0000012f",
+      "source": "<PV#cv001300_p2200>...Chup?",
+      "vi_after": "<PV#cv001300_p2200>...Chup?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev11_8550_ja.cfg.bin@pool000000e0",
+      "source": "infusion! Diffusion! Perfusion! \\nAffusion! Transfusion! Confusion! \\n<EBI>Fusion SUPREME!!!</E>",
+      "vi_after": "Infusion! Diffusion! Perfusion!\\nAffusion! Transfusion!\\nConfusion! <EBI>Fusion SUPREME!!!</E>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev06_0100_ja.cfg.bin@pool00000336",
+      "source": "<PV#cv000500_p06>Haha! Ha ha hah!",
+      "vi_after": "<PV#cv000500_p06>Ha ha! Ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool0000024d",
+      "source": "<CG>Al-Dante's Alcazar</C>!",
+      "vi_after": "<CG>Al-Dante's Alcazar</C>!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev07_0400_ja.cfg.bin@pool00000000",
+      "source": "<PV#cb000110_p0700><PNAME-CAP>! \\nVel!<SEL9401/0>",
+      "vi_after": "<PV#cb000110_p0700><PNAME-CAP>! Vel!<SEL9401/0>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool0000024d",
+      "source": "<CG>Al-Dante's Alcazar</C>!",
+      "vi_after": "<CG>Al-Dante's Alcazar</C>!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1600_ja.cfg.bin@pool00000000",
+      "source": "Chup!?",
+      "vi_after": "Chup!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_0100_ja.cfg.bin@pool000000ec",
+      "source": "<EBI>Cutie-cutie!</E>",
+      "vi_after": "<EBI>Cutie-cutie!</E>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev09_0900_ja.cfg.bin@pool000005f6",
+      "source": "<PV#cb000110_p0600>Falgon!",
+      "vi_after": "<PV#cb000110_p0600>Falgon!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev09_0900_ja.cfg.bin@pool0000065e",
+      "source": "Velouté!?",
+      "vi_after": "Velouté!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_3830_ja.cfg.bin@pool00000000",
+      "source": "Ah ha ha hah...",
+      "vi_after": "A ha ha ha...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev60_0760_ja.cfg.bin@pool0000001e",
+      "source": "Hya ha ha ha haaah!",
+      "vi_after": "Hya ha ha haaaa!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_6910_ja.cfg.bin@pool000003a7",
+      "source": "マイケル…<SEL8011/1>",
+      "vi_after": "Michael...<SEL8011/1>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev60_0360_ja.cfg.bin@pool00000000",
+      "source": "Ah ha ha hah!",
+      "vi_after": "A ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_4900_ja.cfg.bin@pool000001b2",
+      "source": "<GZ><EBI>Coldimariiiiiieeeeee!</E>",
+      "vi_after": "<GZ><EBI>Coldimariiiiiieeeeee!</E>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_3400_ja.cfg.bin@pool00000000",
+      "source": "Nyaaaaaargh!",
+      "vi_after": "Gràààà!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev51_1000_ja.cfg.bin@pool00000000",
+      "source": "Kya ha ha!",
+      "vi_after": "Kya ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_5000_ja.cfg.bin@pool000000e6",
+      "source": "Gracias, amigo!",
+      "vi_after": "Gracias, amigo!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_0400_ja.cfg.bin@pool00000000",
+      "source": "<PV#cb000310_p0800>Chup!",
+      "vi_after": "<PV#cb000310_p0800>Chup!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_0400_ja.cfg.bin@pool000000e3",
+      "source": "<PV#cb000110_p0410><GZ>The <CR><EBI>dragon heart</E></C>!!!",
+      "vi_after": "<PV#cb000110_p0410><GZ><CR><EBI>Dragon Heart</E></C>!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev07_6600_ja.cfg.bin@pool00000000",
+      "source": "Gyaaagh!",
+      "vi_after": "Gyaaa!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_0850_ja.cfg.bin@pool00000133",
+      "source": "<V#eb000200_idl00>Nyaaaaaa<EBI>AAAAAARGH!</E>",
+      "vi_after": "<V#eb000200_idl00>Nyaaaaaa<EBI>AAAAAARGH!</E>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev07_0900_ja.cfg.bin@pool00000181",
+      "source": "<MK_OW>Gobble, gobble<MK_CW>",
+      "vi_after": "<MK_OW>Gobble, gobble<MK_CW>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev07_0900_ja.cfg.bin@pool000001e6",
+      "source": "<MK_OW>Gobble!<MK_CW><SEL9901/0>",
+      "vi_after": "<MK_OW>Gobble!<MK_CW><SEL9901/0>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev11_0200_ja.cfg.bin@pool00000342",
+      "source": "<PV#cb000110_p0700>P-gnocchi-0! \\nGelatto!<SEL9201/0>",
+      "vi_after": "<PV#cb000110_p0700>P-gnocchi-0! Gelatto!<SEL9201/0>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_0650_ja.cfg.bin@pool00000055",
+      "source": "<V#eb000500_idl00>Ka-kiiiiiih!",
+      "vi_after": "<V#eb000500_idl00>Ka-kiiiiiih!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev11_0250_ja.cfg.bin@pool00000024",
+      "source": "<PV#cb000110_p0400>Commander Ciderfella!",
+      "vi_after": "<PV#cb000110_p0400>Commander Ciderfella!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1900_ja.cfg.bin@pool00000074",
+      "source": "Béarnaise and <PNAME>!!!",
+      "vi_after": "Béarnaise và <PNAME>!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_0200_ja.cfg.bin@pool000002fb",
+      "source": "<PV#cb000110_p0110>Wahoo!",
+      "vi_after": "<PV#cb000110_p0110>Yahuuu!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_0200_ja.cfg.bin@pool000003bc",
+      "source": "<PV#cb000110_p0110>Wahay!",
+      "vi_after": "<PV#cb000110_p0110>Yahaaa!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev11_8000_ja.cfg.bin@pool000001bd",
+      "source": "“Hya ha ha ha! \\nAh ha ha ha haaah!”",
+      "vi_after": "“Hya ha ha ha! Ah ha ha ha haaah!”",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev06_2900_ja.cfg.bin@pool00000203",
+      "source": "Haah...",
+      "vi_after": "Haiz...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev60_0310_ja.cfg.bin@pool00000000",
+      "source": "Ha ha ha hah!",
+      "vi_after": "Ha ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_0600_ja.cfg.bin@pool00000000",
+      "source": "<PV#cv002200_p03>Ginja!",
+      "vi_after": "<PV#cv002200_p03>Ginja!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_0600_ja.cfg.bin@pool000001b6",
+      "source": "...<CG>Ginja Spicy</C>!",
+      "vi_after": "...<CG>Ginja Spicy</C>!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev60_0710_ja.cfg.bin@pool00000000",
+      "source": "Hahah!",
+      "vi_after": "Ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_8900_ja.cfg.bin@pool000000c5",
+      "source": "Gumbo <EBI>YEAH</E>! \\nGrotto <EBI>YEAH</E>!",
+      "vi_after": "Gumbo <EBI>YEAH</E>! Grotto <EBI>YEAH</E>!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_8900_ja.cfg.bin@pool000000f2",
+      "source": "Gumbo <EBI>YEAH</E>!",
+      "vi_after": "Gumbo <EBI>YEAH</E>!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev02_8900_ja.cfg.bin@pool00000107",
+      "source": "Grotto <EBI>YEAH</E>!",
+      "vi_after": "Grotto <EBI>YEAH</E>!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev09_5810_ja.cfg.bin@pool00000020",
+      "source": "Deady! \\nDeadiiiiiieeeeee!",
+      "vi_after": "Deady! Deadyyyyyy!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_8000_ja.cfg.bin@pool0000011e",
+      "source": "“Ace Blaze Titus Adonis Abel \\nGunner Axel...",
+      "vi_after": "“Ace Blaze Titus Adonis Abel\\nGunner Axel...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_8000_ja.cfg.bin@pool0000014e",
+      "source": "“Rebel Cosmo Bob Striker \\nHart Ransom...",
+      "vi_after": "“Rebel Cosmo Bob Striker\\nHart Ransom...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_8000_ja.cfg.bin@pool0000017a",
+      "source": "“Orion Artemis Awesome Herb III”!",
+      "vi_after": "“Orion Artemis Awesome Herb III”!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev05_2200_ja.cfg.bin@pool00000000",
+      "source": "Chup!?",
+      "vi_after": "Chup!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev07_0550_ja.cfg.bin@pool0000003c",
+      "source": "Heh heh heh...",
+      "vi_after": "He he he...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m126o01/m126o01_npc_text_a.cfg.bin@pool0000006f",
+      "source": "スーパーポテト…？",
+      "vi_after": "Super Spud…?",
+      "decision": "edited"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/qu050300_quest_text.cfg.bin@pool0000015d",
+      "source": "Vinegar!?",
+      "vi_after": "Vinegar!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/phs/c07_phase_text.cfg.bin@pool00000071",
+      "source": "Wow!",
+      "vi_after": "Oa!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/phs/c07_phase_text.cfg.bin@pool00000083",
+      "source": "Hotel Haba...?",
+      "vi_after": "Hotel Haba...?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/phs/c03_phase_text.cfg.bin@pool00000418",
+      "source": "Score!",
+      "vi_after": "Ngon lành!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/phs/c06_phase_text.cfg.bin@pool000000e8",
+      "source": "Wolfmann?",
+      "vi_after": "Wolfmann?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/phs/c05_phase_text.cfg.bin@pool00000182",
+      "source": "Mr. Velvet?",
+      "vi_after": "Mr. Velvet?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/phs/c05_phase_text.cfg.bin@pool000002ff",
+      "source": "Vinegar!?",
+      "vi_after": "Vinegar!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c05_0.00.00.cfg.bin@pool000000b9",
+      "source": "シャケのベイベー！！！",
+      "vi_after": "SHAKE IT, BABY!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c08_0.00.00.cfg.bin@pool00000000",
+      "source": "<V#ec000200_s00>シャケのベイベー！！！",
+      "vi_after": "<V#ec000200_s00>SHAKE IT, BABY!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c10_0.00.00.cfg.bin@pool00000000",
+      "source": "<V#ec000200_s00>シャケのベイベー！！！",
+      "vi_after": "<V#ec000200_s00>SHAKE IT, BABY!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c02_0.00.00.cfg.bin@pool000000b9",
+      "source": "シャケのベイベー！！！",
+      "vi_after": "SHAKE IT, BABY!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c06_0.00.00.cfg.bin@pool00000000",
+      "source": "<V#ec000200_s00>シャケのベイベー！！！",
+      "vi_after": "<V#ec000200_s00>SHAKE IT, BABY!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c01_0.00.00.cfg.bin@pool000000b9",
+      "source": "シャケのベイベー！！！",
+      "vi_after": "SHAKE IT, BABY!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c04_0.00.00.cfg.bin@pool000000b9",
+      "source": "シャケのベイベー！！！",
+      "vi_after": "SHAKE IT, BABY!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c09_0.00.00.cfg.bin@pool00000000",
+      "source": "<V#ec000200_s00>シャケのベイベー！！！",
+      "vi_after": "<V#ec000200_s00>SHAKE IT, BABY!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c03_0.00.00.cfg.bin@pool000000b9",
+      "source": "シャケのベイベー！！！",
+      "vi_after": "SHAKE IT, BABY!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c07_0.00.00.cfg.bin@pool00000000",
+      "source": "<V#ec000200_s00>シャケのベイベー！！！",
+      "vi_after": "<V#ec000200_s00>SHAKE IT, BABY!!!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00000255",
+      "source": "ビネガー！？",
+      "vi_after": "Vinegar!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev12_0300_ja.cfg.bin@pool00000186",
+      "source": "Wow!",
+      "vi_after": "Oa!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0600_ja.cfg.bin@pool0000043e",
+      "source": "<PV#cv004400_p04>Stellettine...",
+      "vi_after": "<PV#cv004400_p04>Stellettine...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_9900_ja.cfg.bin@pool0000028a",
+      "source": "Anny!",
+      "vi_after": "Anny!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0360_ja.cfg.bin@pool000005e5",
+      "source": "<PV#cb000310_p1700>Commander Ciderfella!",
+      "vi_after": "<PV#cb000310_p1700>Commander Ciderfella!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_8400_ja.cfg.bin@pool00000000",
+      "source": "<MK_OW>PA-PWAAAAAAH!!!<MK_CW>",
+      "vi_after": "<MK_OW>PA-PWAAAAAAH!!!<MK_CW>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0340_ja.cfg.bin@pool00000150",
+      "source": "<PV#cv000200_a01_P>Chup! <PNAME-CAP>!<SEL6342/0>",
+      "vi_after": "<PV#cv000200_a01_P>Chup! <PNAME-CAP>!<SEL6342/0>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0340_ja.cfg.bin@pool00000257",
+      "source": "Al-Dante's Alcazar?",
+      "vi_after": "Al-Dante's Alcazar?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev60_0370_ja.cfg.bin@pool00000000",
+      "source": "Ah ha ha hah!",
+      "vi_after": "A ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev60_0720_ja.cfg.bin@pool00000000",
+      "source": "Hahah!",
+      "vi_after": "Ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev12_0800_ja.cfg.bin@pool0000015c",
+      "source": "<PV#cv001400_p10>Stop!",
+      "vi_after": "<PV#cv001400_p10>Khoan!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev90_5584_ja.cfg.bin@pool00000000",
+      "source": "<EBI>Mr. Tiiicooooool!!!</E>",
+      "vi_after": "<EBI>Mr. Tiiicooooool!!!</E>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev23_1600_ja.cfg.bin@pool00000000",
+      "source": "Hya ha hah!",
+      "vi_after": "Ha ha ha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0900_ja.cfg.bin@pool000005da",
+      "source": "<PV#cv004400_p04>Stellettine...",
+      "vi_after": "<PV#cv004400_p04>Stellettine...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0900_ja.cfg.bin@pool000006e4",
+      "source": "Haahhh...",
+      "vi_after": "Haiz...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0900_ja.cfg.bin@pool00000ac8",
+      "source": "Well, Chup... \\n<PNAME-CAP>...",
+      "vi_after": "Chup... <PNAME-CAP> à...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev23_2200_ja.cfg.bin@pool0000006b",
+      "source": "...<EBI>bigsy</E> Pigsy!",
+      "vi_after": "...<EBI>Bigsy</E> Pigsy!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev50_6200_ja.cfg.bin@pool00000000",
+      "source": "Ticol!",
+      "vi_after": "Ticol!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev12_0400_ja.cfg.bin@pool00000166",
+      "source": "<V#cv004100_b00>...<CR>limit break</C>!",
+      "vi_after": "<V#cv004100_b00>...<CR>Limit Break</C>!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_4400_ja.cfg.bin@pool0000000d",
+      "source": "Gnasha, Guardian of the Lagoon!",
+      "vi_after": "Gnasha, hộ vệ đầm phá!",
+      "decision": "edited"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev51_5300_ja.cfg.bin@pool0000013c",
+      "source": "...<CR>deeper dungeons</C>!",
+      "vi_after": "...<CR>Deeper Dungeon</C>!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_6900_ja.cfg.bin@pool000002a8",
+      "source": "Loupy, are...?",
+      "vi_after": "Loupy, em...?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev12_4150_ja.cfg.bin@pool00000000",
+      "source": "<MK_OW>Kya-kya-kya!<MK_CW>",
+      "vi_after": "<MK_OW>Kya-kya-kya!<MK_CW>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0940_ja.cfg.bin@pool00000000",
+      "source": "Hey, Al...",
+      "vi_after": "Này, anh Al...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0140_ja.cfg.bin@pool000001da",
+      "source": "The Gorgonzola Ruins.",
+      "vi_after": "Gorgonzola Ruins.",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev22_2500_ja.cfg.bin@pool0000002a",
+      "source": "Balsam!",
+      "vi_after": "Balsam!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev23_0900_ja.cfg.bin@pool00000435",
+      "source": "Stellettine!?",
+      "vi_after": "Stellettine!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0640_ja.cfg.bin@pool00000088",
+      "source": "<PV#cv004500_p09>...Stellettine?",
+      "vi_after": "<PV#cv004500_p09>...Stellettine?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev12_5500_ja.cfg.bin@pool00000000",
+      "source": "Gyaaaaaagh...",
+      "vi_after": "Gyaaaaa...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_7900_ja.cfg.bin@pool00000091",
+      "source": "Gnasha!",
+      "vi_after": "Gnasha!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_7900_ja.cfg.bin@pool00000211",
+      "source": "Barang!",
+      "vi_after": "Barang!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev12_5900_ja.cfg.bin@pool0000047f",
+      "source": "Gyaaaaaagh...",
+      "vi_after": "Gyaaaaa...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0400_ja.cfg.bin@pool00000138",
+      "source": "<PV#cb000110_p0400><GZ><EBI>Whoa!</E>",
+      "vi_after": "<PV#cb000110_p0400><GZ><EBI>Oa!</E>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_7500_ja.cfg.bin@pool00000000",
+      "source": "Baraaaaaang...",
+      "vi_after": "Baraaaaaang...",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_0320_ja.cfg.bin@pool00000149",
+      "source": "Pigsy!",
+      "vi_after": "Pigsy!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/ev/ev13_4500_ja.cfg.bin@pool00000000",
+      "source": "Pa-paaah!",
+      "vi_after": "Ta-daaah!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool0000248f",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool00002377",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00002769",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00002769",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00000642",
+      "source": "やれやれ…",
+      "vi_after": "Haiz…",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool000023da",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00002c07",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool000000db",
+      "source": "『ほれ[薬/ぐすり]』かあ…",
+      "vi_after": "“Love Potion” à…",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool00002370",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool0000255a",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00002769",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000031ea",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00002769",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m122o01/m122o01_npc_text_a.cfg.bin@pool000000f7",
+      "source": "チーーーン…",
+      "vi_after": "Tinggg…",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m122o01/m122o01_npc_text_a.cfg.bin@pool00000132",
+      "source": "ピーターパンパン？",
+      "vi_after": "Peter Pancake?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001f7a",
+      "source": "ザ・ファンタジーズ",
+      "vi_after": "Fantasticals",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000234e",
+      "source": "ザ・ガーディアンズ",
+      "vi_after": "The Guardians",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000236a",
+      "source": "デス＆リバース",
+      "vi_after": "Death & Rebirth",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i15/m101i15_npc_text_a.cfg.bin@pool00000086",
+      "source": "……（ぷるぷる）",
+      "vi_after": "……(run run)",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i15/m101i15_npc_text_a.cfg.bin@pool000000b8",
+      "source": "…チャップ",
+      "vi_after": "…Chup.",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool00000081",
+      "source": "ガンガン！？",
+      "vi_after": "Gan-Gan!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool00000094",
+      "source": "ジンジン！？",
+      "vi_after": "Jin-Jin!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool000000a7",
+      "source": "パンパン！？",
+      "vi_after": "Pan-Pan!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool0000248c",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool0000237a",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool0000276c",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool0000276c",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00000642",
+      "source": "やれやれ…",
+      "vi_after": "Haiz…",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool000023d7",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00002c0a",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool000000db",
+      "source": "『ほれ[薬/ぐすり]』かあ…",
+      "vi_after": "“Love Potion” à…",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool0000236d",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool0000255d",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool0000276c",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000031ed",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool0000276c",
+      "source": "ンニャア～",
+      "vi_after": "Meo~",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m122o01/m122o01_npc_text_a.cfg.bin@pool000000f7",
+      "source": "チーーーン…",
+      "vi_after": "Tinggg…",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m122o01/m122o01_npc_text_a.cfg.bin@pool00000132",
+      "source": "ピーターパンパン？",
+      "vi_after": "Peter Pancake?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000023a",
+      "source": "Glean the Cream!",
+      "vi_after": "Thu gom kem nào!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000004e0",
+      "source": "Antony and Cleopantra",
+      "vi_after": "Antony và Cleopantra",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000857",
+      "source": "The Cuisino Royale",
+      "vi_after": "Cuisino Royale",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000a88",
+      "source": "The Dark Dragon Knight",
+      "vi_after": "Dark Dragon Knight",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000ab2",
+      "source": "Map debug quest!",
+      "vi_after": "Map debug quest!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000b6c",
+      "source": "Wonton Way Wanderings!",
+      "vi_after": "Lang thang Wonton Way!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000f6d",
+      "source": "Awful Awethros",
+      "vi_after": "Awethros kinh hoàng",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001232",
+      "source": "Sargent Mechjor",
+      "vi_after": "Sargent Mechjor",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000128d",
+      "source": "Withering Wyrm",
+      "vi_after": "Wyrm héo hon",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000012fe",
+      "source": "The Sentinhell and the Schnozzle",
+      "vi_after": "Sentinhell và Schnozzle",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool00000512",
+      "source": "ワニーラちゃん…？",
+      "vi_after": "Bé Wanila…?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m121o01/m121o01_npc_text_a.cfg.bin@pool00000000",
+      "source": "チャップ！？",
+      "vi_after": "Chup!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m121o01/m121o01_npc_text_a.cfg.bin@pool00000013",
+      "source": "ペペロン！？",
+      "vi_after": "Béarnaise!?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101i15/m101i15_npc_text_a.cfg.bin@pool000000c7",
+      "source": "……（ぷるぷる）",
+      "vi_after": "……(run run)",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101i15/m101i15_npc_text_a.cfg.bin@pool000000f9",
+      "source": "…チャップ",
+      "vi_after": "…Chup.",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin@pool00000032",
+      "source": "マッスルカーニバル？",
+      "vi_after": "Muscle Carnival à?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool00000d3a",
+      "source": "Chup?",
+      "vi_after": "Chup?",
+      "decision": "candidate_only_no_automatic_change"
+    }
+  ],
+  "visible_latin_ui_inventory": [
+    {
+      "id": "base::data/txt/ja/gamedata/menu/trade_menu_text.cfg.bin@pool00000182",
+      "source": "Jara",
+      "vi_after": "Jara",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/trade_menu_text.cfg.bin@pool00000187",
+      "source": "Snack",
+      "vi_after": "Snack",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/shop_menu_text.cfg.bin@pool0000064a",
+      "source": "Look what came out! <CG><ITEM_NAME></C>!",
+      "vi_after": "Xem nào! <CG><ITEM_NAME></C>!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000000ec",
+      "source": "Mana drops and mana charge-ups!",
+      "vi_after": "Mana drop và mana charge!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool00000264",
+      "source": "Pocket snacks: Who to put in your pocket",
+      "vi_after": "Pocket Snack: mang ai theo?",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000003ec",
+      "source": "Jara bursts!",
+      "vi_after": "Jara Burst!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000000c7",
+      "source": "Jara /",
+      "vi_after": "Jara /",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000105",
+      "source": "<NUM> quests",
+      "vi_after": "<NUM> Quest",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000003ce",
+      "source": "<TITLE>　Top 5",
+      "vi_after": "Top 5 <TITLE>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000604",
+      "source": "[北海道/ほっかいどう]",
+      "vi_after": "Hokkaido",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000623",
+      "source": "[青森県/あおもりけん]",
+      "vi_after": "Aomori",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000642",
+      "source": "[岩手県/いわてけん]",
+      "vi_after": "Iwate",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000065e",
+      "source": "[宮城県/みやぎけん]",
+      "vi_after": "Miyagi",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000067a",
+      "source": "[秋田県/あきたけん]",
+      "vi_after": "Akita",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000696",
+      "source": "[山形県/やまがたけん]",
+      "vi_after": "Yamagata",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000006b5",
+      "source": "[福島県/ふくしまけん]",
+      "vi_after": "Fukushima",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000006d4",
+      "source": "[茨城県/いばらきけん]",
+      "vi_after": "Ibaraki",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000006f3",
+      "source": "[栃木県/とちぎけん]",
+      "vi_after": "Tochigi",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000070f",
+      "source": "[群馬県/ぐんまけん]",
+      "vi_after": "Gunma",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000072b",
+      "source": "[埼玉県/さいたまけん]",
+      "vi_after": "Saitama",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000074a",
+      "source": "[千葉県/ちばけん]",
+      "vi_after": "Chiba",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000763",
+      "source": "[東京都/とうきょうと]",
+      "vi_after": "Tokyo",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000782",
+      "source": "[神奈川県/かながわけん]",
+      "vi_after": "Kanagawa",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000007a4",
+      "source": "[新潟県/にいがたけん]",
+      "vi_after": "Niigata",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000007c3",
+      "source": "[富山県/とやまけん]",
+      "vi_after": "Toyama",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000007df",
+      "source": "[石川県/いしかわけん]",
+      "vi_after": "Ishikawa",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000007fe",
+      "source": "[福井県/ふくいけん]",
+      "vi_after": "Fukui",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000081a",
+      "source": "[山梨県/やまなしけん]",
+      "vi_after": "Yamanashi",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000839",
+      "source": "[長野県/ながのけん]",
+      "vi_after": "Nagano",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000855",
+      "source": "[岐阜県/ぎふけん]",
+      "vi_after": "Gifu",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000086e",
+      "source": "[静岡県/しずおかけん]",
+      "vi_after": "Shizuoka",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000088d",
+      "source": "[愛知県/あいちけん]",
+      "vi_after": "Aichi",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000008a9",
+      "source": "[三重県/みえけん]",
+      "vi_after": "Mie",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000008c2",
+      "source": "[滋賀県/しがけん]",
+      "vi_after": "Shiga",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000008db",
+      "source": "[京都府/きょうとふ]",
+      "vi_after": "Kyoto",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000008f7",
+      "source": "[大阪府/おおさかふ]",
+      "vi_after": "Osaka",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000913",
+      "source": "[兵庫県/ひょうごけん]",
+      "vi_after": "Hyogo",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000932",
+      "source": "[奈良県/ならけん]",
+      "vi_after": "Nara",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000094b",
+      "source": "[和歌山県/わかやまけん]",
+      "vi_after": "Wakayama",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000096d",
+      "source": "[鳥取県/とっとりけん]",
+      "vi_after": "Tottori",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000098c",
+      "source": "[島根県/しまねけん]",
+      "vi_after": "Shimane",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000009a8",
+      "source": "[岡山県/おかやまけん]",
+      "vi_after": "Okayama",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000009c7",
+      "source": "[広島県/ひろしまけん]",
+      "vi_after": "Hiroshima",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000009e6",
+      "source": "[山口県/やまぐちけん]",
+      "vi_after": "Yamaguchi",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a05",
+      "source": "[徳島県/とくしまけん]",
+      "vi_after": "Tokushima",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a24",
+      "source": "[香川県/かがわけん]",
+      "vi_after": "Kagawa",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a40",
+      "source": "[愛媛県/えひめけん]",
+      "vi_after": "Ehime",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a5c",
+      "source": "[高知県/こうちけん]",
+      "vi_after": "Kochi",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a78",
+      "source": "[福岡県/ふくおかけん]",
+      "vi_after": "Fukuoka",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a97",
+      "source": "[佐賀県/さがけん]",
+      "vi_after": "Saga",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000ab0",
+      "source": "[長崎県/ながさきけん]",
+      "vi_after": "Nagasaki",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000acf",
+      "source": "[熊本県/くまもとけん]",
+      "vi_after": "Kumamoto",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000aee",
+      "source": "[大分県/おおいたけん]",
+      "vi_after": "Oita",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000b0d",
+      "source": "[宮崎県/みやざきけん]",
+      "vi_after": "Miyazaki",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000b2c",
+      "source": "[鹿児島県/かごしまけん]",
+      "vi_after": "Kagoshima",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000b4e",
+      "source": "[沖縄県/おきなわけん]",
+      "vi_after": "Okinawa",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000bd0",
+      "source": "フレンチトースター[城下町/じょうかまち]",
+      "vi_after": "Tutti-Frutti",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000c0a",
+      "source": "キングオイスターシティ",
+      "vi_after": "Metrufflis",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000c2c",
+      "source": "ドラゴン[少林寺/しょうりんじ]",
+      "vi_after": "Chowlin Temple",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000d45",
+      "source": "お[父/とう]さん",
+      "vi_after": "Cha",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000f59",
+      "source": "アイドル",
+      "vi_after": "Idol",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000010d5",
+      "source": "[赤/あか]ちゃん",
+      "vi_after": "Em bé",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000110b",
+      "source": "[赤/あか]ずきん[４８/フォーティーエイト]",
+      "vi_after": "Red Riding Hood 48",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00001145",
+      "source": "[忍者/にんじゃ]",
+      "vi_after": "Ninja",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000011b8",
+      "source": "デュエリスト",
+      "vi_after": "Duelist",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000011cb",
+      "source": "[妖怪/ようかい]",
+      "vi_after": "Yokai",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000126f",
+      "source": "メローラー",
+      "vi_after": "Fan Melonia",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000142e",
+      "source": "カラオケ",
+      "vi_after": "Karaoke",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000014e4",
+      "source": "ギター",
+      "vi_after": "Guitar",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000014f8",
+      "source": "ピアノ",
+      "vi_after": "Piano",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000016cb",
+      "source": "コスプレ",
+      "vi_after": "Cosplay",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00001a7e",
+      "source": "ロボットだ",
+      "vi_after": "Là robot",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00002fe6",
+      "source": "コロッケ！",
+      "vi_after": "Croquette!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000308b",
+      "source": "[釜/かま]メシ！",
+      "vi_after": "Kamameshi!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000030e2",
+      "source": "トマト！",
+      "vi_after": "Cà chua!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000313e",
+      "source": "おでん！",
+      "vi_after": "Oden!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/config_menu_text.cfg.bin@pool00000013",
+      "source": "Chat",
+      "vi_after": "Chat",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/config_menu_text.cfg.bin@pool0000003a",
+      "source": "Camera",
+      "vi_after": "Camera",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/config_menu_text.cfg.bin@pool00000041",
+      "source": "Boss camera",
+      "vi_after": "Camera Boss",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00000000",
+      "source": "DC rank <RANK>",
+      "vi_after": "DC Rank <RANK>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00002d69",
+      "source": "Complete slipper camp!",
+      "vi_after": "Hoàn thành khóa huấn luyện dép!",
+      "decision": "edited"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00000000",
+      "source": "[Ｔ/ティー]ランク　<RANK>",
+      "vi_after": "T Rank <RANK>",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000a01",
+      "source": "ジャラ",
+      "vi_after": "Jara",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000a0b",
+      "source": "スナック",
+      "vi_after": "Snack",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000ef4",
+      "source": "レベルあげよう！",
+      "vi_after": "Cày Level nào!",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000001b4",
+      "source": "マナのしずくとマナチャージ",
+      "vi_after": "Mana Drop và Mana Charge",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool000008da",
+      "source": "Jara",
+      "vi_after": "Jara",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool000008df",
+      "source": "Snacks",
+      "vi_after": "Snack",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_result_text.cfg.bin@pool0000001d",
+      "source": "  Buster :",
+      "vi_after": "  Buster:",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_result_text.cfg.bin@pool00000034",
+      "source": "Skill :",
+      "vi_after": "Skill:",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/download_menu_text.cfg.bin@pool00000a2b",
+      "source": "Purchase downloadable content.",
+      "vi_after": "Mua DLC.",
+      "decision": "candidate_only_no_automatic_change"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000003e2",
+      "source": "Jara bursts!",
+      "vi_after": "Jara Burst!",
+      "decision": "candidate_only_no_automatic_change"
+    }
+  ],
+  "linebreak_difference_samples": [
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool000000ae",
+      "source": "この[先/さき]にある[大/おお]きな[塔/とう]が\\nビネガーパレスなんだ！",
+      "vi": "Tòa tháp lớn phía trước chính là The Distillery đấy!"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool0000010e",
+      "source": "あの[子/こ]は　[目/め]を[離/はな]すと\\nすぐにどっかに[行/い]っちゃうんだから",
+      "vi": "Con bé ấy cứ rời mắt một chút là chạy biến đi đâu mất!"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool00000294",
+      "source": "[石油/せきゆ]が[出/で]るところが\\nこのあたりにあるらしいぞ！",
+      "vi": "Nghe đồn quanh đây có chỗ khai thác được dầu mỏ đấy!"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool000002eb",
+      "source": "しかし　それはあくまでも\\nうわさだからなぁ～",
+      "vi": "Nhưng mà... mới chỉ là lời đồn thôi nhé~"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool0000032d",
+      "source": "それが　[本当/ほんとう]なら\\n[更/さら]に[大金/おおがね][持/も]ちになってしまうな！",
+      "vi": "Nếu là thật, ta lại càng giàu nứt vách rồi!"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool000004de",
+      "source": "[休/やす]みの[日/ひ]はここで\\nゆっくりすることにしてるんだ",
+      "vi": "Ngày nghỉ tôi thường đến đây thư giãn cho thong thả."
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool00000532",
+      "source": "[散歩/さんぽ]は[心/こころ]が[洗/あら]われるようで\\nとても[気持/きも]ちがいいのよね！",
+      "vi": "Đi dạo thấy đầu óc nhẹ tênh, dễ chịu cực kỳ!"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool00000653",
+      "source": "おぉ～　[近場/ちかば]で[電車/でんしゃ]を[見/み]ると\\nやっぱり　[迫力/はくりょく]があるな！！",
+      "vi": "Ồ~ Đứng gần ngắm tàu chạy mới thấy đã mắt thật!!"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool000006d7",
+      "source": "ヨツコシデパートなら\\n[大抵/たいてい]のものが[揃/そろ]えられるわよ",
+      "vi": "Đến Yotsukoshi Department Store là gần như mua được đủ thứ đấy!"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000000",
+      "source": "[子/こ]どもたちのいない　[２人/ふたり]きりの\\nデートなんて　[久/ひさ]しぶりだね",
+      "vi": "Lâu lắm rồi hai vợ chồng mình mới có buổi hẹn hò riêng, không có lũ trẻ nhỉ?"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000072",
+      "source": "ヨツコシデパートで\\nキミに　[何/なに]かプレゼントしたいな",
+      "vi": "Anh muốn mua tặng em món gì đó ở Yotsukoshi Department Store."
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool000000c6",
+      "source": "プレゼントしたいだなんて…\\nまあ…あなたったら…♥",
+      "vi": "Anh còn định mua quà cho em nữa à... Trời ơi, anh này... ♥"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000111",
+      "source": "…あなたの[最初/さいしょ]のプレゼントも\\nあのデパートの　お[洋服/ようふく]でしたね",
+      "vi": "...Món quà đầu tiên anh tặng em cũng là bộ quần áo mua ở cửa hàng ấy nhỉ."
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000189",
+      "source": "ここに[来/き]たときは\\n[電車/でんしゃ]を[見/み]るのが　[楽/たの]しみなんだ",
+      "vi": "Mỗi lần đến đây, tôi đều háo hức được ngắm tàu chạy."
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool000001f2",
+      "source": "[走/はし]る[電車/でんしゃ]は　[同/おな]じでも\\n[乗/の]っている[人/ひと]は　[変/か]わるからね",
+      "vi": "Tàu thì vẫn chạy tuyến ấy, nhưng hành khách lại thay đổi mỗi ngày."
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000273",
+      "source": "いつ[見/み]ても　ハデな[建物/たてもの]だなァ…\\n…ん？あれは[何/なに]かって？",
+      "vi": "Tòa nhà kia lúc nào trông cũng phô trương ghê... Hửm? Hỏi đó là gì à?"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool000002e2",
+      "source": "あの[建物/たてもの]は『ビネガーパレス』…\\nビネガーエンタープライズ[本社/ほんしゃ]さ",
+      "vi": "Đó là The Distillery... trụ sở chính của Vinegar Enterprise đấy."
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool0000035d",
+      "source": "んも～　あの[子/こ]ったら…\\nすぐ　どこかに[行/い]って[困/こま]るわ…",
+      "vi": "Trời ơi, con bé này... Cứ chớp mắt một cái là chạy đâu mất tiêu!"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool000003c0",
+      "source": "また　[大好/だいす]きな[電車/でんしゃ]でも\\n[見/み]てるのかしら…？",
+      "vi": "Chắc lại đi ngắm tàu hỏa mà nó mê tít rồi chứ gì...?"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000420",
+      "source": "あの　でんしゃは　\\nどこに　[行/い]くのかなあ？",
+      "vi": "Không biết đoàn tàu kia sẽ đi đâu nhỉ?"
+    }
+  ],
+  "remaining": [
+    "Recover POLISH 028 (173 local edits; not assumed merged).",
+    "Verify character names Emily, Glace, Doran from matching localized character/scene assets.",
+    "Verify Start Quest button label and font/renderer including full-width punctuation and test captions.",
+    "Export guarded JSONL through existing Python applier; validate against original CFG, pilot, font and runtime."
+  ]
+}
