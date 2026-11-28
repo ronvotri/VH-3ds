@@ -1,0 +1,778 @@
+{
+  "format": "snack-world-translation-overlay-v1",
+  "checkpoint": "FINAL POLISH 030 — repeated scene and Help consistency",
+  "base_commit": "852e986c26adc3788c1d97426cef760bff6b731b",
+  "base_dataset": "QA049_FULL_32067.jsonl",
+  "base_dataset_sha256_from_snapshot_readme": "77c11605dc8e6b8b2b452892652afdc38a2b215ba7620acce44c07d98e191809",
+  "requires_prior_overlays": [
+    "../FINAL_POLISH_029/qa049_overlay.json",
+    "../FINAL_POLISH_029/ui_consistency_overlay.json"
+  ],
+  "instructions": "Chỉ sửa vi theo guard id/source/raw_hex/old_vi; nếu khớp vi mới và nguồn thì bỏ qua. Không ghi đè xung đột. Không thay metadata, raw_hex, tag, token, escape, số hoặc xuống dòng hiện có. Chưa đối chiếu POLISH 028; không phải patch chạy được.",
+  "stats": {
+    "total_ids": 32067,
+    "prior_applied": 129,
+    "modified_ids": 67,
+    "base": 46,
+    "update": 21,
+    "unique_ids_across_029_030": 196,
+    "variant_groups_before": 171,
+    "variant_groups_after": 109,
+    "groups_resolved": 62,
+    "help_modified_ids": 30,
+    "skipped_signature_mismatches": 8,
+    "qa": {
+      "dataset_entry_crc": true,
+      "prior_guards_match": true,
+      "unique_ids": true,
+      "only_vi_changes": true,
+      "modified_target_token_number_escape_newline_signature_unchanged": true,
+      "source_tags_placeholders_numbers_match_for_modified_rows": true,
+      "nfc_modified_rows": true
+    }
+  },
+  "patch": [
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000000",
+      "raw_hex": "476f20746f20746f776e20776974682074686520746f776e206d617021",
+      "source": "Go to town with the town map!",
+      "old_vi": "Vi vu khắp phố với bản đồ!",
+      "vi": "Dạo phố bằng bản đồ thị trấn!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool0000001e",
+      "raw_hex": "53636f726573206f662073746f72657320746f206772616220676f6f6469657321",
+      "source": "Scores of stores to grab goodies!",
+      "old_vi": "Tha hồ mua sắm tại các cửa hàng!",
+      "vi": "Tha hồ săn đồ xịn ở các cửa hàng!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000040",
+      "raw_hex": "44726f7020696e206f6e2047656c6174746f2065766572792073696e676c652064617921",
+      "source": "Drop in on Gelatto every single day!",
+      "old_vi": "Ghé Gelatto mỗi ngày nhé!",
+      "vi": "Ghé Gelatto mỗi ngày!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool00000065",
+      "raw_hex": "436f6c6c61626f726174652077697468206f7468657220637261776c65727321",
+      "source": "Collaborate with other crawlers!",
+      "old_vi": "Hợp tác cùng các nhà thám hiểm!",
+      "vi": "Lập đội cùng các nhà thám hiểm!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000000aa",
+      "raw_hex": "5461636b6c696e672071756573747320776974682074726176656c65727321",
+      "source": "Tackling quests with travelers!",
+      "old_vi": "Làm Quest cùng các lữ khách!",
+      "vi": "Làm Quest cùng lữ khách!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000000cb",
+      "raw_hex": "4a756d626f206a617261206d6167696320776974682053616d20576974636821",
+      "source": "Jumbo jara magic with Sam Witch!",
+      "old_vi": "Phép Jara cỡ lớn của Sam Witch!",
+      "vi": "Phép thuật Jumbo Jara của Sam Witch!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool0000010a",
+      "raw_hex": "4d616b656f766572206d61646e6573732120412077686f6c65206e657720796f7521",
+      "source": "Makeover madness! A whole new you!",
+      "old_vi": "Lột xác với Makeover Magic!",
+      "vi": "Lột xác! Diện mạo hoàn toàn mới!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool0000012d",
+      "raw_hex": "476574206f6e20746865207269676874206765617221",
+      "source": "Get on the right gear!",
+      "old_vi": "Mặc đúng đồ, đánh đúng bài!",
+      "vi": "Chọn trang bị phù hợp!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000144",
+      "raw_hex": "53616d6520676561722c20646966666572656e74206162696c697469657321",
+      "source": "Same gear, different abilities!",
+      "old_vi": "Cùng trang bị, khác khả năng!",
+      "vi": "Cùng trang bị, khác Ability!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000164",
+      "raw_hex": "4661627269636174696f6e20666f722066616220646566656e736521",
+      "source": "Fabrication for fab defense!",
+      "old_vi": "Chế đồ xịn để thủ vững!",
+      "vi": "Fabrication: chế đồ tăng phòng thủ!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000001c1",
+      "raw_hex": "4b65657020616e20657965206f6e2063757272656e742066617368696f6e207472656e647321",
+      "source": "Keep an eye on current fashion trends!",
+      "old_vi": "Theo dõi xu hướng thời trang!",
+      "vi": "Bắt trend thời trang!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000001be",
+      "raw_hex": "4b65657020616e20657965206f6e2063757272656e742066617368696f6e207472656e647321",
+      "source": "Keep an eye on current fashion trends!",
+      "old_vi": "Bắt trend thời trang hiện tại!",
+      "vi": "Bắt trend thời trang!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000001e5",
+      "raw_hex": "50657266656374696e6720757365206f662074686520506f7274616c20617070",
+      "source": "Perfecting use of the Portal app",
+      "old_vi": "Dùng ứng dụng Portal như cao thủ",
+      "vi": "Dùng thành thạo app Portal",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool00000209",
+      "raw_hex": "506c6179696e6720776974682074686520467269656e647320617070",
+      "source": "Playing with the Friends app",
+      "old_vi": "Khám phá app Friends",
+      "vi": "Làm quen với app Friends",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000206",
+      "raw_hex": "506c6179696e6720776974682074686520467269656e647320617070",
+      "source": "Playing with the Friends app",
+      "old_vi": "Làm quen với ứng dụng Friends",
+      "vi": "Làm quen với app Friends",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool00000247",
+      "raw_hex": "506172747920736e61636b733a2057686f20746f20696e7669746521",
+      "source": "Party snacks: Who to invite!",
+      "old_vi": "Party Snack: mời ai vào đội?",
+      "vi": "Party Snack: Mời ai vào đội?",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000002ec",
+      "raw_hex": "4175746f2d65717569703a2044756e67656f6e20637261776c696e67206d616465206561737921",
+      "source": "Auto-equip: Dungeon crawling made easy!",
+      "old_vi": "Auto-equip: Đi dungeon nhàn tênh!",
+      "vi": "Auto-equip: khám phá Dungeon dễ hơn!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool0000031e",
+      "raw_hex": "446f6e2774206469732074686520647265737320636f6465206f6e2071756573747321",
+      "source": "Don't dis the dress code on quests!",
+      "old_vi": "Đừng quên dress code của Quest!",
+      "vi": "Đi Quest nhớ mặc đúng dress code!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000338",
+      "raw_hex": "54616b6520726571756573747320666f72207375622d717565737420616374696f6e21",
+      "source": "Take requests for sub-quest action!",
+      "old_vi": "Nhận yêu cầu làm Quest phụ!",
+      "vi": "Nhận yêu cầu Sub-Quest!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool0000035c",
+      "raw_hex": "416363657074207468652073696465207175657374206368616c6c656e676521",
+      "source": "Accept the side quest challenge!",
+      "old_vi": "Nhận thử thách Quest phụ!",
+      "vi": "Thử sức với Side Quest!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool00000387",
+      "raw_hex": "436f6e71756572207175657374696e672062617369637321",
+      "source": "Conquer questing basics!",
+      "old_vi": "Kiến thức Quest cơ bản!",
+      "vi": "Nắm vững kiến thức Quest cơ bản!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000396",
+      "raw_hex": "426174746c652079696e2d79616e673a204f6666656e736520616e6420646566656e7365",
+      "source": "Battle yin-yang: Offense and defense",
+      "old_vi": "Âm dương chiến đấu: Công và thủ",
+      "vi": "Chiến đấu: tấn công và phòng thủ",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000003c5",
+      "raw_hex": "4a696720796f7572206a61726120746f206d6174636820746865206f70706f736974696f6e21",
+      "source": "Jig your jara to match the opposition!",
+      "old_vi": "Đổi Jara phù hợp với đối thủ!",
+      "vi": "Đổi Jara cho hợp đối thủ!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000003ef",
+      "raw_hex": "546f6e6963732c20636f6c6f676e65732c20616e642074686569722065666665637473",
+      "source": "Tonics, colognes, and their effects",
+      "old_vi": "Tonic, Cologne và hiệu quả",
+      "vi": "Tonic, Cologne và hiệu ứng",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000413",
+      "raw_hex": "4272696e672066616c6c656e20616c6c696573206261636b2066726f6d20746865206272696e6b21",
+      "source": "Bring fallen allies back from the brink!",
+      "old_vi": "Cứu đồng đội gục ngã trở lại trận!",
+      "vi": "Cứu đồng đội bị gục!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool0000047c",
+      "raw_hex": "50686f746f206f70706f7274756e69746965733a20536e61636b2073686f7473",
+      "source": "Photo opportunities: Snack shots",
+      "old_vi": "Cơ hội chụp hình: Snack Shot",
+      "vi": "Chụp ảnh: Snack Shot",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000004ec",
+      "raw_hex": "52616e646f6d2064756e67656f6e733f205261646963616c21",
+      "source": "Random dungeons? Radical!",
+      "old_vi": "Dungeon ngẫu nhiên, khám phá thôi!",
+      "vi": "Dungeon ngẫu nhiên? Quá đã!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000004d3",
+      "raw_hex": "54686520756c74696d6174652064726167286f6e29206765617221",
+      "source": "The ultimate drag(on) gear!",
+      "old_vi": "Trang bị rồng đỉnh của chóp!",
+      "vi": "Trang bị Dragon tối thượng!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool0000053b",
+      "raw_hex": "5761746368206f757420666f722077696c7920747261707321",
+      "source": "Watch out for wily traps!",
+      "old_vi": "Coi chừng bẫy hiểm!",
+      "vi": "Coi chừng bẫy hiểm hóc!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool00000508",
+      "raw_hex": "5761746368206f757420666f722077696c7920747261707321",
+      "source": "Watch out for wily traps!",
+      "old_vi": "Coi chừng mấy cái bẫy hiểm hóc!",
+      "vi": "Coi chừng bẫy hiểm hóc!",
+      "reason": [
+        "Đồng nhất tiêu đề Help giữa hai file, giữ thuật ngữ gameplay"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_0600_ja.cfg.bin@pool0000099f",
+      "raw_hex": "3c50562363763030323230305f7030373e3c4542493e4e455645523c2f453e207374616e6420626568696e64206d6521",
+      "source": "<PV#cv002200_p07><EBI>NEVER</E> stand behind me!",
+      "old_vi": "<PV#cv002200_p07><EBI>TUYỆT ĐỐI ĐỪNG</E> đứng sau lưng tôi!",
+      "vi": "<PV#cv002200_p07><EBI>ĐỪNG BAO GIỜ</E> đứng sau lưng tôi!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool000000dd",
+      "raw_hex": "4865792c206261636b206d6520757020686572652c5c6e776f756c642079613f3c53454c383033312f303e",
+      "source": "Hey, back me up here,\\nwould ya?<SEL8031/0>",
+      "old_vi": "Này, giúp tôi nói một câu đi chứ!<SEL8031/0>",
+      "vi": "Này, nói đỡ tôi một câu đi chứ!<SEL8031/0>",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool0000016e",
+      "raw_hex": "3c504e414d452d4341503e2c20666f72207468652077696e21205c6e596f7520726f636b21",
+      "source": "<PNAME-CAP>, for the win! \\nYou rock!",
+      "old_vi": "<PNAME-CAP> cứu nguy rồi!\\nCậu tuyệt lắm!",
+      "vi": "<PNAME-CAP> đúng là cứu tinh!\\nCậu tuyệt thật!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000194",
+      "raw_hex": "596f75207468696e6b20736f2c20746f6f2c20646f20796f753f205c6e52696768742c2049276d207265706f7274696e675c6e796f75207468697320696e7374616e7421",
+      "source": "You think so, too, do you? \\nRight, I'm reporting\\nyou this instant!",
+      "old_vi": "Cháu cũng nghĩ vậy à?\\nĐược, ta đi báo lính gác ngay!",
+      "vi": "Cháu cũng bênh cậu ta à?\\nĐược, ta đi báo lính gác ngay!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool00000645",
+      "raw_hex": "596f75206a75737420776169742c20796f756e67206d616e21",
+      "source": "You just wait, young man!",
+      "old_vi": "Cậu cứ đợi đấy!",
+      "vi": "Cậu cứ chờ đấy, chàng trai trẻ!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000088",
+      "raw_hex": "3c50562363763030303830305f7030313e536f2c20502d676e6f636368692d302c206427796f75206b656570205c6e7468696e67732072756e6e696e2720736d6f6f74686c7920666f72205c6e6d65207768696c6520492077617320676f6e652c2075683f",
+      "source": "<PV#cv000800_p01>So, P-gnocchi-0, d'you keep \\nthings runnin' smoothly for \\nme while I was gone, uh?",
+      "old_vi": "<PV#cv000800_p01>Này P-gnocchi-0, lúc tôi vắng mặt\\ncậu vẫn lo mọi việc ổn thỏa chứ?",
+      "vi": "<PV#cv000800_p01>Này P-gnocchi-0, lúc ta đi vắng\\ncậu trông nom cửa hàng ổn cả chứ?",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev09_0450_ja.cfg.bin@pool000000fa",
+      "raw_hex": "4920696e7465726163746564207769746820736f206d616e7920637573746f6d6572732c205c6e6d79206261747465727927732061626f757420746f20646965213c53454c393435322f303e",
+      "source": "I interacted with so many customers, \\nmy battery's about to die!<SEL9452/0>",
+      "old_vi": "Tôi phục vụ nhiều khách đến mức\\npin sắp cạn sạch rồi!<SEL9452/0>",
+      "vi": "Tôi tiếp nhiều khách đến nỗi\\npin sắp cạn luôn!<SEL9452/0>",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000147",
+      "raw_hex": "3c50562363763030313130305f7031353e536865206a7573742075707065642061206772656174205c6e73686f74206f662068657273656c6620776974682068657220686169725c6e696e206120706f6e797461696c2e",
+      "source": "<PV#cv001100_p15>She just upped a great \\nshot of herself with her hair\\nin a ponytail.",
+      "old_vi": "<PV#cv001100_p15>Cô ấy vừa đăng một tấm ảnh rất đẹp,\\ntóc buộc đuôi ngựa đấy!",
+      "vi": "<PV#cv001100_p15>Cô ấy vừa đăng một tấm ảnh\\nbuộc tóc đuôi ngựa đẹp tuyệt!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool0000019f",
+      "raw_hex": "49276d20616c6c2061626f757420746865206865656c206d7973656c662c205c6e62757420746865206e617065206f6620686572206e65636b206b696e64205c6e6f6620646f657320697420666f72206d6520746f6f21",
+      "source": "I'm all about the heel myself, \\nbut the nape of her neck kind \\nof does it for me too!",
+      "old_vi": "Tôi vốn mê gót chân,\\nnhưng gáy cô ấy cũng quyến rũ thật!",
+      "vi": "Tôi thì mê gót chân nhất, nhưng\\nnhìn gáy cô ấy cũng thấy rung rinh!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000264",
+      "raw_hex": "3c50562363763030303830305f7030343e416e6420796f752073617920796f757220626174746572792773205c6e61626f757420746f206469652c206875683f2049206b6e6f77207768617420796f75277665205c6e6265656e20646f696e272c20796f75206c6974746c65207363616d6d657221",
+      "source": "<PV#cv000800_p04>And you say your battery's \\nabout to die, huh? I know what you've \\nbeen doin', you little scammer!",
+      "old_vi": "<PV#cv000800_p04>Thế mà bảo pin sắp cạn hả?\\nTôi biết cậu đã làm gì rồi, đồ láu cá!",
+      "vi": "<PV#cv000800_p04>Thế mà bảo pin sắp cạn hả?\\nTa biết cậu lén làm gì rồi, đồ ranh!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool000002da",
+      "raw_hex": "436f6d65206f6e2c2073686f77206d6520796f7572205c6e62726f7773696e6720686973746f727921",
+      "source": "Come on, show me your \\nbrowsing history!",
+      "old_vi": "Nào, mở lịch sử duyệt web ra xem!",
+      "vi": "Đưa lịch sử duyệt web đây coi!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_1240_ja.cfg.bin@pool00000304",
+      "raw_hex": "3c50562363763030313130305f7031323e566f6963652d7265636f676e6974696f6e2d6661696c7572652e205c6e556e61626c652d746f2d636f6d707574652d73656e74656e63652d6d65616e696e672e",
+      "source": "<PV#cv001100_p12>Voice-recognition-failure. \\nUnable-to-compute-sentence-meaning.",
+      "old_vi": "<PV#cv001100_p12>Nhận-diện-giọng-nói-thất-bại.\\nKhông-thể-hiểu-nội-dung-câu-nói.",
+      "vi": "<PV#cv001100_p12>Nhận-diện-giọng-nói-thất-bại.\\nKhông-thể-xử-lý-ý-nghĩa-câu-nói.",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev04_0300_ja.cfg.bin@pool00000381",
+      "raw_hex": "3c50562363763030313130305f7031323e566f6963652d7265636f676e6974696f6e2d6661696c7572652e205c6e556e61626c652d746f2d636f6d707574652d73656e74656e63652d6d65616e696e672e",
+      "source": "<PV#cv001100_p12>Voice-recognition-failure. \\nUnable-to-compute-sentence-meaning.",
+      "old_vi": "<PV#cv001100_p12>Nhận-diện-giọng-nói-thất-bại.\\nKhông-thể-xử-lý-nghĩa-của-câu.",
+      "vi": "<PV#cv001100_p12>Nhận-diện-giọng-nói-thất-bại.\\nKhông-thể-xử-lý-ý-nghĩa-câu-nói.",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev08_4900_ja.cfg.bin@pool00000465",
+      "raw_hex": "446f2069742120476f206f6e21",
+      "source": "Do it! Go on!",
+      "old_vi": "Làm đi! Nhanh!",
+      "vi": "Làm đi! Nhanh nào!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev90_4080_ja.cfg.bin@pool00000032",
+      "raw_hex": "486168682e2e2e686168682e2e2e205c6e54686f73652074656e7461636c65732e2e2e5c6e4f6f682c2074686f73652074656e7461636c65732e2e2e",
+      "source": "Hahh...hahh... \\nThose tentacles...\\nOoh, those tentacles...",
+      "old_vi": "Hà... hà...\\nMấy cái xúc tu ấy...\\nÔi, xúc tu...",
+      "vi": "Hộc... hộc...\\nMấy cái xúc tu ấy...\\nÔi, xúc tu...",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev09_5300_ja.cfg.bin@pool00000000",
+      "raw_hex": "54696d6520746f206661636520746865206d757369632c20646561647921",
+      "source": "Time to face the music, deady!",
+      "old_vi": "Đến giờ đối mặt với hậu quả rồi, Deady!",
+      "vi": "Đến lúc trả giá rồi, Deady!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool00000134",
+      "raw_hex": "416e6420746865206772616e64207072697a6520746869732074696d6520697320737465616b21205c6e44696420796f75206b6e6f772049206c6f766520737465616b3f205c6e4920646f2e2049206c6f76652069742e204d6d6d2c20737465616b2e2e2e",
+      "source": "And the grand prize this time is steak! \\nDid you know I love steak? \\nI do. I love it. Mmm, steak...",
+      "old_vi": "Giải nhất lần này là bít tết!\\nCậu biết tớ mê bít tết chứ?\\nMê lắm luôn. Mmm, bít tết...",
+      "vi": "Giải nhất lần này là steak!\\nCậu biết tớ mê steak không?\\nMê lắm! Mmm... steak...",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool0000019a",
+      "raw_hex": "416e64206e6f74206a75737420616e7920737465616b2c5c6e6569746865722e20546865792064657363726962652069745c6e6173206120e2809c73756d7074756f7573207369726c6f696ee2809d21",
+      "source": "And not just any steak,\\neither. They describe it\\nas a “sumptuous sirloin”!",
+      "old_vi": "Mà đâu phải bít tết thường!\\nHọ gọi nó là “Sumptuous Sirloin” cơ!",
+      "vi": "Mà không phải steak thường đâu!\\nHọ gọi nó là “Sumptuous Sirloin”!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool000001eb",
+      "raw_hex": "4927766520676f7474612077696e21205c6e4927766520676f7474612068617665207468617420737465616b21",
+      "source": "I've gotta win! \\nI've gotta have that steak!",
+      "old_vi": "Tớ phải thắng!\\nTớ phải có miếng bít tết ấy!",
+      "vi": "Tớ phải thắng!\\nPhải ăn được miếng steak đó!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool00000219",
+      "raw_hex": "6974277320676f696e6720646f776e20696e2074686174205c6e6d6f7574682d7761746572696e672064756e67656f6e2e2e2e",
+      "source": "it's going down in that \\nmouth-watering dungeon...",
+      "old_vi": "Cuộc thi diễn ra trong dungeon\\nngon đến chảy nước miếng này...",
+      "vi": "Cuộc thi diễn ra ở cái dungeon\\nnghe tên đã chảy nước miếng...",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool00000269",
+      "raw_hex": "536f204920776173207468696e6b696e67206d6179626520796f7520636f756c645c6e6265206f6e206d79207465616d3f205768616464617961207361793f205c6e476f206f6e2c20626520612073706f727421",
+      "source": "So I was thinking maybe you could\\nbe on my team? Whaddaya say? \\nGo on, be a sport!",
+      "old_vi": "Thế nên tớ muốn rủ cậu cùng đội.\\nSao nào? Giúp tớ nhé!",
+      "vi": "Tớ muốn rủ cậu vào đội.\\nSao nào? Tham gia với tớ nhé!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool000002be",
+      "raw_hex": "5265616c6c793f205c6e596f75276c6c20646f2069743f",
+      "source": "Really? \\nYou'll do it?",
+      "old_vi": "Thật à? Cậu đồng ý sao?",
+      "vi": "Thật á? Cậu đồng ý sao?",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool000003a6",
+      "raw_hex": "4c657427732067657420726561647920746f5c6e2873746f70206d792062656c6c79292072756d626c65212121",
+      "source": "Let's get ready to\\n(stop my belly) rumble!!!",
+      "old_vi": "Sẵn sàng xung trận nào!!!\\n(Bụng ơi, đừng réo nữa!)",
+      "vi": "Sẵn sàng chiến đấu...\\ncho cái bụng khỏi réo nào!!!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool000003d4",
+      "raw_hex": "4f682e2e2e205c6e4f682c2077656c6c2e",
+      "source": "Oh... \\nOh, well.",
+      "old_vi": "Ồ... vậy à.",
+      "vi": "Ồ... Ừ thì thôi vậy.",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool000003e6",
+      "raw_hex": "4c6574206d65206b6e6f7720696620796f75206368616e6765205c6e796f7572206d696e642074686f7567682c20776f6e277420796f753f",
+      "source": "Let me know if you change \\nyour mind though, won't you?",
+      "old_vi": "Nếu đổi ý thì báo tớ nhé!",
+      "vi": "Nếu đổi ý thì nhớ báo tớ nhé!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev09_5100_ja.cfg.bin@pool00000020",
+      "raw_hex": "49207468696e6b2077652073686f756c64206c6f6f6b20696e20706c61636573205c6e77697468206120676f6f64207669657720746f20737461727420776974682e",
+      "source": "I think we should look in places \\nwith a good view to start with.",
+      "old_vi": "Tôi nghĩ nên bắt đầu tìm\\nở những nơi có tầm nhìn thoáng.",
+      "vi": "Tôi nghĩ trước tiên nên tìm\\nở những nơi có tầm nhìn rộng.",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_3960_ja.cfg.bin@pool00000033",
+      "raw_hex": "4e6f772773206f7572206368616e636521",
+      "source": "Now's our chance!",
+      "old_vi": "Cơ hội tới rồi!",
+      "vi": "Cơ hội đây rồi!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_2500_ja.cfg.bin@pool00000000",
+      "raw_hex": "4f6b61792c20717565737420636f6d706c657465213c50473e596f752772652061742074686520706f696e74205c6e6f6620656e746572696e672074686520476f72676f6e7a6f6c61205275696e73206174206c61737420616e64205c6e6e65757472616c697a696e6720746865206d697373696f6e207461726765742e",
+      "source": "Okay, quest complete!<PG>You're at the point \\nof entering the Gorgonzola Ruins at last and \\nneutralizing the mission target.",
+      "old_vi": "Rồi, hoàn thành Quest!<PG>Cuối cùng cậu cũng có thể\\nvào Gorgonzola Ruins\\nvà vô hiệu hóa mục tiêu nhiệm vụ.",
+      "vi": "Rồi, Quest hoàn thành!<PG>Cuối cùng cậu cũng đã tới lúc\\nvào Gorgonzola Ruins\\nvà hạ mục tiêu nhiệm vụ.",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_2500_ja.cfg.bin@pool000000d8",
+      "raw_hex": "596f75276c6c20626520676f696e6720696e20746f2066616365204d616475736120776974686f7574206d6521",
+      "source": "You'll be going in to face Madusa without me!",
+      "old_vi": "Cậu sẽ phải vào đối mặt với Madusa mà không có ta!",
+      "vi": "Cậu sẽ tự vào đối đầu Madusa mà không có ta!",
+      "reason": [
+        "Cùng câu nguồn trong cụm cảnh lặp; thống nhất nghĩa, giọng hoặc thuật ngữ nếu không đổi mã/xuống dòng"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool0000056f",
+      "raw_hex": "52696768742c206e6f772049276d207265616c6c79206d616421205c6e49276d207265706f7274696e6720796f752073747261696768745c6e746f20746865206b696e67277320677561726420616761696e21",
+      "source": "Right, now I'm really mad! \\nI'm reporting you straight\\nto the king's guard again!",
+      "old_vi": "Đủ rồi, lần này ta tức thật đấy! Ta sẽ báo thẳng cho lính gác nhà vua!",
+      "vi": "Đủ rồi, lần này ta tức thật đấy! Ta sẽ lại báo thẳng cho lính gác nhà vua!",
+      "reason": [
+        "Khôi phục ý again bị thiếu"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/qu060400_quest_text.cfg.bin@pool00000053",
+      "raw_hex": "4578616d696e6520746865207a6f6f6d73746f6e6521",
+      "source": "Examine the zoomstone!",
+      "old_vi": "Kiểm tra Zoomstone!",
+      "vi": "Kiểm tra zoomstone!",
+      "reason": [
+        "Thống nhất cách viết zoomstone trong mục tiêu Quest"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/qu090600_quest_text.cfg.bin@pool0000001d",
+      "raw_hex": "446566656174207468652061747461636b696e6720676f62626c696e272067616e6721",
+      "source": "Defeat the attacking gobblin' gang!",
+      "old_vi": "Đánh bại băng Gobblin đang tấn công!",
+      "vi": "Đánh bại đám Gobblin' đang tấn công!",
+      "reason": [
+        "Giữ nguyên Gobblin' theo câu nguồn"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/qu110200_quest_text.cfg.bin@pool00000000",
+      "raw_hex": "4465666561742074686520476f444956417320696e2074686520646565706573742064657074687321",
+      "source": "Defeat the GoDIVAs in the deepest depths!",
+      "old_vi": "Đánh bại GoDIVAs ở nơi sâu nhất!",
+      "vi": "Hạ GoDIVAs ở khu vực sâu nhất!",
+      "reason": [
+        "Thống nhất mục tiêu Quest đánh bại GoDIVAs"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00003ddd",
+      "raw_hex": "4465666561742046616c676f6e21",
+      "source": "Defeat Falgon!",
+      "old_vi": "Hạ Falgon!",
+      "vi": "Đánh bại Falgon!",
+      "reason": [
+        "Đồng nhất mục tiêu Quest và menu"
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000615b",
+      "raw_hex": "446566656174204461726b2046616c6772696d21",
+      "source": "Defeat Dark Falgrim!",
+      "old_vi": "Hạ Dark Falgrim!",
+      "vi": "Đánh bại Dark Falgrim!",
+      "reason": [
+        "Đồng nhất mục tiêu Quest và menu"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool000016e5",
+      "raw_hex": "5be5a4a9e78b97e78e8b2fe381a6e38293e38190e3818ae381865d",
+      "source": "[天狗王/てんぐおう]",
+      "old_vi": "Schnozzle Schemozzles",
+      "vi": "Schnozzle Schemozzle",
+      "reason": [
+        "Tên boss số ít khớp tên trong mục tiêu Quest tiếng Anh"
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/music_app_menu_text.cfg.bin@pool00000994",
+      "raw_hex": "e38395e382a7e382a2e383aae383bce382a8e383ace382afe38388e383ade3838be382afe382b9",
+      "source": "フェアリーエレクトロニクス",
+      "old_vi": "Fairy Pon Electronics",
+      "vi": "Fairy Electronics",
+      "reason": [
+        "Tên thương hiệu theo system_text và tài liệu 3DS: Fairy Electronics"
+      ]
+    }
+  ],
+  "review_notes": {
+    "unverified_names": [
+      "Emily",
+      "Glace",
+      "Doran"
+    ],
+    "layout_or_token_skips": [
+      {
+        "i": 51,
+        "id": "base::data/txt/ja/gamedata/ev/ev05_2300_ja.cfg.bin@pool00000000",
+        "old": "Phù, có vẻ bọn mình đã đuổi được lũ tay sai ấy rồi nhỉ?",
+        "proposed": "Phù, xem ra bọn mình\\nđã đuổi được đám lâu la ấy rồi nhỉ?",
+        "reason": "token/number signature"
+      },
+      {
+        "i": 59,
+        "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool00000016",
+        "old": "Cuisino Royale đó! Cậu thi cùng tớ không?",
+        "proposed": "Cuisino Royale sắp diễn ra rồi!\\nCậu tham gia cùng tớ không?",
+        "reason": "token/number signature"
+      },
+      {
+        "i": 60,
+        "id": "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool0000004a",
+        "old": "À, chắc cậu chưa nghe bao giờ. Để tớ giải thích.",
+        "proposed": "Ồ, có lẽ cậu chưa nghe tới.\\nĐể tớ giải thích nhé.",
+        "reason": "token/number signature"
+      },
+      {
+        "i": 61,
+        "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool00000087",
+        "old": "Đó là cuộc thi quy tụ các tín đồ\\nẩm thực khắp nơi, tranh tài\\nđể giành món ngon tuyệt đỉnh.",
+        "proposed": "Đó là cuộc thi quy tụ những người mê ăn\\nkhắp nơi, tranh tài vì món ăn thượng hạng.",
+        "reason": "token/number signature"
+      },
+      {
+        "i": 62,
+        "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool000000da",
+        "old": "Không phải thi nấu, mà thi ĂN!\\nBáo trước nhé, ai cũng thi rất nghiêm túc.",
+        "proposed": "Không phải thi nấu. Thi ăn cơ!\\nNhưng nói trước nhé, ai cũng thi\\nrất nghiêm túc đấy.",
+        "reason": "token/number signature"
+      },
+      {
+        "i": 69,
+        "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool000002d6",
+        "old": "Ôi, cậu tốt bụng quá!\\nTấm lòng cậu rộng\\nnhư sức ăn của tớ vậy!",
+        "proposed": "Ôi, tấm lòng cậu rộng thật đấy!\\nRộng chẳng kém sức ăn của tớ!",
+        "reason": "token/number signature"
+      },
+      {
+        "i": 82,
+        "id": "base::data/txt/ja/gamedata/ev/ev21_1100_ja.cfg.bin@pool00000070",
+        "old": "Nhưng chúng ta còn quẩy sung hơn được nữa, đúng không mọi người?",
+        "proposed": "Nhưng còn có thể reo to hơn nữa,\\nđúng không mọi người?",
+        "reason": "token/number signature"
+      },
+      {
+        "i": 70,
+        "id": "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool00000348",
+        "old": "Muốn thắng phải thi hết sức nhé!\\nTớ phải có được Sumptuous Sirloin!",
+        "proposed": "Muốn thắng phải thi hết sức, cậu bạn ơi!\\nTớ phải có được Sumptuous Sirloin!",
+        "reason": "token/number signature"
+      }
+    ],
+    "context_dependent_examples": [
+      "Skill name vs description",
+      "Movie title vs character name",
+      "Different speakers or contexts",
+      "Different newline layout"
+    ],
+    "brand_reference": "https://gamezet.net/snackworld/7640/"
+  }
+}
