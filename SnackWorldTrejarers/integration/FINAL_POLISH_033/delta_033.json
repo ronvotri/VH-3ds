@@ -1,0 +1,710 @@
+{
+  "checkpoint": "FINAL POLISH 033",
+  "base_commit": "6cd2e7821930bc55937abebb29b0c7f0cc52c883",
+  "stats": {
+    "modified_ids": 70,
+    "overlap_with_prior": 0
+  },
+  "patch": [
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool000009f7",
+      "raw_hex": "5be88db7e789a92fe381abe38282e381a45de3818c5be5a2972fe381b55de38188e3819fe38293e381a7e380805be8a1972fe381bee381a15de381ae5be7a7bbe58b95e794a82fe38184e381a9e38186e38288e381865de381ab5c6e5be8bb8a2fe3818fe3828be381be5de382925be8b2b72fe3818b5de381a3e3819fe38293e381a7e38199e38288efbc81e383afe3838fe3838fefbc81",
+      "source": "[荷物/にもつ]が[増/ふ]えたんで　[街/まち]の[移動用/いどうよう]に\\n[車/くるま]を[買/か]ったんですよ！ワハハ！",
+      "old_vi": "Đồ đạc mua nhiều quá nên tôi tậu luôn chiếc xe để đi lại trong thành phố! Ha ha!",
+      "vi": "Đồ đạc nhiều lên nên tôi tậu xe đi quanh phố! Ha ha!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool000009f7",
+      "raw_hex": "5be88db7e789a92fe381abe38282e381a45de3818c5be5a2972fe381b55de38188e3819fe38293e381a7e380805be8a1972fe381bee381a15de381ae5be7a7bbe58b95e794a82fe38184e381a9e38186e38288e381865de381ab5c6e5be8bb8a2fe3818fe3828be381be5de382925be8b2b72fe3818b5de381a3e3819fe38293e381a7e38199e38288efbc81e383afe3838fe3838fefbc81",
+      "source": "[荷物/にもつ]が[増/ふ]えたんで　[街/まち]の[移動用/いどうよう]に\\n[車/くるま]を[買/か]ったんですよ！ワハハ！",
+      "old_vi": "Đồ đạc mua nhiều quá nên tôi tậu luôn chiếc xe để đi lại trong thành phố! Ha ha!",
+      "vi": "Đồ đạc nhiều lên nên tôi tậu xe đi quanh phố! Ha ha!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool000009f7",
+      "raw_hex": "5be88db7e789a92fe381abe38282e381a45de3818c5be5a2972fe381b55de38188e3819fe38293e381a7e380805be8a1972fe381bee381a15de381ae5be7a7bbe58b95e794a82fe38184e381a9e38186e38288e381865de381ab5c6e5be8bb8a2fe3818fe3828be381be5de382925be8b2b72fe3818b5de381a3e3819fe38293e381a7e38199e38288efbc81e383afe3838fe3838fefbc81",
+      "source": "[荷物/にもつ]が[増/ふ]えたんで　[街/まち]の[移動用/いどうよう]に\\n[車/くるま]を[買/か]ったんですよ！ワハハ！",
+      "old_vi": "Đồ đạc mua nhiều quá nên tôi tậu luôn chiếc xe để đi lại trong thành phố! Ha ha!",
+      "vi": "Đồ đạc nhiều lên nên tôi tậu xe đi quanh phố! Ha ha!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool000009f7",
+      "raw_hex": "5be88db7e789a92fe381abe38282e381a45de3818c5be5a2972fe381b55de38188e3819fe38293e381a7e380805be8a1972fe381bee381a15de381ae5be7a7bbe58b95e794a82fe38184e381a9e38186e38288e381865de381ab5c6e5be8bb8a2fe3818fe3828be381be5de382925be8b2b72fe3818b5de381a3e3819fe38293e381a7e38199e38288efbc81e383afe3838fe3838fefbc81",
+      "source": "[荷物/にもつ]が[増/ふ]えたんで　[街/まち]の[移動用/いどうよう]に\\n[車/くるま]を[買/か]ったんですよ！ワハハ！",
+      "old_vi": "Đồ đạc mua nhiều quá nên tôi tậu luôn chiếc xe để đi lại trong thành phố! Ha ha!",
+      "vi": "Đồ đạc nhiều lên nên tôi tậu xe đi quanh phố! Ha ha!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool000011f8",
+      "raw_hex": "5be88db7e789a92fe381abe38282e381a45de3818c5be5a2972fe381b55de38188e3819fe38293e381a7e380805be8a1972fe381bee381a15de381ae5be7a7bbe58b95e794a82fe38184e381a9e38186e38288e381865de381ab5c6e5be8bb8a2fe3818fe3828be381be5de382925be8b2b72fe3818b5de381a3e3819fe38293e381a7e38199e38288efbc81e383afe3838fe3838fefbc81",
+      "source": "[荷物/にもつ]が[増/ふ]えたんで　[街/まち]の[移動用/いどうよう]に\\n[車/くるま]を[買/か]ったんですよ！ワハハ！",
+      "old_vi": "Đồ đạc mua nhiều quá nên tôi tậu luôn chiếc xe để đi lại trong thành phố! Ha ha!",
+      "vi": "Đồ đạc nhiều lên nên tôi tậu xe đi quanh phố! Ha ha!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool000009f7",
+      "raw_hex": "5be88db7e789a92fe381abe38282e381a45de3818c5be5a2972fe381b55de38188e3819fe38293e381a7e380805be8a1972fe381bee381a15de381ae5be7a7bbe58b95e794a82fe38184e381a9e38186e38288e381865de381ab5c6e5be8bb8a2fe3818fe3828be381be5de382925be8b2b72fe3818b5de381a3e3819fe38293e381a7e38199e38288efbc81e383afe3838fe3838fefbc81",
+      "source": "[荷物/にもつ]が[増/ふ]えたんで　[街/まち]の[移動用/いどうよう]に\\n[車/くるま]を[買/か]ったんですよ！ワハハ！",
+      "old_vi": "Đồ đạc mua nhiều quá nên tôi tậu luôn chiếc xe để đi lại trong thành phố! Ha ha!",
+      "vi": "Đồ đạc nhiều lên nên tôi tậu xe đi quanh phố! Ha ha!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool0000031e",
+      "raw_hex": "e38195e38181efbd9ee381a6e380805be69c80e5bcb72fe38195e38184e3818de38287e381865de381ae5be6bca22fe3818ae381a8e381935de381abe381aae3828be3819fe38281e381ab5c6e5be4bb8ae697a52fe3818de38287e381865de38282e380805be4bfaee8a18c2fe38197e38285e3818ee38287e381865de3818ce38293e381b0e3828be38383e382b9e38288efbd9eefbc81",
+      "source": "さぁ～て　[最強/さいきょう]の[漢/おとこ]になるために\\n[今日/きょう]も　[修行/しゅぎょう]がんばるッスよ～！",
+      "old_vi": "Nào~ Muốn thành nam nhi mạnh nhất thì hôm nay lại phải chăm chỉ luyện tập thôi~!",
+      "vi": "Nào~ Hôm nay lại cố luyện tập để thành nam nhi mạnh nhất~!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool00001163",
+      "raw_hex": "e38195e38181efbd9ee381a6e380805be69c80e5bcb72fe38195e38184e3818de38287e381865de381ae5be6bca22fe3818ae381a8e381935de381abe381aae3828be3819fe38281e381ab5c6e5be4bb8ae697a52fe3818de38287e381865de38282e380805be4bfaee8a18c2fe38197e38285e3818ee38287e381865de3818ce38293e381b0e3828be38383e382b9e38288efbd9eefbc81",
+      "source": "さぁ～て　[最強/さいきょう]の[漢/おとこ]になるために\\n[今日/きょう]も　[修行/しゅぎょう]がんばるッスよ～！",
+      "old_vi": "Nào~ Muốn thành nam nhi mạnh nhất thì hôm nay lại phải chăm chỉ luyện tập thôi~!",
+      "vi": "Nào~ Hôm nay lại cố luyện tập để thành nam nhi mạnh nhất~!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00004ed9",
+      "raw_hex": "5be4bb8a2fe38184e381be5de380805be5908c2fe3818ae381aa5de381985be5a0b4e689802fe381b0e38197e382875de381ab5be7ab8b2fe3819f5de381a3e381a6e38184e3828b5be5a587e8b7a12fe3818de3819be3818d5de280a65c6ee38182e38182e280a6e3839ce382afe38282e381865be6adbb2fe381975de38293e381a7e38282e38184e38184e280a6",
+      "source": "[今/いま]　[同/おな]じ[場所/ばしょ]に[立/た]っている[奇跡/きせき]…\\nああ…ボクもう[死/し]んでもいい…",
+      "old_vi": "Được đứng chung một chỗ thế này đúng là kỳ tích… Ôi… Tớ có chết cũng mãn nguyện…",
+      "vi": "Được đứng cùng chỗ đúng là kỳ tích… Ôi… Tớ chết cũng mãn nguyện…",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00005aaf",
+      "raw_hex": "5be4bb8a2fe38184e381be5de380805be5908c2fe3818ae381aa5de381985be5a0b4e689802fe381b0e38197e382875de381ab5be7ab8b2fe3819f5de381a3e381a6e38184e3828b5be5a587e8b7a12fe3818de3819be3818d5de280a65c6ee38182e38182e280a6e3839ce382afe38282e381865be6adbb2fe381975de38293e381a7e38282e38184e38184e280a6",
+      "source": "[今/いま]　[同/おな]じ[場所/ばしょ]に[立/た]っている[奇跡/きせき]…\\nああ…ボクもう[死/し]んでもいい…",
+      "old_vi": "Được đứng chung một chỗ thế này đúng là kỳ tích… Ôi… Tớ có chết cũng mãn nguyện…",
+      "vi": "Được đứng cùng chỗ đúng là kỳ tích… Ôi… Tớ chết cũng mãn nguyện…",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00005ffb",
+      "raw_hex": "e381a0e3818be382895be4bb8a2fe38184e381be5de381afe38392e3838ae3838ee381a1e38283e382935be68ea82fe3818a5de38197e38195e299a55c6e5be5889de5bf832fe38197e38287e38197e382935de382925be5bf982fe3828fe381995de3828ce381aae38184e381a3e381a6e380805be5a4a7e4ba8b2fe381a0e38184e381985de381a0e3828defbc9f",
+      "source": "だから[今/いま]はヒナノちゃん[推/お]しさ♥\\n[初心/しょしん]を[忘/わす]れないって　[大事/だいじ]だろ？",
+      "old_vi": "Thế nên giờ tớ mê Hinano nhất♥ Giữ vững nhiệt huyết thuở đầu quan trọng lắm chứ!",
+      "vi": "Giờ tớ mê Hinano nhất♥ Quan trọng là không quên thuở ban đầu!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00006bd1",
+      "raw_hex": "e381a0e3818be382895be4bb8a2fe38184e381be5de381afe38392e3838ae3838ee381a1e38283e382935be68ea82fe3818a5de38197e38195e299a55c6e5be5889de5bf832fe38197e38287e38197e382935de382925be5bf982fe3828fe381995de3828ce381aae38184e381a3e381a6e380805be5a4a7e4ba8b2fe381a0e38184e381985de381a0e3828defbc9f",
+      "source": "だから[今/いま]はヒナノちゃん[推/お]しさ♥\\n[初心/しょしん]を[忘/わす]れないって　[大事/だいじ]だろ？",
+      "old_vi": "Thế nên giờ tớ mê Hinano nhất♥ Giữ vững nhiệt huyết thuở đầu quan trọng lắm chứ!",
+      "vi": "Giờ tớ mê Hinano nhất♥ Quan trọng là không quên thuở ban đầu!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool0000202a",
+      "raw_hex": "5be5898d2fe381bee381885de381ab5be8a68b2fe381bf5de3818be38191e3819fe381a8e3818de38288e3828ae38282e38080e3819ae381a3e381a85c6ee3819fe3818fe381bee38197e38184e380805be9a1942fe3818be3818a5de381a4e3818de381abe381aae381a3e3819fe381aee38186",
+      "source": "[前/まえ]に[見/み]かけたときよりも　ずっと\\nたくましい　[顔/かお]つきになったのう",
+      "old_vi": "So với lần trước lão gặp cháu, gương mặt cháu giờ trông rắn rỏi hơn hẳn rồi đấy.",
+      "vi": "So với lần trước lão gặp, nét mặt cháu rắn rỏi hơn hẳn rồi.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool0000202a",
+      "raw_hex": "5be5898d2fe381bee381885de381ab5be8a68b2fe381bf5de3818be38191e3819fe381a8e3818de38288e3828ae38282e38080e3819ae381a3e381a85c6ee3819fe3818fe381bee38197e38184e380805be9a1942fe3818be3818a5de381a4e3818de381abe381aae381a3e3819fe381aee38186",
+      "source": "[前/まえ]に[見/み]かけたときよりも　ずっと\\nたくましい　[顔/かお]つきになったのう",
+      "old_vi": "So với lần trước lão gặp cháu, gương mặt cháu giờ trông rắn rỏi hơn hẳn rồi đấy.",
+      "vi": "So với lần trước lão gặp, nét mặt cháu rắn rỏi hơn hẳn rồi.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool000005c1",
+      "raw_hex": "e38288e3818f5be6b1972fe38182e3819b5de38292e3818be3818de38080e38288e3818f5be9a3af2fe38281e381975de382925be9a39f2fe3818f5de381845c6ee38288e3818f5be79ca02fe381ade382805de3828befbc815be5bcb72fe381a4e382885de381845be794b72fe3818ae381a8e381935de381ae5be98984e589872fe381a6e381a3e3819de3818f5de381a7e38182e3828befbc81",
+      "source": "よく[汗/あせ]をかき　よく[飯/めし]を[食/く]い\\nよく[眠/ねむ]る！[強/つよ]い[男/おとこ]の[鉄則/てっそく]である！",
+      "old_vi": "Tập ra mồ hôi, ăn no, ngủ kỹ! Đó là quy tắc vàng của một người đàn ông mạnh mẽ!",
+      "vi": "Tập đẫm mồ hôi, ăn no, ngủ kỹ! Quy tắc vàng của nam nhi mạnh mẽ!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool000005c1",
+      "raw_hex": "e38288e3818f5be6b1972fe38182e3819b5de38292e3818be3818de38080e38288e3818f5be9a3af2fe38281e381975de382925be9a39f2fe3818f5de381845c6ee38288e3818f5be79ca02fe381ade382805de3828befbc815be5bcb72fe381a4e382885de381845be794b72fe3818ae381a8e381935de381ae5be98984e589872fe381a6e381a3e3819de3818f5de381a7e38182e3828befbc81",
+      "source": "よく[汗/あせ]をかき　よく[飯/めし]を[食/く]い\\nよく[眠/ねむ]る！[強/つよ]い[男/おとこ]の[鉄則/てっそく]である！",
+      "old_vi": "Tập ra mồ hôi, ăn no, ngủ kỹ! Đó là quy tắc vàng của một người đàn ông mạnh mẽ!",
+      "vi": "Tập đẫm mồ hôi, ăn no, ngủ kỹ! Quy tắc vàng của nam nhi mạnh mẽ!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool000005c1",
+      "raw_hex": "e38288e3818f5be6b1972fe38182e3819b5de38292e3818be3818de38080e38288e3818f5be9a3af2fe38281e381975de382925be9a39f2fe3818f5de381845c6ee38288e3818f5be79ca02fe381ade382805de3828befbc815be5bcb72fe381a4e382885de381845be794b72fe3818ae381a8e381935de381ae5be98984e589872fe381a6e381a3e3819de3818f5de381a7e38182e3828befbc81",
+      "source": "よく[汗/あせ]をかき　よく[飯/めし]を[食/く]い\\nよく[眠/ねむ]る！[強/つよ]い[男/おとこ]の[鉄則/てっそく]である！",
+      "old_vi": "Tập ra mồ hôi, ăn no, ngủ kỹ! Đó là quy tắc vàng của một người đàn ông mạnh mẽ!",
+      "vi": "Tập đẫm mồ hôi, ăn no, ngủ kỹ! Quy tắc vàng của nam nhi mạnh mẽ!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001e23",
+      "raw_hex": "e382b7e383b3e38387e383ace383a95be99a8ae995b72fe3819fe38184e381a1e38287e381865de381abe380805be5bc9fe5ad902fe381a7e381975de38184e3828ae38197e381a65c6ee381bfe381a3e381a1e3828ae380805be98d9b2fe3818de3819f5de38188e381a6e38282e38289e381a3e3819fe381aee38195efbc81",
+      "source": "シンデレラ[隊長/たいちょう]に　[弟子/でし]いりして\\nみっちり　[鍛/きた]えてもらったのさ！",
+      "old_vi": "Tôi đã bái đội trưởng Ciderfella làm thầy và được huấn luyện cực kỳ bài bản đó!",
+      "vi": "Tôi bái Commander Ciderfella làm thầy, được rèn cật lực!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001e23",
+      "raw_hex": "e382b7e383b3e38387e383ace383a95be99a8ae995b72fe3819fe38184e381a1e38287e381865de381abe380805be5bc9fe5ad902fe381a7e381975de38184e3828ae38197e381a65c6ee381bfe381a3e381a1e3828ae380805be98d9b2fe3818de3819f5de38188e381a6e38282e38289e381a3e3819fe381aee38195efbc81",
+      "source": "シンデレラ[隊長/たいちょう]に　[弟子/でし]いりして\\nみっちり　[鍛/きた]えてもらったのさ！",
+      "old_vi": "Tôi đã bái đội trưởng Ciderfella làm thầy và được huấn luyện cực kỳ bài bản đó!",
+      "vi": "Tôi bái Commander Ciderfella làm thầy, được rèn cật lực!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool00000d33",
+      "raw_hex": "e381aae38293e381a7e382825be5a4a22fe38286e382815de3818c5be58fb62fe3818be381aa5de38186e38293e381a7e38199e38288e381ade280a65c6e5be585882fe38195e3818d5de381ab5be6b1ba2fe3818d5de38281e381a6e3818ae3818be381aae38184e381a8efbc81",
+      "source": "なんでも[夢/ゆめ]が[叶/かな]うんですよね…\\n[先/さき]に[決/き]めておかないと！",
+      "old_vi": "Điều ước nào cũng thành hiện thực đúng không… Phải nghĩ sẵn điều ước mới được!",
+      "vi": "Ước gì cũng thành hiện thực nhỉ… Phải nghĩ sẵn điều ước thôi!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool000031cb",
+      "raw_hex": "5be8a9b12fe381afe381aa5de381975be590882fe381825de38184e381a75be8a7a3e6b1ba2fe3818be38184e38191e381a45de381a7e3818de3819fe38289e38184e38184e38191e381a95c6ee3819de38293e381aae381abe38080e38186e381bee3818fe38184e3818fe3818be38197e38289e280a6",
+      "source": "[話/はな]し[合/あ]いで[解決/かいけつ]できたらいいけど\\nそんなに　うまくいくかしら…",
+      "old_vi": "Nếu nói chuyện mà giải quyết được thì tốt quá, nhưng liệu có suôn sẻ vậy không…",
+      "vi": "Giải quyết bằng lời nói thì tốt, nhưng liệu có suôn sẻ không…",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool00000e02",
+      "raw_hex": "5be4bfaee8a18c2fe38197e38285e3818ee38287e381865de38282e38184e38184e38191e381a9e38080e3838fe382b25be5928ce5b09a2fe3818ae38197e38287e381865de381ae5c6ee38182e38182e38184e38186e38388e382b3e381af5be8a68be7bf922fe381bfe381aae382895de381a3e381a1e38283e38380e383a1e38288",
+      "source": "[修行/しゅぎょう]もいいけど　ハゲ[和尚/おしょう]の\\nああいうトコは[見習/みなら]っちゃダメよ",
+      "old_vi": "Tu luyện thì tốt, nhưng đừng học cái thói đó của lão Grandmaster đầu trọc nha.",
+      "vi": "Tu luyện thì tốt, đừng học thói đó của lão Grandmaster đầu trọc nha.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool00000b4c",
+      "raw_hex": "5be4bfaee8a18c2fe38197e38285e3818ee38287e381865de38282e38184e38184e38191e381a9e38080e3838fe382b25be5928ce5b09a2fe3818ae38197e38287e381865de381ae5c6ee38182e38182e38184e38186e38388e382b3e381af5be8a68be7bf922fe381bfe381aae382895de381a3e381a1e38283e38380e383a1e38288",
+      "source": "[修行/しゅぎょう]もいいけど　ハゲ[和尚/おしょう]の\\nああいうトコは[見習/みなら]っちゃダメよ",
+      "old_vi": "Tu luyện thì tốt, nhưng đừng học cái thói đó của lão Grandmaster đầu trọc nha.",
+      "vi": "Tu luyện thì tốt, đừng học thói đó của lão Grandmaster đầu trọc nha.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool00000000",
+      "raw_hex": "5be88081e88ba5e794b7e5a5b32fe3828de38186e381abe38283e3818fe381aae38293e381abe382875de38292e380805be5958f2fe381a85de3828fe3819aefbc815c6e5be4bb8a2fe38184e381be5de380805be8a9b1e9a18c2fe3828fe381a0e381845de381aee3808e5be7a9b6e6a5b5e4bf9de6b9bf2fe3818de38285e38186e3818de38287e3818fe381bbe38197e381a45de382afe383aae383bce383a0e3808fe280a6",
+      "source": "[老若男女/ろうにゃくなんにょ]を　[問/と]わず！\\n[今/いま]　[話題/わだい]の『[究極保湿/きゅうきょくほしつ]クリーム』…",
+      "old_vi": "Già trẻ, trai gái đều mê! Sản phẩm đang gây sốt: “Ultimate Moisturizing Cream”…",
+      "vi": "Già trẻ, trai gái đều mê! Đang gây sốt: “Ultimate Moisturizing Cream”…",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool00000000",
+      "raw_hex": "5be88081e88ba5e794b7e5a5b32fe3828de38186e381abe38283e3818fe381aae38293e381abe382875de38292e380805be5958f2fe381a85de3828fe3819aefbc815c6e5be4bb8a2fe38184e381be5de380805be8a9b1e9a18c2fe3828fe381a0e381845de381aee3808e5be7a9b6e6a5b5e4bf9de6b9bf2fe3818de38285e38186e3818de38287e3818fe381bbe38197e381a45de382afe383aae383bce383a0e3808fe280a6",
+      "source": "[老若男女/ろうにゃくなんにょ]を　[問/と]わず！\\n[今/いま]　[話題/わだい]の『[究極保湿/きゅうきょくほしつ]クリーム』…",
+      "old_vi": "Già trẻ, trai gái đều mê! Sản phẩm đang gây sốt: “Ultimate Moisturizing Cream”…",
+      "vi": "Già trẻ, trai gái đều mê! Đang gây sốt: “Ultimate Moisturizing Cream”…",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00005677",
+      "raw_hex": "e38193e381ae5be5898d2fe381bee381885de381aee38080e38386e383ace383935be795aae7b5842fe381b0e38293e38190e381bf5de381a7e38195efbc815c6ee3819fe3818fe381bee38197e381845be4baba2fe381b2e381a85de3818c5be5a5bd2fe381995de3818de381a3e381a6e280a6",
+      "source": "この[前/まえ]の　テレビ[番組/ばんぐみ]でさ！\\nたくましい[人/ひと]が[好/す]きって…",
+      "old_vi": "Trong chương trình truyền hình hôm trước ấy! Cậu bảo thích người khỏe khoắn…",
+      "vi": "Trên TV hôm trước ấy! Cậu bảo thích người khỏe khoắn…",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool0000624d",
+      "raw_hex": "e38193e381ae5be5898d2fe381bee381885de381aee38080e38386e383ace383935be795aae7b5842fe381b0e38293e38190e381bf5de381a7e38195efbc815c6ee3819fe3818fe381bee38197e381845be4baba2fe381b2e381a85de3818c5be5a5bd2fe381995de3818de381a3e381a6e280a6",
+      "source": "この[前/まえ]の　テレビ[番組/ばんぐみ]でさ！\\nたくましい[人/ひと]が[好/す]きって…",
+      "old_vi": "Trong chương trình truyền hình hôm trước ấy! Cậu bảo thích người khỏe khoắn…",
+      "vi": "Trên TV hôm trước ấy! Cậu bảo thích người khỏe khoắn…",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c11_0.00.00.cfg.bin@pool000000da",
+      "raw_hex": "5be7a7812fe3828fe3819fe381975de382825be5a8982fe38280e38199e382815de38282e38080e38193e381ae5be8a1972fe381bee381a15de381ab5be69785e8a18c2fe3828ae38287e38193e381865de381ab5be69da52fe3818d5de381a65c6ee381afe38198e38281e381a6e380805be5a4aae999bd2fe3819fe38184e38288e381865de382925be8a68b2fe381bf5de3819fe381aee38288efbc81",
+      "source": "[私/わたし]も[娘/むすめ]も　この[街/まち]に[旅行/りょこう]に[来/き]て\\nはじめて　[太陽/たいよう]を[見/み]たのよ！",
+      "old_vi": "Hai mẹ con tôi đến thành phố này du lịch mới lần đầu được thấy mặt trời đấy!",
+      "vi": "Hai mẹ con tôi lần đầu thấy mặt trời khi đến đây du lịch đấy!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c11_0.00.00.cfg.bin@pool00000257",
+      "raw_hex": "5be7b58ce6b8882fe38191e38184e38196e381845de3818ce38184e3828de38184e3828de381a85be5a4892fe3818b5de3828fe381a3e3819f5be996a2e4bf822fe3818be38293e38191e381845de381a75c6ee38193e381a3e381a1e381abe380805be8bba2e58ba42fe381a6e38293e3818de382935de381abe381aae3828ae3819de38186e381aae38293e381a0",
+      "source": "[経済/けいざい]がいろいろと[変/か]わった[関係/かんけい]で\\nこっちに　[転勤/てんきん]になりそうなんだ",
+      "old_vi": "Do kinh tế có nhiều thay đổi, có lẽ tôi sẽ được điều chuyển công tác tới đây.",
+      "vi": "Kinh tế đổi thay, chắc tôi sắp được chuyển công tác tới đây.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000046d2",
+      "raw_hex": "e382a2e382abe3839fe381a1e38283e38293efbc81e382ade3839fe381aee38184e381a4e381a7e382825c6ee3818ce38293e381b0e3828a5be5b18b2fe382845de381aae381a8e38193e3828de3818ce380805be5a5bd2fe381995de3818de381a0efbc81efbc81",
+      "source": "アカミちゃん！キミのいつでも\\nがんばり[屋/や]なところが　[好/す]きだ！！",
+      "old_vi": "Ginja Spicy ơi! Tớ thích nhất cái tính lúc nào cũng cố gắng hết mình của cậu!!",
+      "vi": "Ginja Spicy ơi! Tớ thích cái tính luôn cố hết mình của cậu!!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000052a8",
+      "raw_hex": "e382a2e382abe3839fe381a1e38283e38293efbc81e382ade3839fe381aee38184e381a4e381a7e382825c6ee3818ce38293e381b0e3828a5be5b18b2fe382845de381aae381a8e38193e3828de3818ce380805be5a5bd2fe381995de3818de381a0efbc81efbc81",
+      "source": "アカミちゃん！キミのいつでも\\nがんばり[屋/や]なところが　[好/す]きだ！！",
+      "old_vi": "Ginja Spicy ơi! Tớ thích nhất cái tính lúc nào cũng cố gắng hết mình của cậu!!",
+      "vi": "Ginja Spicy ơi! Tớ thích cái tính luôn cố hết mình của cậu!!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000001ce",
+      "raw_hex": "e38199e381b0e38284e381845be5afbee5bf9c2fe3819fe38184e3818ae381865de381a7e38080e38199e381a7e381ab5c6e5be5958fe9a18c2fe38282e38293e381a0e381845de381afe380805be8a7a3e6b1ba2fe3818be38184e38191e381a45de38197e381a4e381a4e38182e3828be38288e38186e38198e38283e381ae",
+      "source": "すばやい[対応/たいおう]で　すでに\\n[問題/もんだい]は　[解決/かいけつ]しつつあるようじゃの",
+      "old_vi": "Nhưng nhờ ứng phó nhanh chóng, xem ra mọi chuyện đang dần được giải quyết rồi.",
+      "vi": "Nhờ ứng phó nhanh, xem ra mọi chuyện đang dần được giải quyết rồi.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000001ce",
+      "raw_hex": "e38199e381b0e38284e381845be5afbee5bf9c2fe3819fe38184e3818ae381865de381a7e38080e38199e381a7e381ab5c6e5be5958fe9a18c2fe38282e38293e381a0e381845de381afe380805be8a7a3e6b1ba2fe3818be38184e38191e381a45de38197e381a4e381a4e38182e3828be38288e38186e38198e38283e381ae",
+      "source": "すばやい[対応/たいおう]で　すでに\\n[問題/もんだい]は　[解決/かいけつ]しつつあるようじゃの",
+      "old_vi": "Nhưng nhờ ứng phó nhanh chóng, xem ra mọi chuyện đang dần được giải quyết rồi.",
+      "vi": "Nhờ ứng phó nhanh, xem ra mọi chuyện đang dần được giải quyết rồi.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool0000100f",
+      "raw_hex": "5be68891e380852fe3828fe3828ce3828fe3828c5de381afe38080e38193e381ae5be4b896e7958c2fe3819be3818be381845de382925be7949f2fe381845de3818de381a6e3818ae3828befbc815c6e5be4b896e7958c2fe3819be3818be381845de381a8e381afe380805be5a4a7e588872fe3819fe38184e3819be381a45de381ab5be4bb982fe381a45de3818de38182e3828fe38293e381a8e381aa",
+      "source": "[我々/われわれ]は　この[世界/せかい]を[生/い]きておる！\\n[世界/せかい]とは　[大切/たいせつ]に[付/つ]きあわんとな",
+      "old_vi": "Chúng ta sống trong thế giới này! Phải biết trân trọng thế giới của mình chứ.",
+      "vi": "Chúng ta sống ở thế giới này! Phải biết trân trọng nó chứ.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool0000148d",
+      "raw_hex": "5be68891e380852fe3828fe3828ce3828fe3828c5de381afe38080e38193e381ae5be4b896e7958c2fe3819be3818be381845de382925be7949f2fe381845de3818de381a6e3818ae3828befbc815c6e5be4b896e7958c2fe3819be3818be381845de381a8e381afe380805be5a4a7e588872fe3819fe38184e3819be381a45de381ab5be4bb982fe381a45de3818de38182e3828fe38293e381a8e381aa",
+      "source": "[我々/われわれ]は　この[世界/せかい]を[生/い]きておる！\\n[世界/せかい]とは　[大切/たいせつ]に[付/つ]きあわんとな",
+      "old_vi": "Chúng ta sống trong thế giới này! Phải biết trân trọng thế giới của mình chứ.",
+      "vi": "Chúng ta sống ở thế giới này! Phải biết trân trọng nó chứ.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool0000064b",
+      "raw_hex": "5be6ada6e981932fe381b6e381a9e381865d5be4bc9a2fe3818be381845de381ae5be584aae58b9de8b39ee593812fe38286e38186e38197e38287e38186e38197e38287e38186e381b2e382935de280a65c6e5be9a1982fe381ade3818c5de38184e3818c5be4bd952fe381aae382935de381a7e382825be58fb62fe3818be381aa5de381a3e3819fe38293e38198e38283e3828defbc9f",
+      "source": "[武道/ぶどう][会/かい]の[優勝賞品/ゆうしょうしょうひん]…\\n[願/ねが]いが[何/なん]でも[叶/かな]ったんじゃろ？",
+      "old_vi": "Phần thưởng vô địch võ đài… Chẳng phải điều ước gì cũng thành hiện thực sao?",
+      "vi": "Giải thưởng vô địch võ đài… Ước gì cũng thành hiện thực nhỉ?",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool00000fc5",
+      "raw_hex": "e381b5e3819fe3828ae381af5be5bf85e6adbb2fe381b2e381a3e381975de381ab5be6a99fe5ab8c2fe3818de38192e382935de381a8e381a3e381a6e381bee38199e3818ce280a65c6e5be5bdbce5a5b32fe3818be381aee38198e382875de38080e3819de38293e381aae381ab5be5bcb72fe381a4e382885de38184e382935befbca4efbca5efbca1efbcb4efbca82fe38387e382b95defbc9f",
+      "source": "ふたりは[必死/ひっし]に[機嫌/きげん]とってますが…\\n[彼女/かのじょ]　そんなに[強/つよ]いん[ＤＥＡＴＨ/デス]？",
+      "old_vi": "Hai người kia đang cố dỗ cô ấy hết sức… Cô ấy mạnh tới mức CHẾT khiếp vậy sao?",
+      "vi": "Hai người kia đang ra sức dỗ cô ấy… Cô ấy mạnh tới mức CHẾT khiếp sao?",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000000",
+      "raw_hex": "5be5ad902fe381935de381a9e38282e3819fe381a1e381aee38184e381aae38184e380805befbc92e4baba2fe381b5e3819fe3828a5de3818de3828ae381ae5c6ee38387e383bce38388e381aae38293e381a6e380805be4b9852fe381b2e381955de38197e381b6e3828ae381a0e381ad",
+      "source": "[子/こ]どもたちのいない　[２人/ふたり]きりの\\nデートなんて　[久/ひさ]しぶりだね",
+      "old_vi": "Lâu lắm rồi hai vợ chồng mình mới có buổi hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "vi": "Lâu rồi vợ chồng mình mới hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000000",
+      "raw_hex": "5be5ad902fe381935de381a9e38282e3819fe381a1e381aee38184e381aae38184e380805befbc92e4baba2fe381b5e3819fe3828a5de3818de3828ae381ae5c6ee38387e383bce38388e381aae38293e381a6e380805be4b9852fe381b2e381955de38197e381b6e3828ae381a0e381ad",
+      "source": "[子/こ]どもたちのいない　[２人/ふたり]きりの\\nデートなんて　[久/ひさ]しぶりだね",
+      "old_vi": "Lâu lắm rồi hai vợ chồng mình mới có buổi hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "vi": "Lâu rồi vợ chồng mình mới hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000000",
+      "raw_hex": "5be5ad902fe381935de381a9e38282e3819fe381a1e381aee38184e381aae38184e380805befbc92e4baba2fe381b5e3819fe3828a5de3818de3828ae381ae5c6ee38387e383bce38388e381aae38293e381a6e380805be4b9852fe381b2e381955de38197e381b6e3828ae381a0e381ad",
+      "source": "[子/こ]どもたちのいない　[２人/ふたり]きりの\\nデートなんて　[久/ひさ]しぶりだね",
+      "old_vi": "Lâu lắm rồi hai vợ chồng mình mới có buổi hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "vi": "Lâu rồi vợ chồng mình mới hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000000",
+      "raw_hex": "5be5ad902fe381935de381a9e38282e3819fe381a1e381aee38184e381aae38184e380805befbc92e4baba2fe381b5e3819fe3828a5de3818de3828ae381ae5c6ee38387e383bce38388e381aae38293e381a6e380805be4b9852fe381b2e381955de38197e381b6e3828ae381a0e381ad",
+      "source": "[子/こ]どもたちのいない　[２人/ふたり]きりの\\nデートなんて　[久/ひさ]しぶりだね",
+      "old_vi": "Lâu lắm rồi hai vợ chồng mình mới có buổi hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "vi": "Lâu rồi vợ chồng mình mới hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool00000bf2",
+      "raw_hex": "5be5ad902fe381935de381a9e38282e3819fe381a1e381aee38184e381aae38184e380805befbc92e4baba2fe381b5e3819fe3828a5de3818de3828ae381ae5c6ee38387e383bce38388e381aae38293e381a6e380805be4b9852fe381b2e381955de38197e381b6e3828ae381a0e381ad",
+      "source": "[子/こ]どもたちのいない　[２人/ふたり]きりの\\nデートなんて　[久/ひさ]しぶりだね",
+      "old_vi": "Lâu lắm rồi hai vợ chồng mình mới có buổi hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "vi": "Lâu rồi vợ chồng mình mới hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000000",
+      "raw_hex": "5be5ad902fe381935de381a9e38282e3819fe381a1e381aee38184e381aae38184e380805befbc92e4baba2fe381b5e3819fe3828a5de3818de3828ae381ae5c6ee38387e383bce38388e381aae38293e381a6e380805be4b9852fe381b2e381955de38197e381b6e3828ae381a0e381ad",
+      "source": "[子/こ]どもたちのいない　[２人/ふたり]きりの\\nデートなんて　[久/ひさ]しぶりだね",
+      "old_vi": "Lâu lắm rồi hai vợ chồng mình mới có buổi hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "vi": "Lâu rồi vợ chồng mình mới hẹn hò riêng, không có lũ trẻ nhỉ?",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/ev/ev01_6910_ja.cfg.bin@pool000005c5",
+      "raw_hex": "e382afe383abe38388e383b3e38288e280a6e381bee3819fe3818a5be5b0bb2fe38197e3828a5de381ab5c6e5be4b887e883bde8bb9fe8868f2fe381b0e38293e381aee38186e381aae38293e38193e381865de38292e381ace381a3e381a6e38284e3828be3819ee280a6",
+      "source": "クルトンよ…またお[尻/しり]に\\n[万能軟膏/ばんのうなんこう]をぬってやるぞ…",
+      "old_vi": "Major Mango à... lần sau ta lại bôi thuốc mỡ vạn năng vào mông con nhé...",
+      "vi": "Major Mango à... ta sẽ lại bôi thuốc mỡ vạn năng vào mông con...",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool000003cc",
+      "raw_hex": "5be69caa2fe38184e381be5de381a0e381abe38080e3819fe381a9e3828ae381a4e38184e381a6e3818ae3828ae381bee3819be382935c6ee38389e383a9e382b4e383b3e3838ae382a4e38388e381b8e381ae5be981932fe381bfe381a15de381af5be999ba2fe38191e3828f5de38197e38184e280a6",
+      "source": "[未/いま]だに　たどりついておりません\\nドラゴンナイトへの[道/みち]は[険/けわ]しい…",
+      "old_vi": "Vậy mà vẫn chưa đạt được. Con đường trở thành Dragon Knight thật gian nan...",
+      "vi": "Vẫn chưa đạt được. Đường thành Dragon Knight gian nan thật...",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool000003cc",
+      "raw_hex": "5be69caa2fe38184e381be5de381a0e381abe38080e3819fe381a9e3828ae381a4e38184e381a6e3818ae3828ae381bee3819be382935c6ee38389e383a9e382b4e383b3e3838ae382a4e38388e381b8e381ae5be981932fe381bfe381a15de381af5be999ba2fe38191e3828f5de38197e38184e280a6",
+      "source": "[未/いま]だに　たどりついておりません\\nドラゴンナイトへの[道/みち]は[険/けわ]しい…",
+      "old_vi": "Vậy mà vẫn chưa đạt được. Con đường trở thành Dragon Knight thật gian nan...",
+      "vi": "Vẫn chưa đạt được. Đường thành Dragon Knight gian nan thật...",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool000003cc",
+      "raw_hex": "5be69caa2fe38184e381be5de381a0e381abe38080e3819fe381a9e3828ae381a4e38184e381a6e3818ae3828ae381bee3819be382935c6ee38389e383a9e382b4e383b3e3838ae382a4e38388e381b8e381ae5be981932fe381bfe381a15de381af5be999ba2fe38191e3828f5de38197e38184e280a6",
+      "source": "[未/いま]だに　たどりついておりません\\nドラゴンナイトへの[道/みち]は[険/けわ]しい…",
+      "old_vi": "Vậy mà vẫn chưa đạt được. Con đường trở thành Dragon Knight thật gian nan...",
+      "vi": "Vẫn chưa đạt được. Đường thành Dragon Knight gian nan thật...",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool000007b6",
+      "raw_hex": "5be6af8ee697a52fe381bee38184e381abe381a15de380805be4bfaee8a18c2fe38197e38285e3818ee38287e381865de3818c5be5a78b2fe381afe381985de381bee3828b5be5898d2fe381bee381885de381ab5c6ee38193e38193e381a7e380805be785992fe38191e38280e3828a5de382925be8baabe4bd932fe3818be38289e381a05de381abe3818be38191e381a6e38184e381bee38199",
+      "source": "[毎日/まいにち]　[修行/しゅぎょう]が[始/はじ]まる[前/まえ]に\\nここで　[煙/けむり]を[身体/からだ]にかけています",
+      "old_vi": "Mỗi ngày trước khi bắt đầu tu luyện, tôi đều đứng ở đây hơ khói quanh người.",
+      "vi": "Mỗi ngày trước buổi tu luyện, tôi đều đến đây hơ khói quanh người.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool000007b6",
+      "raw_hex": "5be6af8ee697a52fe381bee38184e381abe381a15de380805be4bfaee8a18c2fe38197e38285e3818ee38287e381865de3818c5be5a78b2fe381afe381985de381bee3828b5be5898d2fe381bee381885de381ab5c6ee38193e38193e381a7e380805be785992fe38191e38280e3828a5de382925be8baabe4bd932fe3818be38289e381a05de381abe3818be38191e381a6e38184e381bee38199",
+      "source": "[毎日/まいにち]　[修行/しゅぎょう]が[始/はじ]まる[前/まえ]に\\nここで　[煙/けむり]を[身体/からだ]にかけています",
+      "old_vi": "Mỗi ngày trước khi bắt đầu tu luyện, tôi đều đứng ở đây hơ khói quanh người.",
+      "vi": "Mỗi ngày trước buổi tu luyện, tôi đều đến đây hơ khói quanh người.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c11_0.00.00.cfg.bin@pool00000c1d",
+      "raw_hex": "5be6af8ee697a52fe381bee38184e381abe381a15de380805be4bfaee8a18c2fe38197e38285e3818ee38287e381865de3818c5be5a78b2fe381afe381985de381bee3828b5be5898d2fe381bee381885de381ab5c6ee38193e38193e381a7e380805be785992fe38191e38280e3828a5de382925be8baabe4bd932fe3818be38289e381a05de381abe3818be38191e381a6e38184e381bee38199",
+      "source": "[毎日/まいにち]　[修行/しゅぎょう]が[始/はじ]まる[前/まえ]に\\nここで　[煙/けむり]を[身体/からだ]にかけています",
+      "old_vi": "Mỗi ngày trước khi bắt đầu tu luyện, tôi đều đứng ở đây hơ khói quanh người.",
+      "vi": "Mỗi ngày trước buổi tu luyện, tôi đều đến đây hơ khói quanh người.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool000007b6",
+      "raw_hex": "5be6af8ee697a52fe381bee38184e381abe381a15de380805be4bfaee8a18c2fe38197e38285e3818ee38287e381865de3818c5be5a78b2fe381afe381985de381bee3828b5be5898d2fe381bee381885de381ab5c6ee38193e38193e381a7e380805be785992fe38191e38280e3828a5de382925be8baabe4bd932fe3818be38289e381a05de381abe3818be38191e381a6e38184e381bee38199",
+      "source": "[毎日/まいにち]　[修行/しゅぎょう]が[始/はじ]まる[前/まえ]に\\nここで　[煙/けむり]を[身体/からだ]にかけています",
+      "old_vi": "Mỗi ngày trước khi bắt đầu tu luyện, tôi đều đứng ở đây hơ khói quanh người.",
+      "vi": "Mỗi ngày trước buổi tu luyện, tôi đều đến đây hơ khói quanh người.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool00000ac2",
+      "raw_hex": "5be7a7812fe3828fe3819fe381975de38282e381afe38284e3818fe380805be88081e5b8abe6a7982fe3828de38186e38197e38195e381be5de381ae5be4b88b2fe38282e381a85de381a75c6e5be4bfaee8a18c2fe38197e38285e3818ee38287e381865de38292e38080e381a4e381bfe3819fe38184e381aee381a0e3818ce280a6",
+      "source": "[私/わたし]もはやく　[老師様/ろうしさま]の[下/もと]で\\n[修行/しゅぎょう]を　つみたいのだが…",
+      "old_vi": "Tôi cũng muốn sớm được tu luyện dưới sự chỉ dạy của Grandmaster, nhưng...",
+      "vi": "Tôi cũng muốn sớm tu luyện dưới trướng Grandmaster, nhưng...",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool00000ac2",
+      "raw_hex": "5be7a7812fe3828fe3819fe381975de38282e381afe38284e3818fe380805be88081e5b8abe6a7982fe3828de38186e38197e38195e381be5de381ae5be4b88b2fe38282e381a85de381a75c6e5be4bfaee8a18c2fe38197e38285e3818ee38287e381865de38292e38080e381a4e381bfe3819fe38184e381aee381a0e3818ce280a6",
+      "source": "[私/わたし]もはやく　[老師様/ろうしさま]の[下/もと]で\\n[修行/しゅぎょう]を　つみたいのだが…",
+      "old_vi": "Tôi cũng muốn sớm được tu luyện dưới sự chỉ dạy của Grandmaster, nhưng...",
+      "vi": "Tôi cũng muốn sớm tu luyện dưới trướng Grandmaster, nhưng...",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool00000ac2",
+      "raw_hex": "5be7a7812fe3828fe3819fe381975de38282e381afe38284e3818fe380805be88081e5b8abe6a7982fe3828de38186e38197e38195e381be5de381ae5be4b88b2fe38282e381a85de381a75c6e5be4bfaee8a18c2fe38197e38285e3818ee38287e381865de38292e38080e381a4e381bfe3819fe38184e381aee381a0e3818ce280a6",
+      "source": "[私/わたし]もはやく　[老師様/ろうしさま]の[下/もと]で\\n[修行/しゅぎょう]を　つみたいのだが…",
+      "old_vi": "Tôi cũng muốn sớm được tu luyện dưới sự chỉ dạy của Grandmaster, nhưng...",
+      "vi": "Tôi cũng muốn sớm tu luyện dưới trướng Grandmaster, nhưng...",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000053ce",
+      "raw_hex": "e38182e381aee380805be9ab98e9a39be8bb8a2fe3819fe3818be381b3e38197e382835de381a7e383afe382ace3839ee3839ee381aa5be6849f2fe3818be382935de38198e3818c5c6ee3818be38196e38289e381aae38184e381a75be7949f2fe381845de3818de381a6e3828be381a3e381a6e38184e38186e3818be280a6",
+      "source": "あの　[高飛車/たかびしゃ]でワガママな[感/かん]じが\\nかざらないで[生/い]きてるっていうか…",
+      "old_vi": "Cái vẻ kiêu kỳ, đỏng đảnh đó… Kiểu như cô ấy chẳng cần giả vờ làm ai khác ấy…",
+      "vi": "Cái vẻ kiêu kỳ, đỏng đảnh ấy… Kiểu như cô ấy sống thật với mình…",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00005fa4",
+      "raw_hex": "e38182e381aee380805be9ab98e9a39be8bb8a2fe3819fe3818be381b3e38197e382835de381a7e383afe382ace3839ee3839ee381aa5be6849f2fe3818be382935de38198e3818c5c6ee3818be38196e38289e381aae38184e381a75be7949f2fe381845de3818de381a6e3828be381a3e381a6e38184e38186e3818be280a6",
+      "source": "あの　[高飛車/たかびしゃ]でワガママな[感/かん]じが\\nかざらないで[生/い]きてるっていうか…",
+      "old_vi": "Cái vẻ kiêu kỳ, đỏng đảnh đó… Kiểu như cô ấy chẳng cần giả vờ làm ai khác ấy…",
+      "vi": "Cái vẻ kiêu kỳ, đỏng đảnh ấy… Kiểu như cô ấy sống thật với mình…",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00000713",
+      "raw_hex": "5be5a4a72fe3818ae3818a5de3818de3818fe381aae381a3e3819fe380805be5adab2fe381bee381945de381ab5be4bc9a2fe381825de38188e3828be381aee3818c5c6e5be6a5bd2fe3819fe381ae5de38197e381bfe381a75be4bb95e696b92fe38197e3818be3819f5de381aae38184e3828fe38080e381b5e381b5e381a3",
+      "source": "[大/おお]きくなった　[孫/まご]に[会/あ]えるのが\\n[楽/たの]しみで[仕方/しかた]ないわ　ふふっ",
+      "old_vi": "Nghĩ tới lúc được gặp đứa cháu đã lớn mà tôi háo hức không chịu nổi. Hí hí.",
+      "vi": "Tôi háo hức gặp đứa cháu đã lớn quá đi mất. Hí hí.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00000713",
+      "raw_hex": "5be5a4a72fe3818ae3818a5de3818de3818fe381aae381a3e3819fe380805be5adab2fe381bee381945de381ab5be4bc9a2fe381825de38188e3828be381aee3818c5c6e5be6a5bd2fe3819fe381ae5de38197e381bfe381a75be4bb95e696b92fe38197e3818be3819f5de381aae38184e3828fe38080e381b5e381b5e381a3",
+      "source": "[大/おお]きくなった　[孫/まご]に[会/あ]えるのが\\n[楽/たの]しみで[仕方/しかた]ないわ　ふふっ",
+      "old_vi": "Nghĩ tới lúc được gặp đứa cháu đã lớn mà tôi háo hức không chịu nổi. Hí hí.",
+      "vi": "Tôi háo hức gặp đứa cháu đã lớn quá đi mất. Hí hí.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001f9a",
+      "raw_hex": "5be5b8b02fe3818be381885de3828be381bee38188e381abe38080e38193e381ae5be5ba83e5a0b42fe381b2e3828de381b05de381ae5be99d92e7a9ba2fe38182e3818ae3819ee382895de382925c6e5be69c80e5be8c2fe38195e38184e381945de381abe380805be591b32fe38182e381985de3828fe381a3e381a6e38184e3828be381a8e38193e3828de38195",
+      "source": "[帰/かえ]るまえに　この[広場/ひろば]の[青空/あおぞら]を\\n[最後/さいご]に　[味/あじ]わっているところさ",
+      "old_vi": "Trước khi về, tôi muốn ngắm bầu trời xanh ở quảng trường này thêm lần cuối.",
+      "vi": "Trước khi về, tôi ngắm bầu trời xanh ở quảng trường lần cuối.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001f9a",
+      "raw_hex": "5be5b8b02fe3818be381885de3828be381bee38188e381abe38080e38193e381ae5be5ba83e5a0b42fe381b2e3828de381b05de381ae5be99d92e7a9ba2fe38182e3818ae3819ee382895de382925c6e5be69c80e5be8c2fe38195e38184e381945de381abe380805be591b32fe38182e381985de3828fe381a3e381a6e38184e3828be381a8e38193e3828de38195",
+      "source": "[帰/かえ]るまえに　この[広場/ひろば]の[青空/あおぞら]を\\n[最後/さいご]に　[味/あじ]わっているところさ",
+      "old_vi": "Trước khi về, tôi muốn ngắm bầu trời xanh ở quảng trường này thêm lần cuối.",
+      "vi": "Trước khi về, tôi ngắm bầu trời xanh ở quảng trường lần cuối.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool00000000",
+      "raw_hex": "e382ade38384e382a45be4bfaee8a18c2fe38197e38285e3818ee38287e381865de381abe380805be6988e2fe381825de381915be69aae2fe3818f5de3828ce3828b5be697a5e380852fe381b2e381b35de280a65c6ee381a0e3818ce3819de38293e381aa5be4b8ad2fe381aae3818b5de381abe38282e380805be6a5bd2fe3819fe381ae5de38197e381bfe381afe38182e3828b",
+      "source": "キツイ[修行/しゅぎょう]に　[明/あ]け[暮/く]れる[日々/ひび]…\\nだがそんな[中/なか]にも　[楽/たの]しみはある",
+      "old_vi": "Ngày nào cũng miệt mài tu luyện gian khổ... Nhưng trong đó vẫn có niềm vui.",
+      "vi": "Ngày nào cũng vất vả tu luyện... Nhưng vẫn có niềm vui.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool00000000",
+      "raw_hex": "e382ade38384e382a45be4bfaee8a18c2fe38197e38285e3818ee38287e381865de381abe380805be6988e2fe381825de381915be69aae2fe3818f5de3828ce3828b5be697a5e380852fe381b2e381b35de280a65c6ee381a0e3818ce3819de38293e381aa5be4b8ad2fe381aae3818b5de381abe38282e380805be6a5bd2fe3819fe381ae5de38197e381bfe381afe38182e3828b",
+      "source": "キツイ[修行/しゅぎょう]に　[明/あ]け[暮/く]れる[日々/ひび]…\\nだがそんな[中/なか]にも　[楽/たの]しみはある",
+      "old_vi": "Ngày nào cũng miệt mài tu luyện gian khổ... Nhưng trong đó vẫn có niềm vui.",
+      "vi": "Ngày nào cũng vất vả tu luyện... Nhưng vẫn có niềm vui.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c11_0.00.00.cfg.bin@pool00000740",
+      "raw_hex": "e382ade38384e382a45be4bfaee8a18c2fe38197e38285e3818ee38287e381865de381abe380805be6988e2fe381825de381915be69aae2fe3818f5de3828ce3828b5be697a5e380852fe381b2e381b35de280a65c6ee381a0e3818ce3819de38293e381aa5be4b8ad2fe381aae3818b5de381abe38282e380805be6a5bd2fe3819fe381ae5de38197e381bfe381afe38182e3828b",
+      "source": "キツイ[修行/しゅぎょう]に　[明/あ]け[暮/く]れる[日々/ひび]…\\nだがそんな[中/なか]にも　[楽/たの]しみはある",
+      "old_vi": "Ngày nào cũng miệt mài tu luyện gian khổ... Nhưng trong đó vẫn có niềm vui.",
+      "vi": "Ngày nào cũng vất vả tu luyện... Nhưng vẫn có niềm vui.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool00000000",
+      "raw_hex": "e382ade38384e382a45be4bfaee8a18c2fe38197e38285e3818ee38287e381865de381abe380805be6988e2fe381825de381915be69aae2fe3818f5de3828ce3828b5be697a5e380852fe381b2e381b35de280a65c6ee381a0e3818ce3819de38293e381aa5be4b8ad2fe381aae3818b5de381abe38282e380805be6a5bd2fe3819fe381ae5de38197e381bfe381afe38182e3828b",
+      "source": "キツイ[修行/しゅぎょう]に　[明/あ]け[暮/く]れる[日々/ひび]…\\nだがそんな[中/なか]にも　[楽/たの]しみはある",
+      "old_vi": "Ngày nào cũng miệt mài tu luyện gian khổ... Nhưng trong đó vẫn có niềm vui.",
+      "vi": "Ngày nào cũng vất vả tu luyện... Nhưng vẫn có niềm vui.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_base_text_c11_0.00.00.cfg.bin@pool000001cd",
+      "raw_hex": "5be58692e999ba2fe381bce38186e38191e382935de381afe38080e381bee381a05be7b69a2fe381a4e381a55de3818fe381aee381a7e38197e38287e38186e3818c5c6ee3819fe381bee381abe381afe380805be59f8e2fe38197e3828d5de381abe382825be69da52fe3818d5de381a6e3818fe381a0e38195e38184e381adefbc81",
+      "source": "[冒険/ぼうけん]は　まだ[続/つづ]くのでしょうが\\nたまには　[城/しろ]にも[来/き]てくださいね！",
+      "old_vi": "Chuyến phiêu lưu vẫn còn tiếp diễn, nhưng thỉnh thoảng ghé lâu đài chơi nhé!",
+      "vi": "Hành trình còn tiếp diễn, thỉnh thoảng ghé lâu đài chơi nhé!",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c09_0.00.00.cfg.bin@pool000001d6",
+      "raw_hex": "e3819ae381a3e381a85be5a49c2fe38288e3828b5de381a0e38197e380805be7a9bae6b0972fe3818fe38186e3818d5de38282e38288e3818fe381aae38184e3818be382895c6e5be8a18c2fe381845de3818fe38193e381a8e3818ce38182e381a3e3819fe38289e380805be6b0972fe3818d5de38292e381a4e38191e381a6e381ad",
+      "source": "ずっと[夜/よる]だし　[空気/くうき]もよくないから\\n[行/い]くことがあったら　[気/き]をつけてね",
+      "old_vi": "Lúc nào cũng tối, không khí lại ô nhiễm. Nếu có dịp đến đó thì cẩn thận nhé.",
+      "vi": "Ở đó luôn tối, không khí lại ô nhiễm. Có dịp đến thì cẩn thận nhé.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c07_0.00.00.cfg.bin@pool000001d6",
+      "raw_hex": "e3819ae381a3e381a85be5a49c2fe38288e3828b5de381a0e38197e380805be7a9bae6b0972fe3818fe38186e3818d5de38282e38288e3818fe381aae38184e3818be382895c6e5be8a18c2fe381845de3818fe38193e381a8e3818ce38182e381a3e3819fe38289e380805be6b0972fe3818d5de38292e381a4e38191e381a6e381ad",
+      "source": "ずっと[夜/よる]だし　[空気/くうき]もよくないから\\n[行/い]くことがあったら　[気/き]をつけてね",
+      "old_vi": "Lúc nào cũng tối, không khí lại ô nhiễm. Nếu có dịp đến đó thì cẩn thận nhé.",
+      "vi": "Ở đó luôn tối, không khí lại ô nhiễm. Có dịp đến thì cẩn thận nhé.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c10_0.00.00.cfg.bin@pool000001d6",
+      "raw_hex": "e3819ae381a3e381a85be5a49c2fe38288e3828b5de381a0e38197e380805be7a9bae6b0972fe3818fe38186e3818d5de38282e38288e3818fe381aae38184e3818be382895c6e5be8a18c2fe381845de3818fe38193e381a8e3818ce38182e381a3e3819fe38289e380805be6b0972fe3818d5de38292e381a4e38191e381a6e381ad",
+      "source": "ずっと[夜/よる]だし　[空気/くうき]もよくないから\\n[行/い]くことがあったら　[気/き]をつけてね",
+      "old_vi": "Lúc nào cũng tối, không khí lại ô nhiễm. Nếu có dịp đến đó thì cẩn thận nhé.",
+      "vi": "Ở đó luôn tối, không khí lại ô nhiễm. Có dịp đến thì cẩn thận nhé.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c08_0.00.00.cfg.bin@pool000001d6",
+      "raw_hex": "e3819ae381a3e381a85be5a49c2fe38288e3828b5de381a0e38197e380805be7a9bae6b0972fe3818fe38186e3818d5de38282e38288e3818fe381aae38184e3818be382895c6e5be8a18c2fe381845de3818fe38193e381a8e3818ce38182e381a3e3819fe38289e380805be6b0972fe3818d5de38292e381a4e38191e381a6e381ad",
+      "source": "ずっと[夜/よる]だし　[空気/くうき]もよくないから\\n[行/い]くことがあったら　[気/き]をつけてね",
+      "old_vi": "Lúc nào cũng tối, không khí lại ô nhiễm. Nếu có dịp đến đó thì cẩn thận nhé.",
+      "vi": "Ở đó luôn tối, không khí lại ô nhiễm. Có dịp đến thì cẩn thận nhé.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c06_0.00.00.cfg.bin@pool000001d6",
+      "raw_hex": "e3819ae381a3e381a85be5a49c2fe38288e3828b5de381a0e38197e380805be7a9bae6b0972fe3818fe38186e3818d5de38282e38288e3818fe381aae38184e3818be382895c6e5be8a18c2fe381845de3818fe38193e381a8e3818ce38182e381a3e3819fe38289e380805be6b0972fe3818d5de38292e381a4e38191e381a6e381ad",
+      "source": "ずっと[夜/よる]だし　[空気/くうき]もよくないから\\n[行/い]くことがあったら　[気/き]をつけてね",
+      "old_vi": "Lúc nào cũng tối, không khí lại ô nhiễm. Nếu có dịp đến đó thì cẩn thận nhé.",
+      "vi": "Ở đó luôn tối, không khí lại ô nhiễm. Có dịp đến thì cẩn thận nhé.",
+      "reason": [
+        "033: rút gọn lời thoại có nguy cơ dài dòng, giữ ngôi xưng và cấu trúc hiện tại."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2605 @@
+{
+  "checkpoint": "FINAL POLISH 033",
+  "base_commit": "6cd2e7821930bc55937abebb29b0c7f0cc52c883",
+  "stats": {
+    "total_ids": 32067,
+    "modified_ids": 288,
+    "prior_modified_ids": 218,
+    "new_modified_ids": 70,
+    "overlap_with_prior": 0,
+    "net_new_ids": 70,
+    "base": 192,
+    "update": 96
+  },
+  "qa": {
+    "actual_dataset_rows": 32067,
+    "original_jsonl_entry_bytes": 33661072,
+    "original_jsonl_entry_crc32": "0cc50169",
+    "prior_guards_verified": 218,
+    "delta_guards_verified": 70,
+    "unique_ids": 32067,
+    "angle_tag_sequence_mismatch_after": 0,
+    "replacement_character_ids": 0,
+    "delta_control_signature_preserved": true,
+    "scope": "Actual first ZIP entry reconstructed from parts 01–11 and CRC-verified in memory; no full archive CRC or Python export. Original SHA-256 is the existing QA049 reference, not recalculated. Only vi values changed."
+  },
+  "risk": {
+    "method": "Heuristic only: visible ev/map/quest/phs/menu, strip angle tags and Japanese ruby reading, split literal/actual newline, VI longest line >=68 Unicode code points and >=16 longer than source longest line, non-ASCII visible VI. Not pixel width or byte capacity.",
+    "visible_ids": 19681,
+    "before_groups": 267,
+    "before_ids": 525,
+    "after_groups": 240,
+    "after_ids": 460,
+    "edited_groups": [
+      {
+        "source": "[荷物/にもつ]が[増/ふ]えたんで　[街/まち]の[移動用/いどうよう]に\\n[車/くるま]を[買/か]ったんですよ！ワハハ！",
+        "before": "Đồ đạc mua nhiều quá nên tôi tậu luôn chiếc xe để đi lại trong thành phố! Ha ha!",
+        "after": "Đồ đạc nhiều lên nên tôi tậu xe đi quanh phố! Ha ha!",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool000009f7",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool000009f7",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool000009f7",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool000009f7",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool000011f8",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool000009f7"
+        ],
+        "old_max": 80,
+        "new_max": 52
+      },
+      {
+        "source": "さぁ～て　[最強/さいきょう]の[漢/おとこ]になるために\\n[今日/きょう]も　[修行/しゅぎょう]がんばるッスよ～！",
+        "before": "Nào~ Muốn thành nam nhi mạnh nhất thì hôm nay lại phải chăm chỉ luyện tập thôi~!",
+        "after": "Nào~ Hôm nay lại cố luyện tập để thành nam nhi mạnh nhất~!",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool0000031e",
+          "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool00001163"
+        ],
+        "old_max": 80,
+        "new_max": 58
+      },
+      {
+        "source": "[今/いま]　[同/おな]じ[場所/ばしょ]に[立/た]っている[奇跡/きせき]…\\nああ…ボクもう[死/し]んでもいい…",
+        "before": "Được đứng chung một chỗ thế này đúng là kỳ tích… Ôi… Tớ có chết cũng mãn nguyện…",
+        "after": "Được đứng cùng chỗ đúng là kỳ tích… Ôi… Tớ chết cũng mãn nguyện…",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00004ed9",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00005aaf"
+        ],
+        "old_max": 80,
+        "new_max": 64
+      },
+      {
+        "source": "だから[今/いま]はヒナノちゃん[推/お]しさ♥\\n[初心/しょしん]を[忘/わす]れないって　[大事/だいじ]だろ？",
+        "before": "Thế nên giờ tớ mê Hinano nhất♥ Giữ vững nhiệt huyết thuở đầu quan trọng lắm chứ!",
+        "after": "Giờ tớ mê Hinano nhất♥ Quan trọng là không quên thuở ban đầu!",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00005ffb",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00006bd1"
+        ],
+        "old_max": 80,
+        "new_max": 61
+      },
+      {
+        "source": "[前/まえ]に[見/み]かけたときよりも　ずっと\\nたくましい　[顔/かお]つきになったのう",
+        "before": "So với lần trước lão gặp cháu, gương mặt cháu giờ trông rắn rỏi hơn hẳn rồi đấy.",
+        "after": "So với lần trước lão gặp, nét mặt cháu rắn rỏi hơn hẳn rồi.",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool0000202a",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool0000202a"
+        ],
+        "old_max": 80,
+        "new_max": 59
+      },
+      {
+        "source": "よく[汗/あせ]をかき　よく[飯/めし]を[食/く]い\\nよく[眠/ねむ]る！[強/つよ]い[男/おとこ]の[鉄則/てっそく]である！",
+        "before": "Tập ra mồ hôi, ăn no, ngủ kỹ! Đó là quy tắc vàng của một người đàn ông mạnh mẽ!",
+        "after": "Tập đẫm mồ hôi, ăn no, ngủ kỹ! Quy tắc vàng của nam nhi mạnh mẽ!",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool000005c1",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool000005c1",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool000005c1"
+        ],
+        "old_max": 79,
+        "new_max": 64
+      },
+      {
+        "source": "シンデレラ[隊長/たいちょう]に　[弟子/でし]いりして\\nみっちり　[鍛/きた]えてもらったのさ！",
+        "before": "Tôi đã bái đội trưởng Ciderfella làm thầy và được huấn luyện cực kỳ bài bản đó!",
+        "after": "Tôi bái Commander Ciderfella làm thầy, được rèn cật lực!",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001e23",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001e23"
+        ],
+        "old_max": 79,
+        "new_max": 56
+      },
+      {
+        "source": "なんでも[夢/ゆめ]が[叶/かな]うんですよね…\\n[先/さき]に[決/き]めておかないと！",
+        "before": "Điều ước nào cũng thành hiện thực đúng không… Phải nghĩ sẵn điều ước mới được!",
+        "after": "Ước gì cũng thành hiện thực nhỉ… Phải nghĩ sẵn điều ước thôi!",
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool00000d33"
+        ],
+        "old_max": 78,
+        "new_max": 61
+      },
+      {
+        "source": "[話/はな]し[合/あ]いで[解決/かいけつ]できたらいいけど\\nそんなに　うまくいくかしら…",
+        "before": "Nếu nói chuyện mà giải quyết được thì tốt quá, nhưng liệu có suôn sẻ vậy không…",
+        "after": "Giải quyết bằng lời nói thì tốt, nhưng liệu có suôn sẻ không…",
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool000031cb"
+        ],
+        "old_max": 79,
+        "new_max": 61
+      },
+      {
+        "source": "[修行/しゅぎょう]もいいけど　ハゲ[和尚/おしょう]の\\nああいうトコは[見習/みなら]っちゃダメよ",
+        "before": "Tu luyện thì tốt, nhưng đừng học cái thói đó của lão Grandmaster đầu trọc nha.",
+        "after": "Tu luyện thì tốt, đừng học thói đó của lão Grandmaster đầu trọc nha.",
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool00000e02",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool00000b4c"
+        ],
+        "old_max": 78,
+        "new_max": 68
+      },
+      {
+        "source": "[老若男女/ろうにゃくなんにょ]を　[問/と]わず！\\n[今/いま]　[話題/わだい]の『[究極保湿/きゅうきょくほしつ]クリーム』…",
+        "before": "Già trẻ, trai gái đều mê! Sản phẩm đang gây sốt: “Ultimate Moisturizing Cream”…",
+        "after": "Già trẻ, trai gái đều mê! Đang gây sốt: “Ultimate Moisturizing Cream”…",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool00000000",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool00000000"
+        ],
+        "old_max": 79,
+        "new_max": 70
+      },
+      {
+        "source": "この[前/まえ]の　テレビ[番組/ばんぐみ]でさ！\\nたくましい[人/ひと]が[好/す]きって…",
+        "before": "Trong chương trình truyền hình hôm trước ấy! Cậu bảo thích người khỏe khoắn…",
+        "after": "Trên TV hôm trước ấy! Cậu bảo thích người khỏe khoắn…",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00005677",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool0000624d"
+        ],
+        "old_max": 76,
+        "new_max": 53
+      },
+      {
+        "source": "[私/わたし]も[娘/むすめ]も　この[街/まち]に[旅行/りょこう]に[来/き]て\\nはじめて　[太陽/たいよう]を[見/み]たのよ！",
+        "before": "Hai mẹ con tôi đến thành phố này du lịch mới lần đầu được thấy mặt trời đấy!",
+        "after": "Hai mẹ con tôi lần đầu thấy mặt trời khi đến đây du lịch đấy!",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c11_0.00.00.cfg.bin@pool000000da"
+        ],
+        "old_max": 76,
+        "new_max": 61
+      },
+      {
+        "source": "[経済/けいざい]がいろいろと[変/か]わった[関係/かんけい]で\\nこっちに　[転勤/てんきん]になりそうなんだ",
+        "before": "Do kinh tế có nhiều thay đổi, có lẽ tôi sẽ được điều chuyển công tác tới đây.",
+        "after": "Kinh tế đổi thay, chắc tôi sắp được chuyển công tác tới đây.",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c11_0.00.00.cfg.bin@pool00000257"
+        ],
+        "old_max": 77,
+        "new_max": 60
+      },
+      {
+        "source": "アカミちゃん！キミのいつでも\\nがんばり[屋/や]なところが　[好/す]きだ！！",
+        "before": "Ginja Spicy ơi! Tớ thích nhất cái tính lúc nào cũng cố gắng hết mình của cậu!!",
+        "after": "Ginja Spicy ơi! Tớ thích cái tính luôn cố hết mình của cậu!!",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000046d2",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000052a8"
+        ],
+        "old_max": 78,
+        "new_max": 60
+      },
+      {
+        "source": "すばやい[対応/たいおう]で　すでに\\n[問題/もんだい]は　[解決/かいけつ]しつつあるようじゃの",
+        "before": "Nhưng nhờ ứng phó nhanh chóng, xem ra mọi chuyện đang dần được giải quyết rồi.",
+        "after": "Nhờ ứng phó nhanh, xem ra mọi chuyện đang dần được giải quyết rồi.",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000001ce",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000001ce"
+        ],
+        "old_max": 78,
+        "new_max": 66
+      },
+      {
+        "source": "[我々/われわれ]は　この[世界/せかい]を[生/い]きておる！\\n[世界/せかい]とは　[大切/たいせつ]に[付/つ]きあわんとな",
+        "before": "Chúng ta sống trong thế giới này! Phải biết trân trọng thế giới của mình chứ.",
+        "after": "Chúng ta sống ở thế giới này! Phải biết trân trọng nó chứ.",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool0000100f",
+          "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool0000148d"
+        ],
+        "old_max": 77,
+        "new_max": 58
+      },
+      {
+        "source": "[武道/ぶどう][会/かい]の[優勝賞品/ゆうしょうしょうひん]…\\n[願/ねが]いが[何/なん]でも[叶/かな]ったんじゃろ？",
+        "before": "Phần thưởng vô địch võ đài… Chẳng phải điều ước gì cũng thành hiện thực sao?",
+        "after": "Giải thưởng vô địch võ đài… Ước gì cũng thành hiện thực nhỉ?",
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool0000064b"
+        ],
+        "old_max": 76,
+        "new_max": 60
+      },
+      {
+        "source": "ふたりは[必死/ひっし]に[機嫌/きげん]とってますが…\\n[彼女/かのじょ]　そんなに[強/つよ]いん[ＤＥＡＴＨ/デス]？",
+        "before": "Hai người kia đang cố dỗ cô ấy hết sức… Cô ấy mạnh tới mức CHẾT khiếp vậy sao?",
+        "after": "Hai người kia đang ra sức dỗ cô ấy… Cô ấy mạnh tới mức CHẾT khiếp sao?",
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool00000fc5"
+        ],
+        "old_max": 78,
+        "new_max": 70
+      },
+      {
+        "source": "[子/こ]どもたちのいない　[２人/ふたり]きりの\\nデートなんて　[久/ひさ]しぶりだね",
+        "before": "Lâu lắm rồi hai vợ chồng mình mới có buổi hẹn hò riêng, không có lũ trẻ nhỉ?",
+        "after": "Lâu rồi vợ chồng mình mới hẹn hò riêng, không có lũ trẻ nhỉ?",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool00000bf2",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000000"
+        ],
+        "old_max": 76,
+        "new_max": 60
+      },
+      {
+        "source": "クルトンよ…またお[尻/しり]に\\n[万能軟膏/ばんのうなんこう]をぬってやるぞ…",
+        "before": "Major Mango à... lần sau ta lại bôi thuốc mỡ vạn năng vào mông con nhé...",
+        "after": "Major Mango à... ta sẽ lại bôi thuốc mỡ vạn năng vào mông con...",
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6910_ja.cfg.bin@pool000005c5"
+        ],
+        "old_max": 73,
+        "new_max": 64
+      },
+      {
+        "source": "[未/いま]だに　たどりついておりません\\nドラゴンナイトへの[道/みち]は[険/けわ]しい…",
+        "before": "Vậy mà vẫn chưa đạt được. Con đường trở thành Dragon Knight thật gian nan...",
+        "after": "Vẫn chưa đạt được. Đường thành Dragon Knight gian nan thật...",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool000003cc",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool000003cc",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool000003cc"
+        ],
+        "old_max": 76,
+        "new_max": 61
+      },
+      {
+        "source": "[毎日/まいにち]　[修行/しゅぎょう]が[始/はじ]まる[前/まえ]に\\nここで　[煙/けむり]を[身体/からだ]にかけています",
+        "before": "Mỗi ngày trước khi bắt đầu tu luyện, tôi đều đứng ở đây hơ khói quanh người.",
+        "after": "Mỗi ngày trước buổi tu luyện, tôi đều đến đây hơ khói quanh người.",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool000007b6",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool000007b6",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c11_0.00.00.cfg.bin@pool00000c1d",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool000007b6"
+        ],
+        "old_max": 76,
+        "new_max": 66
+      },
+      {
+        "source": "[私/わたし]もはやく　[老師様/ろうしさま]の[下/もと]で\\n[修行/しゅぎょう]を　つみたいのだが…",
+        "before": "Tôi cũng muốn sớm được tu luyện dưới sự chỉ dạy của Grandmaster, nhưng...",
+        "after": "Tôi cũng muốn sớm tu luyện dưới trướng Grandmaster, nhưng...",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool00000ac2",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool00000ac2",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool00000ac2"
+        ],
+        "old_max": 73,
+        "new_max": 60
+      },
+      {
+        "source": "あの　[高飛車/たかびしゃ]でワガママな[感/かん]じが\\nかざらないで[生/い]きてるっていうか…",
+        "before": "Cái vẻ kiêu kỳ, đỏng đảnh đó… Kiểu như cô ấy chẳng cần giả vờ làm ai khác ấy…",
+        "after": "Cái vẻ kiêu kỳ, đỏng đảnh ấy… Kiểu như cô ấy sống thật với mình…",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000053ce",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00005fa4"
+        ],
+        "old_max": 77,
+        "new_max": 64
+      },
+      {
+        "source": "[大/おお]きくなった　[孫/まご]に[会/あ]えるのが\\n[楽/たの]しみで[仕方/しかた]ないわ　ふふっ",
+        "before": "Nghĩ tới lúc được gặp đứa cháu đã lớn mà tôi háo hức không chịu nổi. Hí hí.",
+        "after": "Tôi háo hức gặp đứa cháu đã lớn quá đi mất. Hí hí.",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00000713",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00000713"
+        ],
+        "old_max": 75,
+        "new_max": 50
+      },
+      {
+        "source": "[帰/かえ]るまえに　この[広場/ひろば]の[青空/あおぞら]を\\n[最後/さいご]に　[味/あじ]わっているところさ",
+        "before": "Trước khi về, tôi muốn ngắm bầu trời xanh ở quảng trường này thêm lần cuối.",
+        "after": "Trước khi về, tôi ngắm bầu trời xanh ở quảng trường lần cuối.",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001f9a",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001f9a"
+        ],
+        "old_max": 75,
+        "new_max": 61
+      },
+      {
+        "source": "キツイ[修行/しゅぎょう]に　[明/あ]け[暮/く]れる[日々/ひび]…\\nだがそんな[中/なか]にも　[楽/たの]しみはある",
+        "before": "Ngày nào cũng miệt mài tu luyện gian khổ... Nhưng trong đó vẫn có niềm vui.",
+        "after": "Ngày nào cũng vất vả tu luyện... Nhưng vẫn có niềm vui.",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c11_0.00.00.cfg.bin@pool00000740",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool00000000"
+        ],
+        "old_max": 75,
+        "new_max": 55
+      },
+      {
+        "source": "[冒険/ぼうけん]は　まだ[続/つづ]くのでしょうが\\nたまには　[城/しろ]にも[来/き]てくださいね！",
+        "before": "Chuyến phiêu lưu vẫn còn tiếp diễn, nhưng thỉnh thoảng ghé lâu đài chơi nhé!",
+        "after": "Hành trình còn tiếp diễn, thỉnh thoảng ghé lâu đài chơi nhé!",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_base_text_c11_0.00.00.cfg.bin@pool000001cd"
+        ],
+        "old_max": 76,
+        "new_max": 60
+      },
+      {
+        "source": "ずっと[夜/よる]だし　[空気/くうき]もよくないから\\n[行/い]くことがあったら　[気/き]をつけてね",
+        "before": "Lúc nào cũng tối, không khí lại ô nhiễm. Nếu có dịp đến đó thì cẩn thận nhé.",
+        "after": "Ở đó luôn tối, không khí lại ô nhiễm. Có dịp đến thì cẩn thận nhé.",
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c09_0.00.00.cfg.bin@pool000001d6",
+          "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c07_0.00.00.cfg.bin@pool000001d6",
+          "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c10_0.00.00.cfg.bin@pool000001d6",
+          "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c08_0.00.00.cfg.bin@pool000001d6",
+          "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c06_0.00.00.cfg.bin@pool000001d6"
+        ],
+        "old_max": 76,
+        "new_max": 66
+      }
+    ],
+    "remaining": [
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool0000109c",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000013e3"
+        ],
+        "max_vi": 74,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000013e3",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool0000172a"
+        ],
+        "max_vi": 75,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000044da",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000050b0"
+        ],
+        "max_vi": 74,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000045dc",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000051b2"
+        ],
+        "max_vi": 75,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c11_0.00.00.cfg.bin@pool000008c3"
+        ],
+        "max_vi": 74,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i16/m101i16_npc_text_a.cfg.bin@pool0000089f"
+        ],
+        "max_vi": 73,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001adb",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001509"
+        ],
+        "max_vi": 75,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool0000053a"
+        ],
+        "max_vi": 75,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000787",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000787",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000513",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000787",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000787",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000787",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000787",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000513",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000787",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000787"
+        ],
+        "max_vi": 75,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool0000087d",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool0000087d",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000609",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool0000087d",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool0000087d",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool0000087d",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool0000087d",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000609",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool0000087d",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool0000087d"
+        ],
+        "max_vi": 74,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001b77",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001b77"
+        ],
+        "max_vi": 75,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool000008ad"
+        ],
+        "max_vi": 75,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000111",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000111",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000111",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000111",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool00000d03",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000111"
+        ],
+        "max_vi": 73,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool0000095e",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool0000095e",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool0000095e",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool0000095e",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool0000115f",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool0000095e"
+        ],
+        "max_vi": 73,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000fd3",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000fd3",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000fd3",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000fd3",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool0000140b",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000fd3"
+        ],
+        "max_vi": 74,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c01_0.00.00.cfg.bin@pool00000231",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c06_0.00.00.cfg.bin@pool00000231",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c02_0.00.00.cfg.bin@pool00000231",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c05_0.00.00.cfg.bin@pool00000231",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c07_0.00.00.cfg.bin@pool00000231",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c03_0.00.00.cfg.bin@pool00000231",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c04_0.00.00.cfg.bin@pool00000231"
+        ],
+        "max_vi": 69,
+        "max_source": 11
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c01_0.00.00.cfg.bin@pool00000300",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c06_0.00.00.cfg.bin@pool00000300",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c02_0.00.00.cfg.bin@pool00000300",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c05_0.00.00.cfg.bin@pool00000300",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c07_0.00.00.cfg.bin@pool00000300",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c03_0.00.00.cfg.bin@pool00000300",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c04_0.00.00.cfg.bin@pool00000300"
+        ],
+        "max_vi": 71,
+        "max_source": 13
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102i07/m102i07_npc_base_text_c07_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m102i07/m102i07_npc_base_text_c09_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m102i07/m102i07_npc_base_text_c10_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m102i07/m102i07_npc_base_text_c08_0.00.00.cfg.bin@pool00000000"
+        ],
+        "max_vi": 73,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102i07/m102i07_npc_base_text_c06_0.00.00.cfg.bin@pool00000000"
+        ],
+        "max_vi": 73,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool0000126d"
+        ],
+        "max_vi": 74,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001a69",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001497"
+        ],
+        "max_vi": 73,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool00000d30",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool00000a7a"
+        ],
+        "max_vi": 74,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00000936",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00000c7d"
+        ],
+        "max_vi": 73,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool0000155a",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000018a1"
+        ],
+        "max_vi": 74,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000016ef",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00001a36"
+        ],
+        "max_vi": 74,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool0000575b",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00006331"
+        ],
+        "max_vi": 74,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000061fc",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00006dd2"
+        ],
+        "max_vi": 73,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000063b2",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00006f88"
+        ],
+        "max_vi": 72,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000019a3",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000019a3"
+        ],
+        "max_vi": 72,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool0000400c"
+        ],
+        "max_vi": 74,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000877",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000877",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000877",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000877",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001078",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000877"
+        ],
+        "max_vi": 73,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000dd2",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000dd2",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000dd2",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000dd2",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000dd2"
+        ],
+        "max_vi": 71,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6910_ja.cfg.bin@pool00000271"
+        ],
+        "max_vi": 70,
+        "max_source": 13
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c01_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c06_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c02_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c05_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c07_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c03_0.00.00.cfg.bin@pool00000000",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c04_0.00.00.cfg.bin@pool00000000"
+        ],
+        "max_vi": 72,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c11_0.00.00.cfg.bin@pool00000000"
+        ],
+        "max_vi": 71,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool000016cb",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool000010f9"
+        ],
+        "max_vi": 71,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00002a89",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00002a89",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool0000180b",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00002a89",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool0000350a",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00002a89",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00002a8c",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00002a8c",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool0000180b",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00002a8c",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool0000350d",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00002a8c"
+        ],
+        "max_vi": 74,
+        "max_source": 17
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00004798",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool0000536e"
+        ],
+        "max_vi": 70,
+        "max_source": 13
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00005f3b",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00006b11"
+        ],
+        "max_vi": 73,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool00000a86",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool00000a86"
+        ],
+        "max_vi": 71,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001004",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001004"
+        ],
+        "max_vi": 73,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00008a29"
+        ],
+        "max_vi": 78,
+        "max_source": 22
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool000013de",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool000015be",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool000010a2",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool000011f6",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool000017a1",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool000013d8",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool000015be",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool0000109c",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool000011f0",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool000017a1"
+        ],
+        "max_vi": 72,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool0000193a",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool000018ad",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool0000191b",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool0000191b",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool000015fe",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00002550",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool00001752",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool00001a90",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool0000191b",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool0000191b",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool00001934",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool000018ad",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool0000191b",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool0000191b",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool000015f8",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00002550",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool0000174c",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool00001a90",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool0000191b",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool0000191b"
+        ],
+        "max_vi": 71,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool000006f4",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool000006f4",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000480",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool000006f4",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool000006f4",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool000006f4",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool000006f4",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000480",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool000006f4",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool000006f4"
+        ],
+        "max_vi": 72,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool000003dc",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool000003dc"
+        ],
+        "max_vi": 70,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool000005cd"
+        ],
+        "max_vi": 71,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00001207",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool00001207",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool00001207",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool00001207",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool00001207"
+        ],
+        "max_vi": 68,
+        "max_source": 13
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev03_8000_ja.cfg.bin@pool000001bc"
+        ],
+        "max_vi": 75,
+        "max_source": 20
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_base_text_c03_0.00.00.cfg.bin@pool00000075"
+        ],
+        "max_vi": 70,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001c55",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001683"
+        ],
+        "max_vi": 70,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0900_ja.cfg.bin@pool00000648"
+        ],
+        "max_vi": 78,
+        "max_source": 23
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool0000111d",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool00000e67"
+        ],
+        "max_vi": 70,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool0000050a",
+          "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool0000134f"
+        ],
+        "max_vi": 71,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool00001805",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool00001778",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool000014c9",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool0000161d",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool0000195b",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool000017ff",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool00001778",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool000014c3",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool00001617",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool0000195b"
+        ],
+        "max_vi": 69,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool000017d4",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool000017d4",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000fb1",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool000017d4",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool000017d4",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool000017d4",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool000017d4",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000fb1",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool000017d4",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool000017d4"
+        ],
+        "max_vi": 69,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00002ae4",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00002ef5"
+        ],
+        "max_vi": 71,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool00000090",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool00000090"
+        ],
+        "max_vi": 69,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool000001da",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool000001da"
+        ],
+        "max_vi": 70,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000010eb",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000010eb"
+        ],
+        "max_vi": 71,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000016f0",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000016f0"
+        ],
+        "max_vi": 71,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000273",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000273",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000273",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000273",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000273"
+        ],
+        "max_vi": 69,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool000008ec",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool000008ec",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool000008ec",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool000008ec",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool000010ed",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool000008ec"
+        ],
+        "max_vi": 68,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000cdf",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000cdf",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000cdf",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000cdf",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000cdf"
+        ],
+        "max_vi": 70,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool000010cc",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool000010cc",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool000010cc",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool000010cc",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool000010cc"
+        ],
+        "max_vi": 68,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool00000acf"
+        ],
+        "max_vi": 70,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool000009c3",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool000009c3",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool000009c3"
+        ],
+        "max_vi": 70,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c11_0.00.00.cfg.bin@pool0000049a"
+        ],
+        "max_vi": 69,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_base_text_c11_0.00.00.cfg.bin@pool000002e7"
+        ],
+        "max_vi": 68,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000521b"
+        ],
+        "max_vi": 76,
+        "max_source": 22
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool00000226",
+          "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool00000561"
+        ],
+        "max_vi": 68,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool00000000",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool00000000"
+        ],
+        "max_vi": 70,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000007f1",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00000b38"
+        ],
+        "max_vi": 70,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool0000657a",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00007150"
+        ],
+        "max_vi": 68,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000068e9",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000074bf"
+        ],
+        "max_vi": 69,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001247",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001247"
+        ],
+        "max_vi": 68,
+        "max_source": 14
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool00001c7e",
+          "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool0000287a"
+        ],
+        "max_vi": 69,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool00001de7",
+          "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool000029e3"
+        ],
+        "max_vi": 70,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool00000fc5"
+        ],
+        "max_vi": 70,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g01/m103g01_npc_text_a.cfg.bin@pool00001061"
+        ],
+        "max_vi": 70,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool00001f35"
+        ],
+        "max_vi": 70,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i16/m101i16_npc_text_a.cfg.bin@pool000006b5"
+        ],
+        "max_vi": 69,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i16/m101i16_npc_text_a.cfg.bin@pool00000bb9"
+        ],
+        "max_vi": 68,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool00000e02",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool00000b4c"
+        ],
+        "max_vi": 68,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool00000f16",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_text_a.cfg.bin@pool00000c60"
+        ],
+        "max_vi": 68,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00002822",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00002822",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool000001d9",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00002822",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000032a3",
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00002822",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00002825",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00002825",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool000001d9",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00002825",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000032a6",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00002825"
+        ],
+        "max_vi": 69,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool000067b7",
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool0000738d"
+        ],
+        "max_vi": 68,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00003e8c"
+        ],
+        "max_vi": 68,
+        "max_source": 15
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool00000bf8",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool00000bf8",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool00000bf8",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool00000bf8",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool00001324",
+          "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool00000bf8"
+        ],
+        "max_vi": 68,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c10_0.00.00.cfg.bin@pool000002dc",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c08_0.00.00.cfg.bin@pool000002dc",
+          "base::data/txt/ja/gamedata/map/m103g02/m103g02_npc_base_text_c09_0.00.00.cfg.bin@pool000002dc"
+        ],
+        "max_vi": 68,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m101i11/m101i11_npc_base_text_c07_0.00.00.cfg.bin@pool000002ee",
+          "base::data/txt/ja/gamedata/map/m101i11/m101i11_npc_base_text_c09_0.00.00.cfg.bin@pool000002ee",
+          "base::data/txt/ja/gamedata/map/m101i11/m101i11_npc_base_text_c06_0.00.00.cfg.bin@pool000002ee",
+          "base::data/txt/ja/gamedata/map/m101i11/m101i11_npc_base_text_c10_0.00.00.cfg.bin@pool000002ee",
+          "base::data/txt/ja/gamedata/map/m101i11/m101i11_npc_base_text_c08_0.00.00.cfg.bin@pool000002ee"
+        ],
+        "max_vi": 68,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c08_0.00.00.cfg.bin@pool000001df",
+          "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c10_0.00.00.cfg.bin@pool000001df",
+          "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c06_0.00.00.cfg.bin@pool000001df",
+          "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c09_0.00.00.cfg.bin@pool000001df",
+          "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c11_0.00.00.cfg.bin@pool000001f1",
+          "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c07_0.00.00.cfg.bin@pool000001df"
+        ],
+        "max_vi": 68,
+        "max_source": 16
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_0050_ja.cfg.bin@pool000002fb"
+        ],
+        "max_vi": 80,
+        "max_source": 29
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1340_ja.cfg.bin@pool00000095"
+        ],
+        "max_vi": 76,
+        "max_source": 26
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev02_0750_ja.cfg.bin@pool000004b2"
+        ],
+        "max_vi": 76,
+        "max_source": 26
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev02_0900_ja.cfg.bin@pool00000244"
+        ],
+        "max_vi": 74,
+        "max_source": 25
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_1100_ja.cfg.bin@pool000001b8"
+        ],
+        "max_vi": 76,
+        "max_source": 27
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_5000_ja.cfg.bin@pool00000094"
+        ],
+        "max_vi": 77,
+        "max_source": 28
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6400_ja.cfg.bin@pool00000067"
+        ],
+        "max_vi": 79,
+        "max_source": 31
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0700_ja.cfg.bin@pool000001ad"
+        ],
+        "max_vi": 80,
+        "max_source": 32
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool0000056f"
+        ],
+        "max_vi": 74,
+        "max_source": 27
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1340_ja.cfg.bin@pool000002c2"
+        ],
+        "max_vi": 80,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1340_ja.cfg.bin@pool0000031f"
+        ],
+        "max_vi": 76,
+        "max_source": 29
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_4900_ja.cfg.bin@pool000004dc"
+        ],
+        "max_vi": 77,
+        "max_source": 30
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_0800_ja.cfg.bin@pool000002f6"
+        ],
+        "max_vi": 76,
+        "max_source": 29
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6400_ja.cfg.bin@pool00000024"
+        ],
+        "max_vi": 72,
+        "max_source": 25
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev22_0900_ja.cfg.bin@pool000002cb"
+        ],
+        "max_vi": 79,
+        "max_source": 32
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev22_2000_ja.cfg.bin@pool00000205"
+        ],
+        "max_vi": 71,
+        "max_source": 24
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev23_0900_ja.cfg.bin@pool000001f1"
+        ],
+        "max_vi": 77,
+        "max_source": 30
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000274a"
+        ],
+        "max_vi": 69,
+        "max_source": 22
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1320_ja.cfg.bin@pool00000131"
+        ],
+        "max_vi": 74,
+        "max_source": 28
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6000_ja.cfg.bin@pool00000383"
+        ],
+        "max_vi": 80,
+        "max_source": 34
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0900_ja.cfg.bin@pool00000025"
+        ],
+        "max_vi": 77,
+        "max_source": 31
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev91_0400_ja.cfg.bin@pool00000036"
+        ],
+        "max_vi": 75,
+        "max_source": 30
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev03_5000_ja.cfg.bin@pool00000120"
+        ],
+        "max_vi": 75,
+        "max_source": 30
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6900_ja.cfg.bin@pool000001d4"
+        ],
+        "max_vi": 78,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev05_8400_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 70,
+        "max_source": 25
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_0420_ja.cfg.bin@pool000000f2"
+        ],
+        "max_vi": 72,
+        "max_source": 27
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_0050_ja.cfg.bin@pool0000017c"
+        ],
+        "max_vi": 76,
+        "max_source": 31
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_8400_ja.cfg.bin@pool00000057"
+        ],
+        "max_vi": 72,
+        "max_source": 27
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0900_ja.cfg.bin@pool00000540"
+        ],
+        "max_vi": 70,
+        "max_source": 25
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev23_2200_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 71,
+        "max_source": 26
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0620_ja.cfg.bin@pool000001a9"
+        ],
+        "max_vi": 78,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_1810_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 71,
+        "max_source": 26
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_5900_ja.cfg.bin@pool0000004d"
+        ],
+        "max_vi": 77,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6500_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 73,
+        "max_source": 29
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1090_ja.cfg.bin@pool000001a5"
+        ],
+        "max_vi": 70,
+        "max_source": 26
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6000_ja.cfg.bin@pool0000006d"
+        ],
+        "max_vi": 78,
+        "max_source": 34
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_2300_ja.cfg.bin@pool00000042"
+        ],
+        "max_vi": 74,
+        "max_source": 30
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev22_0900_ja.cfg.bin@pool00000286"
+        ],
+        "max_vi": 68,
+        "max_source": 24
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0900_ja.cfg.bin@pool00000478"
+        ],
+        "max_vi": 76,
+        "max_source": 32
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0740_ja.cfg.bin@pool000001b5"
+        ],
+        "max_vi": 70,
+        "max_source": 26
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0620_ja.cfg.bin@pool0000001e"
+        ],
+        "max_vi": 69,
+        "max_source": 25
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev12_4300_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 69,
+        "max_source": 25
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000412",
+          "base::data/txt/ja/gamedata/ev/ev08_0500_ja.cfg.bin@pool00000412"
+        ],
+        "max_vi": 75,
+        "max_source": 32
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1260_ja.cfg.bin@pool0000006e"
+        ],
+        "max_vi": 80,
+        "max_source": 37
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1140_ja.cfg.bin@pool000001cb"
+        ],
+        "max_vi": 71,
+        "max_source": 28
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev06_8900_ja.cfg.bin@pool00000354"
+        ],
+        "max_vi": 70,
+        "max_source": 27
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_4950_ja.cfg.bin@pool00000202"
+        ],
+        "max_vi": 79,
+        "max_source": 36
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0500_ja.cfg.bin@pool00000967"
+        ],
+        "max_vi": 68,
+        "max_source": 25
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_8900_ja.cfg.bin@pool000004d5"
+        ],
+        "max_vi": 71,
+        "max_source": 28
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev03_7900_ja.cfg.bin@pool00000109"
+        ],
+        "max_vi": 78,
+        "max_source": 36
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev91_0930_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 68,
+        "max_source": 26
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6900_ja.cfg.bin@pool00000286"
+        ],
+        "max_vi": 69,
+        "max_source": 27
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_4900_ja.cfg.bin@pool00000afb"
+        ],
+        "max_vi": 75,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0740_ja.cfg.bin@pool0000023a"
+        ],
+        "max_vi": 71,
+        "max_source": 29
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev22_2900_ja.cfg.bin@pool00000565"
+        ],
+        "max_vi": 74,
+        "max_source": 32
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev90_5350_ja.cfg.bin@pool00000134"
+        ],
+        "max_vi": 78,
+        "max_source": 36
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev02_6900_ja.cfg.bin@pool00000641"
+        ],
+        "max_vi": 70,
+        "max_source": 29
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_4400_ja.cfg.bin@pool00000043"
+        ],
+        "max_vi": 70,
+        "max_source": 29
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1080_ja.cfg.bin@pool00000037"
+        ],
+        "max_vi": 76,
+        "max_source": 35
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev11_7000_ja.cfg.bin@pool000003a0"
+        ],
+        "max_vi": 68,
+        "max_source": 27
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_0750_ja.cfg.bin@pool00000998"
+        ],
+        "max_vi": 68,
+        "max_source": 27
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_3400_ja.cfg.bin@pool00000057"
+        ],
+        "max_vi": 77,
+        "max_source": 36
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev98_1000_ja.cfg.bin@pool0000023d"
+        ],
+        "max_vi": 77,
+        "max_source": 36
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6000_ja.cfg.bin@pool000000d5"
+        ],
+        "max_vi": 72,
+        "max_source": 31
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_5000_ja.cfg.bin@pool0000014b"
+        ],
+        "max_vi": 80,
+        "max_source": 39
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev23_2900_ja.cfg.bin@pool00000046"
+        ],
+        "max_vi": 76,
+        "max_source": 35
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev23_1950_ja.cfg.bin@pool000000ac"
+        ],
+        "max_vi": 76,
+        "max_source": 35
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0900_ja.cfg.bin@pool000002a2"
+        ],
+        "max_vi": 71,
+        "max_source": 30
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_1200_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 74,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev23_2000_ja.cfg.bin@pool000001da"
+        ],
+        "max_vi": 76,
+        "max_source": 35
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev90_5470_ja.cfg.bin@pool0000004f"
+        ],
+        "max_vi": 70,
+        "max_source": 29
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1050_ja.cfg.bin@pool000000e6"
+        ],
+        "max_vi": 69,
+        "max_source": 29
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_0600_ja.cfg.bin@pool00000a02"
+        ],
+        "max_vi": 78,
+        "max_source": 38
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_4650_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 73,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev04_0200_ja.cfg.bin@pool00000692"
+        ],
+        "max_vi": 69,
+        "max_source": 29
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_4900_ja.cfg.bin@pool0000092a"
+        ],
+        "max_vi": 76,
+        "max_source": 36
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev98_1000_ja.cfg.bin@pool0000015d"
+        ],
+        "max_vi": 74,
+        "max_source": 34
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_5400_ja.cfg.bin@pool0000004a"
+        ],
+        "max_vi": 77,
+        "max_source": 37
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev91_0920_ja.cfg.bin@pool0000004d"
+        ],
+        "max_vi": 71,
+        "max_source": 31
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1250_ja.cfg.bin@pool000001db"
+        ],
+        "max_vi": 72,
+        "max_source": 32
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev22_2900_ja.cfg.bin@pool000005ba"
+        ],
+        "max_vi": 70,
+        "max_source": 30
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_8900_ja.cfg.bin@pool00000415"
+        ],
+        "max_vi": 70,
+        "max_source": 30
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0960_ja.cfg.bin@pool00000401"
+        ],
+        "max_vi": 75,
+        "max_source": 35
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev03_6900_ja.cfg.bin@pool0000033d"
+        ],
+        "max_vi": 76,
+        "max_source": 37
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_0420_ja.cfg.bin@pool00000233"
+        ],
+        "max_vi": 71,
+        "max_source": 32
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev05_4600_ja.cfg.bin@pool0000004f"
+        ],
+        "max_vi": 77,
+        "max_source": 38
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6000_ja.cfg.bin@pool000003d6"
+        ],
+        "max_vi": 71,
+        "max_source": 32
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev22_2000_ja.cfg.bin@pool000003ac"
+        ],
+        "max_vi": 70,
+        "max_source": 31
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev51_5300_ja.cfg.bin@pool0000031f"
+        ],
+        "max_vi": 70,
+        "max_source": 31
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev22_0000_ja.cfg.bin@pool000005ee"
+        ],
+        "max_vi": 73,
+        "max_source": 34
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1060_ja.cfg.bin@pool00000057"
+        ],
+        "max_vi": 69,
+        "max_source": 31
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev08_0700_ja.cfg.bin@pool00000572"
+        ],
+        "max_vi": 73,
+        "max_source": 35
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev05_8900_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 69,
+        "max_source": 31
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_0400_ja.cfg.bin@pool000003e3"
+        ],
+        "max_vi": 78,
+        "max_source": 40
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev03_0600_ja.cfg.bin@pool000008cc"
+        ],
+        "max_vi": 73,
+        "max_source": 35
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_1500_ja.cfg.bin@pool0000008c"
+        ],
+        "max_vi": 68,
+        "max_source": 30
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1250_ja.cfg.bin@pool0000011d"
+        ],
+        "max_vi": 70,
+        "max_source": 32
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0600_ja.cfg.bin@pool00000019"
+        ],
+        "max_vi": 75,
+        "max_source": 37
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev07_6000_ja.cfg.bin@pool000000ed"
+        ],
+        "max_vi": 68,
+        "max_source": 31
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_4900_ja.cfg.bin@pool00000bb8"
+        ],
+        "max_vi": 77,
+        "max_source": 40
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_7900_ja.cfg.bin@pool000005ae"
+        ],
+        "max_vi": 72,
+        "max_source": 35
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_0720_ja.cfg.bin@pool000004c1"
+        ],
+        "max_vi": 75,
+        "max_source": 38
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_5030_ja.cfg.bin@pool0000006c"
+        ],
+        "max_vi": 68,
+        "max_source": 32
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev10_5900_ja.cfg.bin@pool0000005c"
+        ],
+        "max_vi": 69,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev08_7000_ja.cfg.bin@pool00000192"
+        ],
+        "max_vi": 69,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev04_0300_ja.cfg.bin@pool0000006f"
+        ],
+        "max_vi": 78,
+        "max_source": 42
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6900_ja.cfg.bin@pool0000022c"
+        ],
+        "max_vi": 69,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_6950_ja.cfg.bin@pool000003e3"
+        ],
+        "max_vi": 70,
+        "max_source": 34
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_5900_ja.cfg.bin@pool000000f0"
+        ],
+        "max_vi": 73,
+        "max_source": 37
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev04_3810_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 76,
+        "max_source": 40
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_4900_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 72,
+        "max_source": 36
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_2150_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 73,
+        "max_source": 37
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev22_2000_ja.cfg.bin@pool0000013d"
+        ],
+        "max_vi": 70,
+        "max_source": 34
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_3100_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 71,
+        "max_source": 35
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev13_8100_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 69,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1130_ja.cfg.bin@pool00000063"
+        ],
+        "max_vi": 72,
+        "max_source": 37
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_5110_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 69,
+        "max_source": 34
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev10_0300_ja.cfg.bin@pool0000042a"
+        ],
+        "max_vi": 73,
+        "max_source": 38
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev90_5390_ja.cfg.bin@pool00000055"
+        ],
+        "max_vi": 68,
+        "max_source": 33
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev22_0400_ja.cfg.bin@pool00000055"
+        ],
+        "max_vi": 74,
+        "max_source": 39
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev03_1400_ja.cfg.bin@pool00000025"
+        ],
+        "max_vi": 72,
+        "max_source": 38
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev98_1000_ja.cfg.bin@pool000006a8"
+        ],
+        "max_vi": 70,
+        "max_source": 36
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_1820_ja.cfg.bin@pool0000009e"
+        ],
+        "max_vi": 80,
+        "max_source": 47
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_1110_ja.cfg.bin@pool00000076"
+        ],
+        "max_vi": 70,
+        "max_source": 37
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_5900_ja.cfg.bin@pool00000099"
+        ],
+        "max_vi": 72,
+        "max_source": 39
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev23_0900_ja.cfg.bin@pool00000592"
+        ],
+        "max_vi": 69,
+        "max_source": 36
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_4750_ja.cfg.bin@pool000000a5"
+        ],
+        "max_vi": 69,
+        "max_source": 37
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev11_8900_ja.cfg.bin@pool00000373"
+        ],
+        "max_vi": 69,
+        "max_source": 37
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev04_0100_ja.cfg.bin@pool00000296"
+        ],
+        "max_vi": 68,
+        "max_source": 36
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_1900_ja.cfg.bin@pool00000416"
+        ],
+        "max_vi": 69,
+        "max_source": 37
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_4900_ja.cfg.bin@pool0000087f"
+        ],
+        "max_vi": 73,
+        "max_source": 41
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev08_6950_ja.cfg.bin@pool000004f5"
+        ],
+        "max_vi": 69,
+        "max_source": 38
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev90_5140_ja.cfg.bin@pool00000031"
+        ],
+        "max_vi": 75,
+        "max_source": 44
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev12_5900_ja.cfg.bin@pool00000365"
+        ],
+        "max_vi": 72,
+        "max_source": 41
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev21_2900_ja.cfg.bin@pool00000259"
+        ],
+        "max_vi": 73,
+        "max_source": 43
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_0800_ja.cfg.bin@pool000000b6"
+        ],
+        "max_vi": 75,
+        "max_source": 45
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev05_0600_ja.cfg.bin@pool0000010f"
+        ],
+        "max_vi": 70,
+        "max_source": 41
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev02_6200_ja.cfg.bin@pool000000be"
+        ],
+        "max_vi": 69,
+        "max_source": 40
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_2400_ja.cfg.bin@pool00000086"
+        ],
+        "max_vi": 68,
+        "max_source": 39
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_2840_ja.cfg.bin@pool0000004c"
+        ],
+        "max_vi": 74,
+        "max_source": 45
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev02_8200_ja.cfg.bin@pool00000045"
+        ],
+        "max_vi": 68,
+        "max_source": 39
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_1100_ja.cfg.bin@pool00000043"
+        ],
+        "max_vi": 73,
+        "max_source": 44
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev04_5200_ja.cfg.bin@pool000000ad"
+        ],
+        "max_vi": 68,
+        "max_source": 40
+      },
+      {
+        "ids": [
+          "update::data/txt/ja/gamedata/ev/ev90_5330_ja.cfg.bin@pool0000015a"
+        ],
+        "max_vi": 68,
+        "max_source": 41
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_3870_ja.cfg.bin@pool0000005d"
+        ],
+        "max_vi": 73,
+        "max_source": 48
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev05_7000_ja.cfg.bin@pool000001e1"
+        ],
+        "max_vi": 70,
+        "max_source": 47
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev08_5000_ja.cfg.bin@pool000003b3"
+        ],
+        "max_vi": 68,
+        "max_source": 51
+      },
+      {
+        "ids": [
+          "base::data/txt/ja/gamedata/ev/ev01_1200_ja.cfg.bin@pool00000000"
+        ],
+        "max_vi": 70,
+        "max_source": 53
+      }
+    ]
+  },
+  "english_review": {
+    "ids": 293,
+    "dialogue_ids": 201,
+    "ui_ids": 92,
+    "unique_source_vi_pairs": 233,
+    "scope": "Reviewed the 032 heuristic inventory, not all English or mixed-language strings in the entire dataset.",
+    "decision": "Retain proper names, catchphrases, UI/gameplay terms, vocalizations, already translated sentences. Preserve Map debug quest as technical. Infusion/Diffusion/Perfusion rhyme is voiced wordplay; do not replace without scene confirmation. Chat/Camera/Mana terms kept; Gan-Gan/Jin-Jin/Pan-Pan and Sargent Mechjor need asset confirmation if challenged.",
+    "inventory_ref": "../FINAL_POLISH_032/residual_review_032.json",
+    "reviewed_ids": [
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool00000265",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c01_0.00.00.cfg.bin@pool000003a2",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c06_0.00.00.cfg.bin@pool000012f5",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c02_0.00.00.cfg.bin@pool00000265",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c02_0.00.00.cfg.bin@pool000003a2",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c05_0.00.00.cfg.bin@pool00000265",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c05_0.00.00.cfg.bin@pool000003a2",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c10_0.00.00.cfg.bin@pool000012f5",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c08_0.00.00.cfg.bin@pool000012f5",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c07_0.00.00.cfg.bin@pool000012f5",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c03_0.00.00.cfg.bin@pool00000265",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c03_0.00.00.cfg.bin@pool000003a2",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c04_0.00.00.cfg.bin@pool00000265",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c04_0.00.00.cfg.bin@pool000003a2",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c11_0.00.00.cfg.bin@pool000014ae",
+      "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_base_text_c09_0.00.00.cfg.bin@pool000012f5",
+      "base::data/txt/ja/gamedata/ev/ev07_8900_ja.cfg.bin@pool00000528",
+      "base::data/txt/ja/gamedata/ev/ev03_0400_ja.cfg.bin@pool0000017a",
+      "base::data/txt/ja/gamedata/ev/ev02_5900_ja.cfg.bin@pool000002d3",
+      "base::data/txt/ja/gamedata/ev/ev04_3800_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev21_1700_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev06_0600_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev07_0300_ja.cfg.bin@pool0000034e",
+      "base::data/txt/ja/gamedata/ev/ev01_0010_ja.cfg.bin@pool00000038",
+      "base::data/txt/ja/gamedata/ev/ev03_5000_ja.cfg.bin@pool00000550",
+      "base::data/txt/ja/gamedata/ev/ev60_0350_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev60_0700_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev02_6500_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev60_0300_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev05_0500_ja.cfg.bin@pool00000b59",
+      "base::data/txt/ja/gamedata/ev/ev02_8700_ja.cfg.bin@pool0000003e",
+      "base::data/txt/ja/gamedata/ev/ev02_8700_ja.cfg.bin@pool000000a7",
+      "base::data/txt/ja/gamedata/ev/ev02_8700_ja.cfg.bin@pool000000ba",
+      "base::data/txt/ja/gamedata/ev/ev10_3600_ja.cfg.bin@pool0000006d",
+      "base::data/txt/ja/gamedata/ev/ev11_9400_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev11_9400_ja.cfg.bin@pool00000013",
+      "base::data/txt/ja/gamedata/ev/ev05_3200_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev05_0600_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev05_0600_ja.cfg.bin@pool00000155",
+      "base::data/txt/ja/gamedata/ev/ev06_2400_ja.cfg.bin@pool0000005f",
+      "base::data/txt/ja/gamedata/ev/ev01_6950_ja.cfg.bin@pool000002bf",
+      "base::data/txt/ja/gamedata/ev/ev11_0300_ja.cfg.bin@pool00000106",
+      "base::data/txt/ja/gamedata/ev/ev05_0200_ja.cfg.bin@pool000001f3",
+      "base::data/txt/ja/gamedata/ev/ev08_0600_ja.cfg.bin@pool0000004b",
+      "base::data/txt/ja/gamedata/ev/ev06_5830_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev02_8000_ja.cfg.bin@pool000001f2",
+      "base::data/txt/ja/gamedata/ev/ev06_0500_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev10_0360_ja.cfg.bin@pool0000012f",
+      "base::data/txt/ja/gamedata/ev/ev11_8550_ja.cfg.bin@pool000000e0",
+      "base::data/txt/ja/gamedata/ev/ev06_0100_ja.cfg.bin@pool00000336",
+      "base::data/txt/ja/gamedata/ev/ev21_1000_ja.cfg.bin@pool0000024d",
+      "base::data/txt/ja/gamedata/ev/ev07_0400_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev50_6000_ja.cfg.bin@pool0000024d",
+      "base::data/txt/ja/gamedata/ev/ev21_1600_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev03_0100_ja.cfg.bin@pool000000ec",
+      "base::data/txt/ja/gamedata/ev/ev09_0900_ja.cfg.bin@pool000005f6",
+      "base::data/txt/ja/gamedata/ev/ev09_0900_ja.cfg.bin@pool0000065e",
+      "base::data/txt/ja/gamedata/ev/ev03_3830_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev60_0760_ja.cfg.bin@pool0000001e",
+      "base::data/txt/ja/gamedata/ev/ev01_6910_ja.cfg.bin@pool000003a7",
+      "base::data/txt/ja/gamedata/ev/ev60_0360_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev05_4900_ja.cfg.bin@pool000001b2",
+      "base::data/txt/ja/gamedata/ev/ev02_3400_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev51_1000_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev02_5000_ja.cfg.bin@pool000000e6",
+      "base::data/txt/ja/gamedata/ev/ev05_0400_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev08_0400_ja.cfg.bin@pool000000e3",
+      "base::data/txt/ja/gamedata/ev/ev07_6600_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev02_0850_ja.cfg.bin@pool00000133",
+      "base::data/txt/ja/gamedata/ev/ev07_0900_ja.cfg.bin@pool00000181",
+      "base::data/txt/ja/gamedata/ev/ev07_0900_ja.cfg.bin@pool000001e6",
+      "base::data/txt/ja/gamedata/ev/ev11_0200_ja.cfg.bin@pool00000342",
+      "base::data/txt/ja/gamedata/ev/ev04_0650_ja.cfg.bin@pool00000055",
+      "base::data/txt/ja/gamedata/ev/ev11_0250_ja.cfg.bin@pool00000024",
+      "base::data/txt/ja/gamedata/ev/ev21_1900_ja.cfg.bin@pool00000074",
+      "base::data/txt/ja/gamedata/ev/ev04_0200_ja.cfg.bin@pool000002fb",
+      "base::data/txt/ja/gamedata/ev/ev04_0200_ja.cfg.bin@pool000003bc",
+      "base::data/txt/ja/gamedata/ev/ev11_8000_ja.cfg.bin@pool000001bd",
+      "base::data/txt/ja/gamedata/ev/ev06_2900_ja.cfg.bin@pool00000203",
+      "base::data/txt/ja/gamedata/ev/ev60_0310_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev03_0600_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev03_0600_ja.cfg.bin@pool000001b6",
+      "base::data/txt/ja/gamedata/ev/ev60_0710_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev02_8900_ja.cfg.bin@pool000000c5",
+      "base::data/txt/ja/gamedata/ev/ev02_8900_ja.cfg.bin@pool000000f2",
+      "base::data/txt/ja/gamedata/ev/ev02_8900_ja.cfg.bin@pool00000107",
+      "base::data/txt/ja/gamedata/ev/ev09_5810_ja.cfg.bin@pool00000020",
+      "base::data/txt/ja/gamedata/ev/ev04_8000_ja.cfg.bin@pool0000011e",
+      "base::data/txt/ja/gamedata/ev/ev04_8000_ja.cfg.bin@pool0000014e",
+      "base::data/txt/ja/gamedata/ev/ev04_8000_ja.cfg.bin@pool0000017a",
+      "base::data/txt/ja/gamedata/ev/ev05_2200_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/ev/ev07_0550_ja.cfg.bin@pool0000003c",
+      "base::data/txt/ja/gamedata/map/m126o01/m126o01_npc_text_a.cfg.bin@pool0000006f",
+      "base::data/txt/ja/gamedata/quest/qu050300_quest_text.cfg.bin@pool0000015d",
+      "base::data/txt/ja/gamedata/phs/c07_phase_text.cfg.bin@pool00000071",
+      "base::data/txt/ja/gamedata/phs/c07_phase_text.cfg.bin@pool00000083",
+      "base::data/txt/ja/gamedata/phs/c03_phase_text.cfg.bin@pool00000418",
+      "base::data/txt/ja/gamedata/phs/c06_phase_text.cfg.bin@pool000000e8",
+      "base::data/txt/ja/gamedata/phs/c05_phase_text.cfg.bin@pool00000182",
+      "base::data/txt/ja/gamedata/phs/c05_phase_text.cfg.bin@pool000002ff",
+      "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c05_0.00.00.cfg.bin@pool000000b9",
+      "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c08_0.00.00.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c10_0.00.00.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c02_0.00.00.cfg.bin@pool000000b9",
+      "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c06_0.00.00.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c01_0.00.00.cfg.bin@pool000000b9",
+      "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c04_0.00.00.cfg.bin@pool000000b9",
+      "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c09_0.00.00.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c03_0.00.00.cfg.bin@pool000000b9",
+      "base::data/txt/ja/gamedata/map/m102i01/m102i01_npc_base_text_c07_0.00.00.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00000255",
+      "update::data/txt/ja/gamedata/ev/ev12_0300_ja.cfg.bin@pool00000186",
+      "update::data/txt/ja/gamedata/ev/ev13_0600_ja.cfg.bin@pool0000043e",
+      "update::data/txt/ja/gamedata/ev/ev13_9900_ja.cfg.bin@pool0000028a",
+      "update::data/txt/ja/gamedata/ev/ev13_0360_ja.cfg.bin@pool000005e5",
+      "update::data/txt/ja/gamedata/ev/ev13_8400_ja.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/ev/ev13_0340_ja.cfg.bin@pool00000150",
+      "update::data/txt/ja/gamedata/ev/ev13_0340_ja.cfg.bin@pool00000257",
+      "update::data/txt/ja/gamedata/ev/ev60_0370_ja.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/ev/ev60_0720_ja.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/ev/ev12_0800_ja.cfg.bin@pool0000015c",
+      "update::data/txt/ja/gamedata/ev/ev90_5584_ja.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/ev/ev23_1600_ja.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/ev/ev13_0900_ja.cfg.bin@pool000005da",
+      "update::data/txt/ja/gamedata/ev/ev13_0900_ja.cfg.bin@pool000006e4",
+      "update::data/txt/ja/gamedata/ev/ev13_0900_ja.cfg.bin@pool00000ac8",
+      "update::data/txt/ja/gamedata/ev/ev23_2200_ja.cfg.bin@pool0000006b",
+      "update::data/txt/ja/gamedata/ev/ev50_6200_ja.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/ev/ev12_0400_ja.cfg.bin@pool00000166",
+      "update::data/txt/ja/gamedata/ev/ev13_4400_ja.cfg.bin@pool0000000d",
+      "update::data/txt/ja/gamedata/ev/ev51_5300_ja.cfg.bin@pool0000013c",
+      "update::data/txt/ja/gamedata/ev/ev13_6900_ja.cfg.bin@pool000002a8",
+      "update::data/txt/ja/gamedata/ev/ev12_4150_ja.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/ev/ev13_0940_ja.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/ev/ev13_0140_ja.cfg.bin@pool000001da",
+      "update::data/txt/ja/gamedata/ev/ev22_2500_ja.cfg.bin@pool0000002a",
+      "update::data/txt/ja/gamedata/ev/ev23_0900_ja.cfg.bin@pool00000435",
+      "update::data/txt/ja/gamedata/ev/ev13_0640_ja.cfg.bin@pool00000088",
+      "update::data/txt/ja/gamedata/ev/ev12_5500_ja.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/ev/ev13_7900_ja.cfg.bin@pool00000091",
+      "update::data/txt/ja/gamedata/ev/ev13_7900_ja.cfg.bin@pool00000211",
+      "update::data/txt/ja/gamedata/ev/ev12_5900_ja.cfg.bin@pool0000047f",
+      "update::data/txt/ja/gamedata/ev/ev13_0400_ja.cfg.bin@pool00000138",
+      "update::data/txt/ja/gamedata/ev/ev13_7500_ja.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/ev/ev13_0320_ja.cfg.bin@pool00000149",
+      "update::data/txt/ja/gamedata/ev/ev13_4500_ja.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool0000248f",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool00002377",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool00002769",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool00002769",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00000642",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool000023da",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00002c07",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool000000db",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool00002370",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool0000255a",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool00002769",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000031ea",
+      "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool00002769",
+      "base::data/txt/ja/gamedata/map/m122o01/m122o01_npc_text_a.cfg.bin@pool000000f7",
+      "base::data/txt/ja/gamedata/map/m122o01/m122o01_npc_text_a.cfg.bin@pool00000132",
+      "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001f7a",
+      "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000234e",
+      "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000236a",
+      "base::data/txt/ja/gamedata/map/m101i15/m101i15_npc_text_a.cfg.bin@pool00000086",
+      "base::data/txt/ja/gamedata/map/m101i15/m101i15_npc_text_a.cfg.bin@pool000000b8",
+      "base::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool00000081",
+      "base::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool00000094",
+      "base::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool000000a7",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c02_0.00.00.cfg.bin@pool0000248c",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c05_0.00.00.cfg.bin@pool0000237a",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c08_0.00.00.cfg.bin@pool0000276c",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c10_0.00.00.cfg.bin@pool0000276c",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00000642",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c01_0.00.00.cfg.bin@pool000023d7",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c06_0.00.00.cfg.bin@pool00002c0a",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool000000db",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c03_0.00.00.cfg.bin@pool0000236d",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c04_0.00.00.cfg.bin@pool0000255d",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c09_0.00.00.cfg.bin@pool0000276c",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c11_0.00.00.cfg.bin@pool000031ed",
+      "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_base_text_c07_0.00.00.cfg.bin@pool0000276c",
+      "update::data/txt/ja/gamedata/map/m122o01/m122o01_npc_text_a.cfg.bin@pool000000f7",
+      "update::data/txt/ja/gamedata/map/m122o01/m122o01_npc_text_a.cfg.bin@pool00000132",
+      "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000023a",
+      "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000004e0",
+      "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000857",
+      "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000a88",
+      "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000ab2",
+      "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000b6c",
+      "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000f6d",
+      "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001232",
+      "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000128d",
+      "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000012fe",
+      "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool00000512",
+      "update::data/txt/ja/gamedata/map/m121o01/m121o01_npc_text_a.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/map/m121o01/m121o01_npc_text_a.cfg.bin@pool00000013",
+      "update::data/txt/ja/gamedata/map/m101i15/m101i15_npc_text_a.cfg.bin@pool000000c7",
+      "update::data/txt/ja/gamedata/map/m101i15/m101i15_npc_text_a.cfg.bin@pool000000f9",
+      "update::data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin@pool00000032",
+      "update::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool00000d3a",
+      "base::data/txt/ja/gamedata/menu/trade_menu_text.cfg.bin@pool00000182",
+      "base::data/txt/ja/gamedata/menu/trade_menu_text.cfg.bin@pool00000187",
+      "base::data/txt/ja/gamedata/menu/shop_menu_text.cfg.bin@pool0000064a",
+      "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000000ec",
+      "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool00000264",
+      "base::data/txt/ja/gamedata/menu/help_menu.cfg.bin@pool000003ec",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000000c7",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000105",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000003ce",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000604",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000623",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000642",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000065e",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000067a",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000696",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000006b5",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000006d4",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000006f3",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000070f",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000072b",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000074a",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000763",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000782",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000007a4",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000007c3",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000007df",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000007fe",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000081a",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000839",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000855",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000086e",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000088d",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000008a9",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000008c2",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000008db",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000008f7",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000913",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000932",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000094b",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000096d",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000098c",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000009a8",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000009c7",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000009e6",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a05",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a24",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a40",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a5c",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a78",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000a97",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000ab0",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000acf",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000aee",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000b0d",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000b2c",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000b4e",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000bd0",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000c0a",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000c2c",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000d45",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00000f59",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000010d5",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000110b",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00001145",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000011b8",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000011cb",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000126f",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000142e",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000014e4",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000014f8",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000016cb",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00001a7e",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool00002fe6",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000308b",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool000030e2",
+      "base::data/txt/ja/gamedata/menu/friendbook_menu_text.cfg.bin@pool0000313e",
+      "base::data/txt/ja/gamedata/menu/config_menu_text.cfg.bin@pool00000013",
+      "base::data/txt/ja/gamedata/menu/config_menu_text.cfg.bin@pool0000003a",
+      "base::data/txt/ja/gamedata/menu/config_menu_text.cfg.bin@pool00000041",
+      "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00000000",
+      "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00002d69",
+      "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00000000",
+      "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000a01",
+      "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000a0b",
+      "base::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool00000ef4",
+      "base::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000001b4",
+      "update::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool000008da",
+      "update::data/txt/ja/gamedata/menu/matching_menu_text.cfg.bin@pool000008df",
+      "update::data/txt/ja/gamedata/menu/quest_result_text.cfg.bin@pool0000001d",
+      "update::data/txt/ja/gamedata/menu/quest_result_text.cfg.bin@pool00000034",
+      "update::data/txt/ja/gamedata/menu/download_menu_text.cfg.bin@pool00000a2b",
+      "update::data/txt/ja/gamedata/menu/help_menu_text.cfg.bin@pool000003e2"
+    ]
+  },
+  "name_evidence": {
+    "matched_dialogue_and_chara_ids": 32,
+    "chara_entries": [
+      {
+        "id": "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool000004bf",
+        "source": "グラス",
+        "vi": "Glace"
+      },
+      {
+        "id": "base::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool00000604",
+        "source": "ドラン",
+        "vi": "Doran"
+      }
+    ],
+    "decision": "Emily supported as Japanese エミリ in repeated fan dialogue; Glace and Doran appear as existing chara translations. No independent matching localized asset to establish canonical English spelling; retain until verified.",
+    "start_quest_menu_matches": []
+  },
+  "remaining": [
+    "Recover POLISH 028 (173 local edits; not assumed merged).",
+    "Verify character names Emily, Glace, Doran from matching localized character/scene assets.",
+    "Verify Start Quest button label and font/renderer including full-width punctuation and test captions.",
+    "Export guarded JSONL through existing Python applier; validate against original CFG, pilot, font and runtime."
+  ]
+}
