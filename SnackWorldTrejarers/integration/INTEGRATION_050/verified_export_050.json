@@ -1,0 +1,233 @@
+{
+  "checkpoint": "INTEGRATION_050",
+  "source_commit": "416c1517a3c9620bf4759ce7fe45aa0dd2d9ee8e",
+  "verification": "Full ZIP reconstructed and all entry CRCs checked; JSONL merged in JavaScript memory; output bytes not persisted as full JSONL. No source binaries or runtime validated.",
+  "zip_sha256": "f92f1d705e2251453984cdfe941c0b1c8a64f57cc5b5114c61663d1a86c521d0",
+  "zip_bytes": 6368493,
+  "zip_entries": [
+    {
+      "name": "QA049_FULL_32067.jsonl",
+      "size": 33661072,
+      "crc32": "0cc50169"
+    },
+    {
+      "name": "QA049_bracket_renderer_inventory.jsonl",
+      "size": 316032,
+      "crc32": "458a975b"
+    },
+    {
+      "name": "QA049_control_token_review.jsonl",
+      "size": 11547,
+      "crc32": "796a0f0a"
+    },
+    {
+      "name": "QA049_glyph_inventory.json",
+      "size": 26525,
+      "crc32": "c897c374"
+    },
+    {
+      "name": "QA049_layout_triage.jsonl",
+      "size": 12776610,
+      "crc32": "52cd9220"
+    },
+    {
+      "name": "QA049_legacy_nickname_candidates.jsonl",
+      "size": 353772,
+      "crc32": "359b1738"
+    },
+    {
+      "name": "QA049_provisional_names.jsonl",
+      "size": 18269,
+      "crc32": "4c9a1d0d"
+    },
+    {
+      "name": "QA049_report.json",
+      "size": 3522,
+      "crc32": "fbb04f81"
+    },
+    {
+      "name": "QA049_technical_passthrough.jsonl",
+      "size": 31943,
+      "crc32": "0dc7f1b8"
+    },
+    {
+      "name": "QA049_unmatched_short_names.jsonl",
+      "size": 4090,
+      "crc32": "b3817e21"
+    },
+    {
+      "name": "QA049_verify.txt",
+      "size": 309,
+      "crc32": "3e7deebb"
+    },
+    {
+      "name": "README.md",
+      "size": 5959,
+      "crc32": "955f4a57"
+    },
+    {
+      "name": "SOURCE_GUIDANCE/04_CAU_CHU_TAG_VA_NHAP_LAI.md",
+      "size": 6613,
+      "crc32": "e83327e9"
+    },
+    {
+      "name": "SOURCE_GUIDANCE/06_FONT_ANH_VIDEO.md",
+      "size": 5556,
+      "crc32": "9b4e4969"
+    },
+    {
+      "name": "build_manifest.py",
+      "size": 6645,
+      "crc32": "75e974c7"
+    },
+    {
+      "name": "integration_report.json",
+      "size": 894,
+      "crc32": "da3aa587"
+    },
+    {
+      "name": "pilot_manifest.json",
+      "size": 5546,
+      "crc32": "8d1078a1"
+    },
+    {
+      "name": "pilot_records.jsonl",
+      "size": 110968,
+      "crc32": "ff7d3dfe"
+    },
+    {
+      "name": "preflight.py",
+      "size": 5363,
+      "crc32": "9ebeafc8"
+    },
+    {
+      "name": "preflight_no_source_result.json",
+      "size": 427050,
+      "crc32": "dce9c3b2"
+    },
+    {
+      "name": "qa_common.py",
+      "size": 1956,
+      "crc32": "b1170fb8"
+    },
+    {
+      "name": "source_manifest.json",
+      "size": 1307357,
+      "crc32": "41b6f2ba"
+    },
+    {
+      "name": "test_preflight.log",
+      "size": 662,
+      "crc32": "0b26cf89"
+    },
+    {
+      "name": "test_preflight.py",
+      "size": 2310,
+      "crc32": "22959dfa"
+    }
+  ],
+  "original_dataset_sha256": "77c11605dc8e6b8b2b452892652afdc38a2b215ba7620acce44c07d98e191809",
+  "merged_jsonl_sha256_js": "59890d439ac893cd9de370e5e9c4fa38dabe2367f60c9cf74beaa2a30e71dab8",
+  "merged_jsonl_bytes": 33645604,
+  "rows": 32067,
+  "counts": {
+    "base": 18896,
+    "update": 13171
+  },
+  "source_file_pairs": 1868,
+  "guarded_overlay_applied": 288,
+  "changed_vs_source": 28222,
+  "changed_without_recognized_refs": 3440,
+  "target_utf8_bytes_longer_than_raw_source": 9975,
+  "pilot_rows": 123,
+  "pilot_jsonl_sha256": "19f8d1b0f75bed06b426e78bcdfea5d9db27a1aee201d240d24f1c7ccd437876",
+  "pilot_files": [
+    {
+      "records": 5,
+      "modified_overlay": 0,
+      "target_pool_bytes": 113,
+      "source_pool_bytes": 117,
+      "known_refs": 5,
+      "zero_refs": 0,
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev01_0010_ja.cfg.bin",
+      "file_sha256": "8844548197a98fcf866e6c48ee01a6db9517d62221433bde2089d612551748cb",
+      "target_delta_bytes": -4
+    },
+    {
+      "records": 8,
+      "modified_overlay": 0,
+      "target_pool_bytes": 466,
+      "source_pool_bytes": 413,
+      "known_refs": 8,
+      "zero_refs": 0,
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev01_0900_ja.cfg.bin",
+      "file_sha256": "b8e7d3d025a823c6defeec4d7e1f8f302b95f2a6dab19936b20ea94d79f82ffc",
+      "target_delta_bytes": 53
+    },
+    {
+      "records": 34,
+      "modified_overlay": 0,
+      "target_pool_bytes": 1041,
+      "source_pool_bytes": 844,
+      "known_refs": 37,
+      "zero_refs": 0,
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/menu/config_menu_text.cfg.bin",
+      "file_sha256": "05145b7d809ff0b9597bf5290ffe54bde3a114344f28fdf319954c77b19e74b5",
+      "target_delta_bytes": 197
+    },
+    {
+      "records": 18,
+      "modified_overlay": 0,
+      "target_pool_bytes": 800,
+      "source_pool_bytes": 746,
+      "known_refs": 18,
+      "zero_refs": 0,
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/menu/trade_menu_text.cfg.bin",
+      "file_sha256": "4e5cfdb4903210baff0c57863d234cdce74d71a1b8457efb8f55596c1a9571f8",
+      "target_delta_bytes": 54
+    },
+    {
+      "records": 26,
+      "modified_overlay": 0,
+      "target_pool_bytes": 1018,
+      "source_pool_bytes": 1516,
+      "known_refs": 26,
+      "zero_refs": 0,
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/menu/quest_result_text.cfg.bin",
+      "file_sha256": "84c0273e19f96151eeb405bc3fcb7d975b5374eb51f62daf4d5dd56e3bb3dd87",
+      "target_delta_bytes": -498
+    },
+    {
+      "records": 30,
+      "modified_overlay": 0,
+      "target_pool_bytes": 1030,
+      "source_pool_bytes": 1354,
+      "known_refs": 30,
+      "zero_refs": 0,
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/menu/quest_result_text.cfg.bin",
+      "file_sha256": "fcda7b812645261b5024d1955677141372d880368350435147ecb9a1f9ab16fd",
+      "target_delta_bytes": -324
+    },
+    {
+      "records": 2,
+      "modified_overlay": 0,
+      "target_pool_bytes": 80,
+      "source_pool_bytes": 80,
+      "known_refs": 2,
+      "zero_refs": 0,
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev90_4050_ja.cfg.bin",
+      "file_sha256": "5f5358e4dac38c78501a95fe299f53a107a65ca6caec1f94ad421859d000bc0d",
+      "target_delta_bytes": 0
+    }
+  ],
+  "missing_polish_028": true,
+  "runtime_verified": false,
+  "source_binaries_verified": false
+}
