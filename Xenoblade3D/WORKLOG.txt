@@ -1,3 +1,24 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP002 | 29/11/2026
+Title ID: 000400000F700100. Baseline CP013. Repo ronvotri/VH-3ds, nhánh xenoblade-3d, thư mục Xenoblade3D/.
+Tiếp từ CLOUD_CP001: commit e615dc38e01c6eefb2a54a0a8bfb7c131cebea7d.
+Đọc lại hướng dẫn, mẫu và reference/STATUS. 519/519 checksum đầu vào khớp, nguồn và manifest không sửa.
+Đã xác minh lại SHA-256 0001, 0002 đúng CP001; chạy validator lại cả hai.
+BATCH 0003 (0101c3am.sb): 100/100; EDITED 99, NEEDS_CONTEXT 1; 29 native_english; validator TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0004 (0101c3am.sb): 97/97; EDITED 97; 10 native_english; validator TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0005 (0101c3pm.sb): 100/100; EDITED 99, KEEP 1; 17 native_english; validator TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 297 mục; 295 EDITED, 1 KEEP, 1 NEEDS_CONTEXT; 56 native_english. Cumulative: 497 mục qua 5 batch; 494 EDITED, 2 KEEP, 1 NEEDS_CONTEXT, 103 native_english.
+Tổng đã rà (gồm mục chờ ngữ cảnh): 10,003/36.876; đã giải quyết 10,002; chưa rà 26,873; 491 batch PENDING chưa xử lý. SB 6,007/24.067; caption 3.993/3.993; BDAT 3/8.816.
+Không chạm 9.506 locked; không trùng key giữa tất cả kết quả. Tất cả 5 batch qua validator, nguyên schema, hash và tag điều khiển. Lựa chọn 0005:190 giữ nguyên vi_full, dấu / và thứ tự.
+TIẾP THEO: batches/0006_sb_0101c3pm_02.jsonl, 100 mục, bắt đầu sb:0101c3pm.sb:195. Dùng checkpoint chồng lên manifest gốc không sửa; KHÔNG ghi đè locked hoặc làm lại 0001-0005.
+
+ĐIỂM NGÔN NGỮ & CẦN NGỮ CẢNH
+- Dorothy (0101c3am:324/330) là em gái theo thoại 330. 341 lại xưng em và gọi chị; giữ nguyên nguồn ở NEEDS_CONTEXT, cần metadata speaker/listener; không tự đổi vai.
+- Moritz: khôi phục hai phần Black Nectar, hai miếng Heavy Bunniv Iron và những trang học hành bị thiếu; duy trì quý vị/tôi của mẹ, em/anh chị của nhóm trẻ. Lukas: thêm chỉ dẫn Mũi Hazzai ở bờ phía đông thuộc địa, khôi phục phủ định khi từ chối cứu Niranira.
+- Lore Bionis: 422–425 phân biệt tín ngưỡng, không hỏa táng và trở về Bionis; bỏ lời đùa không hợp cảnh. 0101c3pm:147–154,180–187 giữ giọng đau buồn và quan hệ đôi lứa; tránh ca dao, không thêm tình tiết.
+- Giữ tên riêng và vật phẩm; Khu Phòng Không 1, Công Viên Ngắm Cảnh dựa trên snapshot; Tephra Cavern (176) tạm dùng lòng Hang Tephra, cần đối chiếu nhãn bản đồ BDAT. Art/Đặc Kỹ/aggro/ether và Topple như CP001, chưa thống nhất hàng loạt.
+- Chưa kiểm chứng font 292px / 3 dòng/trang, runtime hoặc ảnh. Không tự sửa font, SB/BDAT binary, fsize.dat. IMAGE_REVIEW_QUEUE kế thừa CP001, chỉ là danh mục chờ ảnh thật.
+
+=== LỊCH SỬ CLOUD_CP001 ===
 XENOBLADE CHRONICLES 3D USA | CLOUD_CP001 | 29/11/2026
 Title ID: 000400000F700100. Baseline CP013, gói Cloud ngày 29/11/2026.
 Repo: ronvotri/VH-3ds, nhánh xenoblade-3d, thư mục Xenoblade3D/.
