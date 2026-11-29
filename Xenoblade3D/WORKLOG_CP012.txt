@@ -1,0 +1,15 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP012 | 30/11/2026
+Tiếp từ CLOUD_CP011: commit 55c69049b0426ecb59c0d1bd1b639f92389acd34
+BATCH 0087 (0401c3am.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 25; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0088 (0401c3am.sb): 79; {'EDITED': 79}; native_english 32; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0089 (0401c3pm.sb): 100; {'EDITED': 100}; native_english 20; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0090 (0401c3pm.sb): 100; {'EDITED': 100}; native_english 3; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0091 (0401c3pm.sb): 28; {'EDITED': 28}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 407 mục; {'EDITED': 406, 'KEEP': 1}; 81 native_english. Tổng rà 14230/36876; còn 22646; SB 10234/24067; 91/496 batch; còn 405.
+
+- 0401c3am: restored Norara/Berryjammy medicine instructions, the smoke investigation, Rosemary/Neonik literary quest, and resident commerce/immigration dialogue. Corrected Norara continuing to make medicine for other ill Nopon (167), the travel direction toward Satorl Marsh on the way to Makna (202), and Pama’s situation (193). Preserved 20 watchtower climbs, 5 Hell Raspberries, Thick Nectar, Juicy Grapes, Mystic Dahlia, Caterpile Vinegar, Tobogan Wing, and the relevant quest/affinity controls.
+- 0401c3pm: corrected Perrine/Jer’ell Armu experiment and Mefimefi’s contrasting food-based solution, the Nopon scientist’s curse hypothesis (sun rarely visits Satorl), 3 Dated Plugs and 3 Dated Cranks, Skill Branch and affinity guidance, and Berryjammy’s medicine, bullying, competition and friendship outcomes. Preserved one firefly a day and ten minutes outside at a time. Corrected reversals of meaning at 92, 129, 142, 216, 264, 276, 279, 293 and 302; these refer to the current 0401c3pm resource.
+- Terminology: Làng Frontier, Đầm Lầy Satorl, Thuộc Địa 6, Biển Eryth, Nhánh Kỹ Năng, độ tương hợp, Dũng Sĩ Pon, Hoa Hậu Ngọt Ngào; item names retained in English. Used Poetry Anthology as in CP011, and thuốc tình yêu for love potion (reconcile with prior tình dược at final glossary review). Mỏ Ether and Sororal Statues place labels require later BDAT cross-check; unnamed Nopon self-reference not invented. Berryjammy’s address to adult Homs (chú) is contextual, to be checked against speaker metadata during local QA.
+- All new entries manually edited or kept after comparison; no automatic variant reuse in CP012. 81 native-English paging templates used for omitted pages. Dorothy remains NEEDS_CONTEXT from CP002. Font width/line fit, runtime, image/texture and patch build unverified. Source, locked entries, original manifest and prior result files unchanged.
+- Verified 519/519 source checksums; 76 locally present previous result hashes; all previous manifest keys and new keys disjoint from locked set and each other. 5/5 new batches passed validator.
+TIẾP THEO: batches/0092_sb_0401c4am_01.jsonl; 60 mục.
