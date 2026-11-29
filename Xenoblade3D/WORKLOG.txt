@@ -1,0 +1,25 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP001 | 29/11/2026
+Title ID: 000400000F700100. Baseline CP013, gói Cloud ngày 29/11/2026.
+Repo: ronvotri/VH-3ds, nhánh xenoblade-3d, thư mục Xenoblade3D/.
+Đã đọc 00_DOC_TRUOC, 01_PROMPT_CLOUD, 02_VAN_PHONG, 120 mẫu NPC/story/caption, reference/STATUS.
+Đã xác minh 519/519 checksum đầu vào; 36.876 key duy nhất = 9.506 locked + 27.370 pending, không giao nhau.
+
+BATCH 0001: 100/100; EDITED 99, KEEP 1, NEEDS_CONTEXT 0; 22 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0002: 100/100; EDITED 100, KEEP 0, NEEDS_CONTEXT 0; 25 native_english; TEXT_STRUCTURE_PASS_ONLY.
+Đã chạy python validate_cloud_results.py results/0001.jsonl và results/0002.jsonl, cả hai PASS sau rà soát.
+Đã kiểm tra lại snapshot, không trùng key, không chạm 9.506 locked. Manifest gốc và toàn bộ source giữ nguyên hash.
+Tổng mới: 200 mục đã rà, 199 EDITED, 1 KEEP, 0 NEEDS_CONTEXT, 47 native_english. SB 5.710/24.067; caption 3.993/3.993; BDAT 3/8.816. Tổng 9.706/36.876 (26,32%); còn 27.170 mục, 494 batch.
+
+TIẾP THEO: batches/0003_sb_0101c3am_03.jsonl, 100 mục, bắt đầu sb:0101c3am.sb:306. Đi theo thứ tự manifest; bỏ qua 0001 và 0002 chỉ sau xác minh file kết quả/hash. Manifest gốc vẫn PENDING để bảo toàn checksum. Dùng checkpoint làm lớp trạng thái tiến độ. Không sửa locked hoặc đưa lại kết quả vào danh sách chờ. Không tự coi đã ghép vào CP013.
+
+THUẬT NGỮ / NGÔI XƯNG
+- Art, Đặc Kỹ, aggro, ether; giữ tên riêng/item/quái: Friendship Tokens, Ether Cylinder, Raw Piranhax Meat, Dawn Hydrangeas, Firefly Fish, Medicinal Brog Oil. Giữ Thuộc Địa 9/6, Đầm Lầy Satorl, Hang Tephra, Làng Frontier; Biển Eryth theo nguồn Việt.
+- Phá Thế/Đánh Ngã/Choáng và Topple trong caption khóa: cần duyệt thống nhất, chưa thay hàng loạt.
+- Affinity dùng quan hệ/quan hệ khu vực trong hướng dẫn NPC; cần đối chiếu chính xác nhãn menu BDAT khi tới lượt.
+- Lời ông cụ giữ tôi/tráng sĩ; nhóm trẻ anh/em, quý vị theo ngữ cảnh gốc. Riêng sb:0101c3am.sb:96 sửa tự xưng Anh thay Em do mạch Reyn nhắc đã thu thập cùng Shulk và thoại kế tiếp; cần kiểm tra lại speaker khi local có metadata.
+- Bản cũ lược trang hoặc lệch nghĩa: đã đối chiếu đầy đủ tiếng Anh, khôi phục nội dung và trang nếu tag ngoài phân trang giống nhau. Lựa chọn 254 giữ template source_vi và 2 nhánh đúng thứ tự.
+
+QA LOCAL CÒN LẠI
+- Validator chỉ kiểm tra cấu trúc. Chưa đo font 292px, tối đa 3 dòng/trang; chưa kiểm tra runtime, chưa dựng SB/BDAT/REV, font, fsize.dat. Không có ROM, CIA, texture thật hoặc build env.
+- IMAGE_REVIEW_QUEUE.json gồm 736 texture có kết quả OCR trong danh mục 2.921 texture, 241 tài nguyên; chỉ là ứng viên cần ảnh gốc, không phải danh sách lỗi tiếng Anh đã xác nhận. Ưu tiên tutorial c_ttrl/r_ttrl, common, mainmenu, artslist, passiveskill, partystate, qstwin. 2.185 texture OCR trống cũng chưa được xác minh hình ảnh. Cần ảnh gốc trước khi rà.
+- Không sửa binary, không dùng Gemma, không sao chép dữ liệu Switch.

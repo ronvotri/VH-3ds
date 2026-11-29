@@ -1,0 +1,67 @@
+{
+  "project": "Xenoblade Chronicles 3D USA",
+  "title_id": "000400000F700100",
+  "baseline": "CP013 / Cloud 20261129",
+  "checkpoint": "CLOUD_CP001",
+  "branch": "xenoblade-3d",
+  "total_references": 36876,
+  "locked_original": 9506,
+  "reviewed_this_checkpoint": 200,
+  "reviewed_total": 9706,
+  "remaining": 27170,
+  "sb_reviewed": 5710,
+  "sb_total": 24067,
+  "caption_reviewed": 3993,
+  "caption_total": 3993,
+  "bdat_reviewed": 3,
+  "bdat_total": 8816,
+  "completed_batches": [
+    {
+      "batch_id": "0001",
+      "resource": "0101c3am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 22,
+      "sha256": "607c2a3099791789772e4f1d40996c3e3a2c12f1fa197af3d518cff75e483495"
+    },
+    {
+      "batch_id": "0002",
+      "resource": "0101c3am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 25,
+      "sha256": "013279cd8709791b0a7484aeda08e269a897fb3b588053bb192e0ee875a745bb"
+    }
+  ],
+  "pending_batches": 494,
+  "next_batch": {
+    "batch_id": "0003",
+    "file": "batches/0003_sb_0101c3am_03.jsonl",
+    "kind": "sb",
+    "resource": "0101c3am.sb",
+    "count": 100,
+    "first_key": "sb:0101c3am.sb:306",
+    "last_key": "sb:0101c3am.sb:413",
+    "status": "PENDING"
+  },
+  "input_checksum_files": 519,
+  "input_checksum_mismatches": 0,
+  "locked_overlap": 0,
+  "duplicate_result_keys": 0,
+  "by_status": {
+    "EDITED": 199,
+    "KEEP": 1
+  },
+  "native_english": 47,
+  "font_fit_verified": false,
+  "runtime_verified": false,
+  "image_verified": false,
+  "manifest_modified": false
+}
