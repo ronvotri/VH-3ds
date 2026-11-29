@@ -1,3 +1,22 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP014 | 30/11/2026
+Tiếp từ CLOUD_CP013: commit 6552893385ce1e7b8c242a2802fc847555ec33af
+BATCH 0098 (0401c6am.sb): 39; {'EDITED': 39}; native_english 29; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0099 (0401c6pm.sb): 8; {'EDITED': 8}; native_english 3; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0100 (0401c7am.sb): 18; {'EDITED': 18}; native_english 11; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0101 (0401e1.sb): 47; {'EDITED': 47}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0102 (0401e2.sb): 49; {'EDITED': 49}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0103 (0401e3.sb): 53; {'EDITED': 53}; native_english 3; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0104 (0401e4.sb): 51; {'EDITED': 51}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0105 (0401e5.sb): 53; {'EDITED': 53}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 318 mục; {'EDITED': 318}; 46 native_english. Tổng rà 14936/36876; còn 21940; SB 10940/24067; 105/496 batch; còn 391.
+
+- 0401c6/c7: restored park/fountain timing (just after midnight and midday), Armu care, gifts/Collectopaedia, High Entia door hints, Machina growth, and family/Defence Force dialogue. Retained Squall Element, Nopon/High Entia/Homs/Machina; rendered diving board as ván nhảy cầu and left unknown Nopon speaker names uninvented.
+- 0401e1: Shulk/Reyn tớ–cậu; restored Egil's sacrifice, the promise to Fiora, and the choice to stop blaming themselves. 0401e2: Shulk/Dunban em–anh; removed unrelated real-world proverb and restored the warning about losing companions while pursuing ultimate power.
+- 0401e3: Shulk/Sharla tôi–cô/anh; restored rebuilding Colony 6, hopes for coexistence, Reyn's possible help, and memories of Gadolt. 0401e4: Fiora/Dunban em–anh; restored the loss of life, sibling care and the importance of survivors rebuilding themselves. 0401e5: Fiora/Riki tôi–cậu, Riki self-reference; restored jokes, gift of cheerfulness, and all branches. Retained Làng Frontier, Rừng Makna, Thuộc Địa 6, Bộ Sưu Tập, Dũng Sĩ Pon and Lực Lượng Phòng Vệ.
+- 318 directly reviewed; 46 native-English paging templates. No new NEEDS_CONTEXT. All 519 source checksums matched; 87 locally available previous result hashes matched. All first 105 manifest key sets disjoint from the locked set and each other. Eight new batches passed original validator. No font-fit, texture, runtime or build verification.
+TIẾP THEO: batches/0106_sb_0401f_01.jsonl; 100 mục.
+
+=== LỊCH SỬ CLOUD_CP013 ===
 XENOBLADE CHRONICLES 3D USA | CLOUD_CP013 | 30/11/2026
 Tiếp từ CLOUD_CP012: commit 373d9e08c94ba96b5dc148b1d01936ea5fbf89e6
 BATCH 0092 (0401c4am.sb): 60; {'EDITED': 60}; native_english 24; TEXT_STRUCTURE_PASS_ONLY.
