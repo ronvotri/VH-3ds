@@ -1,3 +1,35 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP006 | 29/11/2026
+Tiếp từ CLOUD_CP005: commit 043be8292b02b52ce6188d286b6763f826b9139a
+BATCH 0021 (0101m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0022 (0101m11.sb): 3; {'EDITED': 3}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0023 (0101m12.sb): 8; {'EDITED': 8}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0024 (0101m13.sb): 2; {'EDITED': 2}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0025 (0101m14.sb): 1; {'EDITED': 1}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0026 (0101m15.sb): 2; {'EDITED': 2}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0027 (0101m16.sb): 2; {'EDITED': 2}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0028 (0101m17.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0029 (0101m18.sb): 11; {'EDITED': 11}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0030 (0101m19.sb): 3; {'EDITED': 3}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0031 (0101m2.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0032 (0101m20.sb): 4; {'EDITED': 4}; native_english 3; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0033 (0101m3.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0034 (0101m4.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0035 (0101m5.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0036 (0101p.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 19; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0037 (0101p.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 13; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0038 (0101p.sb): 100; {'EDITED': 98, 'KEEP': 2}; native_english 10; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0039 (0101p.sb): 32; {'EDITED': 32}; native_english 4; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 374 mục; {'EDITED': 370, 'KEEP': 4}; 52 native_english (gồm biến thể tái sử dụng). Tổng rà 11254/36.876; còn 25622; SB 7258/24.067, caption 3.993/3.993, BDAT 3/8.816. 39/496 batch; còn 457.
+
+- 0021–0035: 42 mục thoại ngắn biên tập trực tiếp; khôi phục số tiền 300,000G và hạn 2 ngày/2 tháng, việc tịch thu tài sản của Leopold, ý đồ chiếm nhà và khoản dưỡng già của Vua Vắt Xác. Giữ tên này theo nhãn BDAT CP013.
+- 0101m14–m17: phục hồi lời khinh thường đối thủ nữ, kiếm tẩm độc và nội dung Monica lấy Erik, Andreas và nỗi bất hạnh. Không biến cảnh nghiêm túc thành trò đùa.
+- 0101m18: giữ tớ–cậu, nhịp tranh luận trẻ con về Shulk và Reyn; không tăng mức tục tĩu. 0101m19–m20: đối chiếu 0101c3pm:244/307, Zukazu là anh, Jiroque là em; giữ lời hứa ở lại, nỗi sợ chia xa và tự xưng tên của Zukazu.
+- 0101m1/m2/m3/m4/m5: giữ số lượng 5 Dawn Hydrangeas, 3 Rainbow Zirconias, 3 phần Fresh Armu Milk, 2 Azure Flamii Wings, 2 Iron Krabble Shells; khôi phục cà ri đang chờ ở Thuộc Địa 9.
+- 0036–0039: 332 mục 0101p; 331 khớp chính xác cả source_vi và english_reference với 0101f CP005, cùng offset +201 ở chỉ số nguồn 0101f; tái sử dụng kết quả CP005, giữ key/hash của 0101p và chạy validator riêng. 0101p:206 lựa chọn di cư giữ nguyên sau đối chiếu gốc. Không tính 331 bản sao là 331 câu độc nhất mới.
+- Kiểm tra 519 checksum nguồn, SHA-256 10 kết quả CP004–005 có sẵn, đối chiếu 1.374 key đã xử lý qua manifest 0001–0020 và 9.506 mục khóa; không giao nhau hoặc trùng key. 19/19 batch mới PASS cấu trúc. Không sửa nguồn/manifest/binary/font. Dorothy và thuật ngữ cấp bậc, font, texture, runtime vẫn chờ QA.
+TIẾP THEO: batches/0040_sb_0201e1_01.jsonl; 49 mục.
+
+=== LỊCH SỬ CLOUD_CP005 ===
 XENOBLADE CHRONICLES 3D USA | CLOUD_CP005 | 29/11/2026
 Tiếp từ CLOUD_CP004: commit 80a45276e0647b0c61825335aaa304040a93e74c.
 Đã đọc lại 00_DOC_TRUOC, 01_PROMPT_CLOUD, 02_VAN_PHONG, mẫu NPC/story/caption và reference/STATUS; 519/519 checksum nguồn đúng.

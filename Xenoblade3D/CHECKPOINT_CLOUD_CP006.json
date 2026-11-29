@@ -1,0 +1,511 @@
+{
+  "project": "Xenoblade Chronicles 3D USA",
+  "title_id": "000400000F700100",
+  "baseline": "CP013 / Cloud 20261129",
+  "checkpoint": "CLOUD_CP006",
+  "branch": "xenoblade-3d",
+  "total_references": 36876,
+  "locked_original": 9506,
+  "reviewed_this_checkpoint": 374,
+  "reviewed_total": 11254,
+  "remaining": 25622,
+  "sb_reviewed": 7258,
+  "sb_total": 24067,
+  "caption_reviewed": 3993,
+  "caption_total": 3993,
+  "bdat_reviewed": 3,
+  "bdat_total": 8816,
+  "completed_batches": [
+    {
+      "batch_id": "0001",
+      "resource": "0101c3am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 22,
+      "sha256": "607c2a3099791789772e4f1d40996c3e3a2c12f1fa197af3d518cff75e483495"
+    },
+    {
+      "batch_id": "0002",
+      "resource": "0101c3am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 25,
+      "sha256": "013279cd8709791b0a7484aeda08e269a897fb3b588053bb192e0ee875a745bb"
+    },
+    {
+      "batch_id": "0003",
+      "resource": "0101c3am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "NEEDS_CONTEXT": 1
+      },
+      "native_english": 29,
+      "sha256": "69cd9f63c919311817b9b7ecb875dde21f0ef537cc8a90021fa2a8d48bcdd90e"
+    },
+    {
+      "batch_id": "0004",
+      "resource": "0101c3am.sb",
+      "count": 97,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 97
+      },
+      "native_english": 10,
+      "sha256": "e5b8a62d88251121855aacad82d5bcab00598f91371d1a8e7bc7e168151a0801"
+    },
+    {
+      "batch_id": "0005",
+      "resource": "0101c3pm.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 17,
+      "sha256": "fadaa9421c2dac630e8568c325bb1af386cd857a81e67c3c91f82b54b2e7911a"
+    },
+    {
+      "batch_id": "0006",
+      "resource": "0101c3pm.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 14,
+      "sha256": "e610f06531e32e916dc86ff5413271042ac7f613188174e34501bda2031b9067"
+    },
+    {
+      "batch_id": "0007",
+      "resource": "0101c3pm.sb",
+      "count": 27,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 26,
+        "KEEP": 1
+      },
+      "native_english": 4,
+      "sha256": "594c4066a18cfb7f0f30102c40dfaceb0f748202d1288cd2abd421d97bd3e272"
+    },
+    {
+      "batch_id": "0008",
+      "resource": "0101c4am.sb",
+      "count": 43,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 43
+      },
+      "native_english": 31,
+      "sha256": "ebf5e76819d33477f327e3d92354478344e6d3a22e49f4c2fdbdaaa0d780a43b"
+    },
+    {
+      "batch_id": "0009",
+      "resource": "0101c4pm.sb",
+      "count": 40,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 40
+      },
+      "native_english": 24,
+      "sha256": "f938376629773cb646796226c12b097853c2da2f5df04e904952823286f53a34"
+    },
+    {
+      "batch_id": "0010",
+      "resource": "0101e1.sb",
+      "count": 49,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 48,
+        "KEEP": 1
+      },
+      "native_english": 0,
+      "sha256": "1d6043df109e64d6fa549512c95e97db08b7a9af6deb0d8e0d463805792fb14f"
+    },
+    {
+      "batch_id": "0011",
+      "resource": "0101e2.sb",
+      "count": 34,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 34
+      },
+      "native_english": 1,
+      "sha256": "e9cab0b1fca649de024a47a01b54c0d5d8df460b6193057670a9d595fa641a97"
+    },
+    {
+      "batch_id": "0012",
+      "resource": "0101e3.sb",
+      "count": 34,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 34
+      },
+      "native_english": 1,
+      "sha256": "9f7ac165bafefd71b6f687f7536884622a43a2f95be2377506f3f040d4655c9f"
+    },
+    {
+      "batch_id": "0013",
+      "resource": "0101e4.sb",
+      "count": 49,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 49
+      },
+      "native_english": 0,
+      "sha256": "d97e34a5aa190e157aab82347de3eb0f78439b7b1f8a14f505c09681cad67307"
+    },
+    {
+      "batch_id": "0014",
+      "resource": "0101e5.sb",
+      "count": 49,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 49
+      },
+      "native_english": 0,
+      "sha256": "b4add3a4e0983242913b5284a811ca72f84acf530acf11d84ac6a8b0980a1b74"
+    },
+    {
+      "batch_id": "0015",
+      "resource": "0101e6.sb",
+      "count": 55,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "KEEP": 1,
+        "EDITED": 54
+      },
+      "native_english": 0,
+      "sha256": "737442210724ec4445ae364b2ab3b6f37cd052dc9de373b2701180657a2ce35f"
+    },
+    {
+      "batch_id": "0016",
+      "resource": "0101e7.sb",
+      "count": 50,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 50
+      },
+      "native_english": 0,
+      "sha256": "0fcf9a324ff8638f31d5cbce9410d2e9c2d9bb44b1f91817e00d641570de7b84"
+    },
+    {
+      "batch_id": "0017",
+      "resource": "0101f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 19,
+      "sha256": "77b30edaab2d6d9eb51ec9ba7e6b3ed653de969e376c2542d4b9cfef8886ca13"
+    },
+    {
+      "batch_id": "0018",
+      "resource": "0101f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 12,
+      "sha256": "5c05bdd569993d9cca35c607df6def5b8492d92a63b4f88c65d48cdf34c46859"
+    },
+    {
+      "batch_id": "0019",
+      "resource": "0101f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 12,
+      "sha256": "63b29a0e9ce573d3414eba448d2719d2d461b45475c514e30673d4f3072934b8"
+    },
+    {
+      "batch_id": "0020",
+      "resource": "0101f.sb",
+      "count": 47,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 46,
+        "KEEP": 1
+      },
+      "native_english": 5,
+      "sha256": "9cbc54b39705ec9b519f71f6083cd5abfb7926b8e17847861d4b326317b59df1"
+    },
+    {
+      "batch_id": "0021",
+      "resource": "0101m1.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "67d4f18f1bb81ebde6dc5d6211fde7e4e21b65f4e6568b332dca7fdcd02e83a1"
+    },
+    {
+      "batch_id": "0022",
+      "resource": "0101m11.sb",
+      "count": 3,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 3
+      },
+      "native_english": 0,
+      "sha256": "abf5d6226eea91aec0794511a77787b4918168332dcabe8445d33d92f6255ad3"
+    },
+    {
+      "batch_id": "0023",
+      "resource": "0101m12.sb",
+      "count": 8,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 8
+      },
+      "native_english": 1,
+      "sha256": "722f71b30fbe217c66538a8e3ba1e7944e856629282bdfb997fa431b98d4b757"
+    },
+    {
+      "batch_id": "0024",
+      "resource": "0101m13.sb",
+      "count": 2,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 2
+      },
+      "native_english": 0,
+      "sha256": "97b77e9335439b39f6470a395de86933f295c5dc2656dad9fc6049cb755929e0"
+    },
+    {
+      "batch_id": "0025",
+      "resource": "0101m14.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 1,
+      "sha256": "2d2a6baa8e5e41ca6165ed30187e0aed4c1fa1ebe5db96811b39a32f327fcdbc"
+    },
+    {
+      "batch_id": "0026",
+      "resource": "0101m15.sb",
+      "count": 2,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 2
+      },
+      "native_english": 0,
+      "sha256": "d1842b9d6ca108a41145da26dce89334f3ae646d15b816fed81c72d233967f42"
+    },
+    {
+      "batch_id": "0027",
+      "resource": "0101m16.sb",
+      "count": 2,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 2
+      },
+      "native_english": 0,
+      "sha256": "3365a105574370fc7e9f7fb582830d0a84ebeaf596a8a12fda55d4e5a97687c4"
+    },
+    {
+      "batch_id": "0028",
+      "resource": "0101m17.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "c7f388a0b26382a4d0047aecfd5ef75f9cf9923be60a36d113f1af874025c916"
+    },
+    {
+      "batch_id": "0029",
+      "resource": "0101m18.sb",
+      "count": 11,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 11
+      },
+      "native_english": 0,
+      "sha256": "d6357f12ae39223ab099c0c8eb98be52bc8404cf83501c6c3c6da395a101498b"
+    },
+    {
+      "batch_id": "0030",
+      "resource": "0101m19.sb",
+      "count": 3,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 3
+      },
+      "native_english": 1,
+      "sha256": "ba6a49df24fab1996ffb43c1684a29d571ab015f7702084f2ea524f48b77f0ea"
+    },
+    {
+      "batch_id": "0031",
+      "resource": "0101m2.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "39e2b5dc0ec433274d90c9a492b78cd2412b5be629a25e6bac0ca75795b91a3e"
+    },
+    {
+      "batch_id": "0032",
+      "resource": "0101m20.sb",
+      "count": 4,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 4
+      },
+      "native_english": 3,
+      "sha256": "e12adb970ddfc81bd75e80bfb389cc93be42bb82c98330c40f8c3e1839ba8c00"
+    },
+    {
+      "batch_id": "0033",
+      "resource": "0101m3.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "cc93bc1b7ec5de3b9170efb97a4c601fc45d3441662cc8ede36559fd1b84fd81"
+    },
+    {
+      "batch_id": "0034",
+      "resource": "0101m4.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "6a2498e04be5d7058a62df77e64e5f949d0edf3c95fd99c5218000f3824346ea"
+    },
+    {
+      "batch_id": "0035",
+      "resource": "0101m5.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "0e164503f84ca5e717c5fe18c4ac64e983163e4cb59e67c12540e643deb4a5b0"
+    },
+    {
+      "batch_id": "0036",
+      "resource": "0101p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 19,
+      "sha256": "3fb5567d44ac18d56fbb1435bd83465a9ebdea39221d746eacdc810f50f86cf3"
+    },
+    {
+      "batch_id": "0037",
+      "resource": "0101p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 13,
+      "sha256": "b8db24e979a2f5941721acfa82067f0b10f4acd09918f69c7a2badd077be2041"
+    },
+    {
+      "batch_id": "0038",
+      "resource": "0101p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 98,
+        "KEEP": 2
+      },
+      "native_english": 10,
+      "sha256": "dae1a8bdbf0cbbccbb3c33f6f7c679dd9c679f3b5e76e0552077ac7f12ccd4b1"
+    },
+    {
+      "batch_id": "0039",
+      "resource": "0101p.sb",
+      "count": 32,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 32
+      },
+      "native_english": 4,
+      "sha256": "035b4627f7a22dfb08595e2adb2743e1becdd2825a21ce579f79b23a3f9eb52a"
+    }
+  ],
+  "pending_batches": 457,
+  "next_batch": {
+    "batch_id": "0040",
+    "file": "batches/0040_sb_0201e1_01.jsonl",
+    "kind": "sb",
+    "resource": "0201e1.sb",
+    "count": 49,
+    "first_key": "sb:0201e1.sb:70",
+    "last_key": "sb:0201e1.sb:120",
+    "status": "PENDING"
+  },
+  "input_checksum_files": 519,
+  "input_checksum_mismatches": 0,
+  "locked_overlap": 0,
+  "duplicate_result_keys": 0,
+  "by_status": {
+    "EDITED": 1735,
+    "KEEP": 12,
+    "NEEDS_CONTEXT": 1
+  },
+  "native_english": 278,
+  "font_fit_verified": false,
+  "runtime_verified": false,
+  "image_verified": false,
+  "manifest_modified": false,
+  "resolved_total": 11253,
+  "needs_context": [
+    {
+      "key": "sb:0101c3am.sb:341",
+      "note": "Dorothy được gọi là em gái ở mục 330 nhưng câu biến thể 341 lại xưng em và gọi chị. Cần metadata speaker/listener để xác định quan hệ."
+    }
+  ],
+  "previous_checkpoint": "CLOUD_CP005",
+  "previous_git_commit": "043be8292b02b52ce6188d286b6763f826b9139a",
+  "reviewed_includes_needs_context": true,
+  "source_hashes_verified": 519,
+  "notes_this_checkpoint": [
+    "0021–0035: 42 mục thoại ngắn biên tập trực tiếp; khôi phục số tiền 300,000G và hạn 2 ngày/2 tháng, việc tịch thu tài sản của Leopold, ý đồ chiếm nhà và khoản dưỡng già của Vua Vắt Xác. Giữ tên này theo nhãn BDAT CP013.",
+    "0101m14–m17: phục hồi lời khinh thường đối thủ nữ, kiếm tẩm độc và nội dung Monica lấy Erik, Andreas và nỗi bất hạnh. Không biến cảnh nghiêm túc thành trò đùa.",
+    "0101m18: giữ tớ–cậu, nhịp tranh luận trẻ con về Shulk và Reyn; không tăng mức tục tĩu. 0101m19–m20: đối chiếu 0101c3pm:244/307, Zukazu là anh, Jiroque là em; giữ lời hứa ở lại, nỗi sợ chia xa và tự xưng tên của Zukazu.",
+    "0101m1/m2/m3/m4/m5: giữ số lượng 5 Dawn Hydrangeas, 3 Rainbow Zirconias, 3 phần Fresh Armu Milk, 2 Azure Flamii Wings, 2 Iron Krabble Shells; khôi phục cà ri đang chờ ở Thuộc Địa 9.",
+    "0036–0039: 332 mục 0101p; 331 khớp chính xác cả source_vi và english_reference với 0101f CP005, cùng offset +201 ở chỉ số nguồn 0101f; tái sử dụng kết quả CP005, giữ key/hash của 0101p và chạy validator riêng. 0101p:206 lựa chọn di cư giữ nguyên sau đối chiếu gốc. Không tính 331 bản sao là 331 câu độc nhất mới.",
+    "Kiểm tra 519 checksum nguồn, SHA-256 10 kết quả CP004–005 có sẵn, đối chiếu 1.374 key đã xử lý qua manifest 0001–0020 và 9.506 mục khóa; không giao nhau hoặc trùng key. 19/19 batch mới PASS cấu trúc. Không sửa nguồn/manifest/binary/font. Dorothy và thuật ngữ cấp bậc, font, texture, runtime vẫn chờ QA."
+  ],
+  "reuse_this_checkpoint": {
+    "exact_source_and_english_match_cp005": 331,
+    "independently_kept_choice": 1,
+    "directly_reviewed_short_scenes": 42
+  },
+  "native_english_this_checkpoint": 52
+}
