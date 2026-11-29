@@ -1,0 +1,28 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP009 | 29/11/2026
+Tiếp từ CLOUD_CP008: commit c0257d2092d7881a392a8f10da599fbc85f8172f
+BATCH 0059 (0301e3.sb): 59; {'KEEP': 1, 'EDITED': 58}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0060 (0301e4.sb): 59; {'EDITED': 58, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0061 (0301e5.sb): 49; {'EDITED': 48, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0062 (0301f.sb): 100; {'EDITED': 98, 'KEEP': 2}; native_english 15; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0063 (0301f.sb): 100; {'EDITED': 100}; native_english 15; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0064 (0301f.sb): 100; {'EDITED': 97, 'KEEP': 3}; native_english 16; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0065 (0301f.sb): 61; {'EDITED': 61}; native_english 9; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0066 (0301m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0067 (0301m11.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0068 (0301m12.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0069 (0301m2.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0070 (0301m3.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0071 (0301m4.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0072 (0301m5.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0073 (0301p.sb): 100; {'EDITED': 98, 'KEEP': 2}; native_english 15; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0074 (0301p.sb): 100; {'EDITED': 100}; native_english 15; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0075 (0301p.sb): 100; {'EDITED': 97, 'KEEP': 3}; native_english 16; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0076 (0301p.sb): 60; {'EDITED': 60}; native_english 9; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 895 mục; {'KEEP': 13, 'EDITED': 882}; 110 native_english. Tổng rà 13036/36876; còn 23840; SB 9040/24067; 76/496 batch; còn 420.
+
+- 0059–0061: 167 Heart-to-Heart entries (Reyn/Dunban, Reyn/Sharla, Dunban/Sharla). Preserved all selection tags/branch order, character relationships, Monado and Gadolt references; corrected conditionals, missing comparison and emotional details. Used em–anh for Reyn/Dunban; tôi–anh/cô for Reyn/Sharla and Dunban/Sharla.
+- 0062–0065: 361 NPC/quest entries in 0301f. Restored omitted pages when validator permits native_english, including High Entia evacuation, Pama and Arda, Earnest’s friend and grave, Ewan’s writing and Matryona, Gerugu/Batubatu, Mythical Empress and Ancient Lily. Preserved quest locations, directions, item quantities, and Nopon name self-reference. Kept serious grief scenes restrained.
+- 0066–0072: 7 quest event entries; restored exact quantities, including three lots of Ponio Neck Meat, five Piranhax Roe, and four Thick Nectar.
+- 0073–0076: 360 entries in 0301p; 359 exact matches of both original Vietnamese and English references to edited 0301f rows, with no conflicting candidate translations. One unmatched merchant farewell edited independently. Each target retains its own ID and source hash and passed validator.
+- All 18 batches validated with original validator. All 519 source hashes and 48 locally available earlier result hashes match previous checkpoint. Previous 0001–0010 keys verified against manifest; GitHub holds prior results. No locked overlap, duplicate key or new NEEDS_CONTEXT. Dorothy remains unresolved. Font fit, runtime, texture/image and patch build unverified; no source or locked item changed.
+TIẾP THEO: batches/0077_sb_0401c1am_01.jsonl; 100 mục.
