@@ -1,3 +1,22 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP010 | 30/11/2026
+Tiếp từ CLOUD_CP009: commit 551adf3ab58c57ab823c34e1dc21386a32ce0153
+BATCH 0077 (0401c1am.sb): 100; {'EDITED': 100}; native_english 11; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0078 (0401c1am.sb): 100; {'EDITED': 100}; native_english 19; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0079 (0401c1am.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 4; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0080 (0401c1am.sb): 100; {'EDITED': 100}; native_english 7; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0081 (0401c1am.sb): 86; {'EDITED': 86}; native_english 12; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 486 mục; {'EDITED': 485, 'KEEP': 1}; 53 native_english. Tổng rà 13522/36876; còn 23354; SB 9526/24067; 81/496 batch; còn 415.
+
+- 0401c1am: 486 entries, all directly compared with English reference. Restored missing dialogue pages where native_english is permitted. No automatic reuse; all target IDs reviewed individually.
+- Hoko/Talonyth: preserved restaurant rivalry outcomes, customer numbers, two cooking-choice labels and original branch order (338), and item requirements (three each Thick Armu Milk, White Brog Liver, Juicy Wild Meat). Restored Sky Frying Pan, Nature's Stove and Soya Paste Shells context; removed unrelated verse and typos.
+- Colony 6: restored shopping hours 03:00–06:00, watchtower 38 metres, midnight/noon park timing, reconstruction item locations, and children's grief/parents. Satata/Kiroki/Pokapoka self-reference by name where speaker known; no invented jokes in serious scenes.
+- Ma'crish/Berryjammy: preserved competition for Miss Sweetness, object transparency and speed condition, branch outcomes, Nopo'rikh perfume and Lights of Harmony. Kept Hoa Hậu Ngọt Ngào and Ánh Sáng của Sự Hài Hòa from baseline.
+- Checked BDAT reference for Rabbit Diodes (MNU_qt0101:71), Soya Paste Shells (MNU_qt0401:179), Hidden Village → Làng Bí Ẩn (MNU_scenario:291/298), Mining Base → Khu Mỏ Đào (MNU_qt0401:222), and Miss Sweetness (MNU_qt0401:188–193). Used trung tá for lieutenant colonel (257/260); reconcile ranks globally in later QA; not changing previous entries. Great Falls, Makna Falls, and specific place labels remain for terminology audit.
+- Dorothy still unresolved from CP002. Font fit, runtime, image and patch build unverified. No changes to source, manifest, locked entries, or earlier result files.
+- Verified all 519 source checksums; 66 earlier locally available result hashes match CP009, previous 10 key sets checked against manifest. New IDs disjoint from all 9,506 locked and 76 earlier batches. All 5 new batches passed validator after corrections.
+TIẾP THEO: batches/0082_sb_0401c1pm_01.jsonl; 100 mục.
+
+=== LỊCH SỬ CLOUD_CP009 ===
 XENOBLADE CHRONICLES 3D USA | CLOUD_CP009 | 29/11/2026
 Tiếp từ CLOUD_CP008: commit c0257d2092d7881a392a8f10da599fbc85f8172f
 BATCH 0059 (0301e3.sb): 59; {'KEEP': 1, 'EDITED': 58}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
