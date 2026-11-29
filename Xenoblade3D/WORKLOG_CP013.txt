@@ -1,0 +1,15 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP013 | 30/11/2026
+Tiếp từ CLOUD_CP012: commit 373d9e08c94ba96b5dc148b1d01936ea5fbf89e6
+BATCH 0092 (0401c4am.sb): 60; {'EDITED': 60}; native_english 24; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0093 (0401c4pm.sb): 100; {'EDITED': 100}; native_english 38; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0094 (0401c4pm.sb): 42; {'EDITED': 42}; native_english 18; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0095 (0401c5am.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 40; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0096 (0401c5am.sb): 61; {'EDITED': 61}; native_english 19; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0097 (0401c5pm.sb): 25; {'EDITED': 25}; native_english 22; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 388 mục; {'EDITED': 387, 'KEEP': 1}; 161 native_english. Tổng rà 14618/36876; còn 22258; SB 10622/24067; 97/496 batch; còn 399.
+
+- 0401c4am/pm: restored Ether Mine nature restoration and crystal-quality guidance, watchtower safety, refugee families and dreams, Rosemary matchmaking, Ewan/Matryona branches, Werner butterfly biscuits, and special-facility collectables. Corrected the four prospective boyfriends requirement, rare item availability, and day/night distinctions. Preserved Lake Drop versus Nasty Weed, Rainbow Slugs, Azure Hollyhock, Red Frontier and Black Styrene.
+- 0401c5am/pm: restored Don Argentis dialogue and choices (Zel/En, Oleksiy/Peppino), family and interspecies prejudice, Neonik lifespan and poet quest, child/father dialogues, trade affinity, reconstruction material hints and Machina/Homs relationships. Preserved two Lelepago Pterix eggs, approximately 20 years, 10,000 blades of grass, 5 a.m./midnight and 365 days. Kept all choice branches and non-paging control tags; corrected the mining damage instruction at index 101, and Shilx skipping work to play at index 178.
+- Terminology: Mỏ Ether, Thuộc Địa 6, Làng Frontier, Làng Bí Ẩn, Nhà Máy Trung Tâm, Pháo Đài Galahad, Đầm Lầy Satorl, Tay Rời, độ tương hợp, bồn thu ether (matches CP011/CP012 editorial wording; BDAT also uses bồn trồng/nhà máy ether, reconcile in final glossary). Watchtower/Watchpoint Junction variants retained distinctly until map-label check. Kept clean Vietnamese rendering of Neonik malfunction dialogue as in baseline; local QA should verify whether an additional speech-glitch effect is wanted. Mystery collectables label needs cross-check with BDAT. Names of items and monsters retained.
+- 388 entries directly reviewed, including matching variants checked in context; 161 native-English paging templates. No new NEEDS_CONTEXT; Dorothy remains unresolved. 519/519 source checksums and 81 locally available prior result hashes match. All first 97 batch manifest key sets are disjoint from locked set and each other. Six new batches passed original validator. Font fit, image/texture, runtime and patch build unverified.
+TIẾP THEO: batches/0098_sb_0401c6am_01.jsonl; 39 mục.
