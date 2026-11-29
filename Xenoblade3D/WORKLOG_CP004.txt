@@ -1,0 +1,22 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP004 | 29/11/2026
+Tiếp từ CLOUD_CP003: commit 19e05989dca29890af6db1db8cc135bcf31135c3.
+Đọc lại 00_DOC_TRUOC, 01_PROMPT_CLOUD, 02_VAN_PHONG, 120 mẫu và STATUS; 519/519 checksum nguồn đúng.
+BATCH 0011 (0101e2.sb): 34/34; {'EDITED': 34}; 1 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0012 (0101e3.sb): 34/34; {'EDITED': 34}; 1 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0013 (0101e4.sb): 49/49; {'EDITED': 49}; 0 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0014 (0101e5.sb): 49/49; {'EDITED': 49}; 0 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0015 (0101e6.sb): 55/55; {'KEEP': 1, 'EDITED': 54}; 0 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0016 (0101e7.sb): 50/50; {'EDITED': 50}; 0 native_english; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 271 mục, 270 EDITED, 1 KEEP, 0 NEEDS_CONTEXT mới. Tổng đã rà 10533/36.876, đã giải quyết 10532, còn 26343 mục chưa rà.
+Tích lũy: 1027 mục / 16 batch, {'EDITED': 1021, 'KEEP': 5, 'NEEDS_CONTEXT': 1}, 178 native_english. SB 6537/24.067; caption 3.993/3.993; BDAT 3/8.816.
+TIẾP THEO: batches/0017_sb_0101f_01.jsonl, 100 mục, từ sb:0101f.sb:97. Còn 480 batch.
+Mỗi batch mới đã chạy validator gốc; 271 key duy nhất, không giao 756 key của 0001–0010 hoặc 9.506 locked. Manifest nguồn giữ nguyên. Không tuyên bố đã xác minh lại validator của CP003 trong phiên này.
+
+ĐIỂM NGÔN NGỮ / QA
+- 0101e2/e3: Shulk–Fiora tớ/cậu; anh Dunban; sửa đảo nghĩa lời hứa quên chuyện cưới, sắc thái lời nghĩ thầm, lựa chọn 72/80/96; khôi phục trang 97 từ native_english. Biến thể 94 có nội dung khác, xử lý riêng.
+- 0101e4/e5: Reyn–Fiora tớ/cậu; sửa nghĩa bỏ bữa, bụng (không phải gan), cơ bắp, ăn vụng, dọn bàn cho cả Thuộc Địa (không phải đại lục); giữ 3 lựa chọn. Hai biến thể giống nhau về EN, khác lỗi chính tả VI.
+- 0101e6: Reyn–Sharla tôi/cô, tôi/anh; giữ giọng an ủi, phân biệt mất đồng đội với thua trận, trêu đùa bao cát/đấu tập; mục tiêu ngăn người khác bị hại.
+- 0101e7: Reyn–Melia tôi/cô, tôi/anh; giữ giọng thanh lịch và hài tỉnh bơ, sửa nợ Alcamoth, High Entia dễ bị phát hiện, trở về Bionis; dùng Ether Cylinder; thái nữ là cách diễn đạt chức vị crown princess, cần đối chiếu glossary toàn game sau.
+- Không sửa 0001–0010, không thay manifest hoặc locked. Dorothy 341 vẫn chờ context. Chưa đo font, ảnh hoặc kiểm thử game.
+
+Khi ghép: dùng results/0001–0010 từ GitHub commit CP003 và results/0011–0016 trong gói delta này. Dùng checkpoint xác định các batch đã xong; không tạo lại snapshot. Giữ nguyên 9.506 locked. Gói này không chứa ROM, font, binary hoặc texture thật.
