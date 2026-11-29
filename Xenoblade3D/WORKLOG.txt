@@ -1,3 +1,20 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP011 | 30/11/2026
+Tiếp từ CLOUD_CP010: commit 64d0323cb0357d87d0ca31ff82c7e1635d0d1086
+BATCH 0082 (0401c1pm.sb): 100; {'EDITED': 100}; native_english 27; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0083 (0401c1pm.sb): 100; {'EDITED': 100}; native_english 22; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0084 (0401c1pm.sb): 14; {'EDITED': 14}; native_english 2; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0085 (0401c2am.sb): 70; {'EDITED': 69, 'KEEP': 1}; native_english 15; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0086 (0401c2pm.sb): 17; {'EDITED': 17}; native_english 7; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 301 mục; {'EDITED': 300, 'KEEP': 1}; 73 native_english. Tổng rà 13823/36876; còn 23053; SB 9827/24067; 86/496 batch; còn 410.
+
+- 0401c1pm: restored Ewan–Matryona dialogue, both painting outcomes, Olga's all-purpose medicine (1 Chewy Radish, 2 Red Durians, 1 Sirius Anemone), opening only at night, Gorman/Arda relationship and Divine Rock quest. Corrected Ewan's guilt, Otharon banter and the disabled path directions. Preserved quest/control tags and original choices in the source.
+- 0401c2am/pm: restored Pama's memories and friendship, Minana and Gowago's teacher quest, Poetry Anthology (BDAT MNU_qt0401:203), and the account of Yumea and Tyrea. Five parallel English dialogue entries in the maid's story were deliberately harmonized across day/night, including the version with missing paging; no blind batch reuse.
+- Terminology: retained Thung Lũng Vòng Xoáy (MNU_scenario:75–79), Hải Đăng Syrath (MNU_qt1001:502/525), Divine Rock (MNU_qt0401:224), Lake Drop/Nasty Weed (MNU_qt0401:219), all-purpose medicine as thuốc đa dụng. Ether planter is temporarily bồn thu ether, distinguished from Nhà Máy ether; BDAT uses bồn trồng ether and Nhà máy ether for the small device, so reconcile after SB/BDAT review. Unknown Nopon speaker names omitted instead of invented, known speakers self-reference by name. Need confirm place labels and Lady titles globally.
+- Dorothy still unresolved from CP002. Font fit, runtime, image and patch build unverified. No edits to source, manifest, locked records, or earlier results. Text validator only; no binary/font modifications.
+- Verified 519 source checksums, 71 locally present previous result hashes; all earlier keys from manifest disjoint, new keys disjoint from all previous and locked. 5/5 new batches passed validator.
+TIẾP THEO: batches/0087_sb_0401c3am_01.jsonl; 100 mục.
+
+=== LỊCH SỬ CLOUD_CP010 ===
 XENOBLADE CHRONICLES 3D USA | CLOUD_CP010 | 30/11/2026
 Tiếp từ CLOUD_CP009: commit 551adf3ab58c57ab823c34e1dc21386a32ce0153
 BATCH 0077 (0401c1am.sb): 100; {'EDITED': 100}; native_english 11; TEXT_STRUCTURE_PASS_ONLY.
