@@ -1,3 +1,31 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP015 | 30/11/2026
+Tiếp từ CLOUD_CP014: commit a33100c1903e9c2cd0eef369d95d829ae34d4f95
+BATCH 0106 (0401f.sb): 100; {'EDITED': 100}; native_english 31; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0107 (0401f.sb): 100; {'EDITED': 100}; native_english 33; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0108 (0401f.sb): 100; {'EDITED': 100}; native_english 33; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0109 (0401f.sb): 100; {'EDITED': 98, 'KEEP': 2}; native_english 20; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0110 (0401f.sb): 72; {'EDITED': 72}; native_english 11; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0111 (0401m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0112 (0401m11.sb): 3; {'EDITED': 3}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0113 (0401m12.sb): 4; {'EDITED': 4}; native_english 2; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0114 (0401m13.sb): 5; {'EDITED': 5}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0115 (0401m14.sb): 1; {'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0116 (0401m15.sb): 2; {'EDITED': 2}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0117 (0401m2.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0118 (0401p.sb): 100; {'EDITED': 100}; native_english 21; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0119 (0401p.sb): 100; {'EDITED': 100}; native_english 34; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0120 (0401p.sb): 100; {'EDITED': 98, 'KEEP': 2}; native_english 30; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0121 (0401p.sb): 100; {'EDITED': 100}; native_english 16; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0122 (0401p.sb): 8; {'EDITED': 8}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 897 mục; {'EDITED': 892, 'KEEP': 5}; 232 native_english. Tổng rà 15833/36876; còn 21043; SB 11837/24067; 122/496 batch; còn 374.
+
+- 0401f: restored missing Colony 6 reconstruction instructions for housing, commerce, nature, defence, special facilities, populations, material locations and quantities; retained item and monster names. Corrected tree-lined street, actual ether-planter function and repair conditions, Main Entrance and Trader's Stopover (Trạm Thương Gia in MNU_qt0401:226:info_prog). Retained bồn thu ether as provisional, pending BDAT term audit.
+- Restored Egil's sacrifice, refugee situation, all En/Zel and Oleksiy/Peppino branches, Werner's Butterfly Biscuits versus Butterfly Ribbons, Shilx deliveries (name ending n, 16-year-old Berryjammy, two Energy Aubergines), Nopo'rikh/Ma'crish, Nic's training and Rosemary, refugee food/Tephra and Raguel Bridge objectives, five Replica Monado designs and precise weapon stats (attack range variance, block, max attack, critical, defence). Retained original Nopon self-reference where present and source pronouns for 475/476 rather than assuming the same speaker as Melia. Retained Face as a provisional designation; audit against đơn vị Mặt and Mặt Kim Loại. Retained the deliberate garbling of Neonik 0401m14:70 as KEEP.
+- 0401p: 403 exact matches of both source_vi and english_reference in 0401f; 5 additional English-identical variants individually reviewed with source_vi and control structure validated; preserved distinct keys, template and tails. 489 directly reviewed in 0401f/m; 5 variant-specific reviews; 403 exact reuses.
+- All 519 source checksums and 95 locally available previous result hashes matched. Verified all 122 completed manifest key sets disjoint from each other and 9506 locked keys. All 17 new batches passed original validator. No new NEEDS_CONTEXT; Dorothy remains pending. No font-fit, texture, runtime or build verification.
+TIẾP THEO: batches/0123_sb_0402e1_01.jsonl; 48 mục.
+
+=== LỊCH SỬ CLOUD_CP014 ===
 XENOBLADE CHRONICLES 3D USA | CLOUD_CP014 | 30/11/2026
 Tiếp từ CLOUD_CP013: commit 6552893385ce1e7b8c242a2802fc847555ec33af
 BATCH 0098 (0401c6am.sb): 39; {'EDITED': 39}; native_english 29; TEXT_STRUCTURE_PASS_ONLY.

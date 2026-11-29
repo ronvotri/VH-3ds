@@ -1,0 +1,1456 @@
+{
+  "project": "Xenoblade Chronicles 3D USA",
+  "title_id": "000400000F700100",
+  "baseline": "CP013 / Cloud 20261129",
+  "checkpoint": "CLOUD_CP015",
+  "branch": "xenoblade-3d",
+  "total_references": 36876,
+  "locked_original": 9506,
+  "reviewed_this_checkpoint": 897,
+  "reviewed_total": 15833,
+  "remaining": 21043,
+  "sb_reviewed": 11837,
+  "sb_total": 24067,
+  "caption_reviewed": 3993,
+  "caption_total": 3993,
+  "bdat_reviewed": 3,
+  "bdat_total": 8816,
+  "completed_batches": [
+    {
+      "batch_id": "0001",
+      "resource": "0101c3am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 22,
+      "sha256": "607c2a3099791789772e4f1d40996c3e3a2c12f1fa197af3d518cff75e483495"
+    },
+    {
+      "batch_id": "0002",
+      "resource": "0101c3am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 25,
+      "sha256": "013279cd8709791b0a7484aeda08e269a897fb3b588053bb192e0ee875a745bb"
+    },
+    {
+      "batch_id": "0003",
+      "resource": "0101c3am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "NEEDS_CONTEXT": 1
+      },
+      "native_english": 29,
+      "sha256": "69cd9f63c919311817b9b7ecb875dde21f0ef537cc8a90021fa2a8d48bcdd90e"
+    },
+    {
+      "batch_id": "0004",
+      "resource": "0101c3am.sb",
+      "count": 97,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 97
+      },
+      "native_english": 10,
+      "sha256": "e5b8a62d88251121855aacad82d5bcab00598f91371d1a8e7bc7e168151a0801"
+    },
+    {
+      "batch_id": "0005",
+      "resource": "0101c3pm.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 17,
+      "sha256": "fadaa9421c2dac630e8568c325bb1af386cd857a81e67c3c91f82b54b2e7911a"
+    },
+    {
+      "batch_id": "0006",
+      "resource": "0101c3pm.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 14,
+      "sha256": "e610f06531e32e916dc86ff5413271042ac7f613188174e34501bda2031b9067"
+    },
+    {
+      "batch_id": "0007",
+      "resource": "0101c3pm.sb",
+      "count": 27,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 26,
+        "KEEP": 1
+      },
+      "native_english": 4,
+      "sha256": "594c4066a18cfb7f0f30102c40dfaceb0f748202d1288cd2abd421d97bd3e272"
+    },
+    {
+      "batch_id": "0008",
+      "resource": "0101c4am.sb",
+      "count": 43,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 43
+      },
+      "native_english": 31,
+      "sha256": "ebf5e76819d33477f327e3d92354478344e6d3a22e49f4c2fdbdaaa0d780a43b"
+    },
+    {
+      "batch_id": "0009",
+      "resource": "0101c4pm.sb",
+      "count": 40,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 40
+      },
+      "native_english": 24,
+      "sha256": "f938376629773cb646796226c12b097853c2da2f5df04e904952823286f53a34"
+    },
+    {
+      "batch_id": "0010",
+      "resource": "0101e1.sb",
+      "count": 49,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 48,
+        "KEEP": 1
+      },
+      "native_english": 0,
+      "sha256": "1d6043df109e64d6fa549512c95e97db08b7a9af6deb0d8e0d463805792fb14f"
+    },
+    {
+      "batch_id": "0011",
+      "resource": "0101e2.sb",
+      "count": 34,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 34
+      },
+      "native_english": 1,
+      "sha256": "e9cab0b1fca649de024a47a01b54c0d5d8df460b6193057670a9d595fa641a97"
+    },
+    {
+      "batch_id": "0012",
+      "resource": "0101e3.sb",
+      "count": 34,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 34
+      },
+      "native_english": 1,
+      "sha256": "9f7ac165bafefd71b6f687f7536884622a43a2f95be2377506f3f040d4655c9f"
+    },
+    {
+      "batch_id": "0013",
+      "resource": "0101e4.sb",
+      "count": 49,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 49
+      },
+      "native_english": 0,
+      "sha256": "d97e34a5aa190e157aab82347de3eb0f78439b7b1f8a14f505c09681cad67307"
+    },
+    {
+      "batch_id": "0014",
+      "resource": "0101e5.sb",
+      "count": 49,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 49
+      },
+      "native_english": 0,
+      "sha256": "b4add3a4e0983242913b5284a811ca72f84acf530acf11d84ac6a8b0980a1b74"
+    },
+    {
+      "batch_id": "0015",
+      "resource": "0101e6.sb",
+      "count": 55,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "KEEP": 1,
+        "EDITED": 54
+      },
+      "native_english": 0,
+      "sha256": "737442210724ec4445ae364b2ab3b6f37cd052dc9de373b2701180657a2ce35f"
+    },
+    {
+      "batch_id": "0016",
+      "resource": "0101e7.sb",
+      "count": 50,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 50
+      },
+      "native_english": 0,
+      "sha256": "0fcf9a324ff8638f31d5cbce9410d2e9c2d9bb44b1f91817e00d641570de7b84"
+    },
+    {
+      "batch_id": "0017",
+      "resource": "0101f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 19,
+      "sha256": "77b30edaab2d6d9eb51ec9ba7e6b3ed653de969e376c2542d4b9cfef8886ca13"
+    },
+    {
+      "batch_id": "0018",
+      "resource": "0101f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 12,
+      "sha256": "5c05bdd569993d9cca35c607df6def5b8492d92a63b4f88c65d48cdf34c46859"
+    },
+    {
+      "batch_id": "0019",
+      "resource": "0101f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 12,
+      "sha256": "63b29a0e9ce573d3414eba448d2719d2d461b45475c514e30673d4f3072934b8"
+    },
+    {
+      "batch_id": "0020",
+      "resource": "0101f.sb",
+      "count": 47,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 46,
+        "KEEP": 1
+      },
+      "native_english": 5,
+      "sha256": "9cbc54b39705ec9b519f71f6083cd5abfb7926b8e17847861d4b326317b59df1"
+    },
+    {
+      "batch_id": "0021",
+      "resource": "0101m1.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "67d4f18f1bb81ebde6dc5d6211fde7e4e21b65f4e6568b332dca7fdcd02e83a1"
+    },
+    {
+      "batch_id": "0022",
+      "resource": "0101m11.sb",
+      "count": 3,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 3
+      },
+      "native_english": 0,
+      "sha256": "abf5d6226eea91aec0794511a77787b4918168332dcabe8445d33d92f6255ad3"
+    },
+    {
+      "batch_id": "0023",
+      "resource": "0101m12.sb",
+      "count": 8,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 8
+      },
+      "native_english": 1,
+      "sha256": "722f71b30fbe217c66538a8e3ba1e7944e856629282bdfb997fa431b98d4b757"
+    },
+    {
+      "batch_id": "0024",
+      "resource": "0101m13.sb",
+      "count": 2,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 2
+      },
+      "native_english": 0,
+      "sha256": "97b77e9335439b39f6470a395de86933f295c5dc2656dad9fc6049cb755929e0"
+    },
+    {
+      "batch_id": "0025",
+      "resource": "0101m14.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 1,
+      "sha256": "2d2a6baa8e5e41ca6165ed30187e0aed4c1fa1ebe5db96811b39a32f327fcdbc"
+    },
+    {
+      "batch_id": "0026",
+      "resource": "0101m15.sb",
+      "count": 2,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 2
+      },
+      "native_english": 0,
+      "sha256": "d1842b9d6ca108a41145da26dce89334f3ae646d15b816fed81c72d233967f42"
+    },
+    {
+      "batch_id": "0027",
+      "resource": "0101m16.sb",
+      "count": 2,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 2
+      },
+      "native_english": 0,
+      "sha256": "3365a105574370fc7e9f7fb582830d0a84ebeaf596a8a12fda55d4e5a97687c4"
+    },
+    {
+      "batch_id": "0028",
+      "resource": "0101m17.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "c7f388a0b26382a4d0047aecfd5ef75f9cf9923be60a36d113f1af874025c916"
+    },
+    {
+      "batch_id": "0029",
+      "resource": "0101m18.sb",
+      "count": 11,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 11
+      },
+      "native_english": 0,
+      "sha256": "d6357f12ae39223ab099c0c8eb98be52bc8404cf83501c6c3c6da395a101498b"
+    },
+    {
+      "batch_id": "0030",
+      "resource": "0101m19.sb",
+      "count": 3,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 3
+      },
+      "native_english": 1,
+      "sha256": "ba6a49df24fab1996ffb43c1684a29d571ab015f7702084f2ea524f48b77f0ea"
+    },
+    {
+      "batch_id": "0031",
+      "resource": "0101m2.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "39e2b5dc0ec433274d90c9a492b78cd2412b5be629a25e6bac0ca75795b91a3e"
+    },
+    {
+      "batch_id": "0032",
+      "resource": "0101m20.sb",
+      "count": 4,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 4
+      },
+      "native_english": 3,
+      "sha256": "e12adb970ddfc81bd75e80bfb389cc93be42bb82c98330c40f8c3e1839ba8c00"
+    },
+    {
+      "batch_id": "0033",
+      "resource": "0101m3.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "cc93bc1b7ec5de3b9170efb97a4c601fc45d3441662cc8ede36559fd1b84fd81"
+    },
+    {
+      "batch_id": "0034",
+      "resource": "0101m4.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "6a2498e04be5d7058a62df77e64e5f949d0edf3c95fd99c5218000f3824346ea"
+    },
+    {
+      "batch_id": "0035",
+      "resource": "0101m5.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "0e164503f84ca5e717c5fe18c4ac64e983163e4cb59e67c12540e643deb4a5b0"
+    },
+    {
+      "batch_id": "0036",
+      "resource": "0101p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 19,
+      "sha256": "3fb5567d44ac18d56fbb1435bd83465a9ebdea39221d746eacdc810f50f86cf3"
+    },
+    {
+      "batch_id": "0037",
+      "resource": "0101p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 13,
+      "sha256": "b8db24e979a2f5941721acfa82067f0b10f4acd09918f69c7a2badd077be2041"
+    },
+    {
+      "batch_id": "0038",
+      "resource": "0101p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 98,
+        "KEEP": 2
+      },
+      "native_english": 10,
+      "sha256": "dae1a8bdbf0cbbccbb3c33f6f7c679dd9c679f3b5e76e0552077ac7f12ccd4b1"
+    },
+    {
+      "batch_id": "0039",
+      "resource": "0101p.sb",
+      "count": 32,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 32
+      },
+      "native_english": 4,
+      "sha256": "035b4627f7a22dfb08595e2adb2743e1becdd2825a21ce579f79b23a3f9eb52a"
+    },
+    {
+      "batch_id": "0040",
+      "resource": "0201e1.sb",
+      "count": 49,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 49
+      },
+      "native_english": 0,
+      "sha256": "4a498c53c2ef23e0b84d43c47dbac2bd4355cb923a85caaf367ff02165f785b8"
+    },
+    {
+      "batch_id": "0041",
+      "resource": "0201e2.sb",
+      "count": 60,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 60
+      },
+      "native_english": 0,
+      "sha256": "8092d7454add1094f17bc59674fd719c3b8a4dfdb92aff253468f92162afc1da"
+    },
+    {
+      "batch_id": "0042",
+      "resource": "0201e3.sb",
+      "count": 53,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 49,
+        "KEEP": 4
+      },
+      "native_english": 0,
+      "sha256": "63d86d9c13705db8611279c307cdda0a393ed8b05927d6cbe90b25ff3be0d512"
+    },
+    {
+      "batch_id": "0043",
+      "resource": "0201f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 39,
+      "sha256": "db1684ea7c68635a4e5e633a5a116eb1db480afae466a1fa71d9629e4898c509"
+    },
+    {
+      "batch_id": "0044",
+      "resource": "0201f.sb",
+      "count": 54,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 53,
+        "KEEP": 1
+      },
+      "native_english": 19,
+      "sha256": "8aa8361cbb528d8a7c774bd9f96072b4d27cf0078a784a45baae9db1e582e2f8"
+    },
+    {
+      "batch_id": "0045",
+      "resource": "0201m1.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "b6087f0ba2ef19b148c3ec297fe55a9c4b1d78ea9f8d86813e302325cf0b17c3"
+    },
+    {
+      "batch_id": "0046",
+      "resource": "0201m2.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "b39cb70469bffafb959b2ba4da0a18e2f11208729d08dfb347338cc8f07c4685"
+    },
+    {
+      "batch_id": "0047",
+      "resource": "0201m3.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "9b1d0b7ed64abe91a548b53fd2b20cf1b633cca745ccca127c20a8b661a2d745"
+    },
+    {
+      "batch_id": "0048",
+      "resource": "0201m4.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "f128be4b11ddee3d7df54a4671a71c737c60b7d656a43fecf2ae10107e215c7e"
+    },
+    {
+      "batch_id": "0049",
+      "resource": "0201m5.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "80b9e026fa6292850baff2bd3c9decea41a8f8b2bba57641c27e9195f6561795"
+    },
+    {
+      "batch_id": "0050",
+      "resource": "0201p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 39,
+      "sha256": "c0836de15a0dac004ef56e826b3581b57eab64a19b0938654af706e649b568fb"
+    },
+    {
+      "batch_id": "0051",
+      "resource": "0201p.sb",
+      "count": 54,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 53,
+        "KEEP": 1
+      },
+      "native_english": 19,
+      "sha256": "55e7e2bb46b53a4491c09d4dfbd72adbb0c0dd51cd326c2a6195418126dcb995"
+    },
+    {
+      "batch_id": "0052",
+      "resource": "0301c1am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 28,
+      "sha256": "0b692f23ca13bc52a10db6e83e95bed7e8df90a14412f0c322849aac0517927b"
+    },
+    {
+      "batch_id": "0053",
+      "resource": "0301c1am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 22,
+      "sha256": "24f97248a2380049f294c6cc257fd42daf0d70018a544f0f9092553466b0ca93"
+    },
+    {
+      "batch_id": "0054",
+      "resource": "0301c1am.sb",
+      "count": 3,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 3
+      },
+      "native_english": 0,
+      "sha256": "a469a6e3348f277c4d16074b44a5bd60dc1c082698a4187c28e23bc3e2f2f1ea"
+    },
+    {
+      "batch_id": "0055",
+      "resource": "0301c1pm.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 64,
+      "sha256": "2ddb082324321eaff2634136183effc2af866c5c256b0c9ccacc652b8dc5f47c"
+    },
+    {
+      "batch_id": "0056",
+      "resource": "0301c1pm.sb",
+      "count": 11,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 11
+      },
+      "native_english": 7,
+      "sha256": "a133b8c5ac4442ceca9ca9ee8afeb50ae8bf595e6ecea56dc830e1f8da636024"
+    },
+    {
+      "batch_id": "0057",
+      "resource": "0301e1.sb",
+      "count": 49,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 48,
+        "KEEP": 1
+      },
+      "native_english": 0,
+      "sha256": "d523250d797517fa97e7e782786fe9ef6cb4e2785418655178c71b035e2d1849"
+    },
+    {
+      "batch_id": "0058",
+      "resource": "0301e2.sb",
+      "count": 49,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 47,
+        "KEEP": 2
+      },
+      "native_english": 0,
+      "sha256": "84cde399a48e9c9cfa56d2c25474e86c6725518bec3057570f3a32bd6d79a5a8"
+    },
+    {
+      "batch_id": "0059",
+      "resource": "0301e3.sb",
+      "count": 59,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "KEEP": 1,
+        "EDITED": 58
+      },
+      "native_english": 0,
+      "sha256": "c6bc45deaa268d591a9a360de0601348730e3115efcce2f3b1a2d5e5465020bd"
+    },
+    {
+      "batch_id": "0060",
+      "resource": "0301e4.sb",
+      "count": 59,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 58,
+        "KEEP": 1
+      },
+      "native_english": 0,
+      "sha256": "aa3c0d2b348faa176b012c79074e76860193b0ccf1b8b538f8f72f63d50f056e"
+    },
+    {
+      "batch_id": "0061",
+      "resource": "0301e5.sb",
+      "count": 49,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 48,
+        "KEEP": 1
+      },
+      "native_english": 0,
+      "sha256": "8e330aa7569d2226962aa2bfe2d432eaa53244d30d2ea6227493df2e840c9861"
+    },
+    {
+      "batch_id": "0062",
+      "resource": "0301f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 98,
+        "KEEP": 2
+      },
+      "native_english": 15,
+      "sha256": "e9022f5269fb9184d611711824777ec4a0a0b22c831f35fad7c8d166547d4100"
+    },
+    {
+      "batch_id": "0063",
+      "resource": "0301f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 15,
+      "sha256": "88d54c19a5097739d0dde1d2e6001fe85a4c46ff02f4e748e36fab65c7c3d111"
+    },
+    {
+      "batch_id": "0064",
+      "resource": "0301f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 97,
+        "KEEP": 3
+      },
+      "native_english": 16,
+      "sha256": "ad8f579309419963e6b4965ae58612b18509850fec03b537ea19a39f67b2bbdc"
+    },
+    {
+      "batch_id": "0065",
+      "resource": "0301f.sb",
+      "count": 61,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 61
+      },
+      "native_english": 9,
+      "sha256": "8bbccc88146e948ed9beccc5e96f44936ca98637fa4ee87e9cd2037f2dbb1525"
+    },
+    {
+      "batch_id": "0066",
+      "resource": "0301m1.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "1b782fa613f33b272987734a18c27cea13daccd2198eaf1603f1ff567ad56f96"
+    },
+    {
+      "batch_id": "0067",
+      "resource": "0301m11.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "19cebd760b002c5e37d2b069c7e532053a4763a1ca62d5b2ce1fe1b1e6dec0d6"
+    },
+    {
+      "batch_id": "0068",
+      "resource": "0301m12.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "28ae95b3f24f3fb609c467be77a4663f228c1e6b180f54f05a977c80bdbcedfa"
+    },
+    {
+      "batch_id": "0069",
+      "resource": "0301m2.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "c87441a35afa5d1d62ab0bed29f8ebb83b19a9d1cba0b309849686ed7b840b5b"
+    },
+    {
+      "batch_id": "0070",
+      "resource": "0301m3.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "cbb06cd82d702b18202ba208afdfcc547aeaa1b424f9b83430e8814cf0a502ce"
+    },
+    {
+      "batch_id": "0071",
+      "resource": "0301m4.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "af66e394ffb724e60f11cb3fcc4bb62bf85aece934afb310dcfd01587b2a78ee"
+    },
+    {
+      "batch_id": "0072",
+      "resource": "0301m5.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "76baf377c95e936dbcdefcf17c201cfe9e747ae449d8ea8c9f9e02c1cd9077a2"
+    },
+    {
+      "batch_id": "0073",
+      "resource": "0301p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 98,
+        "KEEP": 2
+      },
+      "native_english": 15,
+      "sha256": "e2ae54b3b2b9126576bac0636d7c08211d792ef496ba305a7708bda84c7e305f"
+    },
+    {
+      "batch_id": "0074",
+      "resource": "0301p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 15,
+      "sha256": "6040e41e10d137f5f73981f993fa2a1732ef4363e949beef4b07efa489439282"
+    },
+    {
+      "batch_id": "0075",
+      "resource": "0301p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 97,
+        "KEEP": 3
+      },
+      "native_english": 16,
+      "sha256": "5cae4950ccf7aec3be064ba26b410c6d1b1f8811eef3287cb7b6823ca5d076ae"
+    },
+    {
+      "batch_id": "0076",
+      "resource": "0301p.sb",
+      "count": 60,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 60
+      },
+      "native_english": 9,
+      "sha256": "21c33bed524cae770cc922147ac4b7590337fde3429a927f28cbb33a3d6e4e0e"
+    },
+    {
+      "batch_id": "0077",
+      "resource": "0401c1am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 11,
+      "sha256": "30402cc2dcf5e5767535936ae328220a8bbff09dba13f8f7bb8eeb87d38fec62"
+    },
+    {
+      "batch_id": "0078",
+      "resource": "0401c1am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 19,
+      "sha256": "085d49a189e1ee093eb9c16a5c9431f05c6efc33af44dd77a446b9f9221a2006"
+    },
+    {
+      "batch_id": "0079",
+      "resource": "0401c1am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 4,
+      "sha256": "2137204ffdb6c2bc7c777e9624f55d8e9ae2c7a7abad0f74cb75e9495b147871"
+    },
+    {
+      "batch_id": "0080",
+      "resource": "0401c1am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 7,
+      "sha256": "2edbda06c1076f2a7317eaaf82c7fb46c0e65a658e32bce9e1a97918585e6f92"
+    },
+    {
+      "batch_id": "0081",
+      "resource": "0401c1am.sb",
+      "count": 86,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 86
+      },
+      "native_english": 12,
+      "sha256": "badde2c7292beb119fbbbbac3a489ba058eea79caa5e68ebbf0a68b4ff8d8db6"
+    },
+    {
+      "batch_id": "0082",
+      "resource": "0401c1pm.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 27,
+      "sha256": "d0b0f13a170461ac8600a06062448dce28228c5c205074837ef61351d0317276"
+    },
+    {
+      "batch_id": "0083",
+      "resource": "0401c1pm.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 22,
+      "sha256": "facb565a45557f335ace0ac807c9b0209d0affb72c655c6547c8493cb93a7b31"
+    },
+    {
+      "batch_id": "0084",
+      "resource": "0401c1pm.sb",
+      "count": 14,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 14
+      },
+      "native_english": 2,
+      "sha256": "e2db5b9deb6f2af8c13fc46e1ccbcde2c61d6cf8d1f0407c0e52b707c5d1ce50"
+    },
+    {
+      "batch_id": "0085",
+      "resource": "0401c2am.sb",
+      "count": 70,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 69,
+        "KEEP": 1
+      },
+      "native_english": 15,
+      "sha256": "5d62c1f51691b39db5b49d418520b9e21b673e2f7e3bba22e96027b884a94c73"
+    },
+    {
+      "batch_id": "0086",
+      "resource": "0401c2pm.sb",
+      "count": 17,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 17
+      },
+      "native_english": 7,
+      "sha256": "3d53cf1f1dc12d428263ab9a9c5912a0449c9f865d80cd9b4cf0d3adb8bc9f41"
+    },
+    {
+      "batch_id": "0087",
+      "resource": "0401c3am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 25,
+      "sha256": "8bddbd361ae77bbe83b572a757cdc219e4217a32f0b2811ed2b7a36ab5320b96"
+    },
+    {
+      "batch_id": "0088",
+      "resource": "0401c3am.sb",
+      "count": 79,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 79
+      },
+      "native_english": 32,
+      "sha256": "0edffa5f8654dddec6b1a65a2e723752cbf7ea29bb6d50065c480ff449287f09"
+    },
+    {
+      "batch_id": "0089",
+      "resource": "0401c3pm.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 20,
+      "sha256": "c1fcd80baadae9f9501307b97244ca1bc28a5fa77ef005bfaccd0110ef1750ee"
+    },
+    {
+      "batch_id": "0090",
+      "resource": "0401c3pm.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 3,
+      "sha256": "479f45a3676861be880fd4700a36f3ff99822383f5a25a98c9bd6c55a8b85911"
+    },
+    {
+      "batch_id": "0091",
+      "resource": "0401c3pm.sb",
+      "count": 28,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 28
+      },
+      "native_english": 1,
+      "sha256": "35b0238e8d4a0cda65c997fcae05a17d0d4a14ce53770fd64149e9e8ff19b633"
+    },
+    {
+      "batch_id": "0092",
+      "resource": "0401c4am.sb",
+      "count": 60,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 60
+      },
+      "native_english": 24,
+      "sha256": "94e7871ac61dfafa70963d522d60db14e30dc62f5a07a5918408b8b35b411fbb"
+    },
+    {
+      "batch_id": "0093",
+      "resource": "0401c4pm.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 38,
+      "sha256": "6d55b59747ba1be39ee62823ed316979f609600e79092c709e7ab65d991a95bb"
+    },
+    {
+      "batch_id": "0094",
+      "resource": "0401c4pm.sb",
+      "count": 42,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 42
+      },
+      "native_english": 18,
+      "sha256": "f1acb9f64881e84cb2ad62772bf078c2d7f4f9694036e1633e68805b86398183"
+    },
+    {
+      "batch_id": "0095",
+      "resource": "0401c5am.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 99,
+        "KEEP": 1
+      },
+      "native_english": 40,
+      "sha256": "ac3f5410de9f3f3b56a33ebe491fc6d8d7e836f2973891e1e79ce42934a4fdd7"
+    },
+    {
+      "batch_id": "0096",
+      "resource": "0401c5am.sb",
+      "count": 61,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 61
+      },
+      "native_english": 19,
+      "sha256": "a464769c914d78e3affcf8b6a05fad2c91b9644e332cfcce259ec059a2f206e6"
+    },
+    {
+      "batch_id": "0097",
+      "resource": "0401c5pm.sb",
+      "count": 25,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 25
+      },
+      "native_english": 22,
+      "sha256": "e97a75091f31b0b527d2c60b4adee5adb7cbf4bb8465b58f23a89ac8f6461fb8"
+    },
+    {
+      "batch_id": "0098",
+      "resource": "0401c6am.sb",
+      "count": 39,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 39
+      },
+      "native_english": 29,
+      "sha256": "56def79526116d084ba6c4b8e61f1489b63eafca744d5bb82e9d2290e764fd56"
+    },
+    {
+      "batch_id": "0099",
+      "resource": "0401c6pm.sb",
+      "count": 8,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 8
+      },
+      "native_english": 3,
+      "sha256": "fbca197fa0ae4b01c88200814f8684887b13de17ea446ddd0d45f6b12e5eb41f"
+    },
+    {
+      "batch_id": "0100",
+      "resource": "0401c7am.sb",
+      "count": 18,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 18
+      },
+      "native_english": 11,
+      "sha256": "9062e99541af6e12388c092ce54e27a51e70c2e98c7bbad0caefa716b3340a1d"
+    },
+    {
+      "batch_id": "0101",
+      "resource": "0401e1.sb",
+      "count": 47,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 47
+      },
+      "native_english": 0,
+      "sha256": "f6584003666574b4bfd29bab99662474928740231d659ebac4f763b8b20c30fd"
+    },
+    {
+      "batch_id": "0102",
+      "resource": "0401e2.sb",
+      "count": 49,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 49
+      },
+      "native_english": 0,
+      "sha256": "3e655f956018a76e4ebc8658a15a95895a460b94e64651ae60703e389a45762c"
+    },
+    {
+      "batch_id": "0103",
+      "resource": "0401e3.sb",
+      "count": 53,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 53
+      },
+      "native_english": 3,
+      "sha256": "6fdb0c8da61837455f8034cb12da8a3bdd2f82e09114b85a85d64b3fefb97c9a"
+    },
+    {
+      "batch_id": "0104",
+      "resource": "0401e4.sb",
+      "count": 51,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 51
+      },
+      "native_english": 0,
+      "sha256": "05e8c82221cce6c257ebfbc1b526844324627f00d795ef8902e9be9e985b2987"
+    },
+    {
+      "batch_id": "0105",
+      "resource": "0401e5.sb",
+      "count": 53,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 53
+      },
+      "native_english": 0,
+      "sha256": "b15e53ee81aa4337c6931d33db47961b9f81f4904ff07fd60b6f4de99e029a23"
+    },
+    {
+      "batch_id": "0106",
+      "resource": "0401f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 31,
+      "sha256": "2ae66cc2d068088ea06d077a69cfb7856f01128af99f47cc3f800f99c65f1ef1"
+    },
+    {
+      "batch_id": "0107",
+      "resource": "0401f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 33,
+      "sha256": "c080329be3036f2803505b6e3ebb58d4604d3429c33c396d69339f7ccba56c9c"
+    },
+    {
+      "batch_id": "0108",
+      "resource": "0401f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 33,
+      "sha256": "c4e8b7bae263bc277fcf9e9ca7a8f8eda8a5f51fb133c6cce50000297d110f34"
+    },
+    {
+      "batch_id": "0109",
+      "resource": "0401f.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 98,
+        "KEEP": 2
+      },
+      "native_english": 20,
+      "sha256": "e3e47caf411b2c1e7c82357f111a8e28c2df4de7df0c5d13a162f840669ac13d"
+    },
+    {
+      "batch_id": "0110",
+      "resource": "0401f.sb",
+      "count": 72,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 72
+      },
+      "native_english": 11,
+      "sha256": "1473a6aff4fb0aa7f36bac7287912e1a9ebf99a34e0681e44c6f8a5be133c7a4"
+    },
+    {
+      "batch_id": "0111",
+      "resource": "0401m1.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "c37a6bd00d4627f0b514f2aaf2ae93f0e788da98696421139b06081a60355d6d"
+    },
+    {
+      "batch_id": "0112",
+      "resource": "0401m11.sb",
+      "count": 3,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 3
+      },
+      "native_english": 1,
+      "sha256": "a88d0159e2783bdd5923cc28a38939a128c17d0e27c87a498efe62239845bf1d"
+    },
+    {
+      "batch_id": "0113",
+      "resource": "0401m12.sb",
+      "count": 4,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 4
+      },
+      "native_english": 2,
+      "sha256": "83c3ac39b1c175c1b94f8908dc33ff33006f124e6a8e63e29f0dedb40dcae417"
+    },
+    {
+      "batch_id": "0114",
+      "resource": "0401m13.sb",
+      "count": 5,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 5
+      },
+      "native_english": 0,
+      "sha256": "ca74a1882b30efb187ed0b822af420ed7012f19a0fdc390795ef8381abe27611"
+    },
+    {
+      "batch_id": "0115",
+      "resource": "0401m14.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "KEEP": 1
+      },
+      "native_english": 0,
+      "sha256": "9ded875ce57dacb6126a63834182180198105556f2ea2ad1812c88da86ac5538"
+    },
+    {
+      "batch_id": "0116",
+      "resource": "0401m15.sb",
+      "count": 2,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 2
+      },
+      "native_english": 0,
+      "sha256": "f4055100bdf25e3c4a525df8d7d7de10ae937f04fb4a70dfdf7059db2836d04b"
+    },
+    {
+      "batch_id": "0117",
+      "resource": "0401m2.sb",
+      "count": 1,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 1
+      },
+      "native_english": 0,
+      "sha256": "3e31deb39f76018b34dcddd6a0c54556aa3d096d3fcba2ab3dacd14f07fadfb4"
+    },
+    {
+      "batch_id": "0118",
+      "resource": "0401p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 21,
+      "sha256": "f0145d78e0bc9b6f108d7d716ba0d69ba7e60499f9368600b196c93df0aa5766"
+    },
+    {
+      "batch_id": "0119",
+      "resource": "0401p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 34,
+      "sha256": "1dd5ffe857b123e2918d7b6da313f6735195a6dd737c4ce3bebccd955d604f7b"
+    },
+    {
+      "batch_id": "0120",
+      "resource": "0401p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 98,
+        "KEEP": 2
+      },
+      "native_english": 30,
+      "sha256": "624ed051590d3ca3381720f8b09f09232f290d1669f8115eabe74d09bb1b662d"
+    },
+    {
+      "batch_id": "0121",
+      "resource": "0401p.sb",
+      "count": 100,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 100
+      },
+      "native_english": 16,
+      "sha256": "cd657df892f833fb0e3ebee925219f017e921f5862988386082677ad7d8fcfb0"
+    },
+    {
+      "batch_id": "0122",
+      "resource": "0401p.sb",
+      "count": 8,
+      "status": "TEXT_STRUCTURE_PASS_ONLY",
+      "by_status": {
+        "EDITED": 8
+      },
+      "native_english": 0,
+      "sha256": "d7da422e456b47a8c71fa9eb27c08ec10671cc65ecc3114eaf1f53ca1c0c8594"
+    }
+  ],
+  "pending_batches": 374,
+  "next_batch": {
+    "batch_id": "0123",
+    "file": "batches/0123_sb_0402e1_01.jsonl",
+    "kind": "sb",
+    "resource": "0402e1.sb",
+    "count": 48,
+    "first_key": "sb:0402e1.sb:70",
+    "last_key": "sb:0402e1.sb:119",
+    "status": "PENDING"
+  },
+  "input_checksum_files": 519,
+  "input_checksum_mismatches": 0,
+  "locked_overlap": 0,
+  "duplicate_result_keys": 0,
+  "by_status": {
+    "EDITED": 6281,
+    "KEEP": 45,
+    "NEEDS_CONTEXT": 1
+  },
+  "native_english": 1271,
+  "font_fit_verified": false,
+  "runtime_verified": false,
+  "image_verified": false,
+  "manifest_modified": false,
+  "resolved_total": 15832,
+  "needs_context": [
+    {
+      "key": "sb:0101c3am.sb:341",
+      "note": "Dorothy được gọi là em gái ở mục 330 nhưng câu biến thể 341 lại xưng em và gọi chị. Cần metadata speaker/listener để xác định quan hệ."
+    }
+  ],
+  "previous_checkpoint": "CLOUD_CP014",
+  "previous_git_commit": "a33100c1903e9c2cd0eef369d95d829ae34d4f95",
+  "reviewed_includes_needs_context": true,
+  "source_hashes_verified": 519,
+  "notes_this_checkpoint": [
+    "0401f: restored missing Colony 6 reconstruction instructions for housing, commerce, nature, defence, special facilities, populations, material locations and quantities; retained item and monster names. Corrected tree-lined street, actual ether-planter function and repair conditions, Main Entrance and Trader's Stopover (Trạm Thương Gia in MNU_qt0401:226:info_prog). Retained bồn thu ether as provisional, pending BDAT term audit.",
+    "Restored Egil's sacrifice, refugee situation, all En/Zel and Oleksiy/Peppino branches, Werner's Butterfly Biscuits versus Butterfly Ribbons, Shilx deliveries (name ending n, 16-year-old Berryjammy, two Energy Aubergines), Nopo'rikh/Ma'crish, Nic's training and Rosemary, refugee food/Tephra and Raguel Bridge objectives, five Replica Monado designs and precise weapon stats (attack range variance, block, max attack, critical, defence). Retained original Nopon self-reference where present and source pronouns for 475/476 rather than assuming the same speaker as Melia. Retained Face as a provisional designation; audit against đơn vị Mặt and Mặt Kim Loại. Retained the deliberate garbling of Neonik 0401m14:70 as KEEP.",
+    "0401p: 403 exact matches of both source_vi and english_reference in 0401f; 5 additional English-identical variants individually reviewed with source_vi and control structure validated; preserved distinct keys, template and tails. 489 directly reviewed in 0401f/m; 5 variant-specific reviews; 403 exact reuses.",
+    "All 519 source checksums and 95 locally available previous result hashes matched. Verified all 122 completed manifest key sets disjoint from each other and 9506 locked keys. All 17 new batches passed original validator. No new NEEDS_CONTEXT; Dorothy remains pending. No font-fit, texture, runtime or build verification."
+  ],
+  "reuse_this_checkpoint": {
+    "exact_source_vi_and_english_reference_matches": 403,
+    "english_identical_individually_reviewed_variants": 5,
+    "direct_review_count": 494,
+    "from_batches": [
+      "0106",
+      "0107",
+      "0108",
+      "0109",
+      "0110"
+    ],
+    "to_batches": [
+      "0118",
+      "0119",
+      "0120",
+      "0121",
+      "0122"
+    ]
+  },
+  "native_english_this_checkpoint": 232
+}
