@@ -1,3 +1,22 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP008 | 29/11/2026
+Tiếp từ CLOUD_CP007: commit 5ad748a2010ac14a950c9eb990ee01d43d918df8
+BATCH 0052 (0301c1am.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 28; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0053 (0301c1am.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 22; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0054 (0301c1am.sb): 3; {'EDITED': 3}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0055 (0301c1pm.sb): 100; {'EDITED': 100}; native_english 64; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0056 (0301c1pm.sb): 11; {'EDITED': 11}; native_english 7; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0057 (0301e1.sb): 49; {'EDITED': 48, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0058 (0301e2.sb): 49; {'EDITED': 47, 'KEEP': 2}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 412 mục; {'EDITED': 407, 'KEEP': 5}; 121 native_english. Tổng rà 12141/36876; còn 24735; SB 8145/24067; 58/496 batch; còn 438.
+
+- 0052–0054: 203 daytime refugee-camp NPC rows. Restored missing pages and corrected Ewan family tragedy, Gorman insomnia medicine, Nikita/Kiroki toy storyline, Pama picture book and refugee circumstances. Nopon self-reference retained; removed an inappropriate real-world reference. Kept item/monster names and quest conditions.
+- 0055–0056: 111 nighttime refugee-camp NPC rows. Restored omitted English-source pages where native_english is permitted; preserved Ether Rifle Cool Off instructions, clothing theft, refugee grief and Zukazu dialogue.
+- 0057: 49 Shulk/Dunban Heart-to-Heart entries. Maintained em–anh, restored Bionis thigh/lower-leg choices, Chewy Radishes, geography textbook joke, and the distinction between implicit and audible support. Three choice labels verified.
+- 0058: 49 Shulk/Sharla Heart-to-Heart entries. Maintained tôi–anh/cô; preserved visions, Fiora, Juju, Gadolt and the hope of rebuilding Colony 6, with serious tone. Three choice labels verified; retained viễn tượng per source convention.
+- All 7 new batches validated with original validator. All 519 source hashes and 41 locally available earlier result hashes match previous checkpoint. Previous 0001–0010 manifest keys checked; results preserved on GitHub. No locked overlap, duplicate key, or new NEEDS_CONTEXT. Dorothy still pending; font fit, runtime, texture/image and patch build unverified.
+TIẾP THEO: batches/0059_sb_0301e3_01.jsonl; 59 mục.
+
+=== LỊCH SỬ CLOUD_CP007 ===
 XENOBLADE CHRONICLES 3D USA | CLOUD_CP007 | 29/11/2026
 Tiếp từ CLOUD_CP006: commit 627c78dd0f68e63019aa37d258c9b9f4d4cc7f9f
 BATCH 0040 (0201e1.sb): 49; {'EDITED': 49}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
