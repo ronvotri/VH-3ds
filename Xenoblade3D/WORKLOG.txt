@@ -1,3 +1,26 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP005 | 29/11/2026
+Tiếp từ CLOUD_CP004: commit 80a45276e0647b0c61825335aaa304040a93e74c.
+Đã đọc lại 00_DOC_TRUOC, 01_PROMPT_CLOUD, 02_VAN_PHONG, mẫu NPC/story/caption và reference/STATUS; 519/519 checksum nguồn đúng.
+BATCH 0017 (0101f.sb): 100/100; {'EDITED': 99, 'KEEP': 1}; 19 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0018 (0101f.sb): 100/100; {'EDITED': 100}; 12 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0019 (0101f.sb): 100/100; {'EDITED': 99, 'KEEP': 1}; 12 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0020 (0101f.sb): 47/47; {'EDITED': 46, 'KEEP': 1}; 5 native_english; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 347 mục, 344 EDITED, 3 KEEP, 0 NEEDS_CONTEXT mới. Tổng đã rà 10880/36.876, đã giải quyết 10879, còn 25996 mục chưa rà.
+Tích lũy: 1374 mục / 20 batch; {'EDITED': 1365, 'KEEP': 8, 'NEEDS_CONTEXT': 1}; 226 native_english. SB 6884/24.067; caption 3.993/3.993; BDAT 3/8.816.
+TIẾP THEO: batches/0021_sb_0101m1_01.jsonl, 1 mục, từ sb:0101m1.sb:70. Còn 476 batch.
+
+ĐIỂM NGÔN NGỮ / QA
+- 0101f 97–114: khôi phục còi báo mảnh vỡ, cảnh báo khẩn và chỉ dẫn về phòng thí nghiệm/nhà Dunban; không đổi sự kiện.
+- 0101f 278–309, 593–655: đối chiếu đủ nội dung điều tra Leater, sửa phủ định tại 304 (gần như chắc chắn không có độc), 299/613 (bốn Poisonous Gourds), phân biệt tin tưởng và danh dự. Dùng Đại Úy/Trung Tá cho Captain/Lieutenant Colonel theo diễn biến; giữ Thiếu Tá Raoul theo bản CP013, cấp bậc Lieutenant cần đối chiếu toàn game.
+- 0101f 330–378: khôi phục ý về Armus, trao đổi, công tác tái thiết, Lực Lượng Phòng Vệ, đường đi qua Hang Tephra. Khu Dân Cư đối chiếu MNU_qt0101:47:info_succ_A1.
+- 0101f 379–503: giữ xưng hô ta/cháu, tớ/cậu, tôi/quý vị theo cảnh, Niranira tự xưng tên. 432 sửa phủ định (không còn phải chơi một mình); 457 sửa ngược nghĩa yêu thích Thuộc Địa; 464 khôi phục Biển Eryth, Làng Frontier; 475 kiểm chứng 3 Gogol Horns, 3 Thick Rhana Hides, 3 Aged Chilkin Hairs bằng MNU_qt0101:79.
+- 0101f 504–591: đầy đủ vị trí tìm dây chuyền ở lối sập cạnh Hồ Vilia; Mobile Furnace, ether gears (tạm gọi bánh răng ether, cần rà nhãn BDAT), tác dụng/ngăn ô gắn ngọc; bỏ lời dẫn phim kiếm hiệp và sửa đảo nghĩa lựa chọn sửa/vứt đèn ở 566/574; giữ Firefly Fish và ngôi quý vị.
+- 0101f 600/407: giữ nguyên lựa chọn tôi/Kantz, Việt hóa tên Thuộc Địa 6 ở lựa chọn mời di cư, bảo toàn dấu / và các tag. 48 mục dùng native_english để khôi phục trang thoại thiếu.
+- 519/519 checksum nguồn đúng, 6 kết quả CP004 đúng SHA-256; 347 key không trùng nhau, không giao với 1.027 key từ batch 0001–0016 hay 9.506 mục khóa. Cả 4 batch mới chạy validator gốc. Không sửa binary, font, texture, manifest hoặc locked. Dorothy từ CP002 vẫn NEEDS_CONTEXT; chưa đo font, QA ảnh, runtime.
+
+Khi ghép: giữ nguyên batch 0001–0016 trên GitHub commit CP004; áp dụng results/0017–0020 từ gói delta này. Dùng checkpoint xác định batch đã xong. Gói này không chứa ROM, font, binary, hoặc texture thật.
+
+=== LỊCH SỬ CLOUD_CP004 ===
 XENOBLADE CHRONICLES 3D USA | CLOUD_CP004 | 29/11/2026
 Tiếp từ CLOUD_CP003: commit 19e05989dca29890af6db1db8cc135bcf31135c3.
 Đọc lại 00_DOC_TRUOC, 01_PROMPT_CLOUD, 02_VAN_PHONG, 120 mẫu và STATUS; 519/519 checksum nguồn đúng.
