@@ -1,0 +1,24 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP007 | 29/11/2026
+Tiếp từ CLOUD_CP006: commit 627c78dd0f68e63019aa37d258c9b9f4d4cc7f9f
+BATCH 0040 (0201e1.sb): 49; {'EDITED': 49}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0041 (0201e2.sb): 60; {'EDITED': 60}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0042 (0201e3.sb): 53; {'EDITED': 49, 'KEEP': 4}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0043 (0201f.sb): 100; {'EDITED': 100}; native_english 39; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0044 (0201f.sb): 54; {'EDITED': 53, 'KEEP': 1}; native_english 19; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0045 (0201m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0046 (0201m2.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0047 (0201m3.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0048 (0201m4.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0049 (0201m5.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0050 (0201p.sb): 100; {'EDITED': 100}; native_english 39; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0051 (0201p.sb): 54; {'EDITED': 53, 'KEEP': 1}; native_english 19; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 475 mục; {'EDITED': 469, 'KEEP': 6}; 116 native_english (gồm biến thể). Tổng rà 11729/36876; còn 25147; SB 7733/24067; 51/496 batch; còn 445.
+
+- 0040: Shulk/Reyn tớ–cậu; restored shoe spider prank, caterpillar in sock drawer, Reyn's fear and threat to get even; 3 choice labels preserved.
+- 0041: Reyn/Fiora tớ–cậu; serious guilt about leaving Colony 9 and playful cooking banter, 24 hours preserved. Sautéed beast-on-the-bone and gourmet cabbage parcels translated as dish descriptions; check dish names in later glossary. Fixed reversed meaning at 123.
+- 0042: Riki refers to himself by name, Dundun nickname retained; Dunban tôi–cậu; Latin joke Qui pro qui / quid pro quo preserved; restored Heropon title joke and night-only strings. Pollen Works kept per source; glossary has Xưởng Ngọc in BDAT, defer global audit.
+- 0043–0044: restored missing pages in 58 rows using native English pagination where validator permits. Restored Arachnos sound detection, Vilia Lake and Bionis movement, En/Peppino's serious scene, Shura's Giants tomb investigation and item offering. Verified map/quest labels Hồ Vilia, Khu Chứa Xi-Lanh, Lăng Mộ Bafalgar against BDAT; retained Con Đường Giải Thoát from snapshot.
+- 0045–0049: five acquisition lines checked for exact counts (2 Clear Almonds, 2 Bright Figs, 3 Arachno Silk, 2 Croaking Brog Bags, 3 Broken Pincers).
+- 0050–0051: all 154 entries match exact source_vi and english_reference with 0043–0044. Reused validated translation with target key/hash and ran validator separately; no unique new text counted for repeats.
+- All 12 new batches validated; 519 input SHA-256 hashes and 29 local prior results match CP006. Prior 0001–0010 checked for disjoint IDs from manifest and preserved on GitHub. Dorothy remains unresolved; no new NEEDS_CONTEXT. Font fit, runtime, images and actual patch build remain unverified.
+TIẾP THEO: batches/0052_sb_0301c1am_01.jsonl; 100 mục.
