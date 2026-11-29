@@ -1,3 +1,25 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP003 | 29/11/2026
+Title ID: 000400000F700100. Baseline CP013. Repo ronvotri/VH-3ds, nhánh xenoblade-3d, thư mục Xenoblade3D/.
+Tiếp từ CLOUD_CP002: commit 681e152704d02be50e052a22c286bfe3e3fcf22c.
+Đọc lại bộ hướng dẫn, mẫu NPC/story/caption và reference/STATUS; 519/519 checksum nguồn đúng; 5 kết quả cũ đúng SHA-256, không sửa.
+BATCH 0006 (0101c3pm.sb): 100/100; EDITED 100; 14 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0007 (0101c3pm.sb): 27/27; EDITED 26, KEEP 1; 4 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0008 (0101c4am.sb): 43/43; EDITED 43; 31 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0009 (0101c4pm.sb): 40/40; EDITED 40; 24 native_english; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0010 (0101e1.sb): 49/49; EDITED 48, KEEP 1; 0 native_english; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 259 mục; 257 EDITED, 2 KEEP, 0 NEEDS_CONTEXT mới; 73 native_english. Tích lũy: 756 mục / 10 batch, 751 EDITED, 4 KEEP, 1 NEEDS_CONTEXT, 176 native_english.
+Tổng rà: 10,262/36.876 (gồm 1 mục chờ ngữ cảnh); đã giải quyết 10,261; chưa rà 26,614; còn 486 batch. SB 6,266/24.067; caption 3.993/3.993; BDAT 3/8.816.
+Tất cả 10 batch chạy validator PASS; 0 khóa bị chạm, 0 key trùng. Giữ manifest gốc PENDING, dùng checkpoint để xác định batch đã xử lý.
+TIẾP THEO: batches/0011_sb_0101e2_01.jsonl, 34 mục, từ sb:0101e2.sb:70.
+
+ĐIỂM NGÔN NGỮ / QA
+- 0101c3pm: sửa lời Nopon Zukazu tự xưng tên, đối thoại Jiroque gọi anh trai, bà pon Marcia; khôi phục các trang về ánh sáng trên hồ, nỗi đau và quan hệ gia đình. Giữ số lượng 3 Quality Antol Jaws, 4 Black Irises, 2 Forget-You-Nots, và hệ số 100 lần của Red Pollen Orb.
+- 0101c4am/pm: các trang Fiora, tái thiết Thuộc Địa, hướng dẫn Art Manual và Affinity. Đã đối chiếu nhãn bản đồ Plaza Trung Tâm và Khu Quân Sự với CP013 BDAT MNU_scenario:8/9/29/32. Không thay batch trước; cần rà tên khu vực xuyên game cuối kỳ. Giữ Tuyệt Kỹ Tài Năng và độ tương hợp theo CP013, Art/Đặc Kỹ/Topple vẫn là điểm cần thống nhất sau.
+- 0101e1: tớ–cậu của Shulk/Reyn; 3 lựa chọn 73,81,103 giữ nguyên thứ tự/nhánh, tag gốc; sửa các câu lệch nghĩa (anh Dunban mắng, Fiora khóc, một ngón tay).
+- Dorothy 0101c3am:341 vẫn NEEDS_CONTEXT như CP002; không suy đoán. Cần local xác minh speaker/listener.
+- Chưa kiểm tra độ rộng chữ 292px, tối đa 3 dòng/trang, runtime, ảnh hoặc build. Các span dài cần local đo và phân trang an toàn. Không đụng binary, font, fsize.dat, locked.
+
+=== LỊCH SỬ CLOUD_CP002 ===
 XENOBLADE CHRONICLES 3D USA | CLOUD_CP002 | 29/11/2026
 Title ID: 000400000F700100. Baseline CP013. Repo ronvotri/VH-3ds, nhánh xenoblade-3d, thư mục Xenoblade3D/.
 Tiếp từ CLOUD_CP001: commit e615dc38e01c6eefb2a54a0a8bfb7c131cebea7d.
