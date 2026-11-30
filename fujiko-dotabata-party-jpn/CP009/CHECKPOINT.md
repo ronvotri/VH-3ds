@@ -1,0 +1,10 @@
+# Fujiko Dotabata Party — CP009
+
+- Main: 392 ID mới từ CAN_DICH/05_SU_KIEN_VA_BAN_CO_01–03.jsonl và 06_GIAO_DIEN_VA_KHAC_01–02.jsonl. Đủ 2358/2358 ID nguồn chính (100% xử lý), 1106 hội thoại, 88 hướng dẫn minigame, 421 bộ sưu tập, 351 nhân vật/năng lực, 257 sự kiện/bàn cờ, 135 giao diện/khác. Không phải 100% Việt hóa toàn game.
+- Validator gốc: 392 ID mới và 2358 ID hợp nhất hợp lệ, 0 lỗi ID/thẻ, 0 ID thiếu trong bản hợp nhất. Hai cảnh báo số do giữ nguyên mẫu chữ số toàn chiều rộng ở SkillSelectText.btxt#00007 và TurnSelectText.btxt#00000; đã đối chiếu chuỗi nguồn, không thay đổi giá trị. Giữ nguyên tên riêng tiếng Nhật trong credit chưa xác minh cách đọc; dịch chức danh/tên đơn vị rõ ràng. Một số tên bảo bối và nhân vật phụ vẫn là dự kiến.
+- Ảnh 0640–0719: 80 ID đã xem PNG; 10 đã chép/dịch, 10 cần kiểm, 53 không chữ, 7 giữ ký hiệu. Lũy kế 720/3355: 65 đã chép/dịch, 56 cần kiểm, 574 không chữ, 25 giữ ký hiệu. Các ID 0642, 0673, 0700, 0702–0704, 0709–0712 cần kiểm ngữ cảnh hoặc chụp lại giao diện đã Việt hóa. Chưa chỉnh PNG.
+- Sáu file kết quả đã đồng bộ GitHub và đọc lại đúng blob SHA cục bộ: 05_01 c85e658ff108b7c79b0c4f672df82865221b4056; 05_02 b28bc97b10883662d0ad4fcc615ddded9bfeac26; 05_03 1d0806e7e0a95f2f4130117163daeb3da231d26a; 06_01 9dd125bedf9a1abfa95b54c0dcb4efa1dbdcdd07; 06_02 0c9f246128726e92bba895908dc648a876257c97; ảnh 1448ab037c2ec22e11f4cf9752e6a469925fcba2.
+- Giữ CP001–008 và các overlay trước đó, phong cách Gen Z và tên tuổi thơ 8x–9x. Chưa xác minh speaker/độ dài hiển thị trong runtime; chưa xử lý manual, CAN_RA_SOAT, font, repack, chỉnh texture hay kiểm thử game.
+
+## Nối CP010
+Dùng CONSOLIDATED_MAIN.jsonl (2358 ID) và CONSOLIDATED_IMAGE.jsonl (720 ID) trong ZIP CP009, không nạp trùng các batch/overlay cũ. Chuyển sang DICH_RIENG_MANUAL (1671 pane, 1484 pane có tiếng Nhật) theo nguồn và quy tắc riêng; kiểm bằng tools/validate_translation.py với --source KY_THUAT/MANUAL_SOURCE.jsonl. Tiếp rà FFF-IMG-0720; ưu tiên logo giao diện và ảnh có chữ. CAN_RA_SOAT để riêng, không dịch khóa Lua hay dữ liệu debug chưa xác minh. Sau đó rà thống nhất thuật ngữ toàn bản, bàn giao Codex kiểm font/repack và runtime.
