@@ -1,0 +1,13 @@
+Xenoblade Chronicles 3D USA — CLOUD_CP016
+Nguồn: CP013 / Cloud 20261129; nối tiếp CLOUD_CP015 (1653e401).
+Hoàn thành batch 0123–0131: 301 mục (300 EDITED, 1 KEEP, 0 NEEDS_CONTEXT); 13 native_english. 278 rà trực tiếp, 23 biến thể khớp chính xác hai nguồn.
+Tiến độ: 16134/36876 mục (43.75%); SB 12138/24067; caption 3993/3993; BDAT 3/8816.
+Batch hoàn thành 131/496. Tiếp theo: batches/0132_sb_0501f_01.jsonl (100 mục).
+
+- 0402e1: Shulk and Sharla, restored exact meaning of pocket watch inheritance, father's death and ether battery repair choices; consistent tôi/cô and tôi/anh.
+- 0402e2: Reyn and Sharla, restored ether lamp work, Gadolt memories, reason Sharla left Colony 6, crystal color experiments and glowmoss. Retained current Vietnamese Đạn Cứu Thương (Heal Bullet), pending glossary audit; no claims of skill-table verification.
+- 0402f: restored Emmy Leater recovery, lieutenant colonel test, mine directions along wall glowmoss leading inward, Kiroki/Nikita 156 wins each, Ewan/Matryona book. 0402p: 23 exact matches in both source_vi and english_reference, reused after independent per-ID validator. Central Pit = Hầm Chính verified against BDAT. Two Ready Coil and third Love Crane retained.
+- 0501e1–e3: Shulk/Dunban ether content and childhood ruins, Dunban/Melia Sororal Statues and succession rite, Sharla/Riki family and child stuck in tree. Retained Đầm Phát Sáng, Tượng Sororal (latter verified against BDAT), Satorl Guardian monster name; check final terminology and display width. No new NEEDS_CONTEXT; Dorothy remains pending.
+- 519 source files and 112 locally available previous results matched hashes. All 131 completed manifest key sets checked, no overlap with 9506 locked keys. Nine new batches passed original validator. No font, image, runtime or binary verification.
+
+QA còn lại: Dorothy sb:0101c3am.sb:341 chờ metadata. Giữ nguyên 9506 mục khóa và manifest. Các thuật ngữ từ CP trước vẫn cần audit cuối kỳ. Validator chỉ kiểm tra cấu trúc. Không có tài nguyên font, texture, ROM hay runtime để xác nhận.
