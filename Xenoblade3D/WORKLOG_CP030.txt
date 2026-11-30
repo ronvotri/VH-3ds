@@ -1,0 +1,12 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP030 | 30/11/2026
+Tiếp từ CLOUD_CP029: commit 523326455a40b8bd8aef39b29200a75ac2d1fdb3
+BATCH 0242 (1101c3pm.sb): 84; {'EDITED': 84}; native_english 43; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0243 (1101c4am.sb): 86; {'EDITED': 86}; native_english 58; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0244 (1101c5am.sb): 70; {'EDITED': 70}; native_english 21; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0245 (1101c5pm.sb): 10; {'EDITED': 10}; native_english 4; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 250 mục; {'EDITED': 250}; 126 native_english.
+Tổng rà 22534/36876; giải quyết 22533; còn 14342; SB 18538/24067; 245/496 batch.
+- Hoàn thành nhóm 1101c3pm, 1101c4am, 1101c5am, 1101c5pm (0242–0245). Khôi phục trang bị lược, sửa sai nghĩa và điều kiện nhiệm vụ: Vol'aren, Nelo, Mir'leiz, Caul, phòng thủ Alcamoth, Đảo Phong Ấn Khatorl và CLB bí mật.
+- Giữ giọng NPC và sắc thái đau buồn; Art, aggro, Phá Thế/Đánh Ngã/Choáng, Làng Frontier, Trữ Đế, Quan Nhiếp Chính, pon nhỏ. Tạm giữ Đảo Biệt Lập, Chỗ của Hode, Sườn Núi Showdown theo dữ liệu cũ; cần đồng nhất địa danh cùng BDAT.
+- 519/519 checksum nguồn và 4/4 checksum kết quả CP029 khớp. Không trùng ID với 241 batch trước và 9.506 mục khóa. Dorothy còn NEEDS_CONTEXT; chưa kiểm thử font, texture, binary hay runtime.
+TIẾP THEO: batches/0246_sb_1101c6am_01.jsonl; 100 mục.
