@@ -1,0 +1,300 @@
+{"id":"FFF-IMG-0720","png":"PNG/IMG_0720.png","source_text":"探せ！ジャングルアドベンチャー","vi":"Tìm kiếm! Phiêu lưu Rừng Xanh","status":"DA_CHEP_VA_DICH","position":"Logo màn 3; giữ viền trắng và bố cục."}
+{"id":"FFF-IMG-0721","png":"PNG/IMG_0721.png","source_text":"運べ！メカメカファクトリー","vi":"Vận chuyển! Nhà máy Robot","status":"DA_CHEP_VA_DICH","position":"Logo màn 4; giữ viền trắng và bố cục."}
+{"id":"FFF-IMG-0722","png":"PNG/IMG_0722.png","source_text":"集まれ！フレンドタウン","vi":"Tụ họp! Thị trấn Bạn bè","status":"DA_CHEP_VA_DICH","position":"Logo màn 5; giữ viền trắng và bố cục."}
+{"id":"FFF-IMG-0723","png":"PNG/IMG_0723.png","source_text":"倒せ！ワルモノタウン","vi":"Đánh bại! Thị trấn Kẻ xấu","status":"DA_CHEP_VA_DICH","position":"Logo màn 6; giữ viền trắng và bố cục."}
+{"id":"FFF-IMG-0724","png":"PNG/IMG_0724.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0725","png":"PNG/IMG_0725.png","source_text":"バトル！","vi":"Đối đầu!","status":"DA_CHEP_VA_DICH","position":"Chữ hiệu ứng, giữ gradient và viền."}
+{"id":"FFF-IMG-0726","png":"PNG/IMG_0726.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0727","png":"PNG/IMG_0727.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0728","png":"PNG/IMG_0728.png","source_text":"ピッタリボーナス！","vi":"Thưởng dừng đúng ô!","status":"DA_CHEP_VA_DICH","position":"Chữ hiệu ứng; khớp hướng dẫn bàn cờ."}
+{"id":"FFF-IMG-0729","png":"PNG/IMG_0729.png","source_text":"STOP","vi":"DỪNG!","status":"DA_CHEP_VA_DICH","position":"Biển hiệu chữ; giữ nền sao tím."}
+{"id":"FFF-IMG-0730","png":"PNG/IMG_0730.png","source_text":"アシスト","vi":"Hỗ trợ","status":"DA_CHEP_VA_DICH","position":"Nhãn phía trên mũi tên; giữ mũi tên."}
+{"id":"FFF-IMG-0731","png":"PNG/IMG_0731.png","source_text":"カウンター","vi":"Phản đòn","status":"DA_CHEP_VA_DICH","position":"Nhãn phía trên mũi tên; giữ mũi tên."}
+{"id":"FFF-IMG-0732","png":"PNG/IMG_0732.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0733","png":"PNG/IMG_0733.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0734","png":"PNG/IMG_0734.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0735","png":"PNG/IMG_0735.png","source_text":"決定","vi":"Xác nhận","status":"DA_CHEP_VA_DICH","position":"Nút cam; giữ biểu tượng A và nền nút."}
+{"id":"FFF-IMG-0736","png":"PNG/IMG_0736.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0737","png":"PNG/IMG_0737.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Họa tiết F trên nền; giữ nguyên."}
+{"id":"FFF-IMG-0738","png":"PNG/IMG_0738.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0739","png":"PNG/IMG_0739.png","source_text":"戻る","vi":"Quay lại","status":"DA_CHEP_VA_DICH","position":"Nút xanh; giữ biểu tượng B và nền nút."}
+{"id":"FFF-IMG-0740","png":"PNG/IMG_0740.png","source_text":"戻る","vi":"Quay lại","status":"DA_CHEP_VA_DICH","position":"Nút xanh không có biểu tượng B; giữ nền."}
+{"id":"FFF-IMG-0741","png":"PNG/IMG_0741.png","source_text":"なかまパワー","vi":"Sức mạnh đồng đội","status":"DA_CHEP_VA_DICH","position":"Nhãn ngang; khớp thuật ngữ chính."}
+{"id":"FFF-IMG-0742","png":"PNG/IMG_0742.png","source_text":"なかまパワーを使う！","vi":"Dùng sức mạnh đồng đội!","status":"DA_CHEP_VA_DICH","position":"Nút cam; giữ biểu tượng A, kiểm độ dài chữ."}
+{"id":"FFF-IMG-0743","png":"PNG/IMG_0743.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0744","png":"PNG/IMG_0744.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0745","png":"PNG/IMG_0745.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0746","png":"PNG/IMG_0746.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0747","png":"PNG/IMG_0747.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0748","png":"PNG/IMG_0748.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0749","png":"PNG/IMG_0749.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0750","png":"PNG/IMG_0750.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0751","png":"PNG/IMG_0751.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0752","png":"PNG/IMG_0752.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0753","png":"PNG/IMG_0753.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0754","png":"PNG/IMG_0754.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0755","png":"PNG/IMG_0755.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0756","png":"PNG/IMG_0756.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0757","png":"PNG/IMG_0757.png","source_text":"アシスト","vi":"Hỗ trợ","status":"DA_CHEP_VA_DICH","position":"Chữ hồng viền trắng."}
+{"id":"FFF-IMG-0758","png":"PNG/IMG_0758.png","source_text":"チャンス！","vi":"Cơ hội!","status":"DA_CHEP_VA_DICH","position":"Chữ đen viền trắng."}
+{"id":"FFF-IMG-0759","png":"PNG/IMG_0759.png","source_text":"","vi":"","status":"CAN_KIEM_NGU_CANH","position":"Họa tiết có nét trắng bị cắt ở rìa; chưa xác định là ký tự hay trang trí. Kiểm bố cục lặp."}
+{"id":"FFF-IMG-0760","png":"PNG/IMG_0760.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0761","png":"PNG/IMG_0761.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0762","png":"PNG/IMG_0762.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0763","png":"PNG/IMG_0763.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0764","png":"PNG/IMG_0764.png","source_text":"カウンター！","vi":"Phản đòn!","status":"DA_CHEP_VA_DICH","position":"Chữ đỏ viền trắng."}
+{"id":"FFF-IMG-0765","png":"PNG/IMG_0765.png","source_text":"カウンター","vi":"Phản đòn","status":"DA_CHEP_VA_DICH","position":"Chữ đen viền trắng."}
+{"id":"FFF-IMG-0766","png":"PNG/IMG_0766.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0767","png":"PNG/IMG_0767.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0768","png":"PNG/IMG_0768.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0769","png":"PNG/IMG_0769.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0770","png":"PNG/IMG_0770.png","source_text":"サイコロ+1","vi":"Xúc xắc +1","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ +1 và viền đỏ."}
+{"id":"FFF-IMG-0771","png":"PNG/IMG_0771.png","source_text":"サイコロ+2","vi":"Xúc xắc +2","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ +2 và viền đỏ."}
+{"id":"FFF-IMG-0772","png":"PNG/IMG_0772.png","source_text":"1マス進む","vi":"Tiến 1 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0773","png":"PNG/IMG_0773.png","source_text":"2マス進む","vi":"Tiến 2 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0774","png":"PNG/IMG_0774.png","source_text":"3マス進む","vi":"Tiến 3 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0775","png":"PNG/IMG_0775.png","source_text":"4マス進む","vi":"Tiến 4 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0776","png":"PNG/IMG_0776.png","source_text":"5マス進む","vi":"Tiến 5 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0777","png":"PNG/IMG_0777.png","source_text":"6マス進む","vi":"Tiến 6 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0778","png":"PNG/IMG_0778.png","source_text":"7マス進む","vi":"Tiến 7 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0779","png":"PNG/IMG_0779.png","source_text":"8マス進む","vi":"Tiến 8 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0780","png":"PNG/IMG_0780.png","source_text":"9マス進む","vi":"Tiến 9 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0781","png":"PNG/IMG_0781.png","source_text":"10マス進む","vi":"Tiến 10 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0782","png":"PNG/IMG_0782.png","source_text":"サイコロふりなおし","vi":"Tung lại xúc xắc","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ màu viền."}
+{"id":"FFF-IMG-0783","png":"PNG/IMG_0783.png","source_text":"ポイントゲット","vi":"Nhận điểm F","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ màu viền."}
+{"id":"FFF-IMG-0784","png":"PNG/IMG_0784.png","source_text":"ショップ半額","vi":"Cửa hàng nửa giá","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; khớp hiệu ứng giảm giá."}
+{"id":"FFF-IMG-0785","png":"PNG/IMG_0785.png","source_text":"アイテムゲット","vi":"Nhận vật phẩm","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ màu viền."}
+{"id":"FFF-IMG-0786","png":"PNG/IMG_0786.png","source_text":"さらにアイテムゲット","vi":"Nhận thêm vật phẩm","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ màu viền."}
+{"id":"FFF-IMG-0787","png":"PNG/IMG_0787.png","source_text":"なかまマスへ","vi":"Đến ô Đồng đội","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; khớp tên ô."}
+{"id":"FFF-IMG-0788","png":"PNG/IMG_0788.png","source_text":"キラなかまゲット","vi":"Nhận đồng đội lấp lánh","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; khớp thuật ngữ chính."}
+{"id":"FFF-IMG-0789","png":"PNG/IMG_0789.png","source_text":"イベントマスへ","vi":"Đến ô Sự kiện","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; khớp tên ô."}
+{"id":"FFF-IMG-0790","png":"PNG/IMG_0790.png","source_text":"なかま交換","vi":"Trao đổi đồng đội","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ màu viền."}
+{"id":"FFF-IMG-0791","png":"PNG/IMG_0791.png","source_text":"空気砲バトル","vi":"Bắn Pháo không khí","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; khớp tên minigame."}
+{"id":"FFF-IMG-0792","png":"PNG/IMG_0792.png","source_text":"ポイント半減","vi":"Giảm nửa điểm F","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; không đổi tỷ lệ."}
+{"id":"FFF-IMG-0793","png":"PNG/IMG_0793.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0794","png":"PNG/IMG_0794.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hạng; giữ nguyên."}
+{"id":"FFF-IMG-0795","png":"PNG/IMG_0795.png","source_text":"2","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hạng; giữ nguyên."}
+{"id":"FFF-IMG-0796","png":"PNG/IMG_0796.png","source_text":"3","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hạng; giữ nguyên."}
+{"id":"FFF-IMG-0797","png":"PNG/IMG_0797.png","source_text":"失敗…","vi":"Thất bại…","status":"DA_CHEP_VA_DICH","position":"Chữ hiệu ứng; giữ gradient tím."}
+{"id":"FFF-IMG-0798","png":"PNG/IMG_0798.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0799","png":"PNG/IMG_0799.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0800","png":"PNG/IMG_0800.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0801","png":"PNG/IMG_0801.png","source_text":"?","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Ký hiệu dấu hỏi; giữ nguyên."}
+{"id":"FFF-IMG-0802","png":"PNG/IMG_0802.png","source_text":"そのたメニュー","vi":"Menu Khác","status":"DA_CHEP_VA_DICH","position":"Tiêu đề menu, giữ chữ trắng."}
+{"id":"FFF-IMG-0803","png":"PNG/IMG_0803.png","source_text":"なかまを見…／…たいプレイヤーを選…／…してください","vi":"","status":"CAN_KIEM_NGU_CANH","position":"Atlas chữ bị cắt ở mép; chưa đủ câu. Đối chiếu UV và bố cục menu trước khi thay."}
+{"id":"FFF-IMG-0804","png":"PNG/IMG_0804.png","source_text":"なかま情報／ヘルプ／セーブして中断","vi":"Thông tin đồng đội／Hướng dẫn／Lưu và tạm dừng","status":"DA_CHEP_VA_DICH","position":"Ba nhãn từ trên xuống; giữ từng vùng UV, không dồn chữ."}
+{"id":"FFF-IMG-0805","png":"PNG/IMG_0805.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0806","png":"PNG/IMG_0806.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0807","png":"PNG/IMG_0807.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0808","png":"PNG/IMG_0808.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0809","png":"PNG/IMG_0809.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0810","png":"PNG/IMG_0810.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0811","png":"PNG/IMG_0811.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0812","png":"PNG/IMG_0812.png","source_text":"あなた","vi":"Bạn","status":"DA_CHEP_VA_DICH","position":"Nhãn người chơi trên thẻ; giữ nền và viền."}
+{"id":"FFF-IMG-0813","png":"PNG/IMG_0813.png","source_text":"A","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Biểu tượng nút A; giữ nguyên."}
+{"id":"FFF-IMG-0814","png":"PNG/IMG_0814.png","source_text":"/6","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Mẫu số; giữ nguyên."}
+{"id":"FFF-IMG-0815","png":"PNG/IMG_0815.png","source_text":"ボーナスゲット！","vi":"Nhận thưởng!","status":"DA_CHEP_VA_DICH","position":"Bong bóng hai dòng; giữ viền xanh/vàng."}
+{"id":"FFF-IMG-0816","png":"PNG/IMG_0816.png","source_text":"完成！","vi":"Hoàn thành!","status":"DA_CHEP_VA_DICH","position":"Chữ hiệu ứng; giữ màu xanh/trắng."}
+{"id":"FFF-IMG-0817","png":"PNG/IMG_0817.png","source_text":"完成！！","vi":"Hoàn thành!!","status":"DA_CHEP_VA_DICH","position":"Chữ hiệu ứng; giữ màu xanh/vàng."}
+{"id":"FFF-IMG-0818","png":"PNG/IMG_0818.png","source_text":"15","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số tiến độ; giữ nguyên."}
+{"id":"FFF-IMG-0819","png":"PNG/IMG_0819.png","source_text":"30","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số tiến độ; giữ nguyên."}
+{"id":"FFF-IMG-0820","png":"PNG/IMG_0820.png","source_text":"45","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số tiến độ; giữ nguyên."}
+{"id":"FFF-IMG-0821","png":"PNG/IMG_0821.png","source_text":"60","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số tiến độ; giữ nguyên."}
+{"id":"FFF-IMG-0822","png":"PNG/IMG_0822.png","source_text":"75","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số tiến độ; giữ nguyên."}
+{"id":"FFF-IMG-0823","png":"PNG/IMG_0823.png","source_text":"%","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Ký hiệu phần trăm; giữ nguyên."}
+{"id":"FFF-IMG-0824","png":"PNG/IMG_0824.png","source_text":"ロボット","vi":"Robot","status":"DA_CHEP_VA_DICH","position":"Nhãn chữ, giữ viền xanh."}
+{"id":"FFF-IMG-0825","png":"PNG/IMG_0825.png","source_text":"SF","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Ký hiệu SF; giữ nguyên."}
+{"id":"FFF-IMG-0826","png":"PNG/IMG_0826.png","source_text":"SFロボ","vi":"Robot SF","status":"DA_CHEP_VA_DICH","position":"Nhãn chữ, giữ SF và viền xanh."}
+{"id":"FFF-IMG-0827","png":"PNG/IMG_0827.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0828","png":"PNG/IMG_0828.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0829","png":"PNG/IMG_0829.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0830","png":"PNG/IMG_0830.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0831","png":"PNG/IMG_0831.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0832","png":"PNG/IMG_0832.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0833","png":"PNG/IMG_0833.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0834","png":"PNG/IMG_0834.png","source_text":"パーツ","vi":"Linh kiện","status":"DA_CHEP_VA_DICH","position":"Nhãn linh kiện robot; kiểm độ dài chữ."}
+{"id":"FFF-IMG-0835","png":"PNG/IMG_0835.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0836","png":"PNG/IMG_0836.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0837","png":"PNG/IMG_0837.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0838","png":"PNG/IMG_0838.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Biểu tượng điểm F; giữ nguyên."}
+{"id":"FFF-IMG-0839","png":"PNG/IMG_0839.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0840","png":"PNG/IMG_0840.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0841","png":"PNG/IMG_0841.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0842","png":"PNG/IMG_0842.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0843","png":"PNG/IMG_0843.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0844","png":"PNG/IMG_0844.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0845","png":"PNG/IMG_0845.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Biểu tượng điểm F trên thẻ; giữ nguyên."}
+{"id":"FFF-IMG-0846","png":"PNG/IMG_0846.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0847","png":"PNG/IMG_0847.png","source_text":"2","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0848","png":"PNG/IMG_0848.png","source_text":"3","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0849","png":"PNG/IMG_0849.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hạng trên sao; giữ nguyên."}
+{"id":"FFF-IMG-0850","png":"PNG/IMG_0850.png","source_text":"2","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hạng trên sao; giữ nguyên."}
+{"id":"FFF-IMG-0851","png":"PNG/IMG_0851.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Biểu tượng điểm F trên thẻ; giữ nguyên."}
+{"id":"FFF-IMG-0852","png":"PNG/IMG_0852.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0853","png":"PNG/IMG_0853.png","source_text":"2","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0854","png":"PNG/IMG_0854.png","source_text":"3","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0855","png":"PNG/IMG_0855.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Biểu tượng điểm F trên thẻ; giữ nguyên."}
+{"id":"FFF-IMG-0856","png":"PNG/IMG_0856.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0857","png":"PNG/IMG_0857.png","source_text":"2","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0858","png":"PNG/IMG_0858.png","source_text":"3","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0859","png":"PNG/IMG_0859.png","source_text":"3","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hạng trên sao; giữ nguyên."}
+{"id":"FFF-IMG-0860","png":"PNG/IMG_0860.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Biểu tượng điểm F trên thẻ; giữ nguyên."}
+{"id":"FFF-IMG-0861","png":"PNG/IMG_0861.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0862","png":"PNG/IMG_0862.png","source_text":"2","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0863","png":"PNG/IMG_0863.png","source_text":"3","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số trên ô màu; giữ nguyên."}
+{"id":"FFF-IMG-0864","png":"PNG/IMG_0864.png","source_text":"4","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hạng trên sao; giữ nguyên."}
+{"id":"FFF-IMG-0865","png":"PNG/IMG_0865.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0866","png":"PNG/IMG_0866.png","source_text":"COM","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Nhãn COM; giữ nguyên."}
+{"id":"FFF-IMG-0867","png":"PNG/IMG_0867.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Nhãn dọc nền tím; giữ nền, kiểm bố cục dọc."}
+{"id":"FFF-IMG-0868","png":"PNG/IMG_0868.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Nhãn dọc nền vàng; giữ nền, kiểm bố cục dọc."}
+{"id":"FFF-IMG-0869","png":"PNG/IMG_0869.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Họa tiết lặp chữ F; giữ nguyên."}
+{"id":"FFF-IMG-0870","png":"PNG/IMG_0870.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Nhãn dọc nền hồng; giữ nền, kiểm bố cục dọc."}
+{"id":"FFF-IMG-0871","png":"PNG/IMG_0871.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Nhãn dọc nền xanh; giữ nền, kiểm bố cục dọc."}
+{"id":"FFF-IMG-0872","png":"PNG/IMG_0872.png","source_text":"ターン","vi":"Lượt","status":"DA_CHEP_VA_DICH","position":"Nhãn bên phải thanh tím; giữ vùng trống bên trái cho số lượt."}
+{"id":"FFF-IMG-0873","png":"PNG/IMG_0873.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0874","png":"PNG/IMG_0874.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0875","png":"PNG/IMG_0875.png","source_text":"のび太","vi":"Nôbita","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0876","png":"PNG/IMG_0876.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0877","png":"PNG/IMG_0877.png","source_text":"しずか","vi":"Xuka","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0878","png":"PNG/IMG_0878.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0879","png":"PNG/IMG_0879.png","source_text":"スネ夫","vi":"Xêkô","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0880","png":"PNG/IMG_0880.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0881","png":"PNG/IMG_0881.png","source_text":"ジャイアン","vi":"Chaien","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0882","png":"PNG/IMG_0882.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0883","png":"PNG/IMG_0883.png","source_text":"のび太のパパ","vi":"Bố Nôbita","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0884","png":"PNG/IMG_0884.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0885","png":"PNG/IMG_0885.png","source_text":"のび太のママ","vi":"Mẹ Nôbita","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0886","png":"PNG/IMG_0886.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0887","png":"PNG/IMG_0887.png","source_text":"ドラミ","vi":"Đôrêmi","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0888","png":"PNG/IMG_0888.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0889","png":"PNG/IMG_0889.png","source_text":"セワシ","vi":"Sewashi","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0890","png":"PNG/IMG_0890.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0891","png":"PNG/IMG_0891.png","source_text":"出木杉くん","vi":"Đêkhi","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0892","png":"PNG/IMG_0892.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0893","png":"PNG/IMG_0893.png","source_text":"先生","vi":"Thầy giáo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0894","png":"PNG/IMG_0894.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0895","png":"PNG/IMG_0895.png","source_text":"神成さん","vi":"Ông Kaminari","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0896","png":"PNG/IMG_0896.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0897","png":"PNG/IMG_0897.png","source_text":"ジャイ子","vi":"Chaikô","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0898","png":"PNG/IMG_0898.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0899","png":"PNG/IMG_0899.png","source_text":"しずかのママ","vi":"Mẹ Xuka","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0900","png":"PNG/IMG_0900.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0901","png":"PNG/IMG_0901.png","source_text":"スネ夫のママ","vi":"Mẹ Xêkô","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0902","png":"PNG/IMG_0902.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0903","png":"PNG/IMG_0903.png","source_text":"武の母ちゃん","vi":"Mẹ Chaien","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0904","png":"PNG/IMG_0904.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0905","png":"PNG/IMG_0905.png","source_text":"ピー助","vi":"Pisu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0906","png":"PNG/IMG_0906.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0907","png":"PNG/IMG_0907.png","source_text":"ペコ","vi":"Peko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0908","png":"PNG/IMG_0908.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0909","png":"PNG/IMG_0909.png","source_text":"美夜子","vi":"Miyoko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0910","png":"PNG/IMG_0910.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0911","png":"PNG/IMG_0911.png","source_text":"リルル","vi":"Riruru","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0912","png":"PNG/IMG_0912.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0913","png":"PNG/IMG_0913.png","source_text":"パオパオ","vi":"Paopao","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0914","png":"PNG/IMG_0914.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0915","png":"PNG/IMG_0915.png","source_text":"ブービー","vi":"Booby","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0916","png":"PNG/IMG_0916.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0917","png":"PNG/IMG_0917.png","source_text":"パー子","vi":"Perko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0918","png":"PNG/IMG_0918.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Ký hiệu nhận diện trên trang phục; giữ nguyên."}
+{"id":"FFF-IMG-0919","png":"PNG/IMG_0919.png","source_text":"パーやん","vi":"Peryan","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0920","png":"PNG/IMG_0920.png","source_text":"B","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Ký hiệu nhận diện trên trang phục; giữ nguyên."}
+{"id":"FFF-IMG-0921","png":"PNG/IMG_0921.png","source_text":"バードマン","vi":"Birdman","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0922","png":"PNG/IMG_0922.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0923","png":"PNG/IMG_0923.png","source_text":"みつ夫","vi":"Mitsuo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0924","png":"PNG/IMG_0924.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0925","png":"PNG/IMG_0925.png","source_text":"ガン子","vi":"Ganko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0926","png":"PNG/IMG_0926.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0927","png":"PNG/IMG_0927.png","source_text":"カバオ","vi":"Kabao","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0928","png":"PNG/IMG_0928.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0929","png":"PNG/IMG_0929.png","source_text":"サブ","vi":"Sabu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0930","png":"PNG/IMG_0930.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0931","png":"PNG/IMG_0931.png","source_text":"魔土災炎","vi":"Mado Saien","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0932","png":"PNG/IMG_0932.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0933","png":"PNG/IMG_0933.png","source_text":"キテレツ","vi":"Kiteretsu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0934","png":"PNG/IMG_0934.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0935","png":"PNG/IMG_0935.png","source_text":"みよちゃん","vi":"Miyo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0936","png":"PNG/IMG_0936.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0937","png":"PNG/IMG_0937.png","source_text":"トンガリ","vi":"Tongari","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0938","png":"PNG/IMG_0938.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0939","png":"PNG/IMG_0939.png","source_text":"ブタゴリラ","vi":"Butagorilla","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0940","png":"PNG/IMG_0940.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0941","png":"PNG/IMG_0941.png","source_text":"勉三さん","vi":"Anh Benzo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0942","png":"PNG/IMG_0942.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0943","png":"PNG/IMG_0943.png","source_text":"キテレツ斎","vi":"Kiteretsusai","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0944","png":"PNG/IMG_0944.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0945","png":"PNG/IMG_0945.png","source_text":"高畑さん","vi":"Takahata","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0946","png":"PNG/IMG_0946.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0947","png":"PNG/IMG_0947.png","source_text":"コンポコ","vi":"Konpoko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0948","png":"PNG/IMG_0948.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0949","png":"PNG/IMG_0949.png","source_text":"魔美のパパ","vi":"Bố Mami","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0950","png":"PNG/IMG_0950.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0951","png":"PNG/IMG_0951.png","source_text":"魔美のママ","vi":"Mẹ Mami","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0952","png":"PNG/IMG_0952.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0953","png":"PNG/IMG_0953.png","source_text":"エリちゃん","vi":"Eri","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0954","png":"PNG/IMG_0954.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0955","png":"PNG/IMG_0955.png","source_text":"ワンダユウ","vi":"Wandayu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0956","png":"PNG/IMG_0956.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0957","png":"PNG/IMG_0957.png","source_text":"内木くん","vi":"Uchiki","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0958","png":"PNG/IMG_0958.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0959","png":"PNG/IMG_0959.png","source_text":"ダルーサ","vi":"Darusa","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0960","png":"PNG/IMG_0960.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0961","png":"PNG/IMG_0961.png","source_text":"モンガー","vi":"Monger","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0962","png":"PNG/IMG_0962.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0963","png":"PNG/IMG_0963.png","source_text":"ゴンスケ","vi":"Gonsuke","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0964","png":"PNG/IMG_0964.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0965","png":"PNG/IMG_0965.png","source_text":"オナベ","vi":"Onabe","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0966","png":"PNG/IMG_0966.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0967","png":"PNG/IMG_0967.png","source_text":"ルナ","vi":"Luna","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0968","png":"PNG/IMG_0968.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0969","png":"PNG/IMG_0969.png","source_text":"モジャ公","vi":"Mojako","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0970","png":"PNG/IMG_0970.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0971","png":"PNG/IMG_0971.png","source_text":"ドンモ","vi":"Donmo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0972","png":"PNG/IMG_0972.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0973","png":"PNG/IMG_0973.png","source_text":"空夫","vi":"Sorao","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0974","png":"PNG/IMG_0974.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0975","png":"PNG/IMG_0975.png","source_text":"オットー","vi":"Otto","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0976","png":"PNG/IMG_0976.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0977","png":"PNG/IMG_0977.png","source_text":"タコペッティ","vi":"Takopetti","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0978","png":"PNG/IMG_0978.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0979","png":"PNG/IMG_0979.png","source_text":"ポコニャン","vi":"Poko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0980","png":"PNG/IMG_0980.png","source_text":"","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Ký hiệu nhận diện trên trang phục; giữ nguyên."}
+{"id":"FFF-IMG-0981","png":"PNG/IMG_0981.png","source_text":"並平凡","vi":"Namihira Bon","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0982","png":"PNG/IMG_0982.png","source_text":"","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Ký hiệu nhận diện trên trang phục; giữ nguyên."}
+{"id":"FFF-IMG-0983","png":"PNG/IMG_0983.png","source_text":"リーム","vi":"Ream","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0984","png":"PNG/IMG_0984.png","source_text":"","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Ký hiệu nhận diện trên trang phục; giữ nguyên."}
+{"id":"FFF-IMG-0985","png":"PNG/IMG_0985.png","source_text":"ユミ子","vi":"Yumiko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0986","png":"PNG/IMG_0986.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0987","png":"PNG/IMG_0987.png","source_text":"ブヨヨン","vi":"Buyoyon","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0988","png":"PNG/IMG_0988.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0989","png":"PNG/IMG_0989.png","source_text":"デンカ","vi":"Điện hạ","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0990","png":"PNG/IMG_0990.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0991","png":"PNG/IMG_0991.png","source_text":"王さま","vi":"Nhà vua","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0992","png":"PNG/IMG_0992.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0993","png":"PNG/IMG_0993.png","source_text":"おきさきさま","vi":"Hoàng hậu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0994","png":"PNG/IMG_0994.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0995","png":"PNG/IMG_0995.png","source_text":"ベニショーガ","vi":"Benishoga","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0996","png":"PNG/IMG_0996.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0997","png":"PNG/IMG_0997.png","source_text":"モッコロ","vi":"Mokkoro","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0998","png":"PNG/IMG_0998.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-0999","png":"PNG/IMG_0999.png","source_text":"バケル","vi":"Bakeru","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-1000","png":"PNG/IMG_1000.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1001","png":"PNG/IMG_1001.png","source_text":"ユメ代","vi":"Yumeyo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-1002","png":"PNG/IMG_1002.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1003","png":"PNG/IMG_1003.png","source_text":"トロン","vi":"Toron","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-1004","png":"PNG/IMG_1004.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1005","png":"PNG/IMG_1005.png","source_text":"バウバウ","vi":"Baubau","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-1006","png":"PNG/IMG_1006.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1007","png":"PNG/IMG_1007.png","source_text":"ミウミウ","vi":"Miumiu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-1008","png":"PNG/IMG_1008.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1009","png":"PNG/IMG_1009.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1010","png":"PNG/IMG_1010.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1011","png":"PNG/IMG_1011.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1012","png":"PNG/IMG_1012.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1013","png":"PNG/IMG_1013.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1014","png":"PNG/IMG_1014.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1015","png":"PNG/IMG_1015.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1016","png":"PNG/IMG_1016.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1017","png":"PNG/IMG_1017.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1018","png":"PNG/IMG_1018.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1019","png":"PNG/IMG_1019.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
