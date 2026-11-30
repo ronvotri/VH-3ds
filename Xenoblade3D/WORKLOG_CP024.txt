@@ -1,0 +1,14 @@
+XENOBLADE CHRONICLES 3D USA — CLOUD_CP024 — 30/11/2026
+Nhánh xenoblade-3d, tiếp sau CP023 (753539f43ecc036975267aa0192a130bfba27087).
+Hoàn tất batch 0193–0210: 631 ID (EDITED 621, KEEP 10, NEEDS_CONTEXT 0).
+334 mục rà trực tiếp; 297 biến thể trùng khớp chính xác hai bản nguồn.
+Native English paging: 45 mục. 12 mục lựa chọn giữ cấu trúc.
+Validator gốc: 18/18 TEXT_STRUCTURE_PASS_ONLY. SHA256 nguồn: 519/519. 182 file kết quả cũ có sẵn khớp checkpoint; 192 batch trước đối chiếu manifest, không trùng khóa và không đè 9506 mục khóa.
+Tiến độ: 20552/36876 (55.73%); giải quyết 20551; còn 16324 chưa rà. SB 16556/24067; caption 3993/3993; BDAT 3/8816.
+0193–0195: 298 mục, hoàn tất 0701f: Pelupelu–Miko, Bana–Dedeba, Kuriku, Gadada–Cherri, Ababa–Deki. Khôi phục các mốc giờ nhiệm vụ Pelupelu, hướng đến Yellow Flower Grove, thứ tự tặng bùa may và các điều kiện chọn người kế nhiệm Xưởng Ngọc.
+0196–0207: 35 mục sự kiện ngắn; các kết cục Dabidabi–Adidi, Jollyade, Puko, bác sĩ Nopon, Pepa–Lupa–Leku, đối đầu Bana. Giữ nguyên giọng nghiêm túc trong cảnh mất mát.
+0208–0210: 298 biến thể 0701p, 297 khớp chính xác cả source_vi và english_reference, 1 câu dị ứng phấn hoa rà trực tiếp. Không sao chép theo riêng tiếng Anh.
+Giữ Xưởng Ngọc, Lều Tiên Tri, ngọc phấn hoa, Red Pollen Orbs, Dũng Sĩ Pon. Tạm giữ Yellow Flower Grove và Windmill Pavilion theo nguồn Việt hiện có; cần đối chiếu địa danh BDAT. Dùng Nữ hoàng cho Empress khi nói về Mythical Empress; cần đối chiếu toàn dự án.
+Chưa kiểm thử font 292px/3 dòng, texture, binary, runtime. Dorothy vẫn cần metadata.
+Batch kế tiếp: 0211 — 0901e1.sb (49 mục); hoàn thành 210/496 batch, còn 286 batch.
+ZIP là delta CP024; giữ các CP trước và snapshot gốc. Không sửa manifest, không dùng Gemma, không dựng patch.
