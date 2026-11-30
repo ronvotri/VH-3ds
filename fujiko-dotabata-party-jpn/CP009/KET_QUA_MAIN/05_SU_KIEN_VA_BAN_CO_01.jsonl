@@ -1,0 +1,100 @@
+{"id":"FFF-JPN::/data/Text/BoardGame/BGDiceCtrl.btxt#00000","vi":"Bạn muốn tung lại xúc xắc không?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEAsteroidGoalText.btxt#00000","vi":"Về đííích! Đã cán đích rồi!\nChúc mừng bạn hoàn thành cuộc đua!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEAsteroidGoalText.btxt#00001","vi":"Đây là tiền thưởng vô địch: {C0}20 điểm F{C1}.\nRất nhiều fan đang kéo đến chúc mừng đấy!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEAsteroidGridText.btxt#00000","vi":"Có nguy cơ va chạm, nhưng vẫn có thể đi tiếp.\nTung xúc xắc 1–6, ra từ {C0}{C1} trở lên{C2} là thành công!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEAsteroidGridText.btxt#00001","vi":"Đi tiếp"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEAsteroidGridText.btxt#00002","vi":"Dừng lại"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEBattleGridText.btxt#00000","vi":"Đấu bắn nhanh để giành đồng đội!\nBạn muốn đấu với ai?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEBattleGridText.btxt#00001","vi":"Không có người chơi nào sở hữu đồng đội,\nnên không thể thách đấu…"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEBossGridText.btxt#00000","vi":"Trùm kẻ xấu Don Ishikawa xuất hiện!\nTung xúc xắc ra 3 trở lên để đánh bại hắn!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEBossGridText.btxt#00001","vi":"Don Ishikawa chạy mất dép rồi!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEBossGridText.btxt#00002","vi":"Đã đuổi bọn kẻ xấu khỏi sào huyệt!\nNhận điểm F và đồng đội chúc mừng!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEBossGridText.btxt#00003","vi":"Thua mất rồi.\nLùi 3 ô…"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEDeliverGridText.btxt#00000","vi":"Bạn muốn giao {C0}linh kiện robot SF{C1} không?\nGiao thêm {C2}{C3} món{C4} sẽ nhận thưởng."}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEDeliverGridText.btxt#00001","vi":"Có"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEDeliverGridText.btxt#00002","vi":"Không"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEDeliverGridText.btxt#00003","vi":"Bạn muốn giao hàng không?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEDeliverGridText.btxt#00004","vi":"Bạn không có {C0}linh kiện robot SF{C1},\nnên không thể giao hàng."}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEDeliverGridText.btxt#00005","vi":"Một phần robot SF đã hoàn thành,\nbạn được nhận thưởng."}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEnemyGridText.btxt#00000","vi":"Kẻ xấu xuất hiện!\nTung xúc xắc ra 3 trở lên để đánh bại hắn!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEnemyGridText.btxt#00001","vi":"Kẻ xấu chạy mất dép rồi!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEnemyGridText.btxt#00002","vi":"Thua mất rồi.\nLùi 3 ô…"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent001Text.btxt#00000","vi":"Cùng chơi với {C0}bạn ở thế giới khác"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent001Text.btxt#00001","vi":"Nhận được\n{C0}10 điểm F{C1}!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent001Text.btxt#00002","vi":"Trích Hyonhyoro"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent002Text.btxt#00000","vi":"{C0}Phát hiện Tsuchinoko rồi!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent002Text.btxt#00001","vi":"Nhận được\n{C0}10 điểm F{C1}!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent002Text.btxt#00002","vi":"Trích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent003Text.btxt#00000","vi":"{C0}Áp sát người ấy rồi!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent003Text.btxt#00001","vi":"Nhận được\n{C0}20 điểm F{C1}!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent003Text.btxt#00002","vi":"Trích Siêu nhân Mami"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent004Text.btxt#00000","vi":"Tuyệt vời, một gậy vào lỗ!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent004Text.btxt#00001","vi":"Nhận được\n{C0}20 điểm F{C1}!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent004Text.btxt#00002","vi":"Trích Ký ức tương lai"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent005Text.btxt#00000","vi":"{C0}Gay to rồi, biết làm sao đây!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent005Text.btxt#00001","vi":"Mất\n{C0}5 điểm F{C1}…"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent005Text.btxt#00002","vi":"Trích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent006Text.btxt#00000","vi":"Sợ quá hóa quê, xấu hổ ghê!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent006Text.btxt#00001","vi":"Mất\n{C0}5 điểm F{C1}…"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent006Text.btxt#00002","vi":"Trích Phi thuyền thời gian"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent007Text.btxt#00000","vi":"Đi đường tắt thất bại, xui ghê…"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent007Text.btxt#00001","vi":"Mất\n{C0}5 điểm F{C1}…"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent007Text.btxt#00002","vi":"Trích Chuột Chinba"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent008Text.btxt#00000","vi":"Giật mình! Gặp đúng thứ mình sợ!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent008Text.btxt#00001","vi":"Mất\n{C0}10 điểm F{C1}…"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent008Text.btxt#00002","vi":"Trích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent009Text.btxt#00000","vi":"Càng vui, càng đông đồng đội!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent009Text.btxt#00001","vi":"Nhận được\n2 đồng đội!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent009Text.btxt#00002","vi":"Trích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent010Text.btxt#00000","vi":"Đồng đội nào sẽ tới đây nhỉ?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent010Text.btxt#00001","vi":"Nhận được\n2 đồng đội!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent010Text.btxt#00002","vi":"Trích Nhóc Bakeru"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent011Text.btxt#00000","vi":"Cùng đi nào! Chén rượu kết nghĩa anh em!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent011Text.btxt#00001","vi":"Nhận được\n2 đồng đội!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent011Text.btxt#00002","vi":"Trích Mojako"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent012Text.btxt#00000","vi":"Ngoảnh lại đã thấy cả hai theo sau!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent012Text.btxt#00001","vi":"Nhận được\n2 đồng đội!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent012Text.btxt#00002","vi":"Trích Đại thần Baubau"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent013Text.btxt#00000","vi":"Càng đông càng vui trên từng ô!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent013Text.btxt#00001","vi":"Nhận được\n2 đồng đội!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent013Text.btxt#00002","vi":"Trích Chuột Chinba"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent014Text.btxt#00000","vi":"Ăn chút đi cho lấy lại tinh thần!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent014Text.btxt#00001","vi":"Toàn bộ đồng đội\nđã hồi phục!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent014Text.btxt#00002","vi":"Trích Siêu nhân Mami"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent015Text.btxt#00000","vi":"Được lệnh chở thêm đồ"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent015Text.btxt#00001","vi":"Tung xúc xắc,\ndi chuyển thêm 1 lần!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent015Text.btxt#00002","vi":"Trích 21Emon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent016Text.btxt#00000","vi":"Dòng thời gian lại một lần nữa"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent016Text.btxt#00001","vi":"Tung xúc xắc,\ndi chuyển thêm 1 lần!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent016Text.btxt#00002","vi":"Trích Phi thuyền thời gian"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent017Text.btxt#00000","vi":"Suppappa, tiến xa hơn nào!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent017Text.btxt#00001","vi":"Tung xúc xắc,\ndi chuyển thêm 1 lần!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent017Text.btxt#00002","vi":"Trích Điện hạ Umeboshi"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent018Text.btxt#00000","vi":"Kéo và vận chuyển Ga số một!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent018Text.btxt#00001","vi":"Tung xúc xắc,\ndi chuyển thêm 1 lần!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent018Text.btxt#00002","vi":"Trích Siêu vũ khí Ga số một"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent019Text.btxt#00000","vi":"Hợp sức là tiến xa hơn!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent019Text.btxt#00001","vi":"Tung xúc xắc,\ndi chuyển thêm 1 lần!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent019Text.btxt#00002","vi":"Trích Siêu nhân Pacman"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent020Text.btxt#00000","vi":"Khí giai điệu, tiến xa hơn nào!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent020Text.btxt#00001","vi":"Tung xúc xắc,\ndi chuyển thêm 1 lần!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent020Text.btxt#00002","vi":"Trích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent021Text.btxt#00000","vi":"Giao đồng đội đây! Totechiteta!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent021Text.btxt#00001","vi":"Đấu Bắn Pháo không khí\nđể giành đồng đội!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent021Text.btxt#00002","vi":"Trích Điện hạ Umeboshi"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent022Text.btxt#00000","vi":"Quyết đấu giành đồng đội!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent022Text.btxt#00001","vi":"Đấu Bắn Pháo không khí\nđể giành đồng đội!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent022Text.btxt#00002","vi":"Trích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent023Text.btxt#00000","vi":"Căng thẳng… quyết đấu giữa hoang mạc!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent023Text.btxt#00001","vi":"Đấu Bắn Pháo không khí\nđể giành đồng đội!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent023Text.btxt#00002","vi":"Trích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent024Text.btxt#00000","vi":"Đại chiến đòi đồng đội!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent024Text.btxt#00001","vi":"Đấu Bắn Pháo không khí\nđể giành đồng đội!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent024Text.btxt#00002","vi":"Trích Tiến lên, Roboket!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent025Text.btxt#00000","vi":"Bỗng thấy vui hẳn lên!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent025Text.btxt#00001","vi":"Nhận được\n{C0}10 điểm F{C1}!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent025Text.btxt#00002","vi":"Trích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent026Text.btxt#00000","vi":"Người hùng truyện Funyako gặp nguy!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent026Text.btxt#00001","vi":"Mất\n{C0}10 điểm F{C1}…"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent026Text.btxt#00002","vi":"Trích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEEvent/BGEEvent027Text.btxt#00000","vi":"Đồng đội đáng tin ơi, tập hợp nào!!"}
