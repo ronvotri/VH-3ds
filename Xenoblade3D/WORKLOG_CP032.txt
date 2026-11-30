@@ -1,0 +1,41 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP032 | 30/11/2026
+Tiếp từ CLOUD_CP031: commit e5a71bdd3ff3740bf3324fc7a6e76251aa950637
+BATCH 0258 (1101c9am.sb): 25; {'EDITED': 25}; native_english 13; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0259 (1101c9pm.sb): 24; {'EDITED': 24}; native_english 14; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0260 (1101e1.sb): 46; {'EDITED': 46}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0261 (1101e2.sb): 58; {'EDITED': 55, 'KEEP': 3}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0262 (1101e3.sb): 55; {'KEEP': 2, 'EDITED': 53}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0263 (1101e4.sb): 46; {'EDITED': 46}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0264 (1101e5.sb): 54; {'EDITED': 53, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0265 (1101f.sb): 73; {'EDITED': 73}; native_english 29; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0266 (1101m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0267 (1101m11.sb): 3; {'EDITED': 3}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0268 (1101m12.sb): 6; {'EDITED': 5, 'KEEP': 1}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0269 (1101m13.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0270 (1101p.sb): 61; {'EDITED': 61}; native_english 28; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0271 (1201m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0272 (1201m2.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0273 (1201m5.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0274 (1202e1.sb): 68; {'EDITED': 65, 'KEEP': 3}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0275 (1202e2.sb): 57; {'EDITED': 57}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0276 (1202e3.sb): 53; {'EDITED': 52, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0277 (1301e1.sb): 35; {'EDITED': 35}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0278 (1301e2.sb): 44; {'EDITED': 44}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0279 (1301e3.sb): 49; {'EDITED': 49}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0280 (1301f.sb): 100; {'EDITED': 100}; native_english 28; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0281 (1301f.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 35; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0282 (1301f.sb): 5; {'EDITED': 5}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0283 (1301m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0284 (1301m2.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0285 (1301m3.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0286 (1301m4.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0287 (1301m5.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0288 (1301p.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 28; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0289 (1301p.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 34; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0290 (1301p.sb): 5; {'EDITED': 5}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 1177 mục; {'EDITED': 1163, 'KEEP': 14}; 213 native_english; 284 exact-source reuse.
+Tổng rà 24776/36876; giải quyết 24775; còn 12100; SB 20780/24067; 290/496 batch.
+- Hoàn thành 33 batch 0258–0290: nhóm vệ binh Alcamoth, Tâm Sự, hội thoại tuyến nhiệm vụ và NPC Núi Valak. Rà trực tiếp 893 mục, tái sử dụng 284 mục có source_vi và english_reference khớp tuyệt đối; 14 mục KEEP. Bảo toàn lựa chọn, mã nhánh và biến; phục hồi phân trang Anh khi bản Việt cũ thiếu hoặc lệch nội dung.
+- Tuyến Melia–Shulk–Fiora, Sharla–Gadolt–Reyn, Riki–Dunban và nhiệm vụ Chilkin/Antol, Zain/Kurralth. Tạm dùng Đảo Phong Ấn, Vệ Binh Hoàng Gia, Biệt Thự Hoàng Gia, Ngự Điện, Đỉnh Tam Hiền, Tháp Phong Ấn, Hố Xương, Dãy Núi Agul, Đồng Tuyết Bagnar, Bệ Befalgar, Làng Frontier theo quy ước hiện hành; cần đối chiếu BDAT khi đến giai đoạn đó. Giữ cung Rhapsodist/Pedagogue/Perfumer và tên vật phẩm/quái theo tiếng Anh. Lối chơi chữ forefathers/poor father được chuyển nghĩa, cần xem trong game.
+- 519 SHA256 nguồn và 12 kết quả CP031 khớp; không trùng key giữa các batch hoặc 9.506 mục khóa. 33 validator PASS chỉ xác nhận cấu trúc, chưa kiểm thử font, texture, binary hay runtime. Dorothy vẫn cần metadata speaker/listener.
+TIẾP THEO: batches/0291_sb_1401e1_01.jsonl; 42 mục.
