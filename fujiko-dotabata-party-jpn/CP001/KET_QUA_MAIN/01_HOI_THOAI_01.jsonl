@@ -1,0 +1,100 @@
+{"id":"FFF-JPN::/data/talk/text/BGECheckPointGrid.btxt#00000","vi":"Chúc mừng bạn đã hoàn thành một vòng!\nQuà chúc mừng là {C0}{C1}điểm F{C2} đây!"}
+{"id":"FFF-JPN::/data/talk/text/BGEMap03SmokersEnterGrid.btxt#00000","vi":"Bạn đã đi vào một màn sương hơi kỳ lạ."}
+{"id":"FFF-JPN::/data/talk/text/BGEMap03SmokersEnterGrid.btxt#00001","vi":"Trong màn sương, bạn không thể dùng\nsức mạnh đồng đội, nên hãy cẩn thận nhé."}
+{"id":"FFF-JPN::/data/talk/text/BGEMap03SmokersExitGrid.btxt#00000","vi":"Hình như có chuyện gì đó xảy ra!\nCó lẽ đường đi trong màn sương đã thay đổi rồi."}
+{"id":"FFF-JPN::/data/talk/text/BGEMap03SmokersGoalGrid.btxt#00000","vi":"Xin chúc mừng!\nBạn đã đến khu di tích an toàn!"}
+{"id":"FFF-JPN::/data/talk/text/BGEMap03SmokersGoalGrid.btxt#00001","vi":"Các đồng đội đang đợi\nở phía trước đấy!"}
+{"id":"FFF-JPN::/data/talk/text/BGEVehicleCustomBefor.btxt#00000","vi":"Để kỷ niệm việc bạn thu thập được {C0} đồng đội,\ntôi sẽ nâng cấp cỗ máy cho bạn nhé."}
+{"id":"FFF-JPN::/data/talk/text/BGEVehicleCustomBefor.btxt#00001","vi":"Còn quà mừng của tôi là\n{C0}5 điểm F{C1} đây!"}
+{"id":"FFF-JPN::/data/talk/text/FinalResult.btxt#00000","vi":"Sau bao nỗ lực của các bạn,\ncuối cùng cũng đến lúc phân thắng bại."}
+{"id":"FFF-JPN::/data/talk/text/FinalResult.btxt#00001","vi":"Liệu ai sẽ là người\ngiành được chiến thắng đây?"}
+{"id":"FFF-JPN::/data/talk/text/FinalResult.btxt#00002","vi":"Đừng bắt người ta chờ nữa!\nCông bố mau đi nào!!"}
+{"id":"FFF-JPN::/data/talk/text/FinalResult.btxt#00003","vi":"Nào, cách xác định người thắng cuộc là..."}
+{"id":"FFF-JPN::/data/talk/text/FinalResult.btxt#00004","vi":"Mỗi đồng đội đã thu thập được tính {C0}10 điểm{C1},\nmỗi Mini Doraemon đã rửa sạch tính {C2}1 điểm{C3}..."}
+{"id":"FFF-JPN::/data/talk/text/FinalResult.btxt#00005","vi":"Người có tổng điểm cao nhất\nsẽ là người chiến thắng!"}
+{"id":"FFF-JPN::/data/talk/text/FinalResult.btxt#00006","vi":"Nếu bằng điểm nhau\nthì tính sao đây?"}
+{"id":"FFF-JPN::/data/talk/text/FinalResult.btxt#00007","vi":"Khi đó, thứ hạng sẽ được quyết định\ndựa trên số điểm F đã thu thập."}
+{"id":"FFF-JPN::/data/talk/text/FinalResult.btxt#00008","vi":"Vậy thì!\nXin công bố thứ hạng chung cuộc!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningCommon01.btxt#00000","vi":"Hãy tung xúc xắc để quyết định thứ tự chơi.\nAi tung được số lớn hơn sẽ đi trước."}
+{"id":"FFF-JPN::/data/talk/text/OpeningCommon02.btxt#00000","vi":"Thứ tự chơi\nđã được xác định như trên!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningCommon02.btxt#00001","vi":"Bây giờ, mỗi người chơi\nsẽ được tặng điểm F."}
+{"id":"FFF-JPN::/data/talk/text/OpeningCommon02.btxt#00002","vi":"Điểm F là điểm dùng để mua vật phẩm\nở cửa hàng và những việc tương tự đấy."}
+{"id":"FFF-JPN::/data/talk/text/OpeningCommon03.btxt#00000","vi":"Ai sẽ thu thập được nhiều đồng đội nhất\nvà giành chức vô địch đây?"}
+{"id":"FFF-JPN::/data/talk/text/OpeningCommon03.btxt#00001","vi":"Chúc tất cả các bạn\nchơi thật tốt nhé!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00000","vi":"Chào mừng các bạn!\nTôi là người dẫn chương trình, Hoshino Sumire."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00001","vi":"Còn tôi phụ trách bình luận đây!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00002","vi":"Hãy chạy khắp màn Dotabata\nvà thu thập càng nhiều đồng đội càng tốt nhé."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00003","vi":"Ai thu thập được nhiều đồng đội nhất\nsẽ là người thắng trò chơi này đấy!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00004","vi":"Sau đây, tôi sẽ giới thiệu đặc điểm của\nmàn «Tiến lên! Thành phố Hành tinh»."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00005","vi":"Trước hết là chỗ này!\nHãy chú ý khu vực quanh hành tinh nhé."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00006","vi":"Đường vòng ngoài tuy xa hơn\nnhưng có cửa hàng vật phẩm đấy."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00007","vi":"Có thể đi vòng ngoài ghé cửa hàng,\nhoặc đi vòng trong cho nhanh hết 1 vòng."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00008","vi":"Ở đây đang diễn ra\ncuộc đua Tiểu hành tinh."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00009","vi":"Tận cùng vũ trụ có rất nhiều tiểu hành tinh,\ntạo thành một đường đua đặc biệt."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00010","vi":"Cuộc đua khá nguy hiểm, nhưng nếu về đích,\nbạn sẽ nhận được phần thưởng cực lớn!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00011","vi":"Ha ha ha! Nếu đủ can đảm\nthì thử sức xem nào!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00012","vi":"Bạn cũng có thể bỏ qua cuộc đua Tiểu hành tinh\nvà đi theo đường thông thường."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00013","vi":"Nếu muốn tiến nhanh về phía trước,\ntôi khuyên bạn đi đường thông thường."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00014","vi":"Ở đó cũng có cửa hàng vật phẩm,\nnên hãy chọn đường đi phù hợp với mục tiêu nhé."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00015","vi":"Này, phần giải thích về tiểu hành tinh\nvẫn chưa xong mà!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00016","vi":"À, đúng rồi!\nQuay lại phần giải thích đường đua Tiểu hành tinh nhé."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00017","vi":"Điểm quan trọng ở đây\nchính là ô Tiểu hành tinh."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00018","vi":"À... ô Tiểu hành tinh\nlà gì ấy nhỉ?"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00019","vi":"Ô Tiểu hành tinh là loại ô\nchỉ có trên đường đua này."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00020","vi":"Khi dừng ở ô Tiểu hành tinh,\nbạn có thể chọn tung xúc xắc thêm lần nữa."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00021","vi":"Nếu tung được số bằng hoặc lớn hơn mức yêu cầu,\nbạn có thể tiếp tục tiến lên."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00022","vi":"Nếu may mắn, bạn có thể đi một mạch\ntới tận đích của đường đua này đấy!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00023","vi":"Thế? Nếu tung được số thấp\nthì chuyện gì xảy ra?"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00024","vi":"Nếu số xúc xắc bằng hoặc thấp hơn mức quy định,\nTử thần Sắt sẽ hất bạn văng khỏi đường đua."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00025","vi":"Tử thần Sắt!! Là cái tiểu hành tinh\nto nhất mà ta sẽ đâm phải đấy à!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00026","vi":"Nếu va phải, bạn sẽ bị đưa về đường thông thường\nvà mất luôn phần thưởng về đích."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00027","vi":"Khi dừng ở ô Tiểu hành tinh,\nbạn cũng có thể chọn không tung xúc xắc."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00028","vi":"Như vậy, ở ô Tiểu hành tinh trong lượt sau,\nbạn sẽ dễ tung xúc xắc thành công hơn đấy."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00029","vi":"Chọn cách nào\nlà tùy các bạn thôi!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00030","vi":"Còn đây là đích đến\ncủa cuộc đua Tiểu hành tinh."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00031","vi":"Nếu hoàn thành cuộc đua,\nbạn sẽ được thưởng cả đống điểm F."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00032","vi":"Hơn nữa, sẽ có rất nhiều người hâm mộ kéo đến\nvà trở thành đồng đội của bạn."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00033","vi":"Cả đồng đội lẫn điểm F đều tăng,\nnên lội ngược dòng cũng không phải chuyện viển vông!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00034","vi":"Được rồi, cứ thu thập thật nhiều đồng đội\nlà vô địch trò chơi này chứ gì!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00035","vi":"Không đâu, vẫn chưa hết đâu nhé.\nKhi kết thúc {C0} lượt..."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00036","vi":"Trò chơi chung kết\n«Mini Doraemon: Tắm sạch nào!» sẽ bắt đầu!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00037","vi":"Ồ!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00038","vi":"Số đồng đội thu thập ở màn Dotabata\nvà số điểm giành được trong «Mini Doraemon: Tắm sạch nào!»..."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00039","vi":"Sẽ quyết định\nngười chiến thắng lần này!!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00040","vi":"Nghĩa là đến tận giây phút cuối cùng\nvẫn còn cơ hội lội ngược dòng nhỉ!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00041","vi":"Vâng, hôm nay chúng ta sẽ đến với\nmàn «Tiến lên! Thành phố Hành tinh»..."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage01.btxt#00042","vi":"Mau quyết định thứ tự\nrồi bắt đầu chơi thôi nào!!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00000","vi":"Chào mừng các bạn!\nTôi là người dẫn chương trình, Hoshino Sumire."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00001","vi":"Còn tôi phụ trách bình luận đây!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00002","vi":"Hãy chạy khắp màn Dotabata\nvà thu thập càng nhiều đồng đội càng tốt nhé."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00003","vi":"Ai thu thập được nhiều đồng đội nhất\nsẽ là người thắng trò chơi này đấy!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00004","vi":"Sau đây, tôi sẽ giới thiệu đặc điểm của\nmàn «Bay lên! Du hành Thời gian»."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00005","vi":"Màn Dotabata này\nđược chia thành 3 thời đại."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00006","vi":"Ngoài thời La Mã cổ đại,\nnơi các bạn đang có mặt..."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00007","vi":"Các bạn còn có thể đến thời khai phá miền Tây\nvà thời đại khủng long nữa đấy."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00008","vi":"Muốn đến những thời đại khác\nthì phải làm thế nào?"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00009","vi":"Chỉ cần dừng ở ô Cỗ máy thời gian này\nlà bạn có thể du hành thời gian."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00010","vi":"Thế 3 người còn lại thì sao?\nBị bỏ lại ở cái chỗ này à?"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00011","vi":"Không chỉ người dừng ở ô đó mà cả 4 người\nđều sẽ du hành thời gian, nên cứ yên tâm nhé."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00012","vi":"Khi đổi thời đại, không chỉ các loại ô thay đổi\nmà cách các con đường nối với nhau cũng đổi theo."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00013","vi":"C-Cái gì?!\nThế thì coi như sang màn khác luôn rồi!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00014","vi":"Đúng vậy!\nVì thế cần có chiến thuật phù hợp từng thời đại."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00015","vi":"Hình như có mấy loại ô\ntrông lạ mắt nhỉ."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00016","vi":"Đây là ô Đường La Mã,\nđặc trưng của thời La Mã cổ đại."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00017","vi":"Nếu dừng ở ô Đường La Mã,\nbạn có thể tung xúc xắc và di chuyển thêm lần nữa."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00018","vi":"Thế các thời đại khác\ncó đặc điểm gì nào?"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00019","vi":"Thời khai phá miền Tây dễ tích lũy điểm F,\nđồng thời cũng có rất nhiều ô Đối đầu."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00020","vi":"Lắm ô Đối đầu để tranh giành đồng đội thế,\nthời đại này hồi hộp thật đấy!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00021","vi":"Ở thời đại khủng long, đường đi được chia thành\ntuyến vòng trong và vòng ngoài riêng biệt."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00022","vi":"Vòng trong dễ thu thập đồng đội hơn,\ncòn vòng ngoài lại có cửa hàng đấy."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00023","vi":"Vậy quan trọng là chọn chiến thuật\nphù hợp với đường đi nhỉ."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00024","vi":"Được rồi, cứ thu thập thật nhiều đồng đội\nlà vô địch trò chơi này chứ gì!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00025","vi":"Không đâu, vẫn chưa hết đâu nhé.\nKhi kết thúc {C0} lượt..."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00026","vi":"Trò chơi chung kết\n«Mini Doraemon: Tắm sạch nào!» sẽ bắt đầu!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00027","vi":"Ồ!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00028","vi":"Số đồng đội thu thập ở màn Dotabata\nvà số điểm giành được trong «Mini Doraemon: Tắm sạch nào!»..."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00029","vi":"Sẽ quyết định\nngười chiến thắng lần này!!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00030","vi":"Nghĩa là đến tận giây phút cuối cùng\nvẫn còn cơ hội lội ngược dòng nhỉ!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00031","vi":"Vâng, hôm nay chúng ta sẽ đến với\nmàn «Bay lên! Du hành Thời gian»..."}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage02.btxt#00032","vi":"Mau quyết định thứ tự\nrồi bắt đầu chơi thôi nào!!"}
+{"id":"FFF-JPN::/data/talk/text/OpeningStage03.btxt#00000","vi":"Chào mừng các bạn!\nTôi là người dẫn chương trình, Hoshino Sumire."}
