@@ -1,0 +1,14 @@
+XENOBLADE CHRONICLES 3D USA — CLOUD_CP022 — 30/11/2026
+Nhánh xenoblade-3d, tiếp sau CP021 (af22f9c3b4e02938d6a0afe83b3e9b592cf5e8d2).
+Hoàn tất batch 0178–0182: 443 ID (EDITED 442, KEEP 1, NEEDS_CONTEXT 0).
+Tất cả 443 mục rà trực tiếp; không tự động sao chép. Native English paging: 106 mục.
+Validator gốc: 5/5 TEXT_STRUCTURE_PASS_ONLY. SHA256 nguồn: 519/519. 167 file kết quả cũ có sẵn khớp checkpoint; các khóa của 177 batch trước đối chiếu manifest, 9506 mục khóa nguyên vẹn, không trùng ID.
+Tiến độ: 19302/36876 (52.34%); giải quyết 19301; còn 17574 chưa rà. SB 15306/24067; caption 3993/3993; BDAT 3/8816.
+- 0178 (100 mục): khôi phục lời thoại gia đình Riki, Leku, Pachipa và Gerugu; sửa đảo nghĩa về Dũng Sĩ Pon, những chỉ dẫn đi lại, lối ván, ngắm sao và ký ức khi Mechonis chuyển động. Giữ tự xưng tên của Nopon có tên, bố pon/mẹ pon, ông pon theo quan hệ.
+- 0179 (100 mục): sửa nhầm Pepa/Lupa, khôi phục các nhánh cầu hôn, lời Leku lo cho Kilaki, 10 Peachy Leg Joints, tên Kilaki’s Note, Tổ Hode, ba ứng viên chăm học/khỏe/dễ thương. Chuẩn hóa Peachy Meat Joints tại ID 282 theo tên Peachy Leg Joints của nhiệm vụ BDAT MNU_qt0701:351:info_prog.
+- 0180 (57 mục): khôi phục hai Tasty Ansel Wings, kế hoạch của Kilaki, lá thư bố pon Gerugu, Empress’ Ornament và địa điểm Vanilla Hill. Giữ tên Art Lurgy, Bedtime, Say Sorry và Biter theo nguồn; cần rà glossary toàn game.
+- 0181 (100 mục): khôi phục lời con pon về Riki, Hội Fan Lupa, thiết bị có khe ngọc, Lò Luyện Ether Di Động, Chuỗi Tấn Công; giữ yêu cầu hạ 5 Inferno Deinos và 5 Plasma Deinos, hơn 80% học viên Modamo. Dùng ngôi trung tính cho bé pon chưa rõ giới tính. Một câu ngắn giữ nguyên.
+- 0182 (86 mục): khôi phục câu chuyện Người Khổng Lồ và Lăng Mộ Vua Agni, ba Ancient Documents, Algora Sap/Aqueous Andos Oil, Secret Nopon Elixir và lời hứa với ông pon Satata. Việt hóa chữ anyway còn sót trong lựa chọn Gowago, giữ nguyên thứ tự hai nhánh.
+- Đối chiếu cặp nguồn Anh–Việt trùng chính xác với các kết quả cục bộ trước không phát hiện xung đột. Dùng Hội Fan Lupa, Tổ Hode theo ngữ cảnh, tên vật phẩm theo BDAT; cần thống nhất thuật ngữ Art và Behave/Ngoan Nào cuối kỳ. Dorothy vẫn cần metadata. Chưa đo font 292px/3 dòng, chưa kiểm tra texture/binary/runtime.
+Batch kế tiếp: 0183 — 0701c8am.sb (100 mục); hoàn thành 182/496 batch, còn 314 batch.
+ZIP là delta CP022, cần giữ các CP trước và snapshot gốc. Không sửa manifest, không dùng Gemma, không dựng patch.
