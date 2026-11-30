@@ -1,3 +1,24 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP025 | 30/11/2026
+Tiếp từ CLOUD_CP024: commit c255466fb7722e1f72c96150227a743a42d6e46d
+BATCH 0211 (0901e1.sb): 49; {'EDITED': 47, 'KEEP': 2}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0212 (0901e2.sb): 51; {'EDITED': 50, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0213 (0901f.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0214 (0901m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0215 (0901m2.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0216 (1001e1.sb): 48; {'EDITED': 48}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0217 (1001e2.sb): 56; {'EDITED': 54, 'KEEP': 2}; native_english 2; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0218 (1001e3.sb): 48; {'EDITED': 44, 'KEEP': 4}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 255 mục; {'EDITED': 246, 'KEEP': 9}; 3 native_english; 15 mục lựa chọn. Tất cả 255 mục rà trực tiếp.
+SHA256 nguồn 519/519; 200 file kết quả cũ có sẵn khớp checkpoint; 9506 mục khóa không bị ghi đè; không trùng khóa trong 218 batch.
+Tổng rà 20807/36876; giải quyết 20806; còn 16069; SB 16811/24067; 218/496 batch; còn 278.
+
+- 0211–0215: hoàn tất nhóm 0901; Shulk–Melia, Reyn–Melia, nghi lễ, 5 Green Diodes và máy giải mã của Naroth, 3 Rufus Control Units đổi Secret Club Card. Khôi phục nghĩa “a city of one”, huyết thống Homs, lời hứa với Melia, hai nhánh tìm người thân của mẹ và tình trạng sức khỏe Fiora.
+- 0216–0218: Reyn–Riki câu cá ở Biển Eryth; Fiora–Riki về tuổi thọ Machina, ước mơ du hành; Sharla–Riki về bánh phấn hoa và tình bạn với Melia. Bỏ câu chèn tên người dịch trong 1001e2.sb:91, khôi phục trang gốc Anh. Giữ Nopon tự xưng tên và tôi–cậu theo quan hệ.
+- Tạm dùng Biệt Thự Hoàng Gia (Imperial Villa), Đệ Nhị Phu Nhân (Second Consort), Bộ Nghiên Cứu, Râu Quai Nón, Dũng Sĩ Pon, Du Hành Pon (Pilgripon), Cô Chim (Bird Lady). Cần đối chiếu BDAT/glossary cuối kỳ. Chưa xác minh ngữ cảnh Dorothy; không đổi mục khóa.
+- Chưa kiểm thử font 292px/3 dòng, texture, binary, runtime. Không sửa manifest, snapshot, font hoặc build. ZIP là delta CP025.
+TIẾP THEO: batches/0219_sb_1001f_01.jsonl; 100 mục.
+
+=== LỊCH SỬ CLOUD_CP024 ===
 XENOBLADE CHRONICLES 3D USA — CLOUD_CP024 — 30/11/2026
 Nhánh xenoblade-3d, tiếp sau CP023 (753539f43ecc036975267aa0192a130bfba27087).
 Hoàn tất batch 0193–0210: 631 ID (EDITED 621, KEEP 10, NEEDS_CONTEXT 0).
