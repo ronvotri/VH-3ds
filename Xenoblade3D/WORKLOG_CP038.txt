@@ -1,0 +1,26 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP038 | 01/12/2026
+Tiếp từ CLOUD_CP037: commit 43ba809f40adc70ce867604c3eeaecc598e631f2
+
+Đã rà 1084 mục BDAT qua 15 batch. {'KEEP': 605, 'EDITED': 479}.
+BATCH 0409 (common/en/bdat_qs0101/MNU_qt0101.json): 100; {'KEEP': 51, 'EDITED': 49}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0410 (common/en/bdat_qs0101/MNU_qt0101.json): 100; {'KEEP': 60, 'EDITED': 40}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0411 (common/en/bdat_qs0101/MNU_qt0101.json): 69; {'KEEP': 28, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0412 (common/en/bdat_qs0201/MNU_qt0201.json): 48; {'EDITED': 28, 'KEEP': 20}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0413 (common/en/bdat_qs0301/MNU_qt0301.json): 100; {'EDITED': 47, 'KEEP': 53}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0414 (common/en/bdat_qs0301/MNU_qt0301.json): 47; {'KEEP': 24, 'EDITED': 23}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0415 (common/en/bdat_qs0401/MNU_qt0401.json): 100; {'EDITED': 49, 'KEEP': 51}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0416 (common/en/bdat_qs0401/MNU_qt0401.json): 100; {'KEEP': 56, 'EDITED': 44}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0417 (common/en/bdat_qs0401/MNU_qt0401.json): 100; {'KEEP': 69, 'EDITED': 31}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0418 (common/en/bdat_qs0401/MNU_qt0401.json): 67; {'KEEP': 31, 'EDITED': 36}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0419 (common/en/bdat_qs0402/MNU_qt0402.json): 100; {'KEEP': 100}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0420 (common/en/bdat_qs0402/MNU_qt0402.json): 10; {'KEEP': 9, 'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0421 (common/en/bdat_qs0501/MNU_qt0501.json): 100; {'EDITED': 60, 'KEEP': 40}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0422 (common/en/bdat_qs0501/MNU_qt0501.json): 6; {'EDITED': 6}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0423 (common/en/bdat_qs0601/MNU_qt0601.json): 37; {'EDITED': 24, 'KEEP': 13}; TEXT_STRUCTURE_PASS_ONLY.
+
+- Rà trực tiếp toàn bộ BDAT 0409–0423: nhiệm vụ Thuộc Địa 9, Hang Tephra, Chân Bionis, Thuộc Địa 6, Đầm Lầy Satorl và Rừng Makna. KEEP chỉ dùng sau khi đối chiếu; 0419–0420 là các thông báo mẫu đã Việt hóa, giữ lại trừ một lỗi khoảng trắng; cần kiểm tra có xuất hiện trong game hay không.
+- Khôi phục chi tiết nhiệm vụ, kết quả lựa chọn, điều kiện thời tiết, chỉ đường và tên quái. Sửa câu Pama chết đuối bị diễn giải sai; khôi phục lời đề cử Minnie/Dorothy, chỉ dẫn tìm bồn thu ether và Replica Monado còn sót tiếng Anh; loại bỏ các câu chèn tên người thật. Giữ tên vật phẩm, quái và Art tiếng Anh; giữ tag, $n và số lượng ký hiệu @ theo nguồn Việt.
+- Dùng Đầm Lầy Satorl, Làng Frontier, bồn thu ether; tạm giữ các nhãn khác như Đảo Cầm Tù, Đường Bị Cắt, Pod Depot, Đầu Não Tirkin và cấp bậc Trung Úy theo ngữ cảnh; cần đối chiếu nhãn bản đồ, cấp bậc và thuật ngữ xuyên game. Không thay mục khóa hoặc batch cũ.
+- 519/519 checksum nguồn, 14/14 checksum CP037 khớp; 15 validator batch mới TEXT_STRUCTURE_PASS_ONLY. Không trùng key với 408 batch cũ và 9.506 mục khóa. Chưa kiểm tra chiều rộng font, hiển thị @, ảnh, texture, binary, runtime. Hai NEEDS_CONTEXT từ trước vẫn còn.
+
+TIẾP THEO: batches/0424_bdat_MNU_qt0701_01.jsonl; 100 mục. Còn 5650 mục, 73 batch. ZIP là delta CP038.
