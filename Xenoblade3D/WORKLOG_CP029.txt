@@ -1,0 +1,12 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP029 | 30/11/2026
+Previous: CLOUD_CP028 / 277ea00c85d08b85092873781cee270ea93861f5
+BATCH 0238 (1101c2pm.sb): 100; {'EDITED': 100}; native_english 45; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0239 (1101c2pm.sb): 70; {'EDITED': 70}; native_english 42; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0240 (1101c3am.sb): 100; {'EDITED': 100}; native_english 45; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0241 (1101c3am.sb): 50; {'EDITED': 50}; native_english 26; TEXT_STRUCTURE_PASS_ONLY.
+This checkpoint: 320; {'EDITED': 320}; native_english 158.
+Reviewed 22284/36876; resolved 22283; remaining 14592; SB 18288/24067; 241/496 batches.
+- Completed 1101c2pm and 1101c3am (0238-0241). Edited missing pages and corrected NPC quest dialogue: Scarlen/Rozeal/Ricoth, Lesunia/Vidian, Talia, lost children and Imperial Guard. Corrected poet vs painter, cool hiding places, and Lock-On mechanics.
+- Retained Art, ether, cylinder, Taunt, Lock-On, High Entia, Trữ Đế, Đảo Miên Long, San Hô Cạn, Hang Faras, Làng Frontier. Dorothy and prior terminology questions remain open.
+- Verified all 519 source checksums and all 4 CP028 result checksums; 320 distinct new keys do not overlap locked or previous 237 batch keys. Text structure only; no font, texture, binary or runtime checks.
+NEXT: batches/0242_sb_1101c3pm_01.jsonl
