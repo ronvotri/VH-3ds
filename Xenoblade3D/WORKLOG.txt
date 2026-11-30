@@ -1,3 +1,19 @@
+XENOBLADE CHRONICLES 3D USA — CLOUD_CP018 — 30/11/2026
+Nhánh xenoblade-3d, tiếp sau CP017 (6f2111151a005f6cfaefe941d387e6c16a843dae).
+Hoàn tất batch 0146–0157: 495 ID (EDITED 488, KEEP 7, NEEDS_CONTEXT 0).
+0601e1/e2/e3: 128 mục; 0601f: 188 mục; 0601m1–m5: 5 mục; 0601p: 174 mục. 321 mục rà trực tiếp, 174 biến thể khớp chính xác hai nguồn.
+Native English paging: 168 mục, tính cả biến thể; chỉ đổi phân trang theo quy tắc cho phép.
+Validator gốc: 12/12 TEXT_STRUCTURE_PASS_ONLY. SHA256 nguồn: 519/519. 135 file kết quả cũ có sẵn khớp checkpoint. Khóa 145 batch cũ đối chiếu manifest, 9.506 mục khóa nguyên vẹn, không trùng ID.
+Tiến độ: 17387/36876 (47.15%); đã giải quyết 17386; còn 19489 mục chưa rà. SB 13391/24067; caption 3993/3993; BDAT 3/8816.
+- 0601e1/e2/e3: 128 mục Heart-to-Heart. Giữ xưng hô Shulk–Melia, Reyn–Riki, Sharla–Melia. Khôi phục bốn hộ vệ, giải thích dòng sông ether, nhãn lựa chọn phủ định.
+- 0601f: 188 mục NPC, nhiệm vụ và sự kiện, khôi phục chi tiết cầu vồng 12h–15h, thử thách Hiền Triết Nopon, sửa cầu, đường đến Làng Frontier, Hố Nước Eks và Núi Valak.
+- 0601m1–m5: năm thông báo thu thập, kiểm tra số lượng 4/8/3/5/2. 0601p: 174 biến thể khớp chính xác nguồn Anh và Việt; không có bản dịch xung đột trong dữ liệu đối chiếu.
+- Giữ tôi/quý vị của Hiền Triết Nopon và Villa Hoàng Gia theo nguồn cũ. Dùng Làng Frontier theo quy tắc dự án dù BDAT hiện còn Làng Biên Giới. Chơi chữ furnace/furryness chuyển thành lò luyện/lông luyện; cần rà với các cảnh khác. Pollen Works/Xưởng Ngọc và xưởng phấn hoa vẫn cần thống nhất.
+- Dorothy vẫn cần metadata. Chưa đo font 292px/3 dòng, chưa kiểm tra ảnh, binary, runtime.
+Batch kế tiếp: 0158 — 0701c1am.sb (90 mục); hoàn thành 157/496 batch, còn 339 batch.
+ZIP là delta CP018, cần giữ các CP trước và snapshot gốc. Không sửa manifest, không dùng Gemma, không dựng patch.
+
+=== LỊCH SỬ CLOUD_CP017 ===
 XENOBLADE CHRONICLES 3D USA — CLOUD_CP017 — 30/11/2026
 Nhánh xenoblade-3d, tiếp sau CP016 (a8335f78340f79615a56a0a549c8acdfe3f5727b).
 Hoàn tất batch 0132–0145: 758 ID (EDITED 755, KEEP 3, NEEDS_CONTEXT 0).
