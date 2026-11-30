@@ -1,3 +1,19 @@
+XENOBLADE CHRONICLES 3D USA — CLOUD_CP021 — 30/11/2026
+Nhánh xenoblade-3d, tiếp sau CP020 (9e558a33b577e158fdc48a796a7a7aa34d7e1298).
+Hoàn tất batch 0173–0177: 378 ID (EDITED 377, KEEP 1, NEEDS_CONTEXT 0).
+Tất cả 378 mục rà trực tiếp; không tự động sao chép. Native English paging: 106 mục.
+Validator gốc: 5/5 TEXT_STRUCTURE_PASS_ONLY. SHA256 nguồn: 519/519. 162 file kết quả cũ có sẵn khớp checkpoint; các khóa của 172 batch trước đối chiếu manifest, 9506 mục khóa nguyên vẹn, không trùng ID.
+Tiến độ: 18859/36876 (51.14%); giải quyết 18858; còn 18017 chưa rà. SB 14863/24067; caption 3993/3993; BDAT 3/8816.
+- 0173 (100 mục): khôi phục lời Cherri về thuốc chữa chứng sụt sịt, chiết xuất hoạt chất từ Red Pollen Orbs, các đoạn đối thoại Rasha và Gadada, lời từ chối nhiệm vụ 299 (nguyên bản nói bệnh của làng không được chữa). Giữ Dũng Sĩ Pon, mẹ pon, bố pon, dì pon; đổi cách gọi tùy người nói theo nguồn.
+- 0174 (100 mục): khôi phục động cơ và bằng chứng của Gadada, Bana, Dedeba; khoản nợ và lời thú nhận, cách tạo ngọc ít nguyên liệu hơn, chiết xuất dữ liệu về cảm xúc của vật thể. Puko giữ tên tự xưng; khôi phục Showdown Cliff, Abominable Hiln, Enlarging Seaweed, Ekidno Jaw Gristle.
+- 0175 (30 mục): khôi phục kế hoạch mở rộng mặt hàng của Puko, hợp đồng độc quyền với bác sĩ Medi; giữ nguyên lựa chọn mời Minana đến Thuộc Địa 6; giữ lời tâm sự về anh pon và Hoa Hậu Ngọt Ngào Berryjammy.
+- 0176 (100 mục): khôi phục chỉ dẫn Hồ Apex, quy trình di chuyển tới Biển Eryth, bánh xe tời, bốn màu ngọc, nâng Art và liên kết kỹ năng; trò chơi chữ đổ bố pon/đổ xuống; khôi phục nghi thức dâng hoa tại Chân Bionis và lời bác sĩ Medi.
+- 0177 (48 mục): giữ đúng 2 Ories Horns, 2 Generic Shafts, 2 Generic Blades và vị trí phòng nghiên cứu Thuộc Địa 9; làm rõ cạnh tranh nha khoa và lời thợ làm đồ ngọt về máy trộn, Pepa, Leku. Loại tham chiếu ngoài bối cảnh ở mục 218. Đối chiếu tên Showdown Cliff, Hồ Apex với BDAT.
+- Dùng quản lý/sếp theo sắc thái cho boss tại Xưởng Ngọc Phấn Hoa; giữ Arts Manual và độ tương hợp theo thuật ngữ hiện có, cần rà đồng bộ SB/BDAT cuối kỳ. Các dòng trùng cả hai nguồn đối chiếu với kết quả cục bộ cũ không có khác biệt. Một lựa chọn Minana giữ nguyên. Dorothy vẫn cần metadata. Chưa đo font 292px/3 dòng, chưa kiểm tra texture/binary/runtime.
+Batch kế tiếp: 0178 — 0701c7am.sb (100 mục); hoàn thành 177/496 batch, còn 319 batch.
+ZIP là delta CP021, cần giữ các CP trước và snapshot gốc. Không sửa manifest, không dùng Gemma, không dựng patch.
+
+=== LỊCH SỬ CLOUD_CP020 ===
 XENOBLADE CHRONICLES 3D USA — CLOUD_CP020 — 30/11/2026
 Nhánh xenoblade-3d, tiếp sau CP019 (06bb8611dd0307769e536f5365bded916a4b3a73).
 Hoàn tất batch 0164–0172: 710 ID (EDITED 708, KEEP 2, NEEDS_CONTEXT 0).
