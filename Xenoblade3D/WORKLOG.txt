@@ -577,3 +577,24 @@ Tổng rà 22534/36876; giải quyết 22533; còn 14342; SB 18538/24067; 245/49
 - Giữ giọng NPC và sắc thái đau buồn; Art, aggro, Phá Thế/Đánh Ngã/Choáng, Làng Frontier, Trữ Đế, Quan Nhiếp Chính, pon nhỏ. Tạm giữ Đảo Biệt Lập, Chỗ của Hode, Sườn Núi Showdown theo dữ liệu cũ; cần đồng nhất địa danh cùng BDAT.
 - 519/519 checksum nguồn và 4/4 checksum kết quả CP029 khớp. Không trùng ID với 241 batch trước và 9.506 mục khóa. Dorothy còn NEEDS_CONTEXT; chưa kiểm thử font, texture, binary hay runtime.
 TIẾP THEO: batches/0246_sb_1101c6am_01.jsonl; 100 mục.
+
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP031 | 30/11/2026
+Tiếp từ CLOUD_CP030: commit 9520495d713bd4dc9931769b91a08f7a68ea37ea
+BATCH 0246 (1101c6am.sb): 100; {'EDITED': 100}; native_english 63; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0247 (1101c7am.sb): 100; {'EDITED': 100}; native_english 32; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0248 (1101c7am.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 39; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0249 (1101c7am.sb): 100; {'EDITED': 100}; native_english 43; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0250 (1101c7am.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 10; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0251 (1101c7am.sb): 100; {'EDITED': 100}; native_english 27; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0252 (1101c7am.sb): 7; {'EDITED': 7}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0253 (1101c7pm.sb): 100; {'EDITED': 100}; native_english 4; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0254 (1101c7pm.sb): 100; {'EDITED': 100}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0255 (1101c7pm.sb): 100; {'EDITED': 100}; native_english 3; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0256 (1101c7pm.sb): 100; {'EDITED': 100}; native_english 5; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0257 (1101c7pm.sb): 58; {'EDITED': 58}; native_english 10; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 1065 mục; {'EDITED': 1063, 'KEEP': 2}; 237 native_english.
+Tổng rà 23599/36876; giải quyết 23598; còn 13277; SB 19603/24067; 257/496 batch.
+- Hoàn thành 12 batch 0246–0257, nhóm 1101c6am, 1101c7am và 1101c7pm. Rà trực tiếp cả 1.065 mục; giữ 2 mục đúng, sửa các lỗi đảo nghĩa, thiếu trang, nhầm chủ thể và điều kiện nhiệm vụ. Các mục native_english dùng phân trang Anh gốc.
+- Tập trung vào các tuyến nghiên cứu Thần Chiến Tranh, Ruthan/Naroth/Talia, Vidian/Lesunia, Zain/Kurralth, Lar'shen/Galdo, hộ vệ Melia, phản ứng trước cái chết của Hoàng Đế và hướng dẫn chiến đấu. Dùng Vệ Binh Hoàng Gia, Trữ Đế, Quan Nhiếp Chính, Đảo Phong Ấn, Sổ Sưu Tập; địa danh/thuật ngữ còn cần đối chiếu BDAT. Giữ tên riêng, vật phẩm và Art theo quy ước.
+- Kiểm tra SHA256 nguồn và checksum kết quả CP030; không trùng ID với 245 batch trước hoặc 9.506 mục khóa. Validator chỉ xác nhận cấu trúc văn bản, chưa kiểm thử font, texture, binary và runtime. Các mục cũ cần ngữ cảnh (ví dụ Dorothy) không thay đổi.
+TIẾP THEO: batches/0258_sb_1101c9am_01.jsonl; 25 mục.
