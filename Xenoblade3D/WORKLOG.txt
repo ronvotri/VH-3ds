@@ -704,3 +704,42 @@ Tổng rà 26817/36876; giải quyết 26816; còn 10059; SB 22821/24067; 336/49
 - Sửa các tuyến Rakzet, Rizaka, Voltak, Orkatix, Zarkort, Bozatrox, lời thoại về Egil; các thông báo thiết bị đầu cuối Agniratha và mô tả các mẫu Replica Monado. Khôi phục nội dung bị lược, chỉnh sai nghĩa, giữ cách xưng hô và tên vật phẩm/quái/Art theo quy ước hiện hành. Tạm dùng Đồng Mechonis, Khu Machina, Đầu Ngón Tay Xa, Quận Tư Pháp, Cột Trụ, Vách Ngăn Xoay; cần đối chiếu BDAT.
 - 519 SHA256 nguồn và 18 file kết quả CP033 khớp; kiểm tra không trùng key với 308 batch trước hoặc 9.506 mục khóa. 28 validator PASS chỉ xác nhận cấu trúc; chưa kiểm thử font, ảnh, binary hoặc runtime. Dorothy vẫn chờ metadata người nói/nghe.
 TIẾP THEO: batches/0337_sb_2001f_01.jsonl; 32 mục.
+
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP035 | 30/11/2026
+Tiếp từ CLOUD_CP034: commit b91dfe9610db74308b41124b62115268f87904fb
+
+Đã rà 1246 mục, 28 batch SB cuối. EDITED 1207; KEEP 39; NEEDS_CONTEXT mới 0. Native English 218.
+BATCH 0337 (2001f.sb): 32; {'EDITED': 30, 'KEEP': 2}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0338 (2001m1.sb): 1; {'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0339 (2001m2.sb): 1; {'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0340 (2001m3.sb): 1; {'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0341 (2001p.sb): 32; {'EDITED': 30, 'KEEP': 2}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0342 (2101e1.sb): 56; {'EDITED': 48, 'KEEP': 8}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0343 (2101e2.sb): 50; {'KEEP': 4, 'EDITED': 46}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0344 (2101f.sb): 26; {'EDITED': 25, 'KEEP': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0345 (2101m1.sb): 1; {'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0346 (2101m2.sb): 1; {'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0347 (2101p.sb): 26; {'EDITED': 25, 'KEEP': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0348 (kda_01.sb): 53; {'EDITED': 49, 'KEEP': 4}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0349 (kda_03.sb): 3; {'EDITED': 3}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0350 (kda_10.sb): 1; {'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0351 (kda_11.sb): 3; {'EDITED': 2, 'KEEP': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0352 (kda_15.sb): 9; {'KEEP': 6, 'EDITED': 3}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0353 (kda_50.sb): 56; {'EDITED': 54, 'KEEP': 2}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0354 (kda_51.sb): 48; {'EDITED': 46, 'KEEP': 2}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0355 (kda_65.sb): 53; {'EDITED': 52, 'KEEP': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0356 (kda_99.sb): 100; {'EDITED': 100}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0357 (kda_99.sb): 100; {'EDITED': 100}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0358 (kda_99.sb): 100; {'EDITED': 100}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0359 (kda_99.sb): 100; {'KEEP': 2, 'EDITED': 98}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0360 (kda_99.sb): 61; {'EDITED': 61}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0361 (mny_00.sb): 100; {'EDITED': 99, 'KEEP': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0362 (mny_00.sb): 100; {'EDITED': 100}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0363 (mny_00.sb): 100; {'EDITED': 98, 'KEEP': 2}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0364 (mny_00.sb): 32; {'EDITED': 32}; TEXT_STRUCTURE_PASS_ONLY.
+
+- Hoàn thành 28 batch SB cuối (0337–0364), 1246 mục: 152 biên tập trực tiếp, 1094 tái sử dụng bản dịch có cả source_vi và english_reference trùng tuyệt đối. Không đếm bản sao là câu độc nhất. Khôi phục nội dung thoại Egil, Shulk, Fiora–Sharla, Melia–Riki và các chỉ dẫn cuối game; giữ các lựa chọn và mã điều khiển.
+- Tái sử dụng bản dịch CP005, CP007, CP015, CP025 và CP027–034, cùng bản khóa có nguồn khớp và qua kiểm tra cấu trúc. 159 batch cũ có sẵn được đối chiếu SHA-256 với CP034 và kiểm tra từng kết quả trước khi dùng. 519 checksum nguồn và 28 kết quả CP034 khớp. 28/28 batch mới PASS validator gốc.
+- SB đã rà đủ 24067/24067, nhưng Dorothy ở CP002 còn NEEDS_CONTEXT. Caption đủ 3993; tiếp tục BDAT từ 0365, 8813 mục chưa rà. Tam Đại Môn Đồ, Tháp Điều Khiển, Junks, Dũng Sĩ Pon và các địa danh tạm giữ theo nguồn/thuật ngữ đã dùng; đối chiếu BDAT sau. Chưa kiểm tra font 292px/3 dòng, ảnh, texture, binary, runtime; không sửa nguồn, manifest hay locked.
+
+TIẾP THEO: batches/0365_bdat_BTL_PSSlist_01.jsonl; 6 mục. Còn 8813 mục BDAT chưa rà; 132 batch. ZIP này là delta CP035, cần giữ các CP trước.
