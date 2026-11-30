@@ -1,0 +1,100 @@
+{"id":"FFF-JPN::/data/Text/BackupCheckText.btxt#00000","vi":"Đang định dạng dữ liệu lưu\nvà chuẩn bị\nkhởi động trò chơi."}
+{"id":"FFF-JPN::/data/Text/BackupCheckText.btxt#00001","vi":"Đã chuẩn bị xong,\nsẵn sàng bắt đầu trò chơi."}
+{"id":"FFF-JPN::/data/Text/BackupCheckText.btxt#00002","vi":"Dữ liệu bị hỏng."}
+{"id":"FFF-JPN::/data/Text/BackupCheckText.btxt#00003","vi":"Toàn bộ dữ liệu lưu sẽ bị xóa.\nBạn có chắc không?"}
+{"id":"FFF-JPN::/data/Text/BackupCheckText.btxt#00004","vi":"Dữ liệu đã xóa không thể khôi phục.\nBạn thật sự muốn xóa chứ?"}
+{"id":"FFF-JPN::/data/Text/BackupCheckText.btxt#00005","vi":"Đang xóa dữ liệu lưu."}
+{"id":"FFF-JPN::/data/Text/BackupCheckText.btxt#00006","vi":"Đã khởi tạo lại dữ liệu lưu."}
+{"id":"FFF-JPN::/data/Text/CommonText.btxt#00000","vi":"Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/CommonText.btxt#00001","vi":"Pacman"}
+{"id":"FFF-JPN::/data/Text/CommonText.btxt#00002","vi":"Korosuke"}
+{"id":"FFF-JPN::/data/Text/CommonText.btxt#00003","vi":"Sakura Mami"}
+{"id":"FFF-JPN::/data/Text/CommonText.btxt#00004","vi":"Chinba"}
+{"id":"FFF-JPN::/data/Text/CommonText.btxt#00005","vi":"21Emon"}
+{"id":"FFF-JPN::/data/Text/CommuText.btxt#00000","vi":"Vui lòng chờ trong giây lát."}
+{"id":"FFF-JPN::/data/Text/CommuText.btxt#00001","vi":"Đã xảy ra lỗi kết nối."}
+{"id":"FFF-JPN::/data/Text/CommuText.btxt#00002","vi":"Vui lòng bật kết nối không dây."}
+{"id":"FFF-JPN::/data/Text/CommuText.btxt#00003","vi":"Đã xảy ra lỗi kết nối."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00000","vi":"Tổng điểm đồng đội và Đôrêmini."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00001","vi":"Số đồng đội thu thập được."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00002","vi":"Số Đôrêmini đã rửa sạch."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00003","vi":"Số điểm F đang có."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00004","vi":"Tổng điểm F nhận được từ minigame."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00005","vi":"Số lần sử dụng năng lực đồng đội."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00006","vi":"Số lần sử dụng Hỗ trợ của đồng đội."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00007","vi":"Số lần sử dụng Phản đòn của đồng đội."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00008","vi":"Số lần sử dụng vật phẩm."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00009","vi":"Số ô đã di chuyển."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00010","vi":"Số lần dừng ở ô Cộng điểm."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00011","vi":"Số lần dừng ở ô Trừ điểm."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00012","vi":"Số lần đi qua ô Đồng đội."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00013","vi":"Số lần dừng ở ô Sự kiện."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00014","vi":"Số lần dừng ở ô Đối đầu."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00015","vi":"Số lần đi qua ô Cửa hàng."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00016","vi":"Số lần đi qua ô Kết bạn."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00017","vi":"Số lần đi qua điểm kiểm tra."}
+{"id":"FFF-JPN::/data/Text/FinalResultText.btxt#00018","vi":"Số lần dừng ở ô đặc biệt."}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00000","vi":"-------"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00001","vi":"Đôrêmini: Tắm sạch nào!"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00002","vi":"Bắn Pháo không khí"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00003","vi":"Hết hồn! Trốn tìm cùng Happy"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00004","vi":"Bay và thu thập! Đua trên không"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00005","vi":"Đẩy văng! Bão đóng túi"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00006","vi":"Một cơ hội! Tìm Hyonhyoro"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00007","vi":"Nhìn xuyên thấu! Luyện siêu năng lực"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00008","vi":"Minigame Đối đầu EX"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00009","vi":"Tiến lên! Ván trọng lực của chúng ta!!"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00010","vi":"Phi nước đại! Umatake Grand Prix"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00011","vi":"Canh đúng 3 phút! Thi nấu mì ly ngon"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00012","vi":"Cứu Chippo! Tay kéo dài!!"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00013","vi":"Đại hội! Đếm người ngoài hành tinh"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00014","vi":"Đấu trí nhớ! Đất sét sao Ume Suppappa"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00015","vi":"Đấu đội! Làm người tuyết"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00016","vi":"Tay kéo dài EX"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00017","vi":"Công tắc Kiteretsu! Hoàn thành phát minh!!"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00018","vi":"Đếm ○○ EX"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00019","vi":"Thử thách đồng đội! Ghép cặp!!"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00020","vi":"Chạy mau! Truy đuổi Otto!!"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00021","vi":"Thoát hiểm cùng người ngoài hành tinh điều khiển từ xa!"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00022","vi":"Vang lên! Liveshow Chaien!!"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00023","vi":"Lật thẻ ghép cặp EX"}
+{"id":"FFF-JPN::/data/Text/MinigameName.btxt#00024","vi":"Mây sấm sét EX"}
+{"id":"FFF-JPN::/data/Text/ModeSelectText.btxt#00000","vi":"Vô địch giải đấu gồm 3 trận!"}
+{"id":"FFF-JPN::/data/Text/ModeSelectText.btxt#00001","vi":"Chơi Dotabata Party với tùy chỉnh tự do!"}
+{"id":"FFF-JPN::/data/Text/ModeSelectText.btxt#00002","vi":"Chơi minigame yêu thích!"}
+{"id":"FFF-JPN::/data/Text/ModeSelectText.btxt#00003","vi":"Hoàn thiện bộ sưu tập!"}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00000","vi":"Không"}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00001","vi":"Siêu xịt"}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00002","vi":"Tăng tốc"}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00003","vi":"Bọt đẩy lùi"}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00004","vi":"Sóng chấn động"}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00005","vi":"Giờ vàng"}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00006","vi":"Thế giới hỗn loạn"}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00007","vi":"１２３４５６７８９０"}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00008","vi":"Không"}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00009","vi":"Trong một khoảng thời gian,\ntia xịt\nvươn xa hơn."}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00010","vi":"Trong một khoảng thời gian,\ntốc độ di chuyển\ntăng lên."}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00011","vi":"Trong một khoảng thời gian,\ntia xịt khiến người chơi\nkhựng lại."}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00012","vi":"Khiến người chơi khác\nvà các Đôrêmini\nkhựng lại."}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00013","vi":"Tất cả Đôrêmini\nphát sáng\nvà cho điểm cao hơn."}
+{"id":"FFF-JPN::/data/Text/SkillSelectText.btxt#00014","vi":"Đảo ngược hướng di chuyển\ncủa mọi người chơi\ntrong một khoảng thời gian."}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00000","vi":"Đại hội nhân vật Fujiko F. Fujio!\nSF Dotabata Party!!"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00001","vi":"Nguyên tác\nFujiko F. Fujio"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00002","vi":"Đội ngũ phát triển"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00003","vi":"Phát triển game\nInti Creates Co., Ltd."}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00004","vi":"Đạo diễn\n河内　厚典\n\nThiết kế game chính\n吉岡　一\n\nThiết kế game\n伊藤　慎二\n大西　智和\n境野　俊久"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00005","vi":"Trưởng nhóm nhân vật\n髙木　沙智\n\nNhóm nhân vật\n鈴木　優妃\n河合　初音\n岡崎　秀美\n福岡　えり奈\n本田　敦士\n松尾　富美加\n宮澤　拡希"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00006","vi":"Trưởng nhóm bối cảnh\n岩月　ちゑ\n\nNhóm bối cảnh\n横山　初美\n古川　絵梨\n中村　新\n山口　真史\n山中　さやか\n寺田　美穂\n\n香月　秀教\n松尾　富美加"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00007","vi":"Lập trình chính\n朝野　友美"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00008","vi":"Lập trình\n池田　宏徳\n坂元　宏知\n中川　一真\n山崎　大輔\n藤原　南\n中山　亮太\n\n鎌田　現\n坂口　茉美\n梶原　知行\n楠原　健作"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00009","vi":"Sản xuất âm thanh\n山田　一法\n\nThiết kế âm thanh\n畑添　美菜\n\nHiệu ứng\n畑添　美菜\n山田　航太郎\n吉野　克則\n山田　一法"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00010","vi":"Âm nhạc\n畑添　美菜\n梅垣　ルナ\n山田　一法\n\nMastering\n川上　領"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00011","vi":"Đạo diễn thu âm\n山田　一法\n\nStudio thu âm\nAll Blue\n\nPhối âm\n岩城　裕也"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00012","vi":"Kịch bản\n河内　厚典"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00013","vi":"Đặc biệt cảm ơn\n高嶋　一士\n鈴木　雅也\n伊藤　良太\n伊東　大典\n\nT’s Factory\n\nInti Creates\nToàn thể nhân viên"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00014","vi":"Nhà sản xuất\n會津　卓也\n河内　厚典"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00015","vi":"Giọng hiệu ứng\n子安　武人"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00016","vi":"Thiết kế\nKodomo no Yakata Co., Ltd.\n和三　朋宏\n山崎　康裕"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00017","vi":"Sản xuất website chính thức\nPhenisys Co., Ltd.\nNhà thiết kế\n三戸　千弘\n\nĐạo diễn\n木村　涼子\n上山　昌俊"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00018","vi":"Sản xuất phim mở đầu\nCresco Motion Design\n小佐畑　和\n河村　雅美\n山口　裕美\n及川　愛美"}
+{"id":"FFF-JPN::/data/Text/StaffRoll/StaffRollText.btxt#00019","vi":"Ca khúc mở đầu\n«Happy Parade»\nSáng tác: Hige Driver\n\nTOKYO LOGIC Ltd.\n村田　裕作"}
