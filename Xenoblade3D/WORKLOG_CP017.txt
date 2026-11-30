@@ -1,0 +1,14 @@
+XENOBLADE CHRONICLES 3D USA — CLOUD_CP017 — 30/11/2026
+Nhánh xenoblade-3d, tiếp sau CP016 (a8335f78340f79615a56a0a549c8acdfe3f5727b).
+Hoàn tất batch 0132–0145: 758 ID (EDITED 755, KEEP 3, NEEDS_CONTEXT 0).
+0501f 376 mục, 0501m 6 mục, 0501p 376 mục. 375 biến thể khớp chính xác cả hai nguồn; 1 biến thể đã có câu biên tập đúng, giữ nguyên sau đối chiếu. 383 mục rà trực tiếp (gồm 1 biến thể).
+Native English paging: 114 mục, tính cả biến thể. Không đổi các mã ngoài phân trang cho phép.
+Validator gốc: 14/14 TEXT_STRUCTURE_PASS_ONLY. SHA256 nguồn: 519/519. 121 file kết quả cũ có sẵn đều khớp checkpoint, khóa của tất cả 131 batch cũ được đối chiếu từ manifest, không có trùng ID. 9.506 mục khóa nguyên vẹn.
+Tiến độ: 16892/36876 (45.81%); đã giải quyết 16891; còn 19984 ID chưa rà. SB 12896/24067; caption 3993/3993; BDAT 3/8816.
+- 0501f (376), 0501m (6), 0501p (376): 375 biến thể khớp cả hai nguồn, 1 biến thể đã trùng câu đã biên tập.
+- Khôi phục lời kể Zel/Oleksiy, Galvin/Rozeal/Ricoth/Scarlen và các điều kiện nhiệm vụ Zazadan, Kacha, Bokoko. Không đổi nhánh lựa chọn.
+- Giữ Lễ Thành Niên, Ấn Trưởng Thành, Vệ Binh Hoàng Gia, Pháo Đài Tha Hương, Đầm Hắc Ám, Hồ Phát Sáng, Sảnh Khải Huyền theo ngữ cảnh SB; đối chiếu BDAT có Adulthood Emblem và Lễ-Thành-Niên, chờ rà nhất quán cuối kỳ.
+- Tạm dùng Bộ Lưu Trữ cho Ministry of Records. Tên Ancient Emblem giữ như bản cũ. Địa danh Barren Moor giữ nguyên.
+- Dorothy vẫn cần metadata; chưa kiểm tra font 292px/3 dòng, ảnh, binary, runtime.
+Batch kế tiếp: 0146 — 0601e1.sb (36 mục), đã hoàn thành 145/496 batch; còn 351 batch.
+ZIP là delta CP017; giữ toàn bộ các CP trước và snapshot gốc khi tích hợp. Không sửa manifest, không dùng Gemma, không dựng patch.
