@@ -1,0 +1,14 @@
+XENOBLADE CHRONICLES 3D USA — CLOUD_CP020 — 30/11/2026
+Nhánh xenoblade-3d, tiếp sau CP019 (06bb8611dd0307769e536f5365bded916a4b3a73).
+Hoàn tất batch 0164–0172: 710 ID (EDITED 708, KEEP 2, NEEDS_CONTEXT 0).
+Tất cả 710 mục rà trực tiếp; không tự động sao chép. Native English paging: 173 mục.
+Validator gốc: 9/9 TEXT_STRUCTURE_PASS_ONLY. SHA256 nguồn: 519/519. 153 file kết quả cũ có sẵn khớp checkpoint; các khóa của 163 batch trước đối chiếu manifest, 9506 mục khóa nguyên vẹn, không trùng ID.
+Tiến độ: 18481/36876 (50.12%); giải quyết 18480; còn 18395 chưa rà. SB 14485/24067; caption 3993/3993; BDAT 3/8816.
+- 0701c4am: 127 mục. Khôi phục kho lương thực, mâu thuẫn bác sĩ Medi/Yusa, kỹ thuật trám răng, bốn Vang Milk Teeth, các tế đàn ở Chân Bionis; giữ giọng riêng của Nopon.
+- 0701c4pm: 79 mục. Khôi phục lời hát của Tati và tám món Humming/Rumble (bốn mỗi loại), một Hode Camouflage làm chăn; chuyển ca từ sang vần Việt và giữ nội dung. Giữ 0,37 gram và 12 bữa/ngày.
+- 0701c5am: 227 mục. Rasha là dì pon của Cherri; khôi phục sự hy sinh của mẹ Cherri, mảnh vải, vị trí Mỏ Tinh Thể Ether ở Biển Eryth, Filtered Water, việc diệt Makna Eluca. Pipiki và Hiền Triết Nopon, ba Time Mushroom ở tầng 1/4/7, hai nhánh Jollyade, 360G và tổng 448G; đối chiếu BDAT MNU_qt0701.
+- 0701c5pm: 177 mục. Khôi phục Kofuko và Pokapoka (sửa tên bị nhầm), hai kết cục Jollyade (Bitter Kiwis/Walnut Grapes), răng/vị giác, Monster Egg giao cho Gadada, các lời thoại Dedeba/Bana và địa chỉ đường tới Thác Sạch. Giữ lựa chọn di cư nguyên bản.
+- 0701c6am batch 0172: 100 mục. Cherri nhận mảnh vải của mẹ và tha thứ cho dì pon; bỏ tham chiếu Ishin Ashina ngoài lore, giữ cặp câu nói đảo nghĩa cố ý; khôi phục bốn lời khuyên chiến binh riêng biệt, ngọc phấn hoa bốn màu, cơ chế ngọc/đuốc, Biter và Breezy Zolos.
+- Dùng các bạn cho lời gọi friends của nhiều NPC Nopon, giữ tôi/quý vị trong cảnh Rasha theo nguồn. Giữ Tati, Kuriko/Kuriku theo từng dòng nguồn (cần rà biến thể tên), Hố Nước Eks theo BDAT, Thác Sạch và Cổng Cây Xoắn theo thoại cũ, chờ đối chiếu tên map; Red Pollen Orbs là tên vật phẩm, ngọc phấn hoa đỏ trong lời kể. Cần thống nhất các thuật ngữ này cuối kỳ. Ca từ mới cần test nhịp/fit font. Dorothy vẫn cần metadata. Chưa đo font 292px/3 dòng, chưa kiểm tra texture/binary/runtime.
+Batch kế tiếp: 0173 — 0701c6am.sb (100 mục); hoàn thành 172/496 batch, còn 324 batch.
+ZIP là delta CP020, cần giữ các CP trước và snapshot gốc. Không sửa manifest, không dùng Gemma, không dựng patch.
