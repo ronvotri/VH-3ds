@@ -1,3 +1,20 @@
+XENOBLADE CHRONICLES 3D USA — CLOUD_CP019 — 30/11/2026
+Nhánh xenoblade-3d, tiếp sau CP018 (01022500009175e0c88ad83802da1dc714e21760).
+Hoàn tất batch 0158–0163: 384 ID (EDITED 381, KEEP 3, NEEDS_CONTEXT 0).
+0701c1am/pm: 185 mục; 0701c2am/pm: 59 mục; 0701c3am/pm: 140 mục. Tất cả 384 mục rà trực tiếp.
+Native English paging: 95 mục; chỉ đổi phân trang theo quy tắc cho phép.
+Validator gốc: 6/6 TEXT_STRUCTURE_PASS_ONLY. SHA256 nguồn: 519/519. 147 file kết quả cũ có sẵn khớp checkpoint. Khóa 157 batch cũ đối chiếu manifest, 9.506 mục khóa nguyên vẹn, không trùng ID.
+Tiến độ: 17771/36876 (48.19%); đã giải quyết 17770; còn 19105 mục chưa rà. SB 13775/24067; caption 3993/3993; BDAT 3/8816.
+- 0701c1am: 90 mục, khôi phục lời thoại Deki–Kokora, gia đình Baroba/Piko/Popipo, giấc mơ của bé pon, lời đồn Dunga và Dinobeast; sửa phủ định về sâu Makna, bà pon/grannypon và quan hệ họ hàng. Tạm dịch câu thần chú thành "Úm ba la, xì xà xì xồ".
+- 0701c1pm: 95 mục, khôi phục các nhánh nhiệm vụ Nelo, Aora Telethia, sửa bộ điều khiển lò luyện ether, số lượng 5 Refined Part Ms + 5 New Cylinder, 10 Refined Part Ls + 2 Frost Glass; đối chiếu BDAT 406/407, giữ tên Cung Điện Whitewing và Sảnh Khải Huyền.
+- 0701c2am/pm: 59 mục, khôi phục chuỗi Deki–Ababa (5 Colony Wisp, dịch tiết Makna Eluca), Pure Cherries, việc huấn luyện và Laeklit; chuyển chơi chữ beginning/bug-in-thing thành "kể lại từ đầu/đầu bọ"; cần QA nhịp thoại.
+- 0701c3am: 71 mục, khôi phục nhiệm vụ Norara và câu chuyện kỷ vật của Cian, đúng nơi chôn cạnh đài phun nước nhỏ gần Đài Phun Nước Hy Vọng (BDAT 409); giữ lựa chọn di cư Thuộc Địa 6.
+- 0701c3pm: 69 mục, giữ hai kết cục Dabidabi–Adidi, vật phẩm Enlarging Seaweed và Ekidno Jaw Gristle, Bagrus Nebula xuất hiện khi rất nóng; giữ nguyên nhãn lựa chọn và tên vật phẩm.
+- Tạm gọi Hidden Machina Village là ngôi làng bí mật của người Machina (cần thống nhất tên địa danh cuối kỳ); giữ Làng Frontier. Kiểm tra cách gọi cháu họ/em họ trong gia đình Baroba khi có metadata; không sửa các mục cũ. Dorothy vẫn cần metadata. Chưa đo font 292px/3 dòng, chưa kiểm tra ảnh, binary, runtime.
+Batch kế tiếp: 0164 — 0701c4am.sb (100 mục); hoàn thành 163/496 batch, còn 333 batch.
+ZIP là delta CP019, cần giữ các CP trước và snapshot gốc. Không sửa manifest, không dùng Gemma, không dựng patch.
+
+=== LỊCH SỬ CLOUD_CP018 ===
 XENOBLADE CHRONICLES 3D USA — CLOUD_CP018 — 30/11/2026
 Nhánh xenoblade-3d, tiếp sau CP017 (6f2111151a005f6cfaefe941d387e6c16a843dae).
 Hoàn tất batch 0146–0157: 495 ID (EDITED 488, KEEP 7, NEEDS_CONTEXT 0).
