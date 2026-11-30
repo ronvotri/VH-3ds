@@ -1,3 +1,18 @@
+XENOBLADE CHRONICLES 3D USA — CLOUD_CP023 — 30/11/2026
+Nhánh xenoblade-3d, tiếp sau CP022 (8789cd82b714a57e73bd57fe13c84007dfe83746).
+Hoàn tất batch 0183–0192: 619 ID (EDITED 615, KEEP 4, NEEDS_CONTEXT 0).
+Tất cả 619 mục rà trực tiếp; không tự động sao chép. Native English paging: 88 mục.
+Validator gốc: 10/10 TEXT_STRUCTURE_PASS_ONLY. SHA256 nguồn: 519/519. 172 file kết quả cũ có sẵn khớp checkpoint; các khóa của 182 batch trước đối chiếu manifest, 9506 mục khóa nguyên vẹn, không trùng ID.
+Tiến độ: 19921/36876 (54.02%); giải quyết 19920; còn 16955 chưa rà. SB 15925/24067; caption 3993/3993; BDAT 3/8816.
+- 0183–0185 (271 mục): hoàn tất nhóm NPC ban ngày 0701c8; phục hồi cách xem giờ bằng Time Mushroom, quy tắc cưỡi Pterix, nhảy cầu, nhà hàng Hoko, truyền thuyết Nopon, nhiệm vụ Lalapa, các nhánh tình cảm của Pepa và Leku. Giữ tên vật phẩm Delicious Vang Tails đúng BDAT MNU_qt0701:356:info_succ_A1 và Enigma Lotuses/Happy Rabbits/Love Cranes theo nguồn.
+- 0186–0187 (137 mục): hoàn tất nhóm ban đêm 0701c8; khôi phục sự tích cánh Nopon, thiết bị dịch chuyển, 3 Upa Ember, 4 Ash Foxes theo BDAT MNU_qt0701:453:info_prog, hai kết cục Dabidabi–Adidi, lời Berryjammy về việc bị bắt nạt. Sửa nhãn Mới tới Thuộc Địa 6 thành Mời tới Thuộc Địa 6, giữ nguyên tag và thứ tự lựa chọn.
+- 0188–0189 (81 mục): Shulk–Riki và Fiora–Sharla; khôi phục mô tả phát sáng và tỏa nhiệt của ngọc phấn hoa, kỹ thuật ống bễ và dầu bôi trơn, tâm sự Shulk về Fiora, lời Sharla trêu Fiora và Reyn; bỏ đoạn thơ ngoài nguyên bản ở 0701e2.sb:91 bằng template native_english. Giữ tôi/cô trong cảnh Fiora–Sharla.
+- 0190–0192 (130 mục): Dunban–Riki, Dunban–Melia, Melia–Riki. Khôi phục quan niệm của Dunban về chiến tranh, nỗi lo của Riki khi xa gia đình, lời Melia về bổn phận hoàng gia và bốn đồng đội đã khuất. Giữ biệt danh Dundun và Melly; tiết chế hài hước ở cảnh tưởng niệm.
+- Thuật ngữ: dùng nhảy tõm cho kerplunge, ván nhảy cầu, Xưởng Ngọc cho Pollen Works, Người Kiểm Soát cho Auditor và Ngoan Nào cho Behave như các batch trước; cần đối chiếu tên hiển thị BDAT cuối kỳ. 17 mục lựa chọn giữ nguyên cấu trúc. 12 span dài ngắt dòng theo mạch câu, chưa đo font thật. Dorothy vẫn cần metadata. Chưa xác minh font 292px/3 dòng, texture, binary hoặc runtime.
+Batch kế tiếp: 0193 — 0701f.sb (100 mục); hoàn thành 192/496 batch, còn 304 batch.
+ZIP là delta CP023, cần giữ các CP trước và snapshot gốc. Không sửa manifest, không dùng Gemma, không dựng patch.
+
+=== LỊCH SỬ CLOUD_CP022 ===
 XENOBLADE CHRONICLES 3D USA — CLOUD_CP022 — 30/11/2026
 Nhánh xenoblade-3d, tiếp sau CP021 (af22f9c3b4e02938d6a0afe83b3e9b592cf5e8d2).
 Hoàn tất batch 0178–0182: 443 ID (EDITED 442, KEEP 1, NEEDS_CONTEXT 0).
