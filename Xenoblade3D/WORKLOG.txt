@@ -526,3 +526,15 @@ QA LOCAL CÒN LẠI
 - Validator chỉ kiểm tra cấu trúc. Chưa đo font 292px, tối đa 3 dòng/trang; chưa kiểm tra runtime, chưa dựng SB/BDAT/REV, font, fsize.dat. Không có ROM, CIA, texture thật hoặc build env.
 - IMAGE_REVIEW_QUEUE.json gồm 736 texture có kết quả OCR trong danh mục 2.921 texture, 241 tài nguyên; chỉ là ứng viên cần ảnh gốc, không phải danh sách lỗi tiếng Anh đã xác nhận. Ưu tiên tutorial c_ttrl/r_ttrl, common, mainmenu, artslist, passiveskill, partystate, qstwin. 2.185 texture OCR trống cũng chưa được xác minh hình ảnh. Cần ảnh gốc trước khi rà.
 - Không sửa binary, không dùng Gemma, không sao chép dữ liệu Switch.
+
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP027 | 30/11/2026
+Tiếp từ CLOUD_CP026: commit 72ab0a73d3a10a1f706291ff5d07391bc452c673
+BATCH 0231 (1101c1am.sb): 100; {'EDITED': 100}; native_english 19; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0232 (1101c1am.sb): 100; {'EDITED': 100}; native_english 24; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0233 (1101c1am.sb): 25; {'EDITED': 25}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 225 mục; {'EDITED': 225}; 44 native_english.
+Tổng rà 21686/36876; giải quyết 21685; còn 15190; SB 17690/24067; 233/496 batch.
+- Hoàn thành 1101c1am, batch 0231–0233; khôi phục nội dung thiếu và sửa sai nghĩa, gồm phủ định pháo hoa, lý do thám hiểm, kính viễn vọng, lương thực dự trữ, nước không đóng băng và kỹ thuật Phá Thế/Đánh Ngã/Choáng.
+- Giữ ngôi xưng và sắc thái; Piko tự xưng tên, trẻ em xưng em khi nguồn có, không pha trò trong lời thương tiếc Hoàng Đế. Tạm thống nhất Trữ Đế/người kế vị và Quan Nhiếp Chính theo mẫu locked; Làng Frontier, Bãi Biển Anu, Lăng Mộ High Entia, Đảo Miên Long, Art, ether. Không sửa locked.
+- 519/519 hash nguồn và 12/12 hash kết quả CP026 trong ZIP khớp; không có khóa trùng giữa nguồn đã rà và batch mới. Chưa kiểm tra font, texture, binary hay runtime; Dorothy còn NEEDS_CONTEXT.
+TIẾP THEO: batches/0234_sb_1101c1pm_01.jsonl; 100 mục.
