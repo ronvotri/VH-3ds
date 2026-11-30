@@ -1,0 +1,26 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP033 | 30/11/2026
+Tiếp từ CLOUD_CP032: commit 4fa7e2fb5ecda20afc16fd4bf5596c78d739623a
+BATCH 0291 (1401e1.sb): 42; {'EDITED': 41, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0292 (1401e2.sb): 59; {'EDITED': 59}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0293 (1401e3.sb): 48; {'EDITED': 47, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0294 (1401f.sb): 10; {'EDITED': 10}; native_english 5; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0295 (1401p.sb): 10; {'EDITED': 10}; native_english 5; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0296 (1501e1.sb): 46; {'EDITED': 45, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0297 (1501e2.sb): 45; {'EDITED': 44, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0298 (1501m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0299 (1601c1am.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 31; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0300 (1601c1am.sb): 76; {'EDITED': 76}; native_english 21; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0301 (1601c1pm.sb): 100; {'EDITED': 100}; native_english 36; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0302 (1601c1pm.sb): 96; {'EDITED': 94, 'KEEP': 2}; native_english 35; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0303 (1601e1.sb): 59; {'EDITED': 59}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0304 (1601e2.sb): 54; {'EDITED': 53, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0305 (1601e3.sb): 52; {'EDITED': 51, 'KEEP': 1}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0306 (1601e4.sb): 56; {'EDITED': 55, 'KEEP': 1}; native_english 3; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0307 (1601e5.sb): 50; {'EDITED': 50}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0308 (1601f.sb): 100; {'EDITED': 98, 'KEEP': 2}; native_english 7; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 1004 mục; {'EDITED': 992, 'KEEP': 12}; 144 native_english; 10 exact-source reuse.
+Tổng rà 25780/36876; giải quyết 25779; còn 11096; SB 21784/24067; 308/496 batch.
+- Hoàn thành 18 batch 0291–0308: các cuộc Tâm Sự tại Núi Valak và Tay Rời, NPC Tay Rời và Linada. Rà trực tiếp 994 mục, đồng bộ 10 biến thể có source_vi và english_reference trùng tuyệt đối. Khôi phục thông tin bị mất, giữ cấu trúc lựa chọn, mã nhánh, biến và thuật ngữ theo bản hiện hành.
+- Rà các tuyến Dunban–Reyn/Sharla/Melia, Fiora–Shulk/Dunban/Sharla/Melia, Riki–Melia, Karlos–Natalia, Eiz, Orkatix, Kazat, Qofaria, Mixik và lời thoại liên quan Egil. Tạm giữ Tay Rời, Bãi Biển Số 5, Đồng Mechonis, Nhà Máy Trung Tâm, Hệ Thống Xả Ether, Di Tích Ống Năng Lượng, Trận Chiến Thung Lũng Kiếm; cần đối chiếu BDAT. Giữ tên vật phẩm/Art theo quy ước hiện hành. Bỏ nội dung chèn ngoài nguyên tác ở các đoạn Tâm Sự.
+- 519 SHA256 nguồn và 33 file kết quả CP032 khớp; không trùng key với các batch trước hoặc 9.506 mục khóa. 18 validator PASS xác nhận cấu trúc, chưa kiểm thử font, texture, binary hay runtime. Dorothy vẫn chờ metadata speaker/listener.
+TIẾP THEO: batches/0309_sb_1601f_02.jsonl; 100 mục.
