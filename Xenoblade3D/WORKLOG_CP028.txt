@@ -1,0 +1,12 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP028 | 30/11/2026
+Tiếp từ CLOUD_CP027: commit 1c26245d3f09b534018a07205b05581db814cd29
+BATCH 0234 (1101c1pm.sb): 100; {'EDITED': 100}; native_english 50; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0235 (1101c1pm.sb): 7; {'EDITED': 7}; native_english 3; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0236 (1101c2am.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 50; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0237 (1101c2am.sb): 71; {'EDITED': 71}; native_english 36; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 278 mục; {'EDITED': 277, 'KEEP': 1}; 139 native_english.
+Tổng rà 21964/36876; giải quyết 21963; còn 14912; SB 17968/24067; 237/496 batch.
+- Hoàn thành 1101c1pm và 1101c2am, batch 0234–0237. Hai nhóm không phải bản sao nguyên văn của nhóm CP027; biên tập trực tiếp toàn bộ. Khôi phục phân trang thiếu; sửa phủ định sai về đầu bếp, người Homs ở Alcamoth, hoạt động Mechon, quan hệ chị/em, cơ chế ngọc và Art, nội dung lời đồn và các nhánh tình cảm Scarlen–Rozeal–Ricoth.
+- Giữ Trữ Đế, Quan Nhiếp Chính, quân Hoàng Gia, Đảo Cầm Tù (đã đối chiếu locked), Biển Eryth, Art, ether, aggro; tạm giữ San Hô Cạn 10 theo snapshot, Bộ Văn Khố/Bộ Nghiên Cứu, Khu Vực Bí Mật, Nhiệt/Siêu Nhiệt và cylinder. Dorothy vẫn cần xác minh, Phá Thế/Đánh Ngã/Choáng vs Topple còn cần rà toàn cục. Không sửa mục đã khóa.
+- 519/519 hash nguồn, 3/3 hash kết quả CP027 khớp. Kiểm tra tập key của 233 batch cũ và 9506 mục locked không trùng 278 key mới. Validator chỉ PASS cấu trúc; chưa kiểm tra font, texture, binary, runtime.
+TIẾP THEO: batches/0238_sb_1101c2pm_01.jsonl; 100 mục.
