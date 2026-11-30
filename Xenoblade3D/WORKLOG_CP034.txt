@@ -1,0 +1,36 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP034 | 30/11/2026
+Tiếp từ CLOUD_CP033: commit 06761e7506a2abb72d139e533ab10ece3e316a12
+BATCH 0309 (1601f.sb): 100; {'KEEP': 1, 'EDITED': 99}; native_english 16; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0310 (1601f.sb): 100; {'EDITED': 100}; native_english 8; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0311 (1601f.sb): 90; {'EDITED': 89, 'KEEP': 1}; native_english 13; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0312 (1601m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0313 (1601m2.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0314 (1601m3.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0315 (1601m4.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0316 (1601m5.sb): 1; {'EDITED': 1}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0317 (1601p.sb): 100; {'EDITED': 97, 'KEEP': 3}; native_english 8; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0318 (1601p.sb): 100; {'EDITED': 99, 'KEEP': 1}; native_english 14; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0319 (1601p.sb): 100; {'EDITED': 100}; native_english 10; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0320 (1601p.sb): 90; {'EDITED': 90}; native_english 13; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0321 (1701e1.sb): 50; {'EDITED': 49, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0322 (1701e2.sb): 53; {'EDITED': 52, 'KEEP': 1}; native_english 3; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0323 (1701f.sb): 42; {'EDITED': 42}; native_english 15; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0324 (1701m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0325 (1701m2.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0326 (1701m3.sb): 1; {'EDITED': 1}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0327 (1701m4.sb): 1; {'EDITED': 1}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0328 (1701m5.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0329 (1701p.sb): 42; {'EDITED': 42}; native_english 17; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0330 (1901e1.sb): 52; {'EDITED': 51, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0331 (1901e2.sb): 54; {'EDITED': 53, 'KEEP': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0332 (1901f.sb): 45; {'EDITED': 45}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0333 (1901m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0334 (1901m2.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0335 (1901m3.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0336 (1901p.sb): 6; {'EDITED': 6}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 1037 mục; {'KEEP': 10, 'EDITED': 1027}; 120 native_english; 430 exact-source reuse.
+Tổng rà 26817/36876; giải quyết 26816; còn 10059; SB 22821/24067; 336/496 batch.
+- Hoàn thành 28 batch 0309–0336: nhóm thoại Tay Rời, Đồng Mechonis, Agniratha, nhiệm vụ thu thập và Tâm Sự. Rà trực tiếp 607 mục; 430 mục biến thể có source_vi và english_reference trùng tuyệt đối, tái sử dụng kết quả đã kiểm tra cấu trúc. Không thay đổi mã nhánh, biến hoặc các mục đã khóa.
+- Sửa các tuyến Rakzet, Rizaka, Voltak, Orkatix, Zarkort, Bozatrox, lời thoại về Egil; các thông báo thiết bị đầu cuối Agniratha và mô tả các mẫu Replica Monado. Khôi phục nội dung bị lược, chỉnh sai nghĩa, giữ cách xưng hô và tên vật phẩm/quái/Art theo quy ước hiện hành. Tạm dùng Đồng Mechonis, Khu Machina, Đầu Ngón Tay Xa, Quận Tư Pháp, Cột Trụ, Vách Ngăn Xoay; cần đối chiếu BDAT.
+- 519 SHA256 nguồn và 18 file kết quả CP033 khớp; kiểm tra không trùng key với 308 batch trước hoặc 9.506 mục khóa. 28 validator PASS chỉ xác nhận cấu trúc; chưa kiểm thử font, ảnh, binary hoặc runtime. Dorothy vẫn chờ metadata người nói/nghe.
+TIẾP THEO: batches/0337_sb_2001f_01.jsonl; 32 mục.
