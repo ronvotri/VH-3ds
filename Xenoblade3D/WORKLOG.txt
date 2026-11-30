@@ -1,3 +1,28 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP026 | 30/11/2026
+Tiếp từ CLOUD_CP025: commit b7a97ccb5dd94cc3233373abaa990e67580e828c
+BATCH 0219 (1001f.sb): 100; {'EDITED': 98, 'KEEP': 2}; native_english 21; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0220 (1001f.sb): 100; {'EDITED': 100}; native_english 37; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0221 (1001f.sb): 100; {'EDITED': 100}; native_english 33; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0222 (1001f.sb): 25; {'EDITED': 23, 'KEEP': 2}; native_english 8; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0223 (1001m1.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0224 (1001m2.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0225 (1001m3.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0226 (1001m4.sb): 1; {'EDITED': 1}; native_english 0; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0227 (1001p.sb): 100; {'EDITED': 98, 'KEEP': 2}; native_english 21; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0228 (1001p.sb): 100; {'EDITED': 100}; native_english 37; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0229 (1001p.sb): 100; {'EDITED': 100}; native_english 34; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0230 (1001p.sb): 25; {'EDITED': 25}; native_english 8; TEXT_STRUCTURE_PASS_ONLY.
+Đợt này: 654 mục; {'EDITED': 648, 'KEEP': 6}; 199 native_english; 4 mục lựa chọn; 332 rà riêng và 322 biến thể trùng khớp.
+SHA256 nguồn 519/519; 208 file kết quả cũ có sẵn khớp checkpoint; 9506 mục khóa không bị ghi đè; không trùng khóa trong 230 batch.
+Tổng rà 21461/36876; giải quyết 21460; còn 15415; SB 17465/24067; 230/496 batch; còn 266.
+
+- Hoàn thành 1001f/p và 1001m1–m4. 322 mục biến thể trùng cả source_vi lẫn english_reference; 3 mục biến thể rà riêng (235 lựa chọn mời đến Thuộc Địa 6; 292 Huh?!; 387 bổ sung trang còn thiếu về Shalen). Bảo toàn từng key/hash riêng, không gộp ID.
+- Khôi phục điều kiện bảo vệ hải đăng ban đêm, bốn ngọn đèn, vị trí hạ Flabbergasted Jerome ở tầng dưới San Hô Cạn 5 và sức kháng vật lý, hai Marine Marble, ba Luxury Hode Wood, sáu Sturdy Armour. Giữ tên vật phẩm tiếng Anh, đối chiếu BDAT. Sửa lời Jarack về tua-bin gió, nghiên cứu Thần Chiến Tranh của Talia, giải cứu Teelan và mạch Lesunia–Arielle.
+- Tạm dùng Cổng Chính, San Hô Cạn 5, Đảo Phong Ấn Chính (theo mục nhiệm vụ BDAT 1001), Bãi Biển Anu (BDAT cũ ghi Anue), Bãi Biển Kromar, Nhà Máy Ether, Hải Đăng Syrath, Suối Nguồn Vĩnh Cửu. Rà thống nhất địa danh, Ether Plant/ether planter, ống chứa ether cuối kỳ; không sửa locked. Giữ Melia trang trọng; Teelan xưng cháu khi trò chuyện với nhóm, Lesunia–bạn dùng tớ ở lời tự nhủ; các NPC còn lại xưng tôi/quý vị theo nguồn và ngữ cảnh.
+- CP025 được kiểm tra lại 8 validator, ZIP và hash; đồng bộ thành công b7a97ccb5dd94cc3233373abaa990e67580e828c trước CP026. Dorothy vẫn chờ metadata speaker/listener. Chưa kiểm thử font 292px/3 dòng, texture, binary, runtime; không sửa snapshot, manifest, font hay build.
+TIẾP THEO: batches/0231_sb_1101c1am_01.jsonl; 100 mục.
+
+=== LỊCH SỬ CLOUD_CP025 ===
 XENOBLADE CHRONICLES 3D USA | CLOUD_CP025 | 30/11/2026
 Tiếp từ CLOUD_CP024: commit c255466fb7722e1f72c96150227a743a42d6e46d
 BATCH 0211 (0901e1.sb): 49; {'EDITED': 47, 'KEEP': 2}; native_english 1; TEXT_STRUCTURE_PASS_ONLY.
