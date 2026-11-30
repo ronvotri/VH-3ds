@@ -1,0 +1,25 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP037 | 01/12/2026
+Tiếp từ CLOUD_CP036: commit 904cc93dcdc3b4c1623e612a9fd714d862a0381d
+
+Đã rà 1026 mục BDAT, 14 batch. {'KEEP': 703, 'EDITED': 323}.
+BATCH 0395 (common/en/bdat_common/pc_arts.json): 100; {'KEEP': 74, 'EDITED': 26}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0396 (common/en/bdat_common/pc_arts.json): 52; {'KEEP': 44, 'EDITED': 8}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0397 (common/en/bdat_common/pctalk_01.json): 42; {'EDITED': 28, 'KEEP': 14}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0398 (common/en/bdat_menu_arts/MNU_arts.json): 100; {'KEEP': 66, 'EDITED': 34}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0399 (common/en/bdat_menu_arts/MNU_arts.json): 43; {'KEEP': 28, 'EDITED': 15}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0400 (common/en/bdat_menu_kzn/JNL_kizunalist.json): 1; {'KEEP': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0401 (common/en/bdat_menu_mes/MNU_buff.json): 67; {'KEEP': 45, 'EDITED': 22}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0402 (common/en/bdat_menu_mes/MNU_skill.json): 97; {'EDITED': 23, 'KEEP': 74}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0403 (common/en/bdat_menu_psv/MNU_PSlink.json): 40; {'KEEP': 36, 'EDITED': 4}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0404 (common/en/bdat_menu_psv/MNU_PSskil.json): 100; {'KEEP': 80, 'EDITED': 20}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0405 (common/en/bdat_menu_psv/MNU_PSskil.json): 100; {'KEEP': 83, 'EDITED': 17}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0406 (common/en/bdat_menu_slog/MNU_scenario.json): 100; {'EDITED': 49, 'KEEP': 51}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0407 (common/en/bdat_menu_slog/MNU_scenario.json): 84; {'KEEP': 41, 'EDITED': 43}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0408 (common/en/bdat_qs0101/MNU_qt0101.json): 100; {'EDITED': 34, 'KEEP': 66}; TEXT_STRUCTURE_PASS_ONLY.
+
+- Rà trực tiếp BDAT 0395–0408: mô tả Art, lời thoại nhận/trả nhiệm vụ, hiệu ứng, ngọc, đặc tính, kỹ năng bị động, nhật ký cốt truyện và nhiệm vụ Thuộc Địa 9. Giữ tên Art/vật phẩm tiếng Anh theo nguồn và giữ nguyên các tag điều khiển.
+- Sửa sai nghĩa gameplay: Cool Off rút ngắn thời gian, Tension là khí thế, Spike là Phản Kích (không phải đòn đâm), counter-attack là phản công (không phải đánh 2 lần), tăng nhanh nhẹn khi không mặc giáp (không phải tăng aggro), mô tả đánh trúng và giới hạn phạm vi. Sửa ghi chú người dịch lẫn vào tooltip Unbeatable.
+- Sửa nhật ký cốt truyện thiếu chỉ dẫn (thang nâng Tượng Sororal hỏng, leo dây thường xuân Hồ Vilia, nói chuyện Miqol, đường đi lên Đồng Mechonis); sửa tên/quan hệ và các mục còn tiếng Anh không phải tên riêng. Một số địa danh vẫn cần đối chiếu nhãn bản đồ; không sửa mục khóa.
+- 519 checksum nguồn và 30 checksum CP036 khớp. 14 validator batch mới đạt TEXT_STRUCTURE_PASS_ONLY; không kiểm tra font, ảnh, texture, binary, runtime. Giữ các NEEDS_CONTEXT trước đây (Dorothy và Dregs/Impurity). KEEP là đã rà nhưng không sửa; không đếm là câu dịch mới.
+
+TIẾP THEO: batches/0409_bdat_MNU_qt0101_02.jsonl; 100 mục. Còn 6734 mục BDAT chưa rà; 88 batch. ZIP này là delta CP037.
