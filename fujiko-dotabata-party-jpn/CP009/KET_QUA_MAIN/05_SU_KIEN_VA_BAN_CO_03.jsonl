@@ -1,0 +1,57 @@
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEShopText.btxt#00003","vi":"Bạn sẽ rời cửa hàng mà không mua gì.\nBạn có chắc không?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEShopText.btxt#00004","vi":"Vào cửa hàng"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEShopText.btxt#00005","vi":"Thôi"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGESnatchText.btxt#00000","vi":"Bạn muốn cướp đồng đội của ai?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGEtcCtrl.btxt#00000","vi":"Lưu game hả?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGETradeAbilityText.btxt#00000","vi":"Hãy chọn người chơi\nmuốn trao đổi đồng đội."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo01Text.btxt#00000","vi":"Trong lượt của mình, bạn được tung\nxúc xắc một lần.\nTiến theo số nút tung được\nvà nhận hiệu ứng của ô dừng chân.\nMột số ô chỉ cần đi qua\ncũng có hiệu ứng."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo02Text.btxt#00000","vi":"Dừng hoặc đi qua ô Đồng đội\nđể nhận đồng đội.\nMỗi đồng đội có năng lực riêng,\nchỉ dùng được một lần.\nThứ hạng được quyết định\ntheo số đồng đội thu thập được."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo03Text.btxt#00000","vi":"Đồng đội có khung phát sáng\nlà đồng đội lấp lánh.\nThu thập 4 loại đồng đội lấp lánh\ncó cùng biểu tượng bộ truyện\nđể nhận vật phẩm đặc biệt\ngiúp lật kèo."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo04Text.btxt#00000","vi":"Mỗi đồng đội lấp lánh tăng\ngiới hạn số nút xúc xắc thêm 1.\nTăng tối đa 8,\nkhi đó xúc xắc\ncó thể ra từ 1–16."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo05Text.btxt#00000","vi":"Nếu có đồng đội sở hữu năng lực\nHỗ trợ, đồng đội tương ứng\nsẽ được tăng sức mạnh.\nNăng lực Phản đòn vô hiệu hóa\nsức mạnh đồng đội\ndo người chơi khác sử dụng."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo06Text.btxt#00000","vi":"Chọn 1 người chơi khác\nđể đấu Bắn Pháo không khí.\nNgười chiến thắng\nsẽ cướp 1 đồng đội\ncủa người thua."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo07Text.btxt#00000","vi":"Một số ô có hiệu ứng\nngay khi đi qua.\nNếu dừng đúng ô đó,\nbạn sẽ nhận thưởng dừng đúng ô\nvới hiệu ứng tốt hơn bình thường."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo08Text.btxt#00000","vi":"Dùng điểm F\nđể mua vật phẩm.\nMỗi lần chỉ được mua\ntối đa 1 vật phẩm.\nDừng đúng ô Cửa hàng\nsẽ được giảm giá một nửa."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo09Text.btxt#00000","vi":"Dùng điểm F\nđể được giới thiệu đồng đội.\nCó thể giới thiệu liên tiếp tối đa 3 lần,\nnhưng sẽ tốn nhiều điểm hơn.\nDừng đúng ô Kết bạn\nsẽ được giảm giá một nửa."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo10Text.btxt#00000","vi":"Khi đạt số đồng đội nhất định,\nDobinson và Roboat xuất hiện\nđể cải tiến cỗ máy cho bạn.\nBạn cũng được nhận\n5 điểm F chúc mừng."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo11Text.btxt#00000","vi":"Khi cả 4 người chơi\nkết thúc hành động,\nminigame sẽ bắt đầu.\nCả 4 người cùng chơi minigame.\nChơi càng giỏi,\ncàng nhận nhiều điểm F."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo12Text.btxt#00000","vi":"Đôrêmini: Tắm sạch nào!\ndiễn ra sau lượt cuối.\nKết quả trò chơi này\nvà số đồng đội thu thập\ntrong màn Dotabata\nsẽ quyết định người thắng chung cuộc."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo13Text.btxt#00000","vi":"Trong mục Khác,\nchọn Lưu và tạm dừng\nđể lưu dữ liệu đang chơi\nvà tạm dừng trò chơi.\nKhông thể dùng khi đấu qua kết nối."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo14Text.btxt#00000","vi":"Trong lượt của bạn và COM,\ngiữ nút B\nđể tua nhanh\ntiến trình trò chơi.\nKhông thể tua nhanh\ntrong minigame."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpInfo15Text.btxt#00000","vi":"Khi chưa đến lượt của bạn,\nnhấn nút L hoặc R\nđể bấm còi.\nNút L và nút R\nphát âm thanh khác nhau."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle01Text.btxt#00000","vi":"Di chuyển bằng xúc xắc"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle02Text.btxt#00000","vi":"Thu thập đồng đội"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle03Text.btxt#00000","vi":"Lật kèo với đồng đội lấp lánh"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle04Text.btxt#00000","vi":"Nâng cấp xúc xắc"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle05Text.btxt#00000","vi":"Hỗ trợ và Phản đòn"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle06Text.btxt#00000","vi":"Ô Đối đầu"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle07Text.btxt#00000","vi":"Thưởng dừng đúng ô"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle08Text.btxt#00000","vi":"Ô Cửa hàng"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle09Text.btxt#00000","vi":"Ô Kết bạn"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle10Text.btxt#00000","vi":"Cải tiến cỗ máy"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle11Text.btxt#00000","vi":"Minigame"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle12Text.btxt#00000","vi":"Kết thúc game và điều kiện thắng"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle13Text.btxt#00000","vi":"Lưu và tạm dừng"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle14Text.btxt#00000","vi":"Tua nhanh"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitle15Text.btxt#00000","vi":"Bấm còi"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Help/BGHelpTitleMainText.btxt#00000","vi":"Hãy chọn mục muốn xem"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item01.btxt#00000","vi":"Robot bản sao"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item01.btxt#00001","vi":"Sao chép 1 đồng đội của mình\nđể tăng số đồng đội."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item02.btxt#00000","vi":"Bùa bình an giao thông"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item02.btxt#00001","vi":"Chặn sự kiện xấu 1 lần\nkhi dừng ở ô Sự kiện."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item03.btxt#00000","vi":"Pháo không khí"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item03.btxt#00001","vi":"Đấu Bắn Pháo không khí\nđể giành đồng đội."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item04.btxt#00000","vi":"Huy hiệu N・S"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item04.btxt#00001","vi":"Chọn 1 người chơi khác\nvà dịch chuyển đến cùng ô với họ."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item05.btxt#00000","vi":"Viên nang tình bạn"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item05.btxt#00001","vi":"Cướp 1 đồng đội."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item06.btxt#00000","vi":"Túi lấy đồ từ xa"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item06.btxt#00001","vi":"Gọi Cỗ máy thời gian\nđể dịch chuyển sang thời đại khác."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item07.btxt#00000","vi":"Bản đồ bí cảnh"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item07.btxt#00001","vi":"Đi trong sương mù mà không lạc đường."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item08.btxt#00000","vi":"Linh kiện robot SF"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item08.btxt#00001","vi":"Cần để lắp ráp robot SF.\nGom đủ 3 món sẽ bắt đầu lắp ráp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item09.btxt#00000","vi":"Bộ rào chắn (điều khiển từ xa)"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item09.btxt#00001","vi":"Điều khiển rào chắn đường sắt,\nđổi trạng thái các rào chắn đang đóng."}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item10.btxt#00000","vi":"Huy hiệu Dotabata"}
+{"id":"FFF-JPN::/data/Text/BoardGame/Item/Item10.btxt#00001","vi":"Cướp đồng đội.\nHạng càng thấp, cướp càng nhiều."}
