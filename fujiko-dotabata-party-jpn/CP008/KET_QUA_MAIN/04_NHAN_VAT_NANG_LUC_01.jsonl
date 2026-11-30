@@ -1,0 +1,100 @@
+{"id":"FFF-JPN::/data/Text/BoardGame/BGESubCharaCopy.btxt#00000","vi":"Bạn sẽ sao chép đồng đội này.\nBạn có chắc không?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGESubCharaDump.btxt#00000","vi":"Bạn sẽ chia tay đồng đội này.\nBạn có chắc không?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGESubCharaGetShareText.btxt#00000","vi":"Chọn người chơi sẽ cùng bạn\nnhận đồng đội."}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGESubCharaGetText.btxt#00000","vi":"{C0}{C1}{C2} đã gia nhập đội!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGESubCharaLost.btxt#00000","vi":"Đã chia tay {C0}{C1}{C2}."}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGESubCharaLostOther.btxt#00000","vi":"Chọn người chơi phải\nchia tay đồng đội."}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGESubCharaSelect.btxt#00000","vi":"Bạn sẽ dùng sức mạnh đồng đội này.\nBạn có chắc không?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGESubCharaSnatch.btxt#00000","vi":"Bạn sẽ cướp đồng đội này.\nBạn có chắc không?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGESubCharaTrade.btxt#00000","vi":"Đưa đồng đội này ra trao đổi.\nBạn có chắc không?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/BGESubCharaTrade.btxt#00001","vi":"Trao đổi với đồng đội này.\nBạn có chắc không?"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub01Ability.btxt#00000","vi":"Tung 2 xúc xắc."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub01Caption.btxt#00000","vi":"Nôbita\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub01Cutin.btxt#00000","vi":"Tớ sẽ giúp cậu!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub01Scout.btxt#00000","vi":"Tung 2 xúc xắc."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub02Ability.btxt#00000","vi":"Dịch chuyển đến {C0}ô Đồng đội{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub02Caption.btxt#00000","vi":"Xuka\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub02Cutin.btxt#00000","vi":"Đi gặp mọi người cùng tớ nhé!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub02Scout.btxt#00000","vi":"Dịch chuyển đến {C0}ô Đồng đội{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub03Ability.btxt#00000","vi":"Nhận một vật phẩm."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub03Caption.btxt#00000","vi":"Xêkô\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub03Cutin.btxt#00000","vi":"Thấy chưa, xịn chưa!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub03Scout.btxt#00000","vi":"Nhận một vật phẩm."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub04Ability.btxt#00000","vi":"Đấu với người chơi khác\ntrong Bắn Pháo không khí."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub04Caption.btxt#00000","vi":"Chaien\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub04Cutin.btxt#00000","vi":"Gì hả?! Muốn đấu với tao à!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub04Scout.btxt#00000","vi":"Đấu với người chơi khác\ntrong Bắn Pháo không khí."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub05Ability.btxt#00000","vi":"Sau khi tung xúc xắc,\ncó thể tung lại một lần."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub05Caption.btxt#00000","vi":"Bố Nôbita\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub05Cutin.btxt#00000","vi":"Thử lại một lần nữa xem nào."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub05Scout.btxt#00000","vi":"Sau khi tung xúc xắc,\ncó thể tung lại một lần."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub06Ability.btxt#00000","vi":"Nhận điểm F.\nHạng càng thấp, nhận càng nhiều."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub06Caption.btxt#00000","vi":"Mẹ Nôbita\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub06Cutin.btxt#00000","vi":"Không được tiêu xài hoang phí nhé!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub06Scout.btxt#00000","vi":"Nhận điểm F.\nHạng càng thấp, nhận càng nhiều."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub07Ability.btxt#00000","vi":"Nhận một vật phẩm."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub07Caption.btxt#00000","vi":"Đôrêmi\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub07Cutin.btxt#00000","vi":"Em mang đồ hay đến cho anh đây!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub07Scout.btxt#00000","vi":"Nhận một vật phẩm."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub08Ability.btxt#00000","vi":"Tiến 1 ô."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub08Caption.btxt#00000","vi":"Sewashi\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub08Cutin.btxt#00000","vi":"Đã tới đây rồi, cháu muốn đi tham quan phố một chút!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub08Scout.btxt#00000","vi":"Tiến 1 ô."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub09Ability.btxt#00000","vi":"Tiến 10 ô."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub09Caption.btxt#00000","vi":"Đêkhi\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub09Cutin.btxt#00000","vi":"Tớ sẽ dẫn đường cho cậu!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub09Scout.btxt#00000","vi":"Tiến 10 ô."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub10Ability.btxt#00000","vi":"Sau khi tung xúc xắc,\ncó thể tung lại một lần."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub10Caption.btxt#00000","vi":"Thầy giáo\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub10Cutin.btxt#00000","vi":"Thật là... Làm lại đi em!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub10Scout.btxt#00000","vi":"Sau khi tung xúc xắc,\ncó thể tung lại một lần."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub11Ability.btxt#00000","vi":"Sau khi tung xúc xắc,\ncó thể tung lại một lần."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub11Caption.btxt#00000","vi":"Ông Kaminari\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub11Cutin.btxt#00000","vi":"Thật không thể chấp nhận được!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub11Scout.btxt#00000","vi":"Sau khi tung xúc xắc,\ncó thể tung lại một lần."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub12Ability.btxt#00000","vi":"Tiến 4 ô."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub12Caption.btxt#00000","vi":"Chaikô\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub12Cutin.btxt#00000","vi":"Tớ đi phác thảo để vẽ truyện đây!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub12Scout.btxt#00000","vi":"Tiến 4 ô."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub13Ability.btxt#00000","vi":"Nhận điểm F.\nHạng càng thấp, nhận càng nhiều."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub13Caption.btxt#00000","vi":"Mẹ Xuka\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub13Cutin.btxt#00000","vi":"Vào đây nào, ăn chút quà nhé!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub13Scout.btxt#00000","vi":"Nhận điểm F.\nHạng càng thấp, nhận càng nhiều."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub14Ability.btxt#00000","vi":"Trong lượt sử dụng, giá tại ô Cửa hàng\nvà ô Kết bạn giảm một nửa."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub14Caption.btxt#00000","vi":"Mẹ Xêkô\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub14Cutin.btxt#00000","vi":"Giá hời lắm đấy nhé!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub14Scout.btxt#00000","vi":"Trong lượt sử dụng, giá tại ô Cửa hàng\nvà ô Kết bạn giảm một nửa."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub15Ability.btxt#00000","vi":"Nhận điểm F.\nHạng càng thấp, nhận càng nhiều."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub15Caption.btxt#00000","vi":"Mẹ Chaien\nTrích Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub15Cutin.btxt#00000","vi":"Gặp Chaien thì bảo nó về nhà ngay nhé!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub15Scout.btxt#00000","vi":"Nhận điểm F.\nHạng càng thấp, nhận càng nhiều."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub16Ability.btxt#00000","vi":"Dịch chuyển đến {C0}ô Sự kiện{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub16Caption.btxt#00000","vi":"Pisu\nTrích Truyện dài Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub16Cutin.btxt#00000","vi":"Píu—íu!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub16Scout.btxt#00000","vi":"Dịch chuyển đến {C0}ô Sự kiện{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub17Ability.btxt#00000","vi":"Dịch chuyển đến {C0}ô Sự kiện{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub17Caption.btxt#00000","vi":"Peko\nTrích Truyện dài Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub17Cutin.btxt#00000","vi":"Tiến lên nào, các chàng trai!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub17Scout.btxt#00000","vi":"Dịch chuyển đến {C0}ô Sự kiện{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub18Ability.btxt#00000","vi":"Dịch chuyển đến {C0}ô Sự kiện{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub18Caption.btxt#00000","vi":"Miyoko\nTrích Truyện dài Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub18Cutin.btxt#00000","vi":"Đó là nơi chúng ta cần tới!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub18Scout.btxt#00000","vi":"Dịch chuyển đến {C0}ô Sự kiện{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub19Ability.btxt#00000","vi":"Dịch chuyển đến {C0}ô Đồng đội{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub19Caption.btxt#00000","vi":"Riruru\nTrích Truyện dài Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub19Cutin.btxt#00000","vi":"Làm bạn với tớ nhé!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub19Scout.btxt#00000","vi":"Dịch chuyển đến {C0}ô Đồng đội{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub20Ability.btxt#00000","vi":"Tiến 6 ô."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub20Caption.btxt#00000","vi":"Paopao\nTrích Truyện dài Đôrêmon"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub20Cutin.btxt#00000","vi":"Paooo! Paooo!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub20Scout.btxt#00000","vi":"Tiến 6 ô."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub21Ability.btxt#00000","vi":"Tung 2 xúc xắc."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub21Caption.btxt#00000","vi":"Booby\nTrích Siêu nhân Pacman"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub21Cutin.btxt#00000","vi":"Ú khỉ, ú khéc, ú khéééc!!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub21Scout.btxt#00000","vi":"Tung 2 xúc xắc."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub22Ability.btxt#00000","vi":"Dịch chuyển đến {C0}ô Đồng đội{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub22Caption.btxt#00000","vi":"Perko\nTrích Siêu nhân Pacman"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub22Cutin.btxt#00000","vi":"Để tớ đưa cậu tới đó!"}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub22Scout.btxt#00000","vi":"Dịch chuyển đến {C0}ô Đồng đội{C1} kế tiếp."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub23Ability.btxt#00000","vi":"Trong lượt sử dụng, giá tại ô Cửa hàng\nvà ô Kết bạn giảm một nửa."}
+{"id":"FFF-JPN::/data/Text/BoardGame/SubChara/Sub23Caption.btxt#00000","vi":"Peryan\nTrích Siêu nhân Pacman"}
