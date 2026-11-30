@@ -1,0 +1,29 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP039 | 01/12/2026
+Tiếp từ CLOUD_CP038: commit 4c0e9ff37ae11e577dfd42b1336711fe3e3519a9
+
+Đã rà 1206 mục BDAT qua 18 batch. {'EDITED': 367, 'KEEP': 839}.
+BATCH 0424 (common/en/bdat_qs0701/MNU_qt0701.json): 100; {'EDITED': 40, 'KEEP': 60}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0425 (common/en/bdat_qs0701/MNU_qt0701.json): 100; {'KEEP': 58, 'EDITED': 42}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0426 (common/en/bdat_qs0701/MNU_qt0701.json): 100; {'KEEP': 68, 'EDITED': 32}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0427 (common/en/bdat_qs0701/MNU_qt0701.json): 100; {'KEEP': 51, 'EDITED': 49}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0428 (common/en/bdat_qs0701/MNU_qt0701.json): 5; {'EDITED': 5}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0429 (common/en/bdat_qs0901/MNU_qt0901.json): 100; {'KEEP': 100}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0430 (common/en/bdat_qs0901/MNU_qt0901.json): 10; {'KEEP': 9, 'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0431 (common/en/bdat_qs1001/MNU_qt1001.json): 83; {'KEEP': 52, 'EDITED': 31}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0432 (common/en/bdat_qs1101/MNU_qt1101.json): 100; {'EDITED': 31, 'KEEP': 69}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0433 (common/en/bdat_qs1101/MNU_qt1101.json): 100; {'KEEP': 64, 'EDITED': 36}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0434 (common/en/bdat_qs1101/MNU_qt1101.json): 20; {'KEEP': 9, 'EDITED': 11}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0435 (common/en/bdat_qs1201/MNU_qt1201.json): 100; {'KEEP': 100}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0436 (common/en/bdat_qs1201/MNU_qt1201.json): 10; {'KEEP': 9, 'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0437 (common/en/bdat_qs1202/MNU_qt1202.json): 100; {'EDITED': 28, 'KEEP': 72}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0438 (common/en/bdat_qs1202/MNU_qt1202.json): 53; {'EDITED': 15, 'KEEP': 38}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0439 (common/en/bdat_qs1301/MNU_qt1301.json): 58; {'EDITED': 28, 'KEEP': 30}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0440 (common/en/bdat_qs1401/MNU_qt1401.json): 28; {'KEEP': 20, 'EDITED': 8}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0441 (common/en/bdat_qs1501/MNU_qt1501.json): 39; {'KEEP': 30, 'EDITED': 9}; TEXT_STRUCTURE_PASS_ONLY.
+
+- Rà trực tiếp BDAT 0424–0441: nhiệm vụ Làng Frontier/Rừng Makna, Biển Eryth, Alcamoth, Núi Valak, Đảo Cầm Tù, chiến tuyến Mechon và Pháo Đài Galahad. Các thông báo mẫu 0429–0430, 0435–0438, 0440–0441 được đối chiếu với nguồn; giữ nguyên nếu đúng, sửa khoảng trắng và thống nhất trật tự nhãn mẫu ở 0437–0438. Cần xác nhận liệu các chuỗi mẫu có hiển thị trong game.
+- Khôi phục điều kiện thời gian nhiệm vụ Pelupelu (đầu giờ chiều), nội dung chăm sóc Nopon, quan hệ NPC, tên vật phẩm, chi tiết điều tra Red Pollen Orb, cứu hộ Alcamoth, lời nhắc mở khóa thang máy và Lò Nung Ether. Bỏ câu chèn Google ở nhiệm vụ báu vật Người Khổng Lồ. Giữ tên vật phẩm, quái và Art tiếng Anh; bảo toàn tag và số lượng @ theo nguồn Việt.
+- Dùng Làng Frontier, Đầm Lầy Satorl, Bãi Biển Anu, Vệ Binh Hoàng Gia và Xưởng Ngọc theo quy ước hiện hành. Các tên địa danh như San Hô Cạn, Đảo Cầm Tù, Bệ Befalgar, Bảng Điều Khiển Tua-bin cần đối chiếu bản đồ/BDAT khi tổng duyệt. Không sửa mục khóa hoặc batch cũ.
+- 519/519 checksum nguồn, 15/15 checksum CP038 khớp; 18 validator batch mới TEXT_STRUCTURE_PASS_ONLY. Không trùng key với 423 batch cũ và 9.506 mục khóa. Hai NEEDS_CONTEXT cũ vẫn còn; chưa kiểm tra chiều rộng font, hiển thị @, ảnh, texture, binary, runtime.
+
+TIẾP THEO: batches/0442_bdat_MNU_qt1601_01.jsonl; 100 mục. Còn 4444 mục, 55 batch. ZIP là delta CP039.
