@@ -1,0 +1,8 @@
+{"key": "bdat:MNU_update:4:info", "source_vi_sha256": "283374ad403cbf3d21c2c498af29d46360ec92c505272a5cd30381a7ed2c89c0", "template": "source_vi", "status": "KEEP", "note": "", "segments": ["Địa danh"]}
+{"key": "bdat:MNU_update:7:info", "source_vi_sha256": "6a7d59df32113d3af74cd92106c326c2e3d5b82973a4781ba200a1720c6387bf", "template": "source_vi", "status": "KEEP", "note": "", "segments": ["Vùng bí mật"]}
+{"key": "bdat:MNU_update:8:info", "source_vi_sha256": "4c781313b0bba118f361cd6d9d33e124f7b6cd67437500ac6424030cfb75af47", "template": "source_vi", "status": "KEEP", "note": "", "segments": ["Địa điểm"]}
+{"key": "bdat:MNU_update:9:info", "source_vi_sha256": "89b03703f4b51f4c9a7086bff33e7ccac49d44aecb8e290789b91775095f62af", "template": "source_vi", "status": "KEEP", "note": "", "segments": ["Thành Tựu"]}
+{"key": "bdat:MNU_update:10:info", "source_vi_sha256": "0611a73e4f38f034854037cf1d301a18ee2bacd500fce25f90e1e6cd0b2a9fa9", "template": "source_vi", "status": "KEEP", "note": "", "segments": ["Kỷ lục"]}
+{"key": "bdat:MNU_update:11:info", "source_vi_sha256": "8e4b688a2d77540eb0b0b3014cf5b2d93bb7e33e8510acaa0a92eea82dd15281", "template": "source_vi", "status": "KEEP", "note": "", "segments": ["Thử thách"]}
+{"key": "bdat:MNU_update:17:info", "source_vi_sha256": "4c98b0833c534b01729c24fa5fbc792cb48d20c4294b2b814af40be9eb3739dd", "template": "source_vi", "status": "EDITED", "note": "", "segments": ["Danh sách Tâm Sự"]}
+{"key": "bdat:MNU_update:20:info", "source_vi_sha256": "e0ea8673a47b42f0a1e3ac246f67fc167dfe3edb6ab81a74373ae07ea5b68f3b", "template": "source_vi", "status": "KEEP", "note": "", "segments": ["Xác Nhận"]}

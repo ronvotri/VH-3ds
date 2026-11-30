@@ -1,0 +1,41 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP036 | 30/11/2026
+Tiếp từ CLOUD_CP035: commit 6d6c686f7ec621c395a254610804e98059a549ce
+
+Đã rà 1053 mục BDAT, 30 batch. {'KEEP': 732, 'EDITED': 320, 'NEEDS_CONTEXT': 1}.
+BATCH 0365 (common/en/bdat_common/BTL_PSSlist.json): 6; {'KEEP': 6}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0366 (common/en/bdat_common/BTL_PSVskill.json): 2; {'KEEP': 2}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0367 (common/en/bdat_common/BTL_skilllist.json): 98; {'KEEP': 51, 'EDITED': 46, 'NEEDS_CONTEXT': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0368 (common/en/bdat_common/FLD_maplist.json): 24; {'EDITED': 24}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0369 (common/en/bdat_common/FLD_pointlist.json): 1; {'KEEP': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0370 (common/en/bdat_common/JNL_playaward.json): 14; {'EDITED': 14}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0371 (common/en/bdat_common/JNL_quest0101.json): 1; {'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0372 (common/en/bdat_common/JNL_quest0401.json): 2; {'EDITED': 2}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0373 (common/en/bdat_common/JNL_quest0701.json): 2; {'EDITED': 1, 'KEEP': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0374 (common/en/bdat_common/JNL_quest1101.json): 3; {'KEEP': 1, 'EDITED': 2}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0375 (common/en/bdat_common/JNL_quest1601.json): 4; {'KEEP': 3, 'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0376 (common/en/bdat_common/JNL_relatelist.json): 100; {'KEEP': 68, 'EDITED': 32}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0377 (common/en/bdat_common/JNL_relatelist.json): 100; {'KEEP': 83, 'EDITED': 17}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0378 (common/en/bdat_common/JNL_relatelist.json): 100; {'EDITED': 32, 'KEEP': 68}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0379 (common/en/bdat_common/JNL_relatelist.json): 100; {'KEEP': 66, 'EDITED': 34}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0380 (common/en/bdat_common/JNL_relatelist.json): 100; {'KEEP': 63, 'EDITED': 37}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0381 (common/en/bdat_common/JNL_relatelist.json): 6; {'KEEP': 3, 'EDITED': 3}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0382 (common/en/bdat_common/MNU_battle.json): 14; {'KEEP': 12, 'EDITED': 2}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0383 (common/en/bdat_common/MNU_col6.json): 62; {'KEEP': 46, 'EDITED': 16}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0384 (common/en/bdat_common/MNU_crystal.json): 53; {'KEEP': 44, 'EDITED': 9}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0385 (common/en/bdat_common/MNU_item.json): 9; {'KEEP': 6, 'EDITED': 3}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0386 (common/en/bdat_common/MNU_kyeassign.json): 100; {'KEEP': 91, 'EDITED': 9}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0387 (common/en/bdat_common/MNU_kyeassign.json): 40; {'KEEP': 39, 'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0388 (common/en/bdat_common/MNU_main.json): 48; {'KEEP': 38, 'EDITED': 10}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0389 (common/en/bdat_common/MNU_party.json): 1; {'KEEP': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0390 (common/en/bdat_common/MNU_passive.json): 4; {'EDITED': 3, 'KEEP': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0391 (common/en/bdat_common/MNU_quest.json): 1; {'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0392 (common/en/bdat_common/MNU_shop.json): 10; {'KEEP': 7, 'EDITED': 3}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0393 (common/en/bdat_common/MNU_sysmes.json): 40; {'KEEP': 24, 'EDITED': 16}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0394 (common/en/bdat_common/MNU_update.json): 8; {'KEEP': 7, 'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+
+- Biên tập BDAT 0365–0394: mô tả kỹ năng, bản đồ, thành tựu, nhiệm vụ, quan hệ NPC, tái thiết Thuộc Địa 6, chế tác ngọc và giao diện. Giữ nguyên tên kỹ năng/vật phẩm tiếng Anh. Dịch thành tựu theo bảng CP014 theo ID.
+- Sửa hai hiệu ứng bị đảo sát thương nhận vào/gây ra; sửa phạm vi phát hiện thủy quái, thời lượng buff, nhãn quan hệ dịch sai, cụm tiếng Anh sót và lỗi chính tả. Dùng khí thế cho tension ở các mô tả đã sửa, Tâm Sự, Sổ Sưu Tập, Thuộc Địa 6 và Xu Tương Hợp trong nhóm giao diện mới. Cần đối chiếu toàn bộ cách gọi cũ ở bước rà thuật ngữ cuối; không sửa mục khóa.
+- Dregs/Impurity chưa rõ vai trò hiển thị, giữ nguyên và ghi NEEDS_CONTEXT; Dorothy vẫn chờ ngữ cảnh từ CP002. Dịch các thông báo Wii theo nguồn nhưng cần kiểm tra có sử dụng thật trên 3DS không. Chưa kiểm tra font, ảnh, texture, binary hay runtime.
+- 519 checksum nguồn, 28 file kết quả CP035 và 30 validator batch mới đều khớp/đạt cấu trúc. Không ghi đè 9.506 mục khóa hoặc trùng ID cũ; không sửa snapshot hay manifest. KEEP là mục đã đối chiếu nhưng không cần viết lại; không đếm là câu mới dịch.
+
+TIẾP THEO: batches/0395_bdat_pc_arts_01.jsonl; 100 mục. Còn 7760 mục BDAT chưa rà; 102 batch. ZIP này là delta CP036.
