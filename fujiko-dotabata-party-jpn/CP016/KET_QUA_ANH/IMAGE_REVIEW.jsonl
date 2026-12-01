@@ -1,0 +1,666 @@
+{"id":"FFF-MODEL-0000","png":"MODEL_PNG/MODEL_0000.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0001","png":"MODEL_PNG/MODEL_0001.png","source_text":"ボワーン","vi":"BÙM…","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng xúc xắc xuất hiện, giữ màu cam và hướng dọc."}
+{"id":"FFF-MODEL-0002","png":"MODEL_PNG/MODEL_0002.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0003","png":"MODEL_PNG/MODEL_0003.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0004","png":"MODEL_PNG/MODEL_0004.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0005","png":"MODEL_PNG/MODEL_0005.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0006","png":"MODEL_PNG/MODEL_0006.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0007","png":"MODEL_PNG/MODEL_0007.png","source_text":"ニュッ","vi":"NHÔ!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng rào chắn nhô lên, giữ màu vàng cam."}
+{"id":"FFF-MODEL-0008","png":"MODEL_PNG/MODEL_0008.png","source_text":"ニュッ","vi":"NHÔ!","status":"DA_CHEP_VA_DICH","position":"Biến thể xanh của hiệu ứng rào chắn."}
+{"id":"FFF-MODEL-0009","png":"MODEL_PNG/MODEL_0009.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0010","png":"MODEL_PNG/MODEL_0010.png","source_text":"ガックリ…","vi":"XỊU…","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng thất vọng; giữ màu tím và viền trắng."}
+{"id":"FFF-MODEL-0011","png":"MODEL_PNG/MODEL_0011.png","source_text":"ジャーン","vi":"TA-DAAA!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng nhận/mua vật phẩm; giữ nét cách điệu và viền."}
+{"id":"FFF-MODEL-0012","png":"MODEL_PNG/MODEL_0012.png","source_text":"ヒューン","vi":"VÚT!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng di chuyển; giữ đường chữ kéo dài."}
+{"id":"FFF-MODEL-0013","png":"MODEL_PNG/MODEL_0013.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0014","png":"MODEL_PNG/MODEL_0014.png","source_text":"バ","vi":"","status":"CAN_KIEM_NGU_CANH","position":"Mảnh chữ hiệu ứng MoveAs01; cần xem ghép cùng 0015 trong animation."}
+{"id":"FFF-MODEL-0015","png":"MODEL_PNG/MODEL_0015.png","source_text":"ターン","vi":"","status":"CAN_KIEM_NGU_CANH","position":"Mảnh chữ MoveAs02, chưa dịch riêng; kiểm thứ tự cùng 0014."}
+{"id":"FFF-MODEL-0016","png":"MODEL_PNG/MODEL_0016.png","source_text":"パラ","vi":"SOẠT!","status":"DA_CHEP_VA_DICH","position":"Tiếng lật trang, giữ bố cục dọc xanh lá."}
+{"id":"FFF-MODEL-0017","png":"MODEL_PNG/MODEL_0017.png","source_text":"パン","vi":"","status":"CAN_KIEM_NGU_CANH","position":"Mảnh đầu cụm パンパカパーン (TA-DAAA!); kiểm ghép 0017–0019."}
+{"id":"FFF-MODEL-0018","png":"MODEL_PNG/MODEL_0018.png","source_text":"パカ","vi":"","status":"CAN_KIEM_NGU_CANH","position":"Mảnh giữa cụm パンパカパーン; không dịch độc lập."}
+{"id":"FFF-MODEL-0019","png":"MODEL_PNG/MODEL_0019.png","source_text":"パーン","vi":"","status":"CAN_KIEM_NGU_CANH","position":"Mảnh cuối cụm パンパカパーン; cần ghép theo animation."}
+{"id":"FFF-MODEL-0020","png":"MODEL_PNG/MODEL_0020.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0021","png":"MODEL_PNG/MODEL_0021.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0022","png":"MODEL_PNG/MODEL_0022.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0023","png":"MODEL_PNG/MODEL_0023.png","source_text":"ポン","vi":"BỘP!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng đi qua; giữ hướng dọc."}
+{"id":"FFF-MODEL-0024","png":"MODEL_PNG/MODEL_0024.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0025","png":"MODEL_PNG/MODEL_0025.png","source_text":"N","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0026","png":"MODEL_PNG/MODEL_0026.png","source_text":"ペタ","vi":"DÍNH!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng dán huy hiệu, giữ chữ cam."}
+{"id":"FFF-MODEL-0027","png":"MODEL_PNG/MODEL_0027.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0028","png":"MODEL_PNG/MODEL_0028.png","source_text":"ピュン","vi":"VÚT!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng dịch chuyển bằng huy hiệu, giữ màu xanh và hướng dọc."}
+{"id":"FFF-MODEL-0029","png":"MODEL_PNG/MODEL_0029.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0030","png":"MODEL_PNG/MODEL_0030.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0031","png":"MODEL_PNG/MODEL_0031.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0032","png":"MODEL_PNG/MODEL_0032.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0033","png":"MODEL_PNG/MODEL_0033.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0034","png":"MODEL_PNG/MODEL_0034.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0035","png":"MODEL_PNG/MODEL_0035.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0036","png":"MODEL_PNG/MODEL_0036.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0037","png":"MODEL_PNG/MODEL_0037.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0038","png":"MODEL_PNG/MODEL_0038.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0039","png":"MODEL_PNG/MODEL_0039.png","source_text":"ガサ","vi":"SỘT SOẠT","status":"DA_CHEP_VA_DICH","position":"Tiếng động trong sương mù; giữ màu xanh lá, kiểm độ vừa chữ."}
+{"id":"FFF-MODEL-0040","png":"MODEL_PNG/MODEL_0040.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0041","png":"MODEL_PNG/MODEL_0041.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0042","png":"MODEL_PNG/MODEL_0042.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0043","png":"MODEL_PNG/MODEL_0043.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0044","png":"MODEL_PNG/MODEL_0044.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0045","png":"MODEL_PNG/MODEL_0045.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0046","png":"MODEL_PNG/MODEL_0046.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0047","png":"MODEL_PNG/MODEL_0047.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0048","png":"MODEL_PNG/MODEL_0048.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0049","png":"MODEL_PNG/MODEL_0049.png","source_text":"ダダ／ダダダ","vi":"RẦM RẬP／RẦM RẦM RẬP","status":"DA_CHEP_VA_DICH","position":"Hai cụm nhịp lắp robot, giữ từng vùng atlas và kiểm nhịp animation."}
+{"id":"FFF-MODEL-0050","png":"MODEL_PNG/MODEL_0050.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0051","png":"MODEL_PNG/MODEL_0051.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0052","png":"MODEL_PNG/MODEL_0052.png","source_text":"コンカン／ギリッ／カチ","vi":"CỘP CẠP／KÍT!／TÁCH!","status":"DA_CHEP_VA_DICH","position":"Ba nhóm âm thanh cải tiến xe, giữ vùng UV và nhịp hiệu ứng."}
+{"id":"FFF-MODEL-0053","png":"MODEL_PNG/MODEL_0053.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0054","png":"MODEL_PNG/MODEL_0054.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0055","png":"MODEL_PNG/MODEL_0055.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0056","png":"MODEL_PNG/MODEL_0056.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0057","png":"MODEL_PNG/MODEL_0057.png","source_text":"16–1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0058","png":"MODEL_PNG/MODEL_0058.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0059","png":"MODEL_PNG/MODEL_0059.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0060","png":"MODEL_PNG/MODEL_0060.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0061","png":"MODEL_PNG/MODEL_0061.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0062","png":"MODEL_PNG/MODEL_0062.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0063","png":"MODEL_PNG/MODEL_0063.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0064","png":"MODEL_PNG/MODEL_0064.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0065","png":"MODEL_PNG/MODEL_0065.png","source_text":"1ばん","vi":"Thứ 1","status":"DA_CHEP_VA_DICH","position":"Bong bóng thứ tự, giữ số và màu riêng."}
+{"id":"FFF-MODEL-0066","png":"MODEL_PNG/MODEL_0066.png","source_text":"2ばん","vi":"Thứ 2","status":"DA_CHEP_VA_DICH","position":"Bong bóng thứ tự, giữ số và màu riêng."}
+{"id":"FFF-MODEL-0067","png":"MODEL_PNG/MODEL_0067.png","source_text":"3ばん","vi":"Thứ 3","status":"DA_CHEP_VA_DICH","position":"Bong bóng thứ tự, giữ số và màu riêng."}
+{"id":"FFF-MODEL-0068","png":"MODEL_PNG/MODEL_0068.png","source_text":"4ばん","vi":"Thứ 4","status":"DA_CHEP_VA_DICH","position":"Bong bóng thứ tự, giữ số và màu riêng."}
+{"id":"FFF-MODEL-0069","png":"MODEL_PNG/MODEL_0069.png","source_text":"Fポイント","vi":"Điểm F","status":"DA_CHEP_VA_DICH","position":"Nhãn điểm trên bàn cờ; giữ viền trắng và chữ F."}
+{"id":"FFF-MODEL-0070","png":"MODEL_PNG/MODEL_0070.png","source_text":"0","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0071","png":"MODEL_PNG/MODEL_0071.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0072","png":"MODEL_PNG/MODEL_0072.png","source_text":"2","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0073","png":"MODEL_PNG/MODEL_0073.png","source_text":"3","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0074","png":"MODEL_PNG/MODEL_0074.png","source_text":"4","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0075","png":"MODEL_PNG/MODEL_0075.png","source_text":"5","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0076","png":"MODEL_PNG/MODEL_0076.png","source_text":"6","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0077","png":"MODEL_PNG/MODEL_0077.png","source_text":"7","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0078","png":"MODEL_PNG/MODEL_0078.png","source_text":"8","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0079","png":"MODEL_PNG/MODEL_0079.png","source_text":"9","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0080","png":"MODEL_PNG/MODEL_0080.png","source_text":"−","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0081","png":"MODEL_PNG/MODEL_0081.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0082","png":"MODEL_PNG/MODEL_0082.png","source_text":"+","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0083","png":"MODEL_PNG/MODEL_0083.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0084","png":"MODEL_PNG/MODEL_0084.png","source_text":"S","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0085","png":"MODEL_PNG/MODEL_0085.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0086","png":"MODEL_PNG/MODEL_0086.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0087","png":"MODEL_PNG/MODEL_0087.png","source_text":"80／Event Collection","vi":"80／Bộ sưu tập sự kiện","status":"CAN_KIEM_NGU_CANH","position":"Chữ dọc nhỏ trên gáy sách đọc dự kiến Event Collection; giữ logo 80, kiểm UV trước khi thay."}
+{"id":"FFF-MODEL-0088","png":"MODEL_PNG/MODEL_0088.png","source_text":"?","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0089","png":"MODEL_PNG/MODEL_0089.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0090","png":"MODEL_PNG/MODEL_0090.png","source_text":"お守り","vi":"Bùa bình an","status":"DA_CHEP_VA_DICH","position":"Bùa item02Omamori, chữ đen dọc trên nền đỏ; khớp tên vật phẩm CP009, chỉ thay vùng chữ."}
+{"id":"FFF-MODEL-0091","png":"MODEL_PNG/MODEL_0091.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0092","png":"MODEL_PNG/MODEL_0092.png","source_text":"N／S","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0093","png":"MODEL_PNG/MODEL_0093.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0094","png":"MODEL_PNG/MODEL_0094.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0095","png":"MODEL_PNG/MODEL_0095.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0096","png":"MODEL_PNG/MODEL_0096.png","source_text":"80","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0097","png":"MODEL_PNG/MODEL_0097.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0098","png":"MODEL_PNG/MODEL_0098.png","source_text":"80","vi":"","status":"CAN_KIEM_NGU_CANH","position":"Giữ biểu tượng 80; chữ cực nhỏ ở hai góc dưới chưa đọc rõ, cần kiểm texture gốc khi render."}
+{"id":"FFF-MODEL-0099","png":"MODEL_PNG/MODEL_0099.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0100","png":"MODEL_PNG/MODEL_0100.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0101","png":"MODEL_PNG/MODEL_0101.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0102","png":"MODEL_PNG/MODEL_0102.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0103","png":"MODEL_PNG/MODEL_0103.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0104","png":"MODEL_PNG/MODEL_0104.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0105","png":"MODEL_PNG/MODEL_0105.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0106","png":"MODEL_PNG/MODEL_0106.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0107","png":"MODEL_PNG/MODEL_0107.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0108","png":"MODEL_PNG/MODEL_0108.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0109","png":"MODEL_PNG/MODEL_0109.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0110","png":"MODEL_PNG/MODEL_0110.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0111","png":"MODEL_PNG/MODEL_0111.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0112","png":"MODEL_PNG/MODEL_0112.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0113","png":"MODEL_PNG/MODEL_0113.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0114","png":"MODEL_PNG/MODEL_0114.png","source_text":"GALAXY HOTEL","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0115","png":"MODEL_PNG/MODEL_0115.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0116","png":"MODEL_PNG/MODEL_0116.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0117","png":"MODEL_PNG/MODEL_0117.png","source_text":"アステロイドラリー！／ゴール!!","vi":"Đua qua tiểu hành tinh!／ĐÍCH!!","status":"DA_CHEP_VA_DICH","position":"Hai vùng chữ trên mũi tên và biển đích, không thay hình mũi tên hay vùng UV."}
+{"id":"FFF-MODEL-0118","png":"MODEL_PNG/MODEL_0118.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0119","png":"MODEL_PNG/MODEL_0119.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0120","png":"MODEL_PNG/MODEL_0120.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0121","png":"MODEL_PNG/MODEL_0121.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0122","png":"MODEL_PNG/MODEL_0122.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0123","png":"MODEL_PNG/MODEL_0123.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0124","png":"MODEL_PNG/MODEL_0124.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0125","png":"MODEL_PNG/MODEL_0125.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0126","png":"MODEL_PNG/MODEL_0126.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0127","png":"MODEL_PNG/MODEL_0127.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0128","png":"MODEL_PNG/MODEL_0128.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0129","png":"MODEL_PNG/MODEL_0129.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0130","png":"MODEL_PNG/MODEL_0130.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0131","png":"MODEL_PNG/MODEL_0131.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0132","png":"MODEL_PNG/MODEL_0132.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0133","png":"MODEL_PNG/MODEL_0133.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0134","png":"MODEL_PNG/MODEL_0134.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0135","png":"MODEL_PNG/MODEL_0135.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0136","png":"MODEL_PNG/MODEL_0136.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0137","png":"MODEL_PNG/MODEL_0137.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0138","png":"MODEL_PNG/MODEL_0138.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0139","png":"MODEL_PNG/MODEL_0139.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0140","png":"MODEL_PNG/MODEL_0140.png","source_text":"F CITY","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0141","png":"MODEL_PNG/MODEL_0141.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0142","png":"MODEL_PNG/MODEL_0142.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0143","png":"MODEL_PNG/MODEL_0143.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0144","png":"MODEL_PNG/MODEL_0144.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0145","png":"MODEL_PNG/MODEL_0145.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0146","png":"MODEL_PNG/MODEL_0146.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0147","png":"MODEL_PNG/MODEL_0147.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0148","png":"MODEL_PNG/MODEL_0148.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0149","png":"MODEL_PNG/MODEL_0149.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0150","png":"MODEL_PNG/MODEL_0150.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0151","png":"MODEL_PNG/MODEL_0151.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0152","png":"MODEL_PNG/MODEL_0152.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0153","png":"MODEL_PNG/MODEL_0153.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0154","png":"MODEL_PNG/MODEL_0154.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0155","png":"MODEL_PNG/MODEL_0155.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0156","png":"MODEL_PNG/MODEL_0156.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0157","png":"MODEL_PNG/MODEL_0157.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0158","png":"MODEL_PNG/MODEL_0158.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0159","png":"MODEL_PNG/MODEL_0159.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0160","png":"MODEL_PNG/MODEL_0160.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0161","png":"MODEL_PNG/MODEL_0161.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0162","png":"MODEL_PNG/MODEL_0162.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0163","png":"MODEL_PNG/MODEL_0163.png","source_text":"×","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0164","png":"MODEL_PNG/MODEL_0164.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0165","png":"MODEL_PNG/MODEL_0165.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0166","png":"MODEL_PNG/MODEL_0166.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0167","png":"MODEL_PNG/MODEL_0167.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0168","png":"MODEL_PNG/MODEL_0168.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0169","png":"MODEL_PNG/MODEL_0169.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0170","png":"MODEL_PNG/MODEL_0170.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0171","png":"MODEL_PNG/MODEL_0171.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0172","png":"MODEL_PNG/MODEL_0172.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0173","png":"MODEL_PNG/MODEL_0173.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0174","png":"MODEL_PNG/MODEL_0174.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0175","png":"MODEL_PNG/MODEL_0175.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0176","png":"MODEL_PNG/MODEL_0176.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0177","png":"MODEL_PNG/MODEL_0177.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0178","png":"MODEL_PNG/MODEL_0178.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0179","png":"MODEL_PNG/MODEL_0179.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0180","png":"MODEL_PNG/MODEL_0180.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0181","png":"MODEL_PNG/MODEL_0181.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0182","png":"MODEL_PNG/MODEL_0182.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0183","png":"MODEL_PNG/MODEL_0183.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0184","png":"MODEL_PNG/MODEL_0184.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0185","png":"MODEL_PNG/MODEL_0185.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0186","png":"MODEL_PNG/MODEL_0186.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0187","png":"MODEL_PNG/MODEL_0187.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0188","png":"MODEL_PNG/MODEL_0188.png","source_text":"Ký hiệu hình học","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0189","png":"MODEL_PNG/MODEL_0189.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0190","png":"MODEL_PNG/MODEL_0190.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0191","png":"MODEL_PNG/MODEL_0191.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0192","png":"MODEL_PNG/MODEL_0192.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0193","png":"MODEL_PNG/MODEL_0193.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0194","png":"MODEL_PNG/MODEL_0194.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0195","png":"MODEL_PNG/MODEL_0195.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0196","png":"MODEL_PNG/MODEL_0196.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0197","png":"MODEL_PNG/MODEL_0197.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0198","png":"MODEL_PNG/MODEL_0198.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0199","png":"MODEL_PNG/MODEL_0199.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0200","png":"MODEL_PNG/MODEL_0200.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0201","png":"MODEL_PNG/MODEL_0201.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0202","png":"MODEL_PNG/MODEL_0202.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0203","png":"MODEL_PNG/MODEL_0203.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0204","png":"MODEL_PNG/MODEL_0204.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0205","png":"MODEL_PNG/MODEL_0205.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0206","png":"MODEL_PNG/MODEL_0206.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0207","png":"MODEL_PNG/MODEL_0207.png","source_text":"Mặt nạ alpha","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0208","png":"MODEL_PNG/MODEL_0208.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0209","png":"MODEL_PNG/MODEL_0209.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0210","png":"MODEL_PNG/MODEL_0210.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0211","png":"MODEL_PNG/MODEL_0211.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0212","png":"MODEL_PNG/MODEL_0212.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0213","png":"MODEL_PNG/MODEL_0213.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0214","png":"MODEL_PNG/MODEL_0214.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0215","png":"MODEL_PNG/MODEL_0215.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0216","png":"MODEL_PNG/MODEL_0216.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0217","png":"MODEL_PNG/MODEL_0217.png","source_text":"2112／消火栓","vi":"2112／Trụ cứu hỏa","status":"CAN_KIEM_NGU_CANH","position":"Biển số xe 2112 giữ nguyên; chữ trắng dọc trên hộp đỏ đọc dự kiến 消火栓, kiểm khi render."}
+{"id":"FFF-MODEL-0218","png":"MODEL_PNG/MODEL_0218.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0219","png":"MODEL_PNG/MODEL_0219.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0220","png":"MODEL_PNG/MODEL_0220.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0221","png":"MODEL_PNG/MODEL_0221.png","source_text":"桑原書店／パン ケーキ 冬河堂／宝石のスノハラ／ケーキ／珈琲店／サトウ堂／和菓子 甘々／TOY／まんじゅう屋／スーパー","vi":"Nhà sách Kuwahara／Bánh mì, bánh ngọt (冬河堂)／Trang sức Sunohara／Bánh ngọt／Quán cà phê／Satou-do／Bánh Nhật (甘々)／Đồ chơi／Tiệm bánh manju／Siêu thị","status":"CAN_KIEM_NGU_CANH","position":"Atlas map05_Shop_street; TOY có cả biển dọc và ngang. Tên riêng và dòng nhỏ trên サトウ堂 chưa xác minh; giữ biểu tượng 和, 安 và sao. Đối chiếu UV từng biển."}
+{"id":"FFF-MODEL-0222","png":"MODEL_PNG/MODEL_0222.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0223","png":"MODEL_PNG/MODEL_0223.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0224","png":"MODEL_PNG/MODEL_0224.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0225","png":"MODEL_PNG/MODEL_0225.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0226","png":"MODEL_PNG/MODEL_0226.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0227","png":"MODEL_PNG/MODEL_0227.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0228","png":"MODEL_PNG/MODEL_0228.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0229","png":"MODEL_PNG/MODEL_0229.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0230","png":"MODEL_PNG/MODEL_0230.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0231","png":"MODEL_PNG/MODEL_0231.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0232","png":"MODEL_PNG/MODEL_0232.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0233","png":"MODEL_PNG/MODEL_0233.png","source_text":"Mặt nạ alpha","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0234","png":"MODEL_PNG/MODEL_0234.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0235","png":"MODEL_PNG/MODEL_0235.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0236","png":"MODEL_PNG/MODEL_0236.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0237","png":"MODEL_PNG/MODEL_0237.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0238","png":"MODEL_PNG/MODEL_0238.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0239","png":"MODEL_PNG/MODEL_0239.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0240","png":"MODEL_PNG/MODEL_0240.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0241","png":"MODEL_PNG/MODEL_0241.png","source_text":"2112／消火栓","vi":"2112／Trụ cứu hỏa","status":"CAN_KIEM_NGU_CANH","position":"Biến thể map06 của 0217; giữ số, đối chiếu biển đỏ."}
+{"id":"FFF-MODEL-0242","png":"MODEL_PNG/MODEL_0242.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0243","png":"MODEL_PNG/MODEL_0243.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0244","png":"MODEL_PNG/MODEL_0244.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0245","png":"MODEL_PNG/MODEL_0245.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0246","png":"MODEL_PNG/MODEL_0246.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0247","png":"MODEL_PNG/MODEL_0247.png","source_text":"桑原書店／パン ケーキ 冬河堂／宝石のスノハラ／ケーキ／珈琲店／サトウ堂／和菓子 甘々／TOY／まんじゅう屋／スーパー／HOTEL つづれ屋","vi":"Nhà sách Kuwahara／Bánh mì, bánh ngọt (冬河堂)／Trang sức Sunohara／Bánh ngọt／Quán cà phê／Satou-do／Bánh Nhật (甘々)／Đồ chơi／Tiệm bánh manju／Siêu thị／Khách sạn Tsuzure","status":"CAN_KIEM_NGU_CANH","position":"Atlas map06_Shop_street, biến thể tối của 0221 và thêm biển khách sạn; tên riêng chưa xác minh, giữ màu tối, vùng UV và biểu tượng."}
+{"id":"FFF-MODEL-0248","png":"MODEL_PNG/MODEL_0248.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0249","png":"MODEL_PNG/MODEL_0249.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0250","png":"MODEL_PNG/MODEL_0250.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0251","png":"MODEL_PNG/MODEL_0251.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0252","png":"MODEL_PNG/MODEL_0252.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0253","png":"MODEL_PNG/MODEL_0253.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0254","png":"MODEL_PNG/MODEL_0254.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0255","png":"MODEL_PNG/MODEL_0255.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0256","png":"MODEL_PNG/MODEL_0256.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0257","png":"MODEL_PNG/MODEL_0257.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0258","png":"MODEL_PNG/MODEL_0258.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0259","png":"MODEL_PNG/MODEL_0259.png","source_text":"全○連ビル","vi":"Tòa nhà 全○連","status":"CAN_KIEM_NGU_CANH","position":"Tên tòa nhà có vòng tròn thay ký tự; giữ cách viết tên riêng đến khi xác minh, không tự điền ký tự thiếu."}
+{"id":"FFF-MODEL-0260","png":"MODEL_PNG/MODEL_0260.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0261","png":"MODEL_PNG/MODEL_0261.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0262","png":"MODEL_PNG/MODEL_0262.png","source_text":"×","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0263","png":"MODEL_PNG/MODEL_0263.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0264","png":"MODEL_PNG/MODEL_0264.png","source_text":"?","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0265","png":"MODEL_PNG/MODEL_0265.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0266","png":"MODEL_PNG/MODEL_0266.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0267","png":"MODEL_PNG/MODEL_0267.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0268","png":"MODEL_PNG/MODEL_0268.png","source_text":"−","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0269","png":"MODEL_PNG/MODEL_0269.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0270","png":"MODEL_PNG/MODEL_0270.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0271","png":"MODEL_PNG/MODEL_0271.png","source_text":"+","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0272","png":"MODEL_PNG/MODEL_0272.png","source_text":"+","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0273","png":"MODEL_PNG/MODEL_0273.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0274","png":"MODEL_PNG/MODEL_0274.png","source_text":"Ký hiệu SF","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0275","png":"MODEL_PNG/MODEL_0275.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0276","png":"MODEL_PNG/MODEL_0276.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0277","png":"MODEL_PNG/MODEL_0277.png","source_text":"×","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0278","png":"MODEL_PNG/MODEL_0278.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0279","png":"MODEL_PNG/MODEL_0279.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0280","png":"MODEL_PNG/MODEL_0280.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0281","png":"MODEL_PNG/MODEL_0281.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0282","png":"MODEL_PNG/MODEL_0282.png","source_text":"80","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0283","png":"MODEL_PNG/MODEL_0283.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0284","png":"MODEL_PNG/MODEL_0284.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0285","png":"MODEL_PNG/MODEL_0285.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0286","png":"MODEL_PNG/MODEL_0286.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0287","png":"MODEL_PNG/MODEL_0287.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0288","png":"MODEL_PNG/MODEL_0288.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0289","png":"MODEL_PNG/MODEL_0289.png","source_text":"ゴゴゴ!／ゴゴゴゴ","vi":"ẦM ẦM!／ẦM ẦM ẦM","status":"DA_CHEP_VA_DICH","position":"Hai cụm tiếng sương mù, giữ vùng hình sương bên trái và UV chữ tím."}
+{"id":"FFF-MODEL-0290","png":"MODEL_PNG/MODEL_0290.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0291","png":"MODEL_PNG/MODEL_0291.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0292","png":"MODEL_PNG/MODEL_0292.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0293","png":"MODEL_PNG/MODEL_0293.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0294","png":"MODEL_PNG/MODEL_0294.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0295","png":"MODEL_PNG/MODEL_0295.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0296","png":"MODEL_PNG/MODEL_0296.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0297","png":"MODEL_PNG/MODEL_0297.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0298","png":"MODEL_PNG/MODEL_0298.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0299","png":"MODEL_PNG/MODEL_0299.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0300","png":"MODEL_PNG/MODEL_0300.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0301","png":"MODEL_PNG/MODEL_0301.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0302","png":"MODEL_PNG/MODEL_0302.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0303","png":"MODEL_PNG/MODEL_0303.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0304","png":"MODEL_PNG/MODEL_0304.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0305","png":"MODEL_PNG/MODEL_0305.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0306","png":"MODEL_PNG/MODEL_0306.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0307","png":"MODEL_PNG/MODEL_0307.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0308","png":"MODEL_PNG/MODEL_0308.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0309","png":"MODEL_PNG/MODEL_0309.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0310","png":"MODEL_PNG/MODEL_0310.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0311","png":"MODEL_PNG/MODEL_0311.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0312","png":"MODEL_PNG/MODEL_0312.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0313","png":"MODEL_PNG/MODEL_0313.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0314","png":"MODEL_PNG/MODEL_0314.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0315","png":"MODEL_PNG/MODEL_0315.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0316","png":"MODEL_PNG/MODEL_0316.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0317","png":"MODEL_PNG/MODEL_0317.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0318","png":"MODEL_PNG/MODEL_0318.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0319","png":"MODEL_PNG/MODEL_0319.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0320","png":"MODEL_PNG/MODEL_0320.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0321","png":"MODEL_PNG/MODEL_0321.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0322","png":"MODEL_PNG/MODEL_0322.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0323","png":"MODEL_PNG/MODEL_0323.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0324","png":"MODEL_PNG/MODEL_0324.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0325","png":"MODEL_PNG/MODEL_0325.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0326","png":"MODEL_PNG/MODEL_0326.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0327","png":"MODEL_PNG/MODEL_0327.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0328","png":"MODEL_PNG/MODEL_0328.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0329","png":"MODEL_PNG/MODEL_0329.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0330","png":"MODEL_PNG/MODEL_0330.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0331","png":"MODEL_PNG/MODEL_0331.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0332","png":"MODEL_PNG/MODEL_0332.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0333","png":"MODEL_PNG/MODEL_0333.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0334","png":"MODEL_PNG/MODEL_0334.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0335","png":"MODEL_PNG/MODEL_0335.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0336","png":"MODEL_PNG/MODEL_0336.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0337","png":"MODEL_PNG/MODEL_0337.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0338","png":"MODEL_PNG/MODEL_0338.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0339","png":"MODEL_PNG/MODEL_0339.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0340","png":"MODEL_PNG/MODEL_0340.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0341","png":"MODEL_PNG/MODEL_0341.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0342","png":"MODEL_PNG/MODEL_0342.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0343","png":"MODEL_PNG/MODEL_0343.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0344","png":"MODEL_PNG/MODEL_0344.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0345","png":"MODEL_PNG/MODEL_0345.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0346","png":"MODEL_PNG/MODEL_0346.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0347","png":"MODEL_PNG/MODEL_0347.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0348","png":"MODEL_PNG/MODEL_0348.png","source_text":"+10／-5／+1／ハズレ","vi":"+10／-5／+1／TRƯỢT","status":"DA_CHEP_VA_DICH","position":"Atlas vòng quay phi tiêu; chỉ đổi chữ dọc ハズレ, giữ số và biểu tượng F/đồng đội."}
+{"id":"FFF-MODEL-0349","png":"MODEL_PNG/MODEL_0349.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0350","png":"MODEL_PNG/MODEL_0350.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0351","png":"MODEL_PNG/MODEL_0351.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0352","png":"MODEL_PNG/MODEL_0352.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0353","png":"MODEL_PNG/MODEL_0353.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0354","png":"MODEL_PNG/MODEL_0354.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0355","png":"MODEL_PNG/MODEL_0355.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0356","png":"MODEL_PNG/MODEL_0356.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0357","png":"MODEL_PNG/MODEL_0357.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0358","png":"MODEL_PNG/MODEL_0358.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0359","png":"MODEL_PNG/MODEL_0359.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0360","png":"MODEL_PNG/MODEL_0360.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0361","png":"MODEL_PNG/MODEL_0361.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0362","png":"MODEL_PNG/MODEL_0362.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0363","png":"MODEL_PNG/MODEL_0363.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0364","png":"MODEL_PNG/MODEL_0364.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0365","png":"MODEL_PNG/MODEL_0365.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0366","png":"MODEL_PNG/MODEL_0366.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0367","png":"MODEL_PNG/MODEL_0367.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0368","png":"MODEL_PNG/MODEL_0368.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0369","png":"MODEL_PNG/MODEL_0369.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0370","png":"MODEL_PNG/MODEL_0370.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0371","png":"MODEL_PNG/MODEL_0371.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0372","png":"MODEL_PNG/MODEL_0372.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0373","png":"MODEL_PNG/MODEL_0373.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0374","png":"MODEL_PNG/MODEL_0374.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0375","png":"MODEL_PNG/MODEL_0375.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0376","png":"MODEL_PNG/MODEL_0376.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0377","png":"MODEL_PNG/MODEL_0377.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0378","png":"MODEL_PNG/MODEL_0378.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0379","png":"MODEL_PNG/MODEL_0379.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0380","png":"MODEL_PNG/MODEL_0380.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0381","png":"MODEL_PNG/MODEL_0381.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0382","png":"MODEL_PNG/MODEL_0382.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0383","png":"MODEL_PNG/MODEL_0383.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0384","png":"MODEL_PNG/MODEL_0384.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0385","png":"MODEL_PNG/MODEL_0385.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0386","png":"MODEL_PNG/MODEL_0386.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0387","png":"MODEL_PNG/MODEL_0387.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0388","png":"MODEL_PNG/MODEL_0388.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0389","png":"MODEL_PNG/MODEL_0389.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0390","png":"MODEL_PNG/MODEL_0390.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0391","png":"MODEL_PNG/MODEL_0391.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0392","png":"MODEL_PNG/MODEL_0392.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0393","png":"MODEL_PNG/MODEL_0393.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0394","png":"MODEL_PNG/MODEL_0394.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0395","png":"MODEL_PNG/MODEL_0395.png","source_text":"パッ","vi":"BỤP!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng biến hình đất sét, giữ chữ vàng dọc."}
+{"id":"FFF-MODEL-0396","png":"MODEL_PNG/MODEL_0396.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0397","png":"MODEL_PNG/MODEL_0397.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0398","png":"MODEL_PNG/MODEL_0398.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0399","png":"MODEL_PNG/MODEL_0399.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0400","png":"MODEL_PNG/MODEL_0400.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0401","png":"MODEL_PNG/MODEL_0401.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0402","png":"MODEL_PNG/MODEL_0402.png","source_text":"Nốt nhạc","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0403","png":"MODEL_PNG/MODEL_0403.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0404","png":"MODEL_PNG/MODEL_0404.png","source_text":"ズシン","vi":"ẦM!","status":"DA_CHEP_VA_DICH","position":"Sóng chấn động, giữ màu xanh và độ dày viền."}
+{"id":"FFF-MODEL-0405","png":"MODEL_PNG/MODEL_0405.png","source_text":"ワーッ","vi":"HOAN HÔ!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng cổ vũ đỏ; giữ hướng dọc và kiểm vừa chữ."}
+{"id":"FFF-MODEL-0406","png":"MODEL_PNG/MODEL_0406.png","source_text":"パチ","vi":"BỐP!","status":"DA_CHEP_VA_DICH","position":"Tiếng vỗ tay, giữ màu vàng cam."}
+{"id":"FFF-MODEL-0407","png":"MODEL_PNG/MODEL_0407.png","source_text":"ワーッ","vi":"HOAN HÔ!","status":"DA_CHEP_VA_DICH","position":"Biến thể cổ vũ hồng, đồng nhất 0405."}
+{"id":"FFF-MODEL-0408","png":"MODEL_PNG/MODEL_0408.png","source_text":"パチ","vi":"BỐP!","status":"DA_CHEP_VA_DICH","position":"Biến thể vỗ tay, đồng nhất 0406."}
+{"id":"FFF-MODEL-0409","png":"MODEL_PNG/MODEL_0409.png","source_text":"チュー","vi":"CHỤT!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng tiếng chụt, giữ nét chữ đỏ và hướng dọc."}
+{"id":"FFF-MODEL-0410","png":"MODEL_PNG/MODEL_0410.png","source_text":"ドカン","vi":"ẦM!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng va chạm, khớp CP012."}
+{"id":"FFF-MODEL-0411","png":"MODEL_PNG/MODEL_0411.png","source_text":"ドダッ","vi":"BỊCH!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng ngã, giữ màu xanh."}
+{"id":"FFF-MODEL-0412","png":"MODEL_PNG/MODEL_0412.png","source_text":"ムク","vi":"BẬT DẬY!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng đứng dậy, giữ màu vàng xanh, kiểm vừa chữ."}
+{"id":"FFF-MODEL-0413","png":"MODEL_PNG/MODEL_0413.png","source_text":"ゴロ","vi":"LỘC CỘC","status":"DA_CHEP_VA_DICH","position":"Tiếng lăn, khớp CP012 IMG_1378."}
+{"id":"FFF-MODEL-0414","png":"MODEL_PNG/MODEL_0414.png","source_text":"ギャ～","vi":"ÁAAA!","status":"DA_CHEP_VA_DICH","position":"Tiếng hét, giữ màu tím và nét kéo dài."}
+{"id":"FFF-MODEL-0415","png":"MODEL_PNG/MODEL_0415.png","source_text":"シ～ン…","vi":"IM RE…","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng im lặng, khớp CP013 IMG_1622."}
+{"id":"FFF-MODEL-0416","png":"MODEL_PNG/MODEL_0416.png","source_text":"シ～ン…","vi":"IM RE…","status":"DA_CHEP_VA_DICH","position":"Biến thể 0415, giữ nhịp kéo dài và màu."}
+{"id":"FFF-MODEL-0417","png":"MODEL_PNG/MODEL_0417.png","source_text":"キーン","vi":"VÚT!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng tăng tốc, giữ nét chữ cam."}
+{"id":"FFF-MODEL-0418","png":"MODEL_PNG/MODEL_0418.png","source_text":"ギューン","vi":"VÈO!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng tăng tốc mạnh, giữ dáng chữ ngang."}
+{"id":"FFF-MODEL-0419","png":"MODEL_PNG/MODEL_0419.png","source_text":"スカッ","vi":"HỤT!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng đánh hụt, giữ trắng và alpha."}
+{"id":"FFF-MODEL-0420","png":"MODEL_PNG/MODEL_0420.png","source_text":"ブン","vi":"VÙ!","status":"DA_CHEP_VA_DICH","position":"Tiếng vung, giữ viền trắng và nét cam."}
+{"id":"FFF-MODEL-0421","png":"MODEL_PNG/MODEL_0421.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0422","png":"MODEL_PNG/MODEL_0422.png","source_text":"パカ","vi":"CỘP!","status":"DA_CHEP_VA_DICH","position":"Tiếng vó ngựa, giữ nét cam."}
+{"id":"FFF-MODEL-0423","png":"MODEL_PNG/MODEL_0423.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0424","png":"MODEL_PNG/MODEL_0424.png","source_text":"カッ","vi":"CẠCH!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng vó ngựa ngắn, giữ màu hồng."}
+{"id":"FFF-MODEL-0425","png":"MODEL_PNG/MODEL_0425.png","source_text":"パカパッ","vi":"CỘP CỘP!","status":"DA_CHEP_VA_DICH","position":"Tiếng vó ngựa liên tiếp, giữ nhịp chữ."}
+{"id":"FFF-MODEL-0426","png":"MODEL_PNG/MODEL_0426.png","source_text":"ワーッ","vi":"ÁAAA!","status":"DA_CHEP_VA_DICH","position":"Tiếng hét, phân biệt cổ vũ 0405/0407 theo reference Yell."}
+{"id":"FFF-MODEL-0427","png":"MODEL_PNG/MODEL_0427.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0428","png":"MODEL_PNG/MODEL_0428.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0429","png":"MODEL_PNG/MODEL_0429.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0430","png":"MODEL_PNG/MODEL_0430.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0431","png":"MODEL_PNG/MODEL_0431.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0432","png":"MODEL_PNG/MODEL_0432.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0433","png":"MODEL_PNG/MODEL_0433.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0434","png":"MODEL_PNG/MODEL_0434.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0435","png":"MODEL_PNG/MODEL_0435.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0436","png":"MODEL_PNG/MODEL_0436.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0437","png":"MODEL_PNG/MODEL_0437.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0438","png":"MODEL_PNG/MODEL_0438.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0439","png":"MODEL_PNG/MODEL_0439.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0440","png":"MODEL_PNG/MODEL_0440.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0441","png":"MODEL_PNG/MODEL_0441.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0442","png":"MODEL_PNG/MODEL_0442.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0443","png":"MODEL_PNG/MODEL_0443.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0444","png":"MODEL_PNG/MODEL_0444.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0445","png":"MODEL_PNG/MODEL_0445.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0446","png":"MODEL_PNG/MODEL_0446.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0447","png":"MODEL_PNG/MODEL_0447.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0448","png":"MODEL_PNG/MODEL_0448.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0449","png":"MODEL_PNG/MODEL_0449.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0450","png":"MODEL_PNG/MODEL_0450.png","source_text":"Tia sét","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0451","png":"MODEL_PNG/MODEL_0451.png","source_text":"ササッ","vi":"VỤT VỤT!","status":"CAN_KIEM_NGU_CANH","position":"Texture RunHappy gồm chữ trắng nhỏ và mảnh hiệu ứng; cách đọc dự kiến, kiểm thứ tự UV trước khi thay."}
+{"id":"FFF-MODEL-0452","png":"MODEL_PNG/MODEL_0452.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0453","png":"MODEL_PNG/MODEL_0453.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0454","png":"MODEL_PNG/MODEL_0454.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0455","png":"MODEL_PNG/MODEL_0455.png","source_text":"ジャジャーン","vi":"TA-DAAA!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng người tuyết hoàn thành, khớp CP013."}
+{"id":"FFF-MODEL-0456","png":"MODEL_PNG/MODEL_0456.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0457","png":"MODEL_PNG/MODEL_0457.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0458","png":"MODEL_PNG/MODEL_0458.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0459","png":"MODEL_PNG/MODEL_0459.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0460","png":"MODEL_PNG/MODEL_0460.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0461","png":"MODEL_PNG/MODEL_0461.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0462","png":"MODEL_PNG/MODEL_0462.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0463","png":"MODEL_PNG/MODEL_0463.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0464","png":"MODEL_PNG/MODEL_0464.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0465","png":"MODEL_PNG/MODEL_0465.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0466","png":"MODEL_PNG/MODEL_0466.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0467","png":"MODEL_PNG/MODEL_0467.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0468","png":"MODEL_PNG/MODEL_0468.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0469","png":"MODEL_PNG/MODEL_0469.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0470","png":"MODEL_PNG/MODEL_0470.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0471","png":"MODEL_PNG/MODEL_0471.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0472","png":"MODEL_PNG/MODEL_0472.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0473","png":"MODEL_PNG/MODEL_0473.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0474","png":"MODEL_PNG/MODEL_0474.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0475","png":"MODEL_PNG/MODEL_0475.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0476","png":"MODEL_PNG/MODEL_0476.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0477","png":"MODEL_PNG/MODEL_0477.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0478","png":"MODEL_PNG/MODEL_0478.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0479","png":"MODEL_PNG/MODEL_0479.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0480","png":"MODEL_PNG/MODEL_0480.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0481","png":"MODEL_PNG/MODEL_0481.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0482","png":"MODEL_PNG/MODEL_0482.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0483","png":"MODEL_PNG/MODEL_0483.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0484","png":"MODEL_PNG/MODEL_0484.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0485","png":"MODEL_PNG/MODEL_0485.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0486","png":"MODEL_PNG/MODEL_0486.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0487","png":"MODEL_PNG/MODEL_0487.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0488","png":"MODEL_PNG/MODEL_0488.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0489","png":"MODEL_PNG/MODEL_0489.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0490","png":"MODEL_PNG/MODEL_0490.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0491","png":"MODEL_PNG/MODEL_0491.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0492","png":"MODEL_PNG/MODEL_0492.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0493","png":"MODEL_PNG/MODEL_0493.png","source_text":"Vạch đo","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0494","png":"MODEL_PNG/MODEL_0494.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0495","png":"MODEL_PNG/MODEL_0495.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0496","png":"MODEL_PNG/MODEL_0496.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0497","png":"MODEL_PNG/MODEL_0497.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0498","png":"MODEL_PNG/MODEL_0498.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0499","png":"MODEL_PNG/MODEL_0499.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0500","png":"MODEL_PNG/MODEL_0500.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0501","png":"MODEL_PNG/MODEL_0501.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0502","png":"MODEL_PNG/MODEL_0502.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0503","png":"MODEL_PNG/MODEL_0503.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0504","png":"MODEL_PNG/MODEL_0504.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0505","png":"MODEL_PNG/MODEL_0505.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0506","png":"MODEL_PNG/MODEL_0506.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0507","png":"MODEL_PNG/MODEL_0507.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0508","png":"MODEL_PNG/MODEL_0508.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0509","png":"MODEL_PNG/MODEL_0509.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0510","png":"MODEL_PNG/MODEL_0510.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0511","png":"MODEL_PNG/MODEL_0511.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0512","png":"MODEL_PNG/MODEL_0512.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0513","png":"MODEL_PNG/MODEL_0513.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0514","png":"MODEL_PNG/MODEL_0514.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0515","png":"MODEL_PNG/MODEL_0515.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0516","png":"MODEL_PNG/MODEL_0516.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0517","png":"MODEL_PNG/MODEL_0517.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0518","png":"MODEL_PNG/MODEL_0518.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0519","png":"MODEL_PNG/MODEL_0519.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0520","png":"MODEL_PNG/MODEL_0520.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0521","png":"MODEL_PNG/MODEL_0521.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0522","png":"MODEL_PNG/MODEL_0522.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0523","png":"MODEL_PNG/MODEL_0523.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0524","png":"MODEL_PNG/MODEL_0524.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0525","png":"MODEL_PNG/MODEL_0525.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0526","png":"MODEL_PNG/MODEL_0526.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0527","png":"MODEL_PNG/MODEL_0527.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0528","png":"MODEL_PNG/MODEL_0528.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0529","png":"MODEL_PNG/MODEL_0529.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0530","png":"MODEL_PNG/MODEL_0530.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0531","png":"MODEL_PNG/MODEL_0531.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0532","png":"MODEL_PNG/MODEL_0532.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0533","png":"MODEL_PNG/MODEL_0533.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0534","png":"MODEL_PNG/MODEL_0534.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0535","png":"MODEL_PNG/MODEL_0535.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0536","png":"MODEL_PNG/MODEL_0536.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0537","png":"MODEL_PNG/MODEL_0537.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0538","png":"MODEL_PNG/MODEL_0538.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0539","png":"MODEL_PNG/MODEL_0539.png","source_text":"10","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0540","png":"MODEL_PNG/MODEL_0540.png","source_text":"50","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0541","png":"MODEL_PNG/MODEL_0541.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0542","png":"MODEL_PNG/MODEL_0542.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0543","png":"MODEL_PNG/MODEL_0543.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0544","png":"MODEL_PNG/MODEL_0544.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0545","png":"MODEL_PNG/MODEL_0545.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0546","png":"MODEL_PNG/MODEL_0546.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0547","png":"MODEL_PNG/MODEL_0547.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0548","png":"MODEL_PNG/MODEL_0548.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0549","png":"MODEL_PNG/MODEL_0549.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0550","png":"MODEL_PNG/MODEL_0550.png","source_text":"Ký hiệu vẽ tay","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0551","png":"MODEL_PNG/MODEL_0551.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0552","png":"MODEL_PNG/MODEL_0552.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0553","png":"MODEL_PNG/MODEL_0553.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0554","png":"MODEL_PNG/MODEL_0554.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0555","png":"MODEL_PNG/MODEL_0555.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0556","png":"MODEL_PNG/MODEL_0556.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0557","png":"MODEL_PNG/MODEL_0557.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0558","png":"MODEL_PNG/MODEL_0558.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0559","png":"MODEL_PNG/MODEL_0559.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0560","png":"MODEL_PNG/MODEL_0560.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0561","png":"MODEL_PNG/MODEL_0561.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0562","png":"MODEL_PNG/MODEL_0562.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0563","png":"MODEL_PNG/MODEL_0563.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0564","png":"MODEL_PNG/MODEL_0564.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0565","png":"MODEL_PNG/MODEL_0565.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0566","png":"MODEL_PNG/MODEL_0566.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0567","png":"MODEL_PNG/MODEL_0567.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0568","png":"MODEL_PNG/MODEL_0568.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0569","png":"MODEL_PNG/MODEL_0569.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0570","png":"MODEL_PNG/MODEL_0570.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0571","png":"MODEL_PNG/MODEL_0571.png","source_text":"ゴール","vi":"ĐÍCH","status":"DA_CHEP_VA_DICH","position":"Biển đích đường đua ngựa; chỉ thay vùng chữ trắng trên mái xanh."}
+{"id":"FFF-MODEL-0572","png":"MODEL_PNG/MODEL_0572.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0573","png":"MODEL_PNG/MODEL_0573.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0574","png":"MODEL_PNG/MODEL_0574.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0575","png":"MODEL_PNG/MODEL_0575.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0576","png":"MODEL_PNG/MODEL_0576.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0577","png":"MODEL_PNG/MODEL_0577.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0578","png":"MODEL_PNG/MODEL_0578.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0579","png":"MODEL_PNG/MODEL_0579.png","source_text":"×","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0580","png":"MODEL_PNG/MODEL_0580.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0581","png":"MODEL_PNG/MODEL_0581.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0582","png":"MODEL_PNG/MODEL_0582.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0583","png":"MODEL_PNG/MODEL_0583.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0584","png":"MODEL_PNG/MODEL_0584.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0585","png":"MODEL_PNG/MODEL_0585.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0586","png":"MODEL_PNG/MODEL_0586.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0587","png":"MODEL_PNG/MODEL_0587.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0588","png":"MODEL_PNG/MODEL_0588.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0589","png":"MODEL_PNG/MODEL_0589.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0590","png":"MODEL_PNG/MODEL_0590.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0591","png":"MODEL_PNG/MODEL_0591.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0592","png":"MODEL_PNG/MODEL_0592.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0593","png":"MODEL_PNG/MODEL_0593.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0594","png":"MODEL_PNG/MODEL_0594.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0595","png":"MODEL_PNG/MODEL_0595.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0596","png":"MODEL_PNG/MODEL_0596.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0597","png":"MODEL_PNG/MODEL_0597.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0598","png":"MODEL_PNG/MODEL_0598.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0599","png":"MODEL_PNG/MODEL_0599.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0600","png":"MODEL_PNG/MODEL_0600.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0601","png":"MODEL_PNG/MODEL_0601.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0602","png":"MODEL_PNG/MODEL_0602.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0603","png":"MODEL_PNG/MODEL_0603.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0604","png":"MODEL_PNG/MODEL_0604.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0605","png":"MODEL_PNG/MODEL_0605.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0606","png":"MODEL_PNG/MODEL_0606.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0607","png":"MODEL_PNG/MODEL_0607.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0608","png":"MODEL_PNG/MODEL_0608.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0609","png":"MODEL_PNG/MODEL_0609.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0610","png":"MODEL_PNG/MODEL_0610.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0611","png":"MODEL_PNG/MODEL_0611.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0612","png":"MODEL_PNG/MODEL_0612.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0613","png":"MODEL_PNG/MODEL_0613.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0614","png":"MODEL_PNG/MODEL_0614.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0615","png":"MODEL_PNG/MODEL_0615.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0616","png":"MODEL_PNG/MODEL_0616.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0617","png":"MODEL_PNG/MODEL_0617.png","source_text":"おてほん","vi":"MẪU","status":"DA_CHEP_VA_DICH","position":"Biển mẫu người tuyết; giữ nền gỗ."}
+{"id":"FFF-MODEL-0618","png":"MODEL_PNG/MODEL_0618.png","source_text":"Nét đứt","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0619","png":"MODEL_PNG/MODEL_0619.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0620","png":"MODEL_PNG/MODEL_0620.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0621","png":"MODEL_PNG/MODEL_0621.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0622","png":"MODEL_PNG/MODEL_0622.png","source_text":"Ký hiệu sơ đồ","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0623","png":"MODEL_PNG/MODEL_0623.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0624","png":"MODEL_PNG/MODEL_0624.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0625","png":"MODEL_PNG/MODEL_0625.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0626","png":"MODEL_PNG/MODEL_0626.png","source_text":"Ký hiệu xoắn","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0627","png":"MODEL_PNG/MODEL_0627.png","source_text":"×","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0628","png":"MODEL_PNG/MODEL_0628.png","source_text":"Ký hiệu mạch","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0629","png":"MODEL_PNG/MODEL_0629.png","source_text":"Ký hiệu mạch","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0630","png":"MODEL_PNG/MODEL_0630.png","source_text":"Ký hiệu mạch","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0631","png":"MODEL_PNG/MODEL_0631.png","source_text":"Ký hiệu mạch","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0632","png":"MODEL_PNG/MODEL_0632.png","source_text":"Ký hiệu mạch","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0633","png":"MODEL_PNG/MODEL_0633.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0634","png":"MODEL_PNG/MODEL_0634.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0635","png":"MODEL_PNG/MODEL_0635.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0636","png":"MODEL_PNG/MODEL_0636.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0637","png":"MODEL_PNG/MODEL_0637.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0638","png":"MODEL_PNG/MODEL_0638.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0639","png":"MODEL_PNG/MODEL_0639.png","source_text":"80","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0640","png":"MODEL_PNG/MODEL_0640.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0641","png":"MODEL_PNG/MODEL_0641.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0642","png":"MODEL_PNG/MODEL_0642.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0643","png":"MODEL_PNG/MODEL_0643.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0644","png":"MODEL_PNG/MODEL_0644.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0645","png":"MODEL_PNG/MODEL_0645.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0646","png":"MODEL_PNG/MODEL_0646.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0647","png":"MODEL_PNG/MODEL_0647.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0648","png":"MODEL_PNG/MODEL_0648.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0649","png":"MODEL_PNG/MODEL_0649.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0650","png":"MODEL_PNG/MODEL_0650.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0651","png":"MODEL_PNG/MODEL_0651.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0652","png":"MODEL_PNG/MODEL_0652.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0653","png":"MODEL_PNG/MODEL_0653.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0654","png":"MODEL_PNG/MODEL_0654.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0655","png":"MODEL_PNG/MODEL_0655.png","source_text":"ジャイアン リサイタル","vi":"LIVESHOW CHAIEN","status":"DA_CHEP_VA_DICH","position":"Banner sân khấu, giữ bố cục hai dòng, màu vàng cam và xanh, sao và đinh góc."}
+{"id":"FFF-MODEL-0656","png":"MODEL_PNG/MODEL_0656.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0657","png":"MODEL_PNG/MODEL_0657.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0658","png":"MODEL_PNG/MODEL_0658.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0659","png":"MODEL_PNG/MODEL_0659.png","source_text":"G","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0660","png":"MODEL_PNG/MODEL_0660.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0661","png":"MODEL_PNG/MODEL_0661.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0662","png":"MODEL_PNG/MODEL_0662.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MODEL-0663","png":"MODEL_PNG/MODEL_0663.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0664","png":"MODEL_PNG/MODEL_0664.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số, ký hiệu nhận diện, thương hiệu hoặc họa tiết; giữ nguyên."}
+{"id":"FFF-MODEL-0665","png":"MODEL_PNG/MODEL_0665.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
