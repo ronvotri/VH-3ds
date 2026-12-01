@@ -1,0 +1,300 @@
+{"id":"FFF-IMG-1920","png":"PNG/IMG_1920.png","source_text":"6","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-1921","png":"PNG/IMG_1921.png","source_text":"7","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-1922","png":"PNG/IMG_1922.png","source_text":"8","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-1923","png":"PNG/IMG_1923.png","source_text":"9","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-1924","png":"PNG/IMG_1924.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1925","png":"PNG/IMG_1925.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1926","png":"PNG/IMG_1926.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1927","png":"PNG/IMG_1927.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1928","png":"PNG/IMG_1928.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1929","png":"PNG/IMG_1929.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1930","png":"PNG/IMG_1930.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1931","png":"PNG/IMG_1931.png","source_text":"21エモン","vi":"21Emon","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; giữ số 21, màu và viền."}
+{"id":"FFF-IMG-1932","png":"PNG/IMG_1932.png","source_text":"チンプイ","vi":"Chuột Chinba","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; giữ màu đỏ, kiểm độ vừa tên Việt."}
+{"id":"FFF-IMG-1933","png":"PNG/IMG_1933.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; giữ màu xanh và trang trí."}
+{"id":"FFF-IMG-1934","png":"PNG/IMG_1934.png","source_text":"キテレツ大百科","vi":"Cuốn từ điển kỳ bí","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; cần bố trí lại chữ hoặc điều chỉnh pane, không tự cắt tên."}
+{"id":"FFF-IMG-1935","png":"PNG/IMG_1935.png","source_text":"エスパー魔美","vi":"Siêu nhân Mami","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; giữ màu hồng đỏ, kiểm độ vừa chữ."}
+{"id":"FFF-IMG-1936","png":"PNG/IMG_1936.png","source_text":"パーマン","vi":"Siêu nhân Pacman","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; giữ màu đỏ vàng, kiểm độ vừa chữ."}
+{"id":"FFF-IMG-1937","png":"PNG/IMG_1937.png","source_text":"/8ターン","vi":"/8 lượt","status":"DA_CHEP_VA_DICH","position":"Hậu tố bộ đếm lượt; giữ số 8 và dấu gạch chéo."}
+{"id":"FFF-IMG-1938","png":"PNG/IMG_1938.png","source_text":"/3ターン","vi":"/3 lượt","status":"DA_CHEP_VA_DICH","position":"Hậu tố bộ đếm lượt; giữ số 3 và dấu gạch chéo."}
+{"id":"FFF-IMG-1939","png":"PNG/IMG_1939.png","source_text":"のターン","vi":"tới lượt rồi!","status":"DA_CHEP_VA_DICH","position":"Nhãn ghép sau tên nhân vật; kiểm khoảng cách và thứ tự trong layout."}
+{"id":"FFF-IMG-1940","png":"PNG/IMG_1940.png","source_text":"が先攻！","vi":"đi trước!","status":"DA_CHEP_VA_DICH","position":"Nhãn ghép sau tên nhân vật, xác định người lật thẻ trước; giữ gradient cam."}
+{"id":"FFF-IMG-1941","png":"PNG/IMG_1941.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh."}
+{"id":"FFF-IMG-1942","png":"PNG/IMG_1942.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh."}
+{"id":"FFF-IMG-1943","png":"PNG/IMG_1943.png","source_text":"コロ助","vi":"Korosuke","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh."}
+{"id":"FFF-IMG-1944","png":"PNG/IMG_1944.png","source_text":"佐倉魔美","vi":"Sakura Mami","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh, bỏ ruby khi vẽ chữ Việt."}
+{"id":"FFF-IMG-1945","png":"PNG/IMG_1945.png","source_text":"チンプイ","vi":"Chinba","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh."}
+{"id":"FFF-IMG-1946","png":"PNG/IMG_1946.png","source_text":"２１エモン","vi":"21Emon","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ số 21 và viền hồng xanh."}
+{"id":"FFF-IMG-1947","png":"PNG/IMG_1947.png","source_text":"後攻／後でカードがひけるよ","vi":"Đi sau／Bạn sẽ lật thẻ sau.","status":"DA_CHEP_VA_DICH","position":"Hai vùng chữ ở đầu và cuối thẻ xanh; giữ nền sọc và phân biệt thứ tự lật thẻ."}
+{"id":"FFF-IMG-1948","png":"PNG/IMG_1948.png","source_text":"先攻／先にカードがひけるよ","vi":"Đi trước／Bạn sẽ lật thẻ trước.","status":"DA_CHEP_VA_DICH","position":"Hai vùng chữ ở đầu và cuối thẻ đỏ; giữ nền sọc và phân biệt thứ tự lật thẻ."}
+{"id":"FFF-IMG-1949","png":"PNG/IMG_1949.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1950","png":"PNG/IMG_1950.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1951","png":"PNG/IMG_1951.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1952","png":"PNG/IMG_1952.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1953","png":"PNG/IMG_1953.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-1954","png":"PNG/IMG_1954.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-1955","png":"PNG/IMG_1955.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1956","png":"PNG/IMG_1956.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1957","png":"PNG/IMG_1957.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1958","png":"PNG/IMG_1958.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1959","png":"PNG/IMG_1959.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1960","png":"PNG/IMG_1960.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1961","png":"PNG/IMG_1961.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1962","png":"PNG/IMG_1962.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1963","png":"PNG/IMG_1963.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1964","png":"PNG/IMG_1964.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1965","png":"PNG/IMG_1965.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1966","png":"PNG/IMG_1966.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1967","png":"PNG/IMG_1967.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1968","png":"PNG/IMG_1968.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1969","png":"PNG/IMG_1969.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1970","png":"PNG/IMG_1970.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1971","png":"PNG/IMG_1971.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1972","png":"PNG/IMG_1972.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1973","png":"PNG/IMG_1973.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1974","png":"PNG/IMG_1974.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1975","png":"PNG/IMG_1975.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1976","png":"PNG/IMG_1976.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1977","png":"PNG/IMG_1977.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1978","png":"PNG/IMG_1978.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1979","png":"PNG/IMG_1979.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1980","png":"PNG/IMG_1980.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1981","png":"PNG/IMG_1981.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1982","png":"PNG/IMG_1982.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1983","png":"PNG/IMG_1983.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1984","png":"PNG/IMG_1984.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1985","png":"PNG/IMG_1985.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1986","png":"PNG/IMG_1986.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1987","png":"PNG/IMG_1987.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1988","png":"PNG/IMG_1988.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1989","png":"PNG/IMG_1989.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1990","png":"PNG/IMG_1990.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1991","png":"PNG/IMG_1991.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1992","png":"PNG/IMG_1992.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1993","png":"PNG/IMG_1993.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1994","png":"PNG/IMG_1994.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1995","png":"PNG/IMG_1995.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1996","png":"PNG/IMG_1996.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1997","png":"PNG/IMG_1997.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1998","png":"PNG/IMG_1998.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-1999","png":"PNG/IMG_1999.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2000","png":"PNG/IMG_2000.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2001","png":"PNG/IMG_2001.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2002","png":"PNG/IMG_2002.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2003","png":"PNG/IMG_2003.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2004","png":"PNG/IMG_2004.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2005","png":"PNG/IMG_2005.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2006","png":"PNG/IMG_2006.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2007","png":"PNG/IMG_2007.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2008","png":"PNG/IMG_2008.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2009","png":"PNG/IMG_2009.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2010","png":"PNG/IMG_2010.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2011","png":"PNG/IMG_2011.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2012","png":"PNG/IMG_2012.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2013","png":"PNG/IMG_2013.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2014","png":"PNG/IMG_2014.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2015","png":"PNG/IMG_2015.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2016","png":"PNG/IMG_2016.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2017","png":"PNG/IMG_2017.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2018","png":"PNG/IMG_2018.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2019","png":"PNG/IMG_2019.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2020","png":"PNG/IMG_2020.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2021","png":"PNG/IMG_2021.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2022","png":"PNG/IMG_2022.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2023","png":"PNG/IMG_2023.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2024","png":"PNG/IMG_2024.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2025","png":"PNG/IMG_2025.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2026","png":"PNG/IMG_2026.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2027","png":"PNG/IMG_2027.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2028","png":"PNG/IMG_2028.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2029","png":"PNG/IMG_2029.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2030","png":"PNG/IMG_2030.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2031","png":"PNG/IMG_2031.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2032","png":"PNG/IMG_2032.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2033","png":"PNG/IMG_2033.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2034","png":"PNG/IMG_2034.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2035","png":"PNG/IMG_2035.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2036","png":"PNG/IMG_2036.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2037","png":"PNG/IMG_2037.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2038","png":"PNG/IMG_2038.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2039","png":"PNG/IMG_2039.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2040","png":"PNG/IMG_2040.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2041","png":"PNG/IMG_2041.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2042","png":"PNG/IMG_2042.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2043","png":"PNG/IMG_2043.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2044","png":"PNG/IMG_2044.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2045","png":"PNG/IMG_2045.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2046","png":"PNG/IMG_2046.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2047","png":"PNG/IMG_2047.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2048","png":"PNG/IMG_2048.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2049","png":"PNG/IMG_2049.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2050","png":"PNG/IMG_2050.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2051","png":"PNG/IMG_2051.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2052","png":"PNG/IMG_2052.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2053","png":"PNG/IMG_2053.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2054","png":"PNG/IMG_2054.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2055","png":"PNG/IMG_2055.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2056","png":"PNG/IMG_2056.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2057","png":"PNG/IMG_2057.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2058","png":"PNG/IMG_2058.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2059","png":"PNG/IMG_2059.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2060","png":"PNG/IMG_2060.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2061","png":"PNG/IMG_2061.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2062","png":"PNG/IMG_2062.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2063","png":"PNG/IMG_2063.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2064","png":"PNG/IMG_2064.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2065","png":"PNG/IMG_2065.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2066","png":"PNG/IMG_2066.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2067","png":"PNG/IMG_2067.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2068","png":"PNG/IMG_2068.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2069","png":"PNG/IMG_2069.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2070","png":"PNG/IMG_2070.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2071","png":"PNG/IMG_2071.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2072","png":"PNG/IMG_2072.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2073","png":"PNG/IMG_2073.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2074","png":"PNG/IMG_2074.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2075","png":"PNG/IMG_2075.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2076","png":"PNG/IMG_2076.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2077","png":"PNG/IMG_2077.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2078","png":"PNG/IMG_2078.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2079","png":"PNG/IMG_2079.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2080","png":"PNG/IMG_2080.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2081","png":"PNG/IMG_2081.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2082","png":"PNG/IMG_2082.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2083","png":"PNG/IMG_2083.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2084","png":"PNG/IMG_2084.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2085","png":"PNG/IMG_2085.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2086","png":"PNG/IMG_2086.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2087","png":"PNG/IMG_2087.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2088","png":"PNG/IMG_2088.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2089","png":"PNG/IMG_2089.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2090","png":"PNG/IMG_2090.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2091","png":"PNG/IMG_2091.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2092","png":"PNG/IMG_2092.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2093","png":"PNG/IMG_2093.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2094","png":"PNG/IMG_2094.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2095","png":"PNG/IMG_2095.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2096","png":"PNG/IMG_2096.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2097","png":"PNG/IMG_2097.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2098","png":"PNG/IMG_2098.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2099","png":"PNG/IMG_2099.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2100","png":"PNG/IMG_2100.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2101","png":"PNG/IMG_2101.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2102","png":"PNG/IMG_2102.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2103","png":"PNG/IMG_2103.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2104","png":"PNG/IMG_2104.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2105","png":"PNG/IMG_2105.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2106","png":"PNG/IMG_2106.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2107","png":"PNG/IMG_2107.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2108","png":"PNG/IMG_2108.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2109","png":"PNG/IMG_2109.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2110","png":"PNG/IMG_2110.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2111","png":"PNG/IMG_2111.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2112","png":"PNG/IMG_2112.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2113","png":"PNG/IMG_2113.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2114","png":"PNG/IMG_2114.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2115","png":"PNG/IMG_2115.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2116","png":"PNG/IMG_2116.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2117","png":"PNG/IMG_2117.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2118","png":"PNG/IMG_2118.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2119","png":"PNG/IMG_2119.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2120","png":"PNG/IMG_2120.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2121","png":"PNG/IMG_2121.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2122","png":"PNG/IMG_2122.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2123","png":"PNG/IMG_2123.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2124","png":"PNG/IMG_2124.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2125","png":"PNG/IMG_2125.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2126","png":"PNG/IMG_2126.png","source_text":"N","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2127","png":"PNG/IMG_2127.png","source_text":"N","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2128","png":"PNG/IMG_2128.png","source_text":"N","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2129","png":"PNG/IMG_2129.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2130","png":"PNG/IMG_2130.png","source_text":"K","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2131","png":"PNG/IMG_2131.png","source_text":"K","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2132","png":"PNG/IMG_2132.png","source_text":"K","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2133","png":"PNG/IMG_2133.png","source_text":"K","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2134","png":"PNG/IMG_2134.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2135","png":"PNG/IMG_2135.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2136","png":"PNG/IMG_2136.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2137","png":"PNG/IMG_2137.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2138","png":"PNG/IMG_2138.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2139","png":"PNG/IMG_2139.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2140","png":"PNG/IMG_2140.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2141","png":"PNG/IMG_2141.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2142","png":"PNG/IMG_2142.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2143","png":"PNG/IMG_2143.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2144","png":"PNG/IMG_2144.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2145","png":"PNG/IMG_2145.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2146","png":"PNG/IMG_2146.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2147","png":"PNG/IMG_2147.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2148","png":"PNG/IMG_2148.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2149","png":"PNG/IMG_2149.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2150","png":"PNG/IMG_2150.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2151","png":"PNG/IMG_2151.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2152","png":"PNG/IMG_2152.png","source_text":"","vi":"","status":"CAN_KIEM_NGU_CANH","position":"Bảng màu xanh nhỏ trên nền Nhà máy Robot; chưa xác định là chữ hay hoa văn, kiểm texture mô hình gốc."}
+{"id":"FFF-IMG-2153","png":"PNG/IMG_2153.png","source_text":"","vi":"","status":"CAN_KIEM_NGU_CANH","position":"Một số biển hiệu nhà rất nhỏ trên nền Thị trấn Bạn bè; chưa đọc được chữ, kiểm texture mô hình gốc."}
+{"id":"FFF-IMG-2154","png":"PNG/IMG_2154.png","source_text":"TOY","vi":"ĐỒ CHƠI","status":"CAN_KIEM_NGU_CANH","position":"Biển TOY ở góc trái dưới đọc được; biển hiệu khác quá mờ. Chưa thay chữ, kiểm cả texture mô hình để tránh lệch nền."}
+{"id":"FFF-IMG-2155","png":"PNG/IMG_2155.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2156","png":"PNG/IMG_2156.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2157","png":"PNG/IMG_2157.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2158","png":"PNG/IMG_2158.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2159","png":"PNG/IMG_2159.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2160","png":"PNG/IMG_2160.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2161","png":"PNG/IMG_2161.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2162","png":"PNG/IMG_2162.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2163","png":"PNG/IMG_2163.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2164","png":"PNG/IMG_2164.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2165","png":"PNG/IMG_2165.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2166","png":"PNG/IMG_2166.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2167","png":"PNG/IMG_2167.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2168","png":"PNG/IMG_2168.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2169","png":"PNG/IMG_2169.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2170","png":"PNG/IMG_2170.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2171","png":"PNG/IMG_2171.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2172","png":"PNG/IMG_2172.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2173","png":"PNG/IMG_2173.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2174","png":"PNG/IMG_2174.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2175","png":"PNG/IMG_2175.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2176","png":"PNG/IMG_2176.png","source_text":"1P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2177","png":"PNG/IMG_2177.png","source_text":"2P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2178","png":"PNG/IMG_2178.png","source_text":"3P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2179","png":"PNG/IMG_2179.png","source_text":"4P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2180","png":"PNG/IMG_2180.png","source_text":"COM1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2181","png":"PNG/IMG_2181.png","source_text":"COM2","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2182","png":"PNG/IMG_2182.png","source_text":"COM3","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2183","png":"PNG/IMG_2183.png","source_text":"COM4","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2184","png":"PNG/IMG_2184.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; giữ màu xanh đậm."}
+{"id":"FFF-IMG-2185","png":"PNG/IMG_2185.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; giữ màu xanh đậm."}
+{"id":"FFF-IMG-2186","png":"PNG/IMG_2186.png","source_text":"コロスケ","vi":"Korosuke","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; giữ màu xanh đậm."}
+{"id":"FFF-IMG-2187","png":"PNG/IMG_2187.png","source_text":"佐倉魔美","vi":"Sakura Mami","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; cần kiểm độ vừa chữ, không vẽ lại ruby."}
+{"id":"FFF-IMG-2188","png":"PNG/IMG_2188.png","source_text":"チンプイ","vi":"Chinba","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; giữ màu xanh đậm."}
+{"id":"FFF-IMG-2189","png":"PNG/IMG_2189.png","source_text":"21エモン","vi":"21Emon","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; giữ số 21 và màu xanh đậm."}
+{"id":"FFF-IMG-2190","png":"PNG/IMG_2190.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2191","png":"PNG/IMG_2191.png","source_text":"キャラクターを選んでください","vi":"Hãy chọn nhân vật","status":"DA_CHEP_VA_DICH","position":"Tiêu đề màn chọn nhân vật; giữ chữ trắng viền đen."}
+{"id":"FFF-IMG-2192","png":"PNG/IMG_2192.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2193","png":"PNG/IMG_2193.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2194","png":"PNG/IMG_2194.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2195","png":"PNG/IMG_2195.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2196","png":"PNG/IMG_2196.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2197","png":"PNG/IMG_2197.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2198","png":"PNG/IMG_2198.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2199","png":"PNG/IMG_2199.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2200","png":"PNG/IMG_2200.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2201","png":"PNG/IMG_2201.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2202","png":"PNG/IMG_2202.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2203","png":"PNG/IMG_2203.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2204","png":"PNG/IMG_2204.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2205","png":"PNG/IMG_2205.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2206","png":"PNG/IMG_2206.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2207","png":"PNG/IMG_2207.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2208","png":"PNG/IMG_2208.png","source_text":"コロ助","vi":"Korosuke","status":"DA_CHEP_VA_DICH","position":"Nhãn tên biến thể màn chọn nhân vật 64x24; giữ màu xanh đậm."}
+{"id":"FFF-IMG-2209","png":"PNG/IMG_2209.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2210","png":"PNG/IMG_2210.png","source_text":"キャラクターを選んでください","vi":"Hãy chọn nhân vật","status":"DA_CHEP_VA_DICH","position":"Tiêu đề biến thể màn chọn nhân vật; giữ chữ trắng viền đen."}
+{"id":"FFF-IMG-2211","png":"PNG/IMG_2211.png","source_text":"戻る","vi":"Quay lại","status":"DA_CHEP_VA_DICH","position":"Nút xanh 66x28; giữ biểu tượng B, kiểm độ vừa chữ."}
+{"id":"FFF-IMG-2212","png":"PNG/IMG_2212.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-IMG-2213","png":"PNG/IMG_2213.png","source_text":"決定","vi":"Xác nhận","status":"DA_CHEP_VA_DICH","position":"Nút đỏ 66x28; giữ biểu tượng A, kiểm độ vừa chữ."}
+{"id":"FFF-IMG-2214","png":"PNG/IMG_2214.png","source_text":"F ×","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2215","png":"PNG/IMG_2215.png","source_text":"×","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2216","png":"PNG/IMG_2216.png","source_text":"なかまパワー","vi":"Sức mạnh đồng đội","status":"DA_CHEP_VA_DICH","position":"Nhãn 84x28; giữ nền xanh ngọc, kiểm khả năng dàn chữ thành hai dòng."}
+{"id":"FFF-IMG-2217","png":"PNG/IMG_2217.png","source_text":"いいえ","vi":"Không","status":"DA_CHEP_VA_DICH","position":"Nút xanh 74x26; giữ biểu tượng B."}
+{"id":"FFF-IMG-2218","png":"PNG/IMG_2218.png","source_text":"A","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
+{"id":"FFF-IMG-2219","png":"PNG/IMG_2219.png","source_text":"A","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Số hoặc ký hiệu nhận diện/điều khiển; giữ nguyên."}
