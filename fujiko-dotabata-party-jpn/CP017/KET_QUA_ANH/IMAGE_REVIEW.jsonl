@@ -1,0 +1,94 @@
+{"id":"FFF-MANUAL-IMG-000","png":"MANUAL_PNG/MANUAL_000.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"CAN_KIEM_NGU_CANH","position":"Screenshot mở đầu; tên người nói đọc được, thoại quá nhỏ. Chụp lại sau khi tích hợp, không đoán lời thoại."}
+{"id":"FFF-MANUAL-IMG-001","png":"MANUAL_PNG/MANUAL_001.png","source_text":"そのたメニュー／なかま情報／ヘルプ／セーブして中断／戻る／決定","vi":"Menu Khác／Thông tin đồng đội／Hướng dẫn／Lưu và tạm dừng／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot menu Khác; tái sử dụng nhãn CP010, chụp lại sau khi vá, giữ A/B."}
+{"id":"FFF-MANUAL-IMG-002","png":"MANUAL_PNG/MANUAL_002.png","source_text":"キラなかまゲット！／のび太／ジャン","vi":"Nhận đồng đội lấp lánh!／Nôbita／TA-DA!","status":"CAN_KIEM_NGU_CANH","position":"Screenshot nhận đồng đội; phần chữ nhỏ trên thẻ chưa đủ rõ. Chụp lại sau khi vá, giữ số và hình thẻ."}
+{"id":"FFF-MANUAL-IMG-003","png":"MANUAL_PNG/MANUAL_003.png","source_text":"Số điểm và thanh đo","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Screenshot đua trên không chỉ thấy số, biểu tượng và thanh đo; giữ nguyên."}
+{"id":"FFF-MANUAL-IMG-004","png":"MANUAL_PNG/MANUAL_004.png","source_text":"キラなかま／サイコロパワーアップ！／戻る","vi":"Đồng đội lấp lánh／Nâng cấp xúc xắc!／Quay lại","status":"DA_CHEP_VA_DICH","position":"Screenshot nâng cấp; giữ số trên xúc xắc và biểu tượng nút B."}
+{"id":"FFF-MANUAL-IMG-005","png":"MANUAL_PNG/MANUAL_005.png","source_text":"なんだよ やろうって言うのか！","vi":"Gì hả?! Muốn đấu với tao à!","status":"DA_CHEP_VA_DICH","position":"Thoại Chaien khớp Sub04Cutin.btxt; chụp lại cảnh kích hoạt."}
+{"id":"FFF-MANUAL-IMG-006","png":"MANUAL_PNG/MANUAL_006.png","source_text":"ふみきりセットの遮断機を操作できます。閉じているふみきりを切り替えます。／戻る／決定","vi":"Điều khiển rào chắn đường sắt, đổi trạng thái các rào chắn đang đóng.／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Tooltip khớp Item09.btxt; chụp lại và giữ A/B."}
+{"id":"FFF-MANUAL-IMG-007","png":"MANUAL_PNG/MANUAL_007.png","source_text":"そのたメニュー／なかま情報／ヘルプ／セーブして中断／戻る／決定","vi":"Menu Khác／Thông tin đồng đội／Hướng dẫn／Lưu và tạm dừng／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Biến thể screenshot menu Khác; chụp lại sau khi vá, giữ A/B."}
+{"id":"FFF-MANUAL-IMG-008","png":"MANUAL_PNG/MANUAL_008.png","source_text":"","vi":"","status":"CAN_KIEM_NGU_CANH","position":"Screenshot bản đồ nhìn từ trên; nhãn nút đỏ quá nhỏ để đọc chắc. Chụp lại, giữ số 3."}
+{"id":"FFF-MANUAL-IMG-009","png":"MANUAL_PNG/MANUAL_009.png","source_text":"アシスト／サイコロ+2","vi":"Hỗ trợ／Xúc xắc +2","status":"DA_CHEP_VA_DICH","position":"Screenshot kích hoạt Hỗ trợ; giữ +2 và hình Xuka/Nôbita."}
+{"id":"FFF-MANUAL-IMG-010","png":"MANUAL_PNG/MANUAL_010.png","source_text":"アシスト／サイコロ+2","vi":"Hỗ trợ／Xúc xắc +2","status":"CAN_KIEM_NGU_CANH","position":"Screenshot Hỗ trợ; chữ hiệu ứng phía dưới quá nhỏ, cần chụp lại. Giữ +2 và số khác."}
+{"id":"FFF-MANUAL-IMG-011","png":"MANUAL_PNG/MANUAL_011.png","source_text":"完成！／ドラえもんコンボ","vi":"Hoàn thành!／Combo Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Screenshot hoàn thành Combo; chụp lại, giữ bốn thẻ nhân vật."}
+{"id":"FFF-MANUAL-IMG-012","png":"MANUAL_PNG/MANUAL_012.png","source_text":"なかまパワー／アシスト／決定","vi":"Sức mạnh đồng đội／Hỗ trợ／Xác nhận","status":"CAN_KIEM_NGU_CANH","position":"Screenshot chọn đồng đội; tên và mô tả quá nhỏ, chụp lại sau khi vá."}
+{"id":"FFF-MANUAL-IMG-013","png":"MANUAL_PNG/MANUAL_013.png","source_text":"Biểu tượng đồng đội","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên biểu tượng nhân vật trên thẻ."}
+{"id":"FFF-MANUAL-IMG-014","png":"MANUAL_PNG/MANUAL_014.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ ký hiệu điểm F."}
+{"id":"FFF-MANUAL-IMG-015","png":"MANUAL_PNG/MANUAL_015.png","source_text":"Biểu tượng vật phẩm","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên biểu tượng."}
+{"id":"FFF-MANUAL-IMG-016","png":"MANUAL_PNG/MANUAL_016.png","source_text":"Biểu tượng nhân vật","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên biểu tượng."}
+{"id":"FFF-MANUAL-IMG-017","png":"MANUAL_PNG/MANUAL_017.png","source_text":"Biểu tượng quà","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên biểu tượng."}
+{"id":"FFF-MANUAL-IMG-018","png":"MANUAL_PNG/MANUAL_018.png","source_text":"Số điểm và thời gian","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Screenshot Đôrêmini; giữ nguyên số và biểu tượng."}
+{"id":"FFF-MANUAL-IMG-019","png":"MANUAL_PNG/MANUAL_019.png","source_text":"Cコインを100枚手に入れた！ コレクションで使えます。／OK","vi":"Nhận được 100 xu C! Có thể dùng trong Bộ sưu tập.／OK","status":"DA_CHEP_VA_DICH","position":"Screenshot thông báo, khớp CoinText.btxt; giữ tổng 108, số thưởng 100 và A."}
+{"id":"FFF-MANUAL-IMG-020","png":"MANUAL_PNG/MANUAL_020.png","source_text":"Cコインを5枚手に入れた！ コレクションで使えます。／OK","vi":"Nhận được 5 xu C! Có thể dùng trong Bộ sưu tập.／OK","status":"DA_CHEP_VA_DICH","position":"Screenshot thông báo, khớp CoinText.btxt; giữ tổng 205, số thưởng 5 và A."}
+{"id":"FFF-MANUAL-IMG-021","png":"MANUAL_PNG/MANUAL_021.png","source_text":"+","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên dấu cộng."}
+{"id":"FFF-MANUAL-IMG-022","png":"MANUAL_PNG/MANUAL_022.png","source_text":"−","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên dấu trừ."}
+{"id":"FFF-MANUAL-IMG-023","png":"MANUAL_PNG/MANUAL_023.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-024","png":"MANUAL_PNG/MANUAL_024.png","source_text":"?","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên dấu hỏi."}
+{"id":"FFF-MANUAL-IMG-025","png":"MANUAL_PNG/MANUAL_025.png","source_text":"Nắm đấm","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên biểu tượng Đối đầu."}
+{"id":"FFF-MANUAL-IMG-026","png":"MANUAL_PNG/MANUAL_026.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-027","png":"MANUAL_PNG/MANUAL_027.png","source_text":"Mũi tên","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên biểu tượng hướng."}
+{"id":"FFF-MANUAL-IMG-028","png":"MANUAL_PNG/MANUAL_028.png","source_text":"このセーブデータをロードしますか？／いいえ／はい","vi":"Bạn muốn tải dữ liệu lưu này không?／Không／Có","status":"CAN_KIEM_NGU_CANH","position":"Câu hỏi khớp DataSelectText.btxt; logo bản đồ nhỏ, cần chụp lại màn lưu, giữ 1/7 và A/B."}
+{"id":"FFF-MANUAL-IMG-029","png":"MANUAL_PNG/MANUAL_029.png","source_text":"使いたいなかまパワーを選んでください。／のび太／しずか／なかまパワー／次のなかまマスにワープします。／アシスト／戻る／なかまパワーを使う！","vi":"Chọn sức mạnh đồng đội muốn dùng.／Nôbita／Xuka／Sức mạnh đồng đội／Dịch chuyển đến ô Đồng đội kế tiếp.／Hỗ trợ／Quay lại／Dùng sức mạnh đồng đội!","status":"CAN_KIEM_NGU_CANH","position":"Screenshot năng lực Xuka; một tên mờ trong danh sách chưa xác nhận; chụp lại sau khi vá. Giữ A/B."}
+{"id":"FFF-MANUAL-IMG-030","png":"MANUAL_PNG/MANUAL_030.png","source_text":"集まれ！フレンドタウン","vi":"Tụ họp! Thị trấn Bạn bè","status":"CAN_KIEM_NGU_CANH","position":"Screenshot logo màn 5 khớp IMG_0722; chú thích nút và biển hiệu nền quá nhỏ. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-031","png":"MANUAL_PNG/MANUAL_031.png","source_text":"進め！プラネットシティ","vi":"Tiến lên! Thành phố Hành tinh","status":"CAN_KIEM_NGU_CANH","position":"Screenshot logo màn 1 khớp IMG_0718; chú thích nút dưới chưa đọc chắc. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-032","png":"MANUAL_PNG/MANUAL_032.png","source_text":"探せ！ジャングルアドベンチャー","vi":"Tìm kiếm! Phiêu lưu Rừng Xanh","status":"CAN_KIEM_NGU_CANH","position":"Screenshot logo màn 3 khớp IMG_0720; chú thích nút dưới chưa đọc chắc. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-033","png":"MANUAL_PNG/MANUAL_033.png","source_text":"飛べ！タイムトラベラーズ","vi":"Bay lên! Du hành Thời gian","status":"CAN_KIEM_NGU_CANH","position":"Screenshot logo màn 2 khớp IMG_0719; chú thích nút dưới chưa đọc chắc. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-034","png":"MANUAL_PNG/MANUAL_034.png","source_text":"倒せ！ワルモノタウン","vi":"Đánh bại! Thị trấn Kẻ xấu","status":"CAN_KIEM_NGU_CANH","position":"Screenshot logo màn 6 khớp IMG_0723; chú thích nút và biển hiệu nền quá nhỏ. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-035","png":"MANUAL_PNG/MANUAL_035.png","source_text":"グループを選んでください／新しくグループを作る／戻る／決定","vi":"Hãy chọn nhóm／Tạo nhóm mới／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot chọn nhóm trống; chụp lại, giữ A/B và bốn khung nhóm."}
+{"id":"FFF-MANUAL-IMG-036","png":"MANUAL_PNG/MANUAL_036.png","source_text":"メンバー募集／募集中です…／戻る","vi":"Tuyển thành viên／Đang tìm thành viên…／Quay lại","status":"CAN_KIEM_NGU_CANH","position":"Hai screenshot ghép dọc; tên người chơi quá nhỏ, không dịch tên tự đặt. Giữ 1/4 và 1P–4P, chụp lại cả hai màn."}
+{"id":"FFF-MANUAL-IMG-037","png":"MANUAL_PNG/MANUAL_037.png","source_text":"グループを選んでください／新しくグループを作る／戻る／決定","vi":"Hãy chọn nhóm／Tạo nhóm mới／Quay lại／Xác nhận","status":"CAN_KIEM_NGU_CANH","position":"Screenshot có nhóm đang tuyển; tên nhóm chưa đọc chắc. Giữ 1/4, chụp lại."}
+{"id":"FFF-MANUAL-IMG-038","png":"MANUAL_PNG/MANUAL_038.png","source_text":"コイン投入数／1回 C×10／NEWの確率／戻る／マシンを回す","vi":"Số xu đã nạp／1 lượt C×10／Tỷ lệ nhận món mới／Quay lại／Quay thưởng","status":"DA_CHEP_VA_DICH","position":"Screenshot máy quay thưởng; giữ 70, 0010, 100%, biểu tượng xu C và A/B. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-039","png":"MANUAL_PNG/MANUAL_039.png","source_text":"F","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên chữ F nhận diện ô Đồng đội."}
+{"id":"FFF-MANUAL-IMG-040","png":"MANUAL_PNG/MANUAL_040.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-041","png":"MANUAL_PNG/MANUAL_041.png","source_text":"全3戦のゲーム大会で優勝しよう！／ドタバタパーティー／フリーパーティー／ミニゲーム／コレクション／戻る／決定","vi":"Vô địch giải đấu gồm 3 trận!／Dotabata Party／Party tự do／Minigame／Bộ sưu tập／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot menu chế độ; khớp ModeSelectText và CP015, giữ số 3 và A/B. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-042","png":"MANUAL_PNG/MANUAL_042.png","source_text":"ファイナルゲーム！","vi":"Trò chơi chung kết!","status":"DA_CHEP_VA_DICH","position":"Screenshot hiệu ứng chung kết, khớp IMG_0668; chụp lại đúng cảnh."}
+{"id":"FFF-MANUAL-IMG-043","png":"MANUAL_PNG/MANUAL_043.png","source_text":"マップを見る／サイコロ／なかま／アイテム／そのた","vi":"Xem bản đồ／Xúc xắc／Đồng đội／Vật phẩm／Khác","status":"CAN_KIEM_NGU_CANH","position":"Screenshot bàn cờ; biển cửa hàng nền chưa đọc hết, đối chiếu MODEL_0221/0247 và chụp lại. Giữ X."}
+{"id":"FFF-MANUAL-IMG-044","png":"MANUAL_PNG/MANUAL_044.png","source_text":"3/7 ターン／4位／2位／3位／1位／なかまをみるにはキャラをタッチ！","vi":"3/7 lượt／Hạng 4／Hạng 2／Hạng 3／Hạng 1／Chạm vào nhân vật để xem đồng đội!","status":"DA_CHEP_VA_DICH","position":"Screenshot bảng thứ hạng; giữ mọi số điểm, thứ tự 4/2/3/1, số lượt 3/7. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-045","png":"MANUAL_PNG/MANUAL_045.png","source_text":"もう一度遊ぶ／他のモードで遊ぶ／決定","vi":"Chơi lại／Chơi chế độ khác／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot menu sau trận, khớp IMG_2237/2252. Giữ A, chụp lại."}
+{"id":"FFF-MANUAL-IMG-046","png":"MANUAL_PNG/MANUAL_046.png","source_text":"もう一度遊ぶ／他のゲームで遊ぶ／他のモードで遊ぶ／決定","vi":"Chơi lại／Chơi trò khác／Chơi chế độ khác／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot menu sau minigame, khớp IMG_2237/2250/2251. Giữ A, chụp lại."}
+{"id":"FFF-MANUAL-IMG-047","png":"MANUAL_PNG/MANUAL_047.png","source_text":"なかまの情報を確認できます。／のび太のパパ／なかまパワー／サイコロをふった後に一度だけふりなおせます。／カウンター／戻る","vi":"Bạn có thể xem thông tin đồng đội.／Bố Nôbita／Sức mạnh đồng đội／Sau khi tung xúc xắc, có thể tung lại một lần.／Phản đòn／Quay lại","status":"DA_CHEP_VA_DICH","position":"Screenshot thông tin Bố Nôbita; khớp Sub05Ability.btxt và SubCharaDownCtrl.btxt. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-048","png":"MANUAL_PNG/MANUAL_048.png","source_text":"響け！ジャイアンリサイタル！！／ルール／1人対3人のゲームです。1人側はジャイアンに変身して他の3人に歌声を飛ばしシビレさせます。／練習","vi":"Vang lên! Liveshow Chaien!!／Luật chơi／Trò chơi 1 chọi 3. Phe 1 người biến thành Chaien và dùng giọng hát làm 3 người còn lại tê liệt.／Tập luyện","status":"DA_CHEP_VA_DICH","position":"Screenshot hướng dẫn, đối chiếu MGEx22.btxt; giữ 1/6, L/R, START, OK? và A, chụp lại."}
+{"id":"FFF-MANUAL-IMG-049","png":"MANUAL_PNG/MANUAL_049.png","source_text":"響け！ジャイアンリサイタル！！／そうさ／カーソル移動／練習","vi":"Vang lên! Liveshow Chaien!!／Điều khiển／Di chuyển con trỏ／Tập luyện","status":"DA_CHEP_VA_DICH","position":"Screenshot điều khiển, khớp MGEx22.btxt; giữ 4/6, D-pad, L/R, START, OK? và A, chụp lại."}
+{"id":"FFF-MANUAL-IMG-050","png":"MANUAL_PNG/MANUAL_050.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-051","png":"MANUAL_PNG/MANUAL_051.png","source_text":"コレクション辞典／作品別に辞典を見る／イベントマスプレビューを見る／戻る／決定","vi":"Từ điển bộ sưu tập／Xem từ điển theo tác phẩm／Xem trước ô Sự kiện／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot menu bộ sưu tập, khớp CP011; giữ A/B, chụp lại."}
+{"id":"FFF-MANUAL-IMG-052","png":"MANUAL_PNG/MANUAL_052.png","source_text":"作品を選択してください／パーマン／キテレツ大百科／エスパー魔美／チンプイ／21エモン／戻る／決定","vi":"Hãy chọn tác phẩm／Siêu nhân Pacman／Cuốn từ điển kỳ bí／Siêu nhân Mami／Chuột Chinba／21Emon／Quay lại／Xác nhận","status":"CAN_KIEM_NGU_CANH","position":"Screenshot danh sách tác phẩm; số ở chân trang và nhãn nhỏ bên phải chưa đọc chắc. Giữ số gốc, chụp lại."}
+{"id":"FFF-MANUAL-IMG-053","png":"MANUAL_PNG/MANUAL_053.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-054","png":"MANUAL_PNG/MANUAL_054.png","source_text":"QR","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên mã QR; không chỉnh hoặc thay đích liên kết."}
+{"id":"FFF-MANUAL-IMG-055","png":"MANUAL_PNG/MANUAL_055.png","source_text":"START","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên nhãn nút START."}
+{"id":"FFF-MANUAL-IMG-056","png":"MANUAL_PNG/MANUAL_056.png","source_text":"Biểu tượng sóng","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên biểu tượng."}
+{"id":"FFF-MANUAL-IMG-057","png":"MANUAL_PNG/MANUAL_057.png","source_text":"!","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên biểu tượng cảnh báo."}
+{"id":"FFF-MANUAL-IMG-058","png":"MANUAL_PNG/MANUAL_058.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-059","png":"MANUAL_PNG/MANUAL_059.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-060","png":"MANUAL_PNG/MANUAL_060.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-061","png":"MANUAL_PNG/MANUAL_061.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-062","png":"MANUAL_PNG/MANUAL_062.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-063","png":"MANUAL_PNG/MANUAL_063.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-064","png":"MANUAL_PNG/MANUAL_064.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-065","png":"MANUAL_PNG/MANUAL_065.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-066","png":"MANUAL_PNG/MANUAL_066.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-067","png":"MANUAL_PNG/MANUAL_067.png","source_text":"Biểu tượng kết nối","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên biểu tượng kết nối."}
+{"id":"FFF-MANUAL-IMG-068","png":"MANUAL_PNG/MANUAL_068.png","source_text":"1","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên số chú thích."}
+{"id":"FFF-MANUAL-IMG-069","png":"MANUAL_PNG/MANUAL_069.png","source_text":"2","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên số chú thích."}
+{"id":"FFF-MANUAL-IMG-070","png":"MANUAL_PNG/MANUAL_070.png","source_text":"3","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên số chú thích."}
+{"id":"FFF-MANUAL-IMG-071","png":"MANUAL_PNG/MANUAL_071.png","source_text":"4","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên số chú thích."}
+{"id":"FFF-MANUAL-IMG-072","png":"MANUAL_PNG/MANUAL_072.png","source_text":"5","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên số chú thích."}
+{"id":"FFF-MANUAL-IMG-073","png":"MANUAL_PNG/MANUAL_073.png","source_text":"6","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên số chú thích."}
+{"id":"FFF-MANUAL-IMG-074","png":"MANUAL_PNG/MANUAL_074.png","source_text":"7","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên số chú thích."}
+{"id":"FFF-MANUAL-IMG-075","png":"MANUAL_PNG/MANUAL_075.png","source_text":"8","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên số chú thích."}
+{"id":"FFF-MANUAL-IMG-076","png":"MANUAL_PNG/MANUAL_076.png","source_text":"9","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên số chú thích."}
+{"id":"FFF-MANUAL-IMG-077","png":"MANUAL_PNG/MANUAL_077.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-078","png":"MANUAL_PNG/MANUAL_078.png","source_text":"P","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên ký hiệu trên trang phục Pacman."}
+{"id":"FFF-MANUAL-IMG-079","png":"MANUAL_PNG/MANUAL_079.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-080","png":"MANUAL_PNG/MANUAL_080.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-081","png":"MANUAL_PNG/MANUAL_081.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-082","png":"MANUAL_PNG/MANUAL_082.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-083","png":"MANUAL_PNG/MANUAL_083.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-084","png":"MANUAL_PNG/MANUAL_084.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-085","png":"MANUAL_PNG/MANUAL_085.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-086","png":"MANUAL_PNG/MANUAL_086.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-087","png":"MANUAL_PNG/MANUAL_087.png","source_text":"!","vi":"","status":"GIU_NGUYEN_KY_HIEU","position":"Giữ nguyên biểu tượng cảnh báo."}
+{"id":"FFF-MANUAL-IMG-088","png":"MANUAL_PNG/MANUAL_088.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-089","png":"MANUAL_PNG/MANUAL_089.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-090","png":"MANUAL_PNG/MANUAL_090.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-091","png":"MANUAL_PNG/MANUAL_091.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-092","png":"MANUAL_PNG/MANUAL_092.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
+{"id":"FFF-MANUAL-IMG-093","png":"MANUAL_PNG/MANUAL_093.png","source_text":"","vi":"","status":"KHONG_CO_CHU","position":""}
