@@ -1,0 +1,11 @@
+# Fujiko Dotabata Party — CP016
+
+- Hoàn tất lượt rà đầu tiên toàn bộ 666 texture model/effect FFF-MODEL-0000–0665. Main giữ nguyên 2358/2358 ID từ CP015, manual text chưa dịch.
+- CP016: 48 đã chép/dịch, 13 cần kiểm ngữ cảnh, 531 không chữ, 74 giữ ký hiệu. Lũy kế 3261/3355 (97,20%): 572 đã chép/dịch, 136 cần kiểm, 2096 không chữ, 457 giữ ký hiệu. Đã rà toàn bộ 2595 UI và 666 model/effect; còn 94 ảnh manual.
+- Đọc trực tiếp PNG, đối chiếu reference texture_name và file. MODEL_0090 xác nhận chữ お守り trên bùa, khớp CP009 Bùa bình an; liên quan IMG_2535. MODEL_0221 và 0247 cung cấp biển hiệu map05/06 cho các ảnh xem trước chờ kiểm (IMG_2153–2154, 2310–2311, 2335, 2425, 2500–2501). Đã chép/dịch phần đọc rõ, tên riêng hoặc chữ nhỏ chưa xác minh vẫn để CAN_KIEM_NGU_CANH. Các texture biển hiệu cần đối chiếu UV và biến thể sáng/tối. MODEL_0188 map04_Buriki có hình học trang trí, không phải chữ đọc được; chưa chứng minh mọi biển nhỏ trên map04 đã được giải quyết. Không tự chuyển trạng thái ảnh UI cũ, cần kiểm đúng screenshot sau tích hợp.
+- Các nhóm chữ rời MODEL_0014–0015, 0017–0019 cần kiểm animation. MODEL_0087, 0098, 0217, 0221, 0241, 0247, 0259, 0451 giữ trạng thái cần kiểm, có ghi phần đọc được và bản dịch dự kiến. MODEL_0655 dịch banner LIVESHOW CHAIEN; MODEL_0571 biển ĐÍCH; MODEL_0617 biển MẪU. Tên tuổi thơ, hiệu ứng và thuật ngữ khớp các checkpoint trước.
+- QA: xác nhận manifest CP015 khớp SHA256 và kích thước; 666 PNG mới khớp kích thước nguồn, 3261 ID hợp nhất duy nhất đúng thứ tự và đường dẫn nguồn. Main giữ nguyên byte-for-byte. Blob SHA 521e79916801d0062a8ed63b1846292eeac3d651 khớp GitHub tại commit 0bcafb882a87c11dddab8dc4f215cc40445ef473.
+- Chỉ dịch chữ và phân loại, chưa sửa pixel/texture, UV, repack, vá font hay kiểm thử game. Tên cửa hàng dự kiến cần kiểm trước khi vẽ.
+
+## Nối CP017
+Tiếp 94 ảnh FFF-MANUAL-IMG-000–093 trong MANUAL_PNG. Dùng CONSOLIDATED_IMAGE.jsonl (3261 ID) và CONSOLIDATED_MAIN.jsonl (2358 ID), không nạp trùng batch cũ. Sau khi rà đủ 3355 ảnh, ưu tiên đối chiếu danh sách cần kiểm, lập danh sách thay texture và sau đó quay lại dịch manual text. Không sửa ảnh chụp mẫu hoặc ghép atlas theo phỏng đoán. Giữ tài nguyên gốc ngoài GitHub, chỉ đồng bộ dữ liệu dịch.
