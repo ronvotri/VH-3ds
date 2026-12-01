@@ -1,0 +1,181 @@
+[
+  {
+    "kind": "base",
+    "file": "data/menu/img_fp_banner/img_fp_banner00_ja.xi",
+    "names": [
+      "Crystal Sword"
+    ],
+    "candidate_sha256": "8350cdbd01575882ff595ae4e0a957b74a2e4721d9718630cbe5cf65dd15c57a",
+    "source_sha256": "792625956638cc5cafd7f7209ab5fad030e25a9b9006cab99720688e5da81ebc"
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_fp_banner/img_fp_banner01_ja.xi",
+    "names": [
+      "Dark Wand"
+    ],
+    "candidate_sha256": "0bca719205895f642c227a4757b4bac1627af055ac3057faa70a51aa00f23be5",
+    "source_sha256": "87dfd7dce3cf031d3aaa36dedbdc8cbe38f2f0cd459f86d2a467fc86a32ef267"
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_fp_banner/img_fp_banner02_ja.xi",
+    "names": [
+      "Clan Metal Bow"
+    ],
+    "candidate_sha256": "e91f4e9245e7c2621ba0a112b7e7a9e649a8f6b5560689a37d5e5cf95b35308b",
+    "source_sha256": "78a142898b8d631146e1792eb674e73a264849cb313666817626f2c4a9495a39"
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_fp_banner/img_fp_banner03_ja.xi",
+    "names": [
+      "Vermilion Shield"
+    ],
+    "candidate_sha256": "41eaa48bbc170fb123278c3eb78f6c2cfb7a132ad0a60ab41c41f232ecd05a51",
+    "source_sha256": "5f0319a90c75fb327195f38b3d242af57b1505a3180f137d649895c0961e0893"
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_fp_banner/img_fp_banner04_ja.xi",
+    "names": [
+      "Fair Limited Pure Axe"
+    ],
+    "candidate_sha256": "81d3dc0deac35642b00d7c895a12e09c48fadb9a6323b8bca3ec144ca46bc43d",
+    "source_sha256": "442adba16881c6200114165a51ce2ad3805952ec4768ab3793a912e49a280d6d"
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/shop_d00.xa",
+    "member": "002.xi",
+    "replaced_native_cards": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        120,
+        0,
+        2
+      ],
+      [
+        240,
+        0,
+        4
+      ],
+      [
+        360,
+        0,
+        6
+      ],
+      [
+        0,
+        128,
+        1
+      ],
+      [
+        120,
+        128,
+        3
+      ],
+      [
+        240,
+        128,
+        5
+      ]
+    ],
+    "names": [
+      "Crystal Sword",
+      "Dark Wand",
+      "Clan Metal Bow",
+      "Vermilion Shield",
+      "Fair Limited Pure Axe",
+      "Moonlight Knife",
+      "Butamen Sticker"
+    ],
+    "parent_sha256": "635151ad1730636fe8dd08398cbe3205bf90c98567a43588212ee1fb5d382faa",
+    "candidate_sha256": "cfdba8e8f1c16f91c7e7216d84c8e4ffa0efb2a153e5a351a86f00e6d69ec587",
+    "source_sha256": "635151ad1730636fe8dd08398cbe3205bf90c98567a43588212ee1fb5d382faa",
+    "native_card_size": [
+      120,
+      128
+    ]
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_fp_banner/img_fp_banner05_ja.xi",
+    "names": [
+      "Moonlight Knife"
+    ],
+    "candidate_sha256": "9d75c17cf12a627a4b1f4945236126014337c9ef986f1812c22a2116c41707aa",
+    "source_sha256": "9c57efe33420fc71a0e2d5d214dd467d7a33fb4fb6844ca825b118247345a2b6"
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_fp_banner/img_fp_banner06_ja.xi",
+    "names": [
+      "Butamen Sticker"
+    ],
+    "candidate_sha256": "f18e760fb43850d84955b3be6fb85d5589cfaaa1032eca60ce41a809d6cfc83c",
+    "source_sha256": "1ef22a4534f3a1404e6ef69c6cb33e382656a5a7fe1c950bd71b5831cfcdfd41"
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/shop_d00.xa",
+    "member": "002.xi",
+    "replaced_native_cards": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        120,
+        0,
+        2
+      ],
+      [
+        240,
+        0,
+        4
+      ],
+      [
+        360,
+        0,
+        6
+      ],
+      [
+        0,
+        128,
+        1
+      ],
+      [
+        120,
+        128,
+        3
+      ],
+      [
+        240,
+        128,
+        5
+      ]
+    ],
+    "names": [
+      "Crystal Sword",
+      "Dark Wand",
+      "Clan Metal Bow",
+      "Vermilion Shield",
+      "Fair Limited Pure Axe",
+      "Moonlight Knife",
+      "Butamen Sticker"
+    ],
+    "parent_sha256": "091393c13ca4e4b4a1006d09f4d10c8b8f3d6ccbf1ceef714f14a5d65a75aa98",
+    "candidate_sha256": "3c4959947fa28a66b9c246d1ae3786a22dd829077e2b069a0894981e9849b727",
+    "source_sha256": "24ced915b881758e3c7b40793275c6ac6b67f2d8e1109133516b34570a2c89c3",
+    "native_card_size": [
+      120,
+      128
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "canonical_dataset_unchanged": true,
+  "contextual_boss_names_read_back_from_built_archives": 92,
+  "boss_name_cfg_files": 19,
+  "approved_game_fonts_byte_identical": [
+    {
+      "kind": "base",
+      "file": "fnt/ft_nrm.xf",
+      "sha256": "a54c5462741093d5e1cb2db033c0f47a3130d26ca12657db1c491e9f947e1098",
+      "actual_archive_byte_identical": true
+    },
+    {
+      "kind": "base",
+      "file": "fnt/ft_sml.xf",
+      "sha256": "c495c63fd80bc7cbfc6c4dee26deb1fa3accefc6541c5b7c8afdd15ad2c436a2",
+      "actual_archive_byte_identical": true
+    },
+    {
+      "kind": "update",
+      "file": "fnt/ft_nrm.xf",
+      "sha256": "f381ddd986bdd3c754c0f732a6a193b243e968b39a7c743ad1ef18d5380b186a",
+      "actual_archive_byte_identical": true
+    },
+    {
+      "kind": "update",
+      "file": "fnt/ft_sml.xf",
+      "sha256": "899df227f614f9acd67cff9b5b0622ccc41cb677ddc747125d9f3f7145e1461f",
+      "actual_archive_byte_identical": true
+    }
+  ],
+  "new_image_archive_payloads": 114,
+  "changed_image_members_by_native_format": {
+    "28": 120,
+    "0": 4,
+    "1": 2,
+    "27": 36
+  },
+  "image_dimensions_formats_and_member_names_preserved": true,
+  "rendered_letters_supported_by_approved_face": true,
+  "source_and_repaired_name_resources_inherited_from_CP057": true,
+  "all_arc0_selected_and_unselected_payloads_verified": true,
+  "runtime_verified": false,
+  "full_image_localization_complete": false
+}

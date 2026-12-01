@@ -1,0 +1,9 @@
+{
+  "remaining_contextual_aliases": [],
+  "tags_and_line_breaks_normalized_for_detection": true,
+  "english_generic_exceptions": [
+    "Guardian as a role of Gnasha",
+    "Guardian's Gold item name",
+    "Vampire Bat minion name"
+  ]
+}

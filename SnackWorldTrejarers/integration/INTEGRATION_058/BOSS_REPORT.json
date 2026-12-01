@@ -1,0 +1,514 @@
+[
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo113.xi",
+    "text": "Stone Sentinhell",
+    "provenance": "canonical Base noun index 263",
+    "rect": [
+      0,
+      61,
+      183,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "bdcc9d17a4ec1f55faa0e115d23fdf91e150a20ec8fe5d7b85fb98e4c466dc25",
+    "candidate_sha256": "d0fa5c29f838236964bd9150cceee133a2760e43965154221c09f821bcabc237",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo106.xi",
+    "text": "Donna & Prima",
+    "provenance": "reviewed collective/transliterated title; canonical individual names retained",
+    "rect": [
+      105,
+      51,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "6fd55583adecd332c2d87bd8be4f4f0b9049bb2081f10e7c5eb09d466078d1bd",
+    "candidate_sha256": "4c9fb99e47e42268b91178084aa9282b55b54c5176f64345cef86150de5b8a60",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo110.xi",
+    "text": "Schnozzle Schemozzle",
+    "provenance": "canonical Base noun index 269",
+    "rect": [
+      126,
+      73,
+      256,
+      154
+    ],
+    "raster_size": 15,
+    "source_sha256": "1734d5e3f95efb22f0e3d5e8c99686e2621b7877214ef6329be2a18578f99183",
+    "candidate_sha256": "04b9599ca127b3a6dc3249335db7affba04e7905a28ab6466a66caa315c0def1",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo105.xi",
+    "text": "The Bandshees",
+    "provenance": "reviewed collective/transliterated title; canonical individual names retained",
+    "rect": [
+      101,
+      52,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "bed0e6af9b2cd88dcae384b7cbbf6e26204b17d3c5f2a1ffedb78fffff3265e9",
+    "candidate_sha256": "1b1eead84a6a08e69fcbfbd8f5fac4b1ebb55f4824aee48def35135a40d30cc9",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo115.xi",
+    "text": "Sensational Sentinhell",
+    "provenance": "canonical Base noun index 265",
+    "rect": [
+      0,
+      60,
+      184,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "07094030715dcf214bd644ac622a810c89dfa33a25efbce1208085c445e8e108",
+    "candidate_sha256": "c7aac0e52e5a3a3db0019b81a00c0d2317800e30abc5730a920f0eb1cfcf9044",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo116.xi",
+    "text": "Supreme Sentinhell",
+    "provenance": "canonical Base noun index 266",
+    "rect": [
+      0,
+      64,
+      202,
+      154
+    ],
+    "raster_size": 18,
+    "source_sha256": "62fe2468dd431d3c83daeff25d4e51a499e9e51acf750e67467e2d40edae30d9",
+    "candidate_sha256": "ed6ad52602d5a674a16f5c57640e231b34a976a4173e55e4907fff82062e4c14",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo103.xi",
+    "text": "Krapen",
+    "provenance": "canonical Base noun index 247",
+    "rect": [
+      99,
+      63,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "49cdf752c7a9f7754ea169a757fed244abbd4e557aee921fdfd0b940e5203111",
+    "candidate_sha256": "57b1dc143506a77debba3b7f2b37ec3e703265bc1fbdfb4ff9f61f66d3d32f66",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo109.xi",
+    "text": "Dullardhan",
+    "provenance": "canonical Base noun index 268",
+    "rect": [
+      98,
+      63,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "19548305d74cf06f3a1eea2a37cca45fc09322d14cdbf6b6ab18369fe69c3b68",
+    "candidate_sha256": "1d560456b70198a315a93943fe2aa1d92446728697edef15c452b11e4d62d452",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo119.xi",
+    "text": "Smörg Åsbord",
+    "provenance": "canonical Base noun index 261",
+    "rect": [
+      0,
+      72,
+      173,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "82c6b93c97498a47415cd45e9491bace2faa692485364fe12c6241fffd3eb9e1",
+    "candidate_sha256": "2dc0cc42cd8092cfcb71bbd41ff19f5bf8d8a3559959859390db9f634cdf0631",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo102.xi",
+    "text": "Euriley",
+    "provenance": "canonical Base noun index 246",
+    "rect": [
+      0,
+      56,
+      165,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "8227deae43ac87dc94ff53166620923f50c54e36ec69739d733e7463e0a4cd6b",
+    "candidate_sha256": "e7443a8aac967cc52af207037efc991c6d504932d706e035afc3705278ecad46",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo117.xi",
+    "text": "Maltant Vinegar",
+    "provenance": "canonical Base noun index 275",
+    "rect": [
+      0,
+      52,
+      179,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "34afb6e68df52ec9abf7532613d8198cd550f507ef8a553a1cb70fc6100ac635",
+    "candidate_sha256": "4dde8a6044ab67c01c8d8e60302a6d783c63d40bec63be813441a6bec80b982f",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo101.xi",
+    "text": "Madusa",
+    "provenance": "canonical Base noun index 245",
+    "rect": [
+      0,
+      58,
+      156,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "0bd6ffb6bb61e2ce455d48de035ed69d572fce27431828e8143f2335f143cdef",
+    "candidate_sha256": "ba3f28a3fc8cc0981b3a6e70cc93f280223581a42e8fbe8cc8cd3601ba7a1792",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo114.xi",
+    "text": "Silver Sargent",
+    "provenance": "canonical Base noun index 264",
+    "rect": [
+      0,
+      71,
+      130,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "0f04820ce1410f9350272c9e81e7131c83a5463f19987121e8996e1a19bd9eeb",
+    "candidate_sha256": "52b0d108320c0553450b2fb82c483a0ad100bcdb93d157a6dbed13fc93bf472d",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo104.xi",
+    "text": "Coldimari",
+    "provenance": "canonical Base noun index 248",
+    "rect": [
+      62,
+      61,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "617879836a3c546ffe293fe8fb6833b19acbba409391b3987e73bbfb4f2995bf",
+    "candidate_sha256": "6a36aae50c631bca79e76d5e4f25d60227d8d230a7e3d151fc9058b9856e4459",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo111.xi",
+    "text": "VamPIEr",
+    "provenance": "canonical Base noun index 256",
+    "rect": [
+      0,
+      54,
+      232,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "f48da90d873da64b8e0162d3663da044641969631f9ad68c96639fe52552c741",
+    "candidate_sha256": "0c63e5786b2243f21c5c6ff75a5357fbb06657e763e46a6dd1f7287e4fe6f19a",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo107.xi",
+    "text": "Fearnix",
+    "provenance": "canonical Base noun index 253",
+    "rect": [
+      0,
+      61,
+      172,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "88042842ad59c49b85514c95bd2cc0fe7acbc8303d621534b482c4a488777a15",
+    "candidate_sha256": "9e4f63c89c5e8b29beb30e01334f5f5b545337ab020e0f0202defa86a8a07297",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo112.xi",
+    "text": "Jokula",
+    "provenance": "canonical Base noun index 258",
+    "rect": [
+      0,
+      47,
+      196,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "8f11b37a107fdbcafe19b7b95969e0e1b6b7f21621f3680d8b50c511a5af8fb0",
+    "candidate_sha256": "636d5d2bea9bf3729115bbdc880f30a9e6496c0142a27748dd15cfa1ec122b6e",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo118.xi",
+    "text": "Dark Vinegore",
+    "provenance": "canonical Base noun index 277",
+    "rect": [
+      0,
+      45,
+      180,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "3276aae1a48c2b2cc442ba19426de7a04744e4194b5db1a4a6ba0e17c84fd605",
+    "candidate_sha256": "d0f9c4dc41fa8fd9e6720b6605dc5ba6137a7bfcfafa23890fe7dcf90756bab1",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/img_photo/mv_photo108.xi",
+    "text": "'Ire Bird",
+    "provenance": "canonical Base noun index 254",
+    "rect": [
+      0,
+      75,
+      111,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "aeb0818de84184c5b805fca528198dd4543ea20c318e63626944cc021bc7fb80",
+    "candidate_sha256": "13189926c2cb4e220dd830741a10348ba180231ba5baddc500b0ca26ab7e21b7",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo129.xi",
+    "text": "Gnasha",
+    "provenance": "canonical Update noun index 307",
+    "rect": [
+      102,
+      65,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "4bdd61f4a5b56195f29c627a084c0db66cb0d0b15f8ab5d9184e27e787950d7c",
+    "candidate_sha256": "90b73150b93d24523a06af11e36236a019fc69aed0a04296594c4ebe7c522aaa",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo123.xi",
+    "text": "Curberus",
+    "provenance": "canonical Base noun index 259",
+    "rect": [
+      90,
+      76,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "7750de7d2fb58409206829b80545e99d0a5507ced16095849790c1102de0c8d2",
+    "candidate_sha256": "b750fd7c23e1ca6a913ca5432eafa4a160497d5c2a7b9e6e504553f179761beb",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo120.xi",
+    "text": "S'more Åsgored",
+    "provenance": "canonical Base noun index 262",
+    "rect": [
+      0,
+      67,
+      205,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "7c9d505c4a92515ec5a686ca4d8ae9731763e651f9eedd177f6962e65a80cbef",
+    "candidate_sha256": "695f9339a0a837efd76549a8dd25c348ae770a8477c0a0c22ce557fc4d6df0b3",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo125.xi",
+    "text": "Cosmical, Falgon",
+    "provenance": "canonical Base noun index 280",
+    "rect": [
+      0,
+      69,
+      204,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "b7d5290e79c6888ec93b810c4a790a783338111626f42ea957824a3f15406104",
+    "candidate_sha256": "120160f288ad9b893ca7e4870e3a991dd45eccb3d73e147c529df66217098b2e",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo130.xi",
+    "text": "Eliphantom",
+    "provenance": "canonical Update noun index 308",
+    "rect": [
+      54,
+      54,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "e505ecccd9423da040803632e1561d8481759207e4148a89c6698ef33a64b377",
+    "candidate_sha256": "e7cc96b51d00f6c5a4e7ba917f5aae12de794c27c430423238b6b90a5a9f6333",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo126.xi",
+    "text": "Dark Falgrim",
+    "provenance": "canonical Update noun index 303",
+    "rect": [
+      0,
+      59,
+      229,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "c75bdff6ed68d9447b0c1ae9a7052dceb564e3cc9e605e16d494949680a5255d",
+    "candidate_sha256": "5e48eb20fef84c111277fdacf6eeac072e0188437bf5309ef1d24887b419cbda",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo128.xi",
+    "text": "Mechawyrm",
+    "provenance": "canonical Update noun index 285",
+    "rect": [
+      64,
+      75,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "b5db1e762e518613fd6a1a1bf8d3ab235dbb701c329b9ed4c50e8862c471af67",
+    "candidate_sha256": "e78074058b9dd7b11d55d499c48a681520357e299eead2b7dc35dc5f86b7126b",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo132.xi",
+    "text": "Pure Pastor Aldante",
+    "provenance": "canonical Update noun index 291",
+    "rect": [
+      0,
+      49,
+      167,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "c021ce81cbea68611a61b7eb6dbfa8f9dbea86bda246084ff9ddb075a6cb7fec",
+    "candidate_sha256": "fb177e8f773f362956054ad6145ec6b1a876b13f1254480e0dc46757f6e3ff55",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo127.xi",
+    "text": "Infernal Wyrm",
+    "provenance": "canonical Base noun index 274",
+    "rect": [
+      38,
+      67,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "59b77db6b861401ef88168f572e257f755506b3b0d2e18d579aa2e890569a1f2",
+    "candidate_sha256": "40d0c91cbb4a9e45bf7b5531ac87927886f63cff786e7676bd10d3b771b0bdbb",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo131.xi",
+    "text": "Overlord Evil Aldante",
+    "provenance": "canonical Base noun index 279",
+    "rect": [
+      0,
+      52,
+      167,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "50a02c2c2444cc4c9aa94e7a9554ef24443e52e9fc336e23d664d7af61739e5b",
+    "candidate_sha256": "dce7bf5c26ea6d107e9de3223750186bc1b6c337ca587c7b01526eb06bd6bd58",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo124.xi",
+    "text": "Awethros",
+    "provenance": "canonical Base noun index 260",
+    "rect": [
+      89,
+      70,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "b802b4d1b13824abf93f585fbe1a23bd934a77c105c56aaac58fa9ca2b585f56",
+    "candidate_sha256": "c56168dab640ce39b925ade90a2de66f929c220d549040ae1aea08d9484b39d3",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo121.xi",
+    "text": "Wight Knight",
+    "provenance": "canonical Base noun index 272",
+    "rect": [
+      82,
+      71,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "894cec075acd514f949aac2804eac394777ed9ef8bbaf9f95e42b9cb120d33ae",
+    "candidate_sha256": "75328750e49ade32a5e9b8abb8a2e98c4c6060b39160ebceae7130d544f962ba",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/img_photo/mv_photo122.xi",
+    "text": "Necrown Prince",
+    "provenance": "canonical Base noun index 273",
+    "rect": [
+      74,
+      67,
+      256,
+      154
+    ],
+    "raster_size": 20,
+    "source_sha256": "99b6ed56aaddc264a886b3f650f35273c939a06008857ca9dec085a86d1868ef",
+    "candidate_sha256": "915af86b0138fa410b9d131f43dc81f85e3a543f82303775b0c466d5e1b6132a",
+    "outside_sticker_pixels_preserved_before_native_encoding": true
+  }
+]

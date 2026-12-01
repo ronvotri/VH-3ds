@@ -1,0 +1,64 @@
+[
+  {
+    "kind": "base",
+    "file": "data/menu/battle_telop/room_treasury00.xa",
+    "parent_sha256": "767db6b1021eff1c7bf6bdef9201d17e7fece8c05c59ff208aac9ac6f8517ddb",
+    "candidate_sha256": "ecbe49b0f3103b1bc75b1986180c2a26590ffe1033217568979018515e4d59e1",
+    "changes": [
+      {
+        "index": 159,
+        "vi": "Cùng săn báu vật!",
+        "member": "000.xi",
+        "rect": [
+          135,
+          73,
+          375,
+          102
+        ],
+        "angled_native_label": false
+      }
+    ]
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/battle_telop/tbox_number00.xa",
+    "parent_sha256": "07da8efea9c3414909b656908ae1d2119d542d0279a531b242e8bd7e2dcfb4cb",
+    "candidate_sha256": "eb6609d8d47d2360edcd25702151ca6578a9ac503441a2d685d7ba1a11261e6b",
+    "changes": [
+      {
+        "index": 173,
+        "vi": "Số khổng lồ",
+        "member": "001.xi",
+        "rect": [
+          662,
+          366,
+          893,
+          410
+        ],
+        "angled_native_label": false
+      }
+    ]
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/battle_telop/room_battle00.xa",
+    "parent_sha256": "476f45ad35b9cec0a272bdfa4d69ed2abc39dc00e86b075fee31c29ae52bd2f2",
+    "candidate_sha256": "2f9930399b08990b8c78444f15212e7fdda37664e97c6ef30b5c88ebaa61e706",
+    "changes": [
+      {
+        "index": 167,
+        "vi": "Phòng chiến đấu",
+        "member": "000.xi",
+        "rect": null,
+        "angled_native_label": true
+      },
+      {
+        "index": 168,
+        "vi": "Hạ toàn bộ quái vật!",
+        "member": "000.xi",
+        "rect": null,
+        "angled_native_label": true
+      }
+    ]
+  }
+]

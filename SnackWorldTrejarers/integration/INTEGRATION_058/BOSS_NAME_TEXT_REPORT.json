@@ -1,0 +1,1731 @@
+{
+  "changed_records": 92,
+  "cfg_files": 19,
+  "changes": [
+    {
+      "id": "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001752",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin",
+      "index": 83,
+      "source": "セイレーン[姉妹/しまい]とバンドを[組/く]んだら\\nかなり[騒/さわ]がれるはずだ…！",
+      "before": "Nếu lập ban nhạc cùng chị em Siren thì chắc sẽ gây bão đấy...!",
+      "vi": "Nếu lập ban nhạc cùng The Bandshees thì chắc sẽ gây bão đấy...!",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "chị em Siren",
+          "target": "The Bandshees",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00003b5e",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin",
+      "index": 203,
+      "source": "Defeat S.Schemozzle!",
+      "before": "Hạ S.Schemozzle!",
+      "vi": "Hạ Schnozzle Schemozzle!",
+      "changes": [
+        {
+          "source_name": "天狗王",
+          "alias": "S.Schemozzle",
+          "target": "Schnozzle Schemozzle",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00005dba",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin",
+      "index": 289,
+      "source": "Defeat Dare Falgon",
+      "before": "Hạ Dare Falgon!",
+      "vi": "Hạ Falgon!",
+      "changes": [
+        {
+          "source_name": "デアファルコン",
+          "alias": "Dare Falgon",
+          "target": "Falgon",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000adf6",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin",
+      "index": 476,
+      "source": "<CR>ギリメカラ</C>がグレートになって[再登場/さいとうじょう]だゾウ！\\nどのへんがグレートになったかというと\\n[鼻筋/はなすじ]が[通/とお]って[前/まえ]よりイケメンになったんだゾウ。\\n[象/ぞう]の[鼻筋/はなすじ]って…いったいなんだゾウ？",
+      "before": "<CR>Girimekhala</C> trở lại với hình thái Great rồi đó, vòi ơi!\\nGreat hơn ở chỗ nào ấy à?\\nSống mũi thẳng hơn nên đẹp trai hơn trước, vòi ơi!\\nMà voi có sống mũi... là cái gì vậy, vòi ơi?",
+      "vi": "<CR>Gnasha</C> trở lại với hình thái Great rồi đó, vòi ơi!\\nGreat hơn ở chỗ nào ấy à?\\nSống mũi thẳng hơn nên đẹp trai hơn trước, vòi ơi!\\nMà voi có sống mũi... là cái gì vậy, vòi ơi?",
+      "changes": [
+        {
+          "source_name": "ギリメカラ",
+          "alias": "Girimekhala",
+          "target": "Gnasha",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001180",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin",
+      "index": 55,
+      "source": "セイレーン[姉妹/しまい]とバンドを[組/く]んだら\\nかなり[騒/さわ]がれるはずだ…！",
+      "before": "Nếu lập ban nhạc cùng chị em Siren thì chắc sẽ gây bão đấy...!",
+      "vi": "Nếu lập ban nhạc cùng The Bandshees thì chắc sẽ gây bão đấy...!",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "chị em Siren",
+          "target": "The Bandshees",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00007937",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin",
+      "index": 197,
+      "source": "[天狗王/てんぐおう]を[倒/たお]す",
+      "before": "Đánh bại S.Schemozzle",
+      "vi": "Đánh bại Schnozzle Schemozzle",
+      "changes": [
+        {
+          "source_name": "天狗王",
+          "alias": "S.Schemozzle",
+          "target": "Schnozzle Schemozzle",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00001141",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin",
+      "index": 82,
+      "source": "セイレーン[姉妹/しまい]がいる[森/もり]まで\\nこの[俺/おれ]が[案内/あんない]してやろう！",
+      "before": "Đích thân ta sẽ dẫn đường tới khu rừng có chị em Siren!",
+      "vi": "Đích thân ta sẽ dẫn đường tới khu rừng có The Bandshees!",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "chị em Siren",
+          "target": "The Bandshees",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001610",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "index": 93,
+      "source": "[暗黒魔城/あんこくまじょう]の[天狗王/てんぐおう]",
+      "before": "Vua Tengu ở Alcazar",
+      "vi": "Schnozzle Schemozzle ở Alcazar",
+      "changes": [
+        {
+          "source_name": "天狗王",
+          "alias": "Vua Tengu",
+          "target": "Schnozzle Schemozzle",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001bbe",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "index": 119,
+      "source": "セイレーン[姉妹/しまい][討伐/とうばつ]への[道/みち]",
+      "before": "Con đường hạ chị em Siren",
+      "vi": "Con đường hạ The Bandshees",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "chị em Siren",
+          "target": "The Bandshees",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001d0a",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "index": 124,
+      "source": "ゴルゴーン[討伐/とうばつ]",
+      "before": "Hạ Gorgon",
+      "vi": "Hạ Euriley",
+      "changes": [
+        {
+          "source_name": "ゴルゴーン",
+          "alias": "Gorgon",
+          "target": "Euriley",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001eea",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "index": 133,
+      "source": "[朱雀/すざく][討伐/とうばつ]",
+      "before": "Hạ Suzaku",
+      "vi": "Hạ 'Ire Bird",
+      "changes": [
+        {
+          "source_name": "朱雀",
+          "alias": "Suzaku",
+          "target": "'Ire Bird",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000020d1",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "index": 143,
+      "source": "[天狗王/てんぐおう][討伐/とうばつ]",
+      "before": "Hạ vua Tengu",
+      "vi": "Hạ Schnozzle Schemozzle",
+      "changes": [
+        {
+          "source_name": "天狗王",
+          "alias": "vua Tengu",
+          "target": "Schnozzle Schemozzle",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000021c9",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "index": 148,
+      "source": "[白銀兵討伐/ はくぎんへいとうばつ]",
+      "before": "Hạ binh sĩ bạc",
+      "vi": "Hạ Silver Sargent",
+      "changes": [
+        {
+          "source_name": "白銀兵",
+          "alias": "binh sĩ bạc",
+          "target": "Silver Sargent",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000223e",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "index": 150,
+      "source": "マジンガーディアン[討伐/とうばつ]",
+      "before": "Hạ Majin Guardian",
+      "vi": "Hạ Sensational Sentinhell",
+      "changes": [
+        {
+          "source_name": "マジンガーディアン",
+          "alias": "Majin Guardian",
+          "target": "Sensational Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000226f",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "index": 151,
+      "source": "ゲッターガーディアン[討伐/とうばつ]",
+      "before": "Hạ Getter Guardian",
+      "vi": "Hạ Supreme Sentinhell",
+      "changes": [
+        {
+          "source_name": "ゲッターガーディアン",
+          "alias": "Getter Guardian",
+          "target": "Supreme Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool000016c3",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin",
+      "index": 67,
+      "source": "『[永遠/えいえん]の[命/いのち]』はマカロマウンテンの\\nフェニックスが[持/も]っている！",
+      "before": "Phoenix trên The Macaroon Mountains đang giữ “Sự sống vĩnh cửu”!",
+      "vi": "Fearnix trên The Macaroon Mountains đang giữ “Sự sống vĩnh cửu”!",
+      "changes": [
+        {
+          "source_name": "フェニックス",
+          "alias": "Phoenix",
+          "target": "Fearnix",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001afef",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 581,
+      "source": "セイレーン[姉妹/しまい]が[持/も]っている　[幻/まぼろし]のほれ[薬/ぐすり]。\\nどんな[相手/あいて]に[使/つか]っても　[魅了/みりょう]することができる。",
+      "before": "Thuốc tình yêu hiếm có của chị em Siren.\\nDùng cho đối tượng nào cũng mê hoặc được.",
+      "vi": "Thuốc tình yêu hiếm có của The Bandshees.\\nDùng cho đối tượng nào cũng mê hoặc được.",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "chị em Siren",
+          "target": "The Bandshees",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001b4ba",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 587,
+      "source": "[朱雀/すざく]が[持/も]っている　なんだかブキミなパウダー。\\n[不死身/ふじみ]の[命/いのち]をも[消/け]すことができると[言/い]われている。",
+      "before": "Loại bột hơi rùng rợn của Suzaku. Nghe nói có thể xóa sổ cả sinh mạng bất tử.",
+      "vi": "Loại bột hơi rùng rợn của 'Ire Bird. Nghe nói có thể xóa sổ cả sinh mạng bất tử.",
+      "changes": [
+        {
+          "source_name": "朱雀",
+          "alias": "Suzaku",
+          "target": "'Ire Bird",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001b57a",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 588,
+      "source": "[何度/なんど]も[蘇/よみがえ]った[朱雀/すざく]が[持/も]つ　とても[珍/めずら]しいパウダー。\\nすべての[命/いのち]を[終/お]わらせてしまう[効果/こうか]があるという…。",
+      "before": "Loại bột rất hiếm của Suzaku từng hồi sinh nhiều\\nlần. Được cho là có thể kết thúc mọi sự sống…",
+      "vi": "Loại bột rất hiếm của 'Ire Bird từng hồi sinh nhiều\\nlần. Được cho là có thể kết thúc mọi sự sống…",
+      "changes": [
+        {
+          "source_name": "朱雀",
+          "alias": "Suzaku",
+          "target": "'Ire Bird",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c021",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 600,
+      "source": "[天狗王/てんぐおう]から[入手/にゅうしゅ]できる　にぶい[赤色/あかいろ]の[蹄鉄/ていてつ]。\\n[災/　わざわ]いを[呼/よ]ぶ　[忌/い]むべき[隕鉄/いんてつ]として[伝/つた]わっている。",
+      "before": "Móng ngựa sắt đỏ xỉn lấy từ Tengu King. Tương truyền là\\nloại sắt thiên thạch đáng nguyền rủa, mang tai họa tới.",
+      "vi": "Móng ngựa sắt đỏ xỉn lấy từ Schnozzle Schemozzle. Tương truyền là\\nloại sắt thiên thạch đáng nguyền rủa, mang tai họa tới.",
+      "changes": [
+        {
+          "source_name": "天狗王",
+          "alias": "Tengu King",
+          "target": "Schnozzle Schemozzle",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c117",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 601,
+      "source": "[妖気/ようき]に[満/み]ちた[天狗王/てんぐおう]が[持/も]つ　[深紅/しんく]に[光/ひか]る[蹄鉄/ていてつ]。\\n[拾/ひろ]った[者/もの]は　[天狗王/てんぐおう]からの[呪/のろ]いを[受/う]けるという。",
+      "before": "Móng ngựa sắt đỏ thẫm phát sáng của Tengu King đầy yêu khí.\\nNghe nói nhặt lên sẽ bị Tengu King nguyền rủa.",
+      "vi": "Móng ngựa sắt đỏ thẫm phát sáng của Schnozzle Schemozzle đầy yêu khí.\\nNghe nói nhặt lên sẽ bị Schnozzle Schemozzle nguyền rủa.",
+      "changes": [
+        {
+          "source_name": "天狗王",
+          "alias": "Tengu King",
+          "target": "Schnozzle Schemozzle",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c21c",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 602,
+      "source": "ガーディアンのボディから[崩/くず]れた　[岩石/がんせき]のカケラ。\\nそこそこ[強度/きょうど]があるため　[建材/けんざい]にいいかも。",
+      "before": "Mảnh đá vỡ từ cơ thể Guardian. Khá chắc chắn,\\ncó khi dùng làm vật liệu xây dựng cũng tốt.",
+      "vi": "Mảnh đá vỡ từ cơ thể Stone Sentinhell. Khá chắc chắn,\\ncó khi dùng làm vật liệu xây dựng cũng tốt.",
+      "changes": [
+        {
+          "source_name": "ガーディアン",
+          "alias": "Guardian",
+          "target": "Stone Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c2d6",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 603,
+      "source": "[強化型/きょうかがた]のガーディアンからとれる　[珍/めずら]しい[岩石/がんせき]。\\n[乳白色/　にゅうはくしょく]で[美/　うつく]しく　[大理石/だいりせき]の[代/か]わりに[使/つか]われるとか。",
+      "before": "Đá hiếm lấy từ Guardian cường hóa. Màu trắng sữa\\nđẹp mắt, nghe nói dùng thay đá cẩm thạch được.",
+      "vi": "Đá hiếm lấy từ Stone Sentinhell cường hóa. Màu trắng sữa\\nđẹp mắt, nghe nói dùng thay đá cẩm thạch được.",
+      "changes": [
+        {
+          "source_name": "ガーディアン",
+          "alias": "Guardian",
+          "target": "Stone Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c3de",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 604,
+      "source": "[白銀兵/はくぎんへい]のボディから[削/けず]れた　[銀色/ぎんいろ]に[輝/かがや]く[石/いし]。\\n[小/ちい]さな[欠片/かけら]だが　[悪/あ]しき[魔力/まりょく]をかすかに[感/かん]じる。",
+      "before": "Đá sáng ánh bạc tróc ra từ cơ thể Silver Soldier.\\nMảnh tuy nhỏ nhưng phảng phất ma lực tà ác.",
+      "vi": "Đá sáng ánh bạc tróc ra từ cơ thể Silver Sargent.\\nMảnh tuy nhỏ nhưng phảng phất ma lực tà ác.",
+      "changes": [
+        {
+          "source_name": "白銀兵",
+          "alias": "Silver Soldier",
+          "target": "Silver Sargent",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c4d4",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 605,
+      "source": "マジンガーディアンのボディからとれた[破片/はへん]。\\n[岩石/がんせき]と[言/い]われているが　[実際/じっさい]は[非常/ひじょう]に[堅牢/けんろう]な[金属/きんぞく]。",
+      "before": "Mảnh vỡ lấy từ cơ thể Majin Guardian. Gọi là\\nđá nhưng thật ra là kim loại cực kỳ cứng chắc.",
+      "vi": "Mảnh vỡ lấy từ cơ thể Sensational Sentinhell. Gọi là\\nđá nhưng thật ra là kim loại cực kỳ cứng chắc.",
+      "changes": [
+        {
+          "source_name": "マジンガーディアン",
+          "alias": "Majin Guardian",
+          "target": "Sensational Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c5b8",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 606,
+      "source": "ゲッターガーディアンのボディでもある[鋼鉄/こうてつ]の[破片/はへん]。\\n[動力/どうりょく]としているらしい　[未知/みち]のマナの[波動/はどう]を[感/かん]じる。",
+      "before": "Mảnh thép từ cơ thể Getter Guardian. Cảm nhận được dao động\\ncủa loại Mana chưa rõ, có vẻ là nguồn động lực của nó.",
+      "vi": "Mảnh thép từ cơ thể Supreme Sentinhell. Cảm nhận được dao động\\ncủa loại Mana chưa rõ, có vẻ là nguồn động lực của nó.",
+      "changes": [
+        {
+          "source_name": "ゲッターガーディアン",
+          "alias": "Getter Guardian",
+          "target": "Supreme Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029a98",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 1615,
+      "source": "[天狗王/てんぐおう]の[蹄鉄/ていてつ]",
+      "before": "Tengu King Horseshoe",
+      "vi": "Schnozzle Schemozzle Horseshoe",
+      "changes": [
+        {
+          "source_name": "天狗王",
+          "alias": "Tengu King",
+          "target": "Schnozzle Schemozzle",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029afa",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 1617,
+      "source": "ガーディアンストーン",
+      "before": "Guardian Stone",
+      "vi": "Stone Sentinhell Stone",
+      "changes": [
+        {
+          "source_name": "ガーディアン",
+          "alias": "Guardian",
+          "target": "Stone Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000bfe1",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 170,
+      "source": "[元/もと]・[大/だい][人気/にんき]アイドルだった\\n「セイレーン[姉妹/しまい]」のセイ。\\n[人気絶頂/にんきぜっちょう]のときに\\nアイドルをやめた[過去/かこ]を[持/も]つ。\\n[歌/うた]をうたい　[冒険者/ぼうけんしゃ]を[惑/まど]わす。",
+      "before": "Sei của Siren Sisters,\\ncựu idol từng cực kỳ nổi tiếng.\\nTừng bỏ nghề idol\\nngay ở đỉnh cao danh vọng.\\nCất tiếng hát mê hoặc nhà phiêu lưu.",
+      "vi": "Ban của The Bandshees,\\ncựu idol từng cực kỳ nổi tiếng.\\nTừng bỏ nghề idol\\nngay ở đỉnh cao danh vọng.\\nCất tiếng hát mê hoặc nhà phiêu lưu.",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "Siren Sisters",
+          "target": "The Bandshees",
+          "count": 1
+        },
+        {
+          "source_name": "セイ",
+          "alias": "Sei",
+          "target": "Ban",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000c11c",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 171,
+      "source": "バブル[時代/じだい]に[大/だい]ブレイクした\\n「バブリーシスターズ」の\\nアツコ。いつか[表舞台/おもてぶたい]に\\n[華麗/かれい]に[返/かえ]り[咲/ざ]くことを[夢見/ゆめみ]て\\n[今日/きょう]も[踊/おど]り[続/つづ]ける。",
+      "before": "Atsuko của Bubbly Sisters,\\ntừng nổi như cồn thời bong bóng kinh tế.\\nMơ có ngày trở lại ánh đèn sân khấu\\nmột cách huy hoàng,\\nnên hôm nay vẫn tiếp tục nhảy múa.",
+      "vi": "Prima của Bubbly Sisters,\\ntừng nổi như cồn thời bong bóng kinh tế.\\nMơ có ngày trở lại ánh đèn sân khấu\\nmột cách huy hoàng,\\nnên hôm nay vẫn tiếp tục nhảy múa.",
+      "changes": [
+        {
+          "source_name": "アツコ",
+          "alias": "Atsuko",
+          "target": "Prima",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000c242",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 172,
+      "source": "かつて　[大旋風/だいせんぷう]を[巻/ま]き[起/お]こした\\n「セイレーン[姉妹/しまい]」のレーン。\\n[愛/あい]する[男性/だんせい]と　はじめて[会/あ]った\\nミネストフォレストで\\n[再会/さいかい]を[信/しん]じて[待/ま]っている。",
+      "before": "Lane của Siren Sisters,\\nnhóm từng gây sốt khắp nơi.\\nỞ Minest Forest, nơi lần đầu gặp người yêu,\\ncô vẫn tin rằng hai người sẽ tái ngộ\\nvà tiếp tục chờ đợi.",
+      "vi": "Shee của The Bandshees,\\nnhóm từng gây sốt khắp nơi.\\nỞ Minest Forest, nơi lần đầu gặp người yêu,\\ncô vẫn tin rằng hai người sẽ tái ngộ\\nvà tiếp tục chờ đợi.",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "Siren Sisters",
+          "target": "The Bandshees",
+          "count": 1
+        },
+        {
+          "source_name": "レーン",
+          "alias": "Lane",
+          "target": "Shee",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000c374",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 173,
+      "source": "「バブリーシスターズ」の\\nユウコ。[同/おな]じ[髪型/かみがた]の[女性/じょせい]が\\n[街/まち]にあふれた[時代/じだい]もあった。\\nシスターズと[名乗/なの]っているが\\nとくに[血/ち]のつながりはない。",
+      "before": "Yuko của Bubbly Sisters.\\nTừng có thời phụ nữ cùng kiểu tóc với cô\\nxuất hiện khắp thành phố.\\nTự gọi mình là Sisters,\\nnhưng thật ra không có quan hệ huyết thống.",
+      "vi": "Donna của Bubbly Sisters.\\nTừng có thời phụ nữ cùng kiểu tóc với cô\\nxuất hiện khắp thành phố.\\nTự gọi mình là Sisters,\\nnhưng thật ra không có quan hệ huyết thống.",
+      "changes": [
+        {
+          "source_name": "ユウコ",
+          "alias": "Yuko",
+          "target": "Donna",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000c5ba",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 175,
+      "source": "[真/ま]っ[赤/か]な[炎/ほのお]をまとい\\n「めでたい[鳥/とり]」として[有名/ゆうめい]。\\n[朱雀/すざく]の[羽/はね]は[縁起/えんぎ]がいいとされ\\n[記念日/きねんび]のお[祝/いわ]いに[欲/ほ]しいと\\n[冒険者/ぼうけんしゃ]に[依頼/いらい]する[人/ひと]が[多/おお]い。",
+      "before": "Mang ngọn lửa đỏ rực,\\nnổi tiếng là loài chim may mắn.\\nLông Suzaku được cho là mang điềm lành,\\nnên nhiều người nhờ nhà phiêu lưu tìm\\nđể mừng những dịp kỷ niệm.",
+      "vi": "Mang ngọn lửa đỏ rực,\\nnổi tiếng là loài chim may mắn.\\nLông 'Ire Bird được cho là mang điềm lành,\\nnên nhiều người nhờ nhà phiêu lưu tìm\\nđể mừng những dịp kỷ niệm.",
+      "changes": [
+        {
+          "source_name": "朱雀",
+          "alias": "Suzaku",
+          "target": "'Ire Bird",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000cff5",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 183,
+      "source": "ミスター[Ｎ/エヌ]が\\n[世界/せかい]を[守/まも]るために[作/つく]り[出/だ]した\\n[謎/なぞ]の[合金/ごうきん]のガーディアン。\\n[空/そら]にそびえる[黒/くろ]い[巨体/きょたい]には\\n[山/やま]をも[砕/くだ]くパワーがあるとか。",
+      "before": "Guardian bằng hợp kim bí ẩn\\ndo Mr. N chế tạo\\nđể bảo vệ thế giới.\\nThân hình đen khổng lồ cao vút\\nnghe nói mạnh tới mức nghiền nát cả núi.",
+      "vi": "Stone Sentinhell bằng hợp kim bí ẩn\\ndo Mr. N chế tạo\\nđể bảo vệ thế giới.\\nThân hình đen khổng lồ cao vút\\nnghe nói mạnh tới mức nghiền nát cả núi.",
+      "changes": [
+        {
+          "source_name": "ガーディアン",
+          "alias": "Guardian",
+          "target": "Stone Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000d121",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 184,
+      "source": "ミスター[Ｎ/エヌ]が[戦闘向/せんとうむ]けに\\n[改良/かいりょう]したガーディアン。\\n[未知/みち]のマナで[動/うご]いている。\\n３[体/たい]のモンスターが[合体/がったい]した[姿/すがた]\\nというウワサがある。",
+      "before": "Guardian được Mr. N cải tiến\\nđể phục vụ chiến đấu.\\nHoạt động nhờ loại Mana chưa rõ nguồn gốc.\\nCó tin đồn đây là hình dạng\\nhợp thể của 3 quái vật.",
+      "vi": "Stone Sentinhell được Mr. N cải tiến\\nđể phục vụ chiến đấu.\\nHoạt động nhờ loại Mana chưa rõ nguồn gốc.\\nCó tin đồn đây là hình dạng\\nhợp thể của 3 quái vật.",
+      "changes": [
+        {
+          "source_name": "ガーディアン",
+          "alias": "Guardian",
+          "target": "Stone Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin@pool000002af",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin",
+      "index": 8,
+      "source": "[今度/こんど]はセイレーン[姉妹討伐/しまいとうばつ]だって？\\n[気/き]をつけるんだよ！",
+      "before": "Lần này đi đánh Siren Sisters hả?\\nCẩn thận nha cháu!",
+      "vi": "Lần này đi đánh The Bandshees hả?\\nCẩn thận nha cháu!",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "Siren Sisters",
+          "target": "The Bandshees",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool0000009f",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "index": 2,
+      "source": "あとはデアファルコン[様/さま]の\\n[決/き]めることだからな",
+      "before": "Còn lại là do ngài Dare Falgon\\nquyết định.",
+      "vi": "Còn lại là do ngài Falgon\\nquyết định.",
+      "changes": [
+        {
+          "source_name": "デアファルコン",
+          "alias": "Dare Falgon",
+          "target": "Falgon",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool0000045f",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "index": 13,
+      "source": "デアファルコン[様/さま]と[勝負/しょうぶ]！？\\nよーし！[燃/も]えてきたー！！",
+      "before": "Đấu với ngài Dare Falgon á!?\\nĐược! Máu chiến lên rồi đây!!",
+      "vi": "Đấu với ngài Falgon á!?\\nĐược! Máu chiến lên rồi đây!!",
+      "changes": [
+        {
+          "source_name": "デアファルコン",
+          "alias": "Dare Falgon",
+          "target": "Falgon",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00000c05",
+      "source_kind": "base",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "index": 36,
+      "source": "あのデアファルコン[様/さま]に\\n[勝/か]てるのか…？",
+      "before": "Liệu ta có thắng được\\nngài Dare Falgon không…?",
+      "vi": "Liệu ta có thắng được\\nngài Falgon không…?",
+      "changes": [
+        {
+          "source_name": "デアファルコン",
+          "alias": "Dare Falgon",
+          "target": "Falgon",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00001488",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin",
+      "index": 105,
+      "source": "セイレーン[姉妹/しまい]がいる[森/もり]まで\\nこの[俺/おれ]が[案内/あんない]してやろう！",
+      "before": "Đích thân ta sẽ dẫn đường tới khu rừng có chị em Siren!",
+      "vi": "Đích thân ta sẽ dẫn đường tới khu rừng có The Bandshees!",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "chị em Siren",
+          "target": "The Bandshees",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000c7a",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "index": 150,
+      "source": "Defeat the Gorgon!",
+      "before": "Đánh bại Gorgon!",
+      "vi": "Đánh bại Euriley!",
+      "changes": [
+        {
+          "source_name": "ゴルゴーン",
+          "alias": "Gorgon",
+          "target": "Euriley",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001040",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "index": 198,
+      "source": "Gorgon Again",
+      "before": "Lại Gorgon nữa rồi",
+      "vi": "Lại Euriley nữa rồi",
+      "changes": [
+        {
+          "source_name": "ゴルゴーン",
+          "alias": "Gorgon",
+          "target": "Euriley",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool000020b9",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin",
+      "index": 101,
+      "source": "『[永遠/えいえん]の[命/いのち]』はマカロマウンテンの\\nフェニックスが[持/も]っている！",
+      "before": "Phoenix trên The Macaroon Mountains đang giữ “Sự sống vĩnh cửu”!",
+      "vi": "Fearnix trên The Macaroon Mountains đang giữ “Sự sống vĩnh cửu”!",
+      "changes": [
+        {
+          "source_name": "フェニックス",
+          "alias": "Phoenix",
+          "target": "Fearnix",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00023136",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 745,
+      "source": "セイレーン[姉妹/しまい]が[持/も]っている　[幻/まぼろし]のほれ[薬/ぐすり]。\\nどんな[相手/あいて]に[使/つか]っても　[魅了/みりょう]することができる。",
+      "before": "Thuốc tình yêu hiếm có của chị em Siren.\\nDùng cho đối tượng nào cũng mê hoặc được.",
+      "vi": "Thuốc tình yêu hiếm có của The Bandshees.\\nDùng cho đối tượng nào cũng mê hoặc được.",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "chị em Siren",
+          "target": "The Bandshees",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000238bf",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 754,
+      "source": "[朱雀/すざく]が[持/も]っている　なんだかブキミなパウダー。\\n[不死身/ふじみ]の[命/いのち]をも[消/け]すことができると[言/い]われている。",
+      "before": "Loại bột hơi rùng rợn của Suzaku. Nghe nói có thể xóa sổ cả sinh mạng bất tử.",
+      "vi": "Loại bột hơi rùng rợn của 'Ire Bird. Nghe nói có thể xóa sổ cả sinh mạng bất tử.",
+      "changes": [
+        {
+          "source_name": "朱雀",
+          "alias": "Suzaku",
+          "target": "'Ire Bird",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002397f",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 755,
+      "source": "[何度/なんど]も[蘇/よみがえ]った[朱雀/すざく]が[持/も]つ　とても[珍/めずら]しいパウダー。\\nすべての[命/いのち]を[終/お]わらせてしまう[効果/こうか]があるという…。",
+      "before": "Loại bột rất hiếm của Suzaku từng hồi sinh nhiều\\nlần. Được cho là có thể kết thúc mọi sự sống…",
+      "vi": "Loại bột rất hiếm của 'Ire Bird từng hồi sinh nhiều\\nlần. Được cho là có thể kết thúc mọi sự sống…",
+      "changes": [
+        {
+          "source_name": "朱雀",
+          "alias": "Suzaku",
+          "target": "'Ire Bird",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00023a66",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 756,
+      "source": "[幾千幾万/いくせんいくまん]の[転生/てんせい]をした[朱雀/すざく]が[持/も]つ　[至高/しこう]のパウダー。\\n[世界/せかい]の[終/お]わりすら[導/みちび]くことができるという[噂/うわさ]がある。",
+      "before": "Bột tối thượng của Suzaku đã trải qua hàng nghìn,\\nhàng vạn kiếp luân hồi. Nghe đồn có thể dẫn đến tận thế.",
+      "vi": "Bột tối thượng của 'Ire Bird đã trải qua hàng nghìn,\\nhàng vạn kiếp luân hồi. Nghe đồn có thể dẫn đến tận thế.",
+      "changes": [
+        {
+          "source_name": "朱雀",
+          "alias": "Suzaku",
+          "target": "'Ire Bird",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00024ea3",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 778,
+      "source": "[天狗王/てんぐおう]から[入手/にゅうしゅ]できる　にぶい[赤色/あかいろ]の[蹄鉄/ていてつ]。\\n[災/　わざわ]いを[呼/よ]ぶ　[忌/い]むべき[隕鉄/いんてつ]として[伝/つた]わっている。",
+      "before": "Móng ngựa sắt đỏ xỉn lấy từ Tengu King. Tương truyền là\\nloại sắt thiên thạch đáng nguyền rủa, mang tai họa tới.",
+      "vi": "Móng ngựa sắt đỏ xỉn lấy từ Schnozzle Schemozzle. Tương truyền là\\nloại sắt thiên thạch đáng nguyền rủa, mang tai họa tới.",
+      "changes": [
+        {
+          "source_name": "天狗王",
+          "alias": "Tengu King",
+          "target": "Schnozzle Schemozzle",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00024f99",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 779,
+      "source": "[妖気/ようき]に[満/み]ちた[天狗王/てんぐおう]が[持/も]つ　[深紅/しんく]に[光/ひか]る[蹄鉄/ていてつ]。\\n[拾/ひろ]った[者/もの]は　[天狗王/てんぐおう]からの[呪/のろ]いを[受/う]けるという。",
+      "before": "Móng ngựa sắt đỏ thẫm phát sáng của Tengu King đầy yêu khí.\\nNghe nói nhặt lên sẽ bị Tengu King nguyền rủa.",
+      "vi": "Móng ngựa sắt đỏ thẫm phát sáng của Schnozzle Schemozzle đầy yêu khí.\\nNghe nói nhặt lên sẽ bị Schnozzle Schemozzle nguyền rủa.",
+      "changes": [
+        {
+          "source_name": "天狗王",
+          "alias": "Tengu King",
+          "target": "Schnozzle Schemozzle",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002509e",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 780,
+      "source": "[天狗/てんぐ][王/おう]の[中/なか]でも　さらに[特別/とくべつ]な[王/おう]が[持/も]つ[蹄鉄/ていてつ]。\\n[手/て]にすると　[霊的/れいてき]な[力/ちから]を[感/かん]じるようになる。",
+      "before": "Móng ngựa sắt thuộc về một vị vua đặc biệt trong số\\ncác Tengu King. Cầm lên sẽ cảm nhận được sức mạnh tâm linh.",
+      "vi": "Móng ngựa sắt thuộc về một vị vua đặc biệt trong số\\ncác Schnozzle Schemozzle. Cầm lên sẽ cảm nhận được sức mạnh tâm linh.",
+      "changes": [
+        {
+          "source_name": "天狗王",
+          "alias": "Tengu King",
+          "target": "Schnozzle Schemozzle",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025191",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 781,
+      "source": "ガーディアンのボディから[崩/くず]れた　[岩石/がんせき]のカケラ。\\nそこそこ[強度/きょうど]があるため　[建材/けんざい]にいいかも。",
+      "before": "Mảnh đá vỡ từ cơ thể Guardian. Khá chắc chắn,\\ncó khi dùng làm vật liệu xây dựng cũng tốt.",
+      "vi": "Mảnh đá vỡ từ cơ thể Stone Sentinhell. Khá chắc chắn,\\ncó khi dùng làm vật liệu xây dựng cũng tốt.",
+      "changes": [
+        {
+          "source_name": "ガーディアン",
+          "alias": "Guardian",
+          "target": "Stone Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002524b",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 782,
+      "source": "[強化型/きょうかがた]のガーディアンからとれる　[珍/めずら]しい[岩石/がんせき]。\\n[乳白色/　にゅうはくしょく]で[美/　うつく]しく　[大理石/だいりせき]の[代/か]わりに[使/つか]われるとか。",
+      "before": "Đá hiếm lấy từ Guardian cường hóa. Màu trắng sữa\\nđẹp mắt, nghe nói dùng thay đá cẩm thạch được.",
+      "vi": "Đá hiếm lấy từ Stone Sentinhell cường hóa. Màu trắng sữa\\nđẹp mắt, nghe nói dùng thay đá cẩm thạch được.",
+      "changes": [
+        {
+          "source_name": "ガーディアン",
+          "alias": "Guardian",
+          "target": "Stone Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025353",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 783,
+      "source": "[進化/しんか]したガーディアンの　ボディの[破片/はへん]。\\n[手/て]に[持/も]つと　[強/つよ]く[熱/あつ]い[守護/しゅご]の[意志/いし]を[感/かん]じる。",
+      "before": "Mảnh cơ thể Guardian đã tiến hóa. Cầm trên tay\\ncảm nhận được ý chí bảo hộ mạnh mẽ, cháy bỏng.",
+      "vi": "Mảnh cơ thể Stone Sentinhell đã tiến hóa. Cầm trên tay\\ncảm nhận được ý chí bảo hộ mạnh mẽ, cháy bỏng.",
+      "changes": [
+        {
+          "source_name": "ガーディアン",
+          "alias": "Guardian",
+          "target": "Stone Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002541f",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 784,
+      "source": "[白銀兵/はくぎんへい]のボディから[削/けず]れた　[銀色/ぎんいろ]に[輝/かがや]く[石/いし]。\\n[小/ちい]さな[欠片/かけら]だが　[悪/あ]しき[魔力/まりょく]をかすかに[感/かん]じる。",
+      "before": "Đá sáng ánh bạc tróc ra từ cơ thể Silver Soldier.\\nMảnh tuy nhỏ nhưng phảng phất ma lực tà ác.",
+      "vi": "Đá sáng ánh bạc tróc ra từ cơ thể Silver Sargent.\\nMảnh tuy nhỏ nhưng phảng phất ma lực tà ác.",
+      "changes": [
+        {
+          "source_name": "白銀兵",
+          "alias": "Silver Soldier",
+          "target": "Silver Sargent",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025515",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 785,
+      "source": "[覚醒/かくせい]した[白銀兵/はくぎんへい]の　[鎧/よろい]の[一部/いちぶ]が[欠/か]けたもの。\\n[鎧/よろい]の[中/なか]に[封印/ふういん]されていた[魔力/まりょく]が　[解/と]き[放/はな]たれている。",
+      "before": "Mảnh vỡ từ bộ giáp của Silver Soldier đã thức tỉnh.\\nMa lực từng bị phong ấn trong giáp nay được giải phóng.",
+      "vi": "Mảnh vỡ từ bộ giáp của Silver Sargent đã thức tỉnh.\\nMa lực từng bị phong ấn trong giáp nay được giải phóng.",
+      "changes": [
+        {
+          "source_name": "白銀兵",
+          "alias": "Silver Soldier",
+          "target": "Silver Sargent",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025620",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 786,
+      "source": "[多/おお]くの[戦/たたか]いで[伝説/でんせつ]を[残/のこ]した　[白銀兵/はくぎんへい]の[鎧/よろい]の[一部/いちぶ]。\\nまるで[意思/いし]を[持/も]っているかのように[発光/はっこう]している。",
+      "before": "Một phần giáp Silver Soldier từng lập bao chiến tích\\nhuyền thoại. Phát sáng cứ như có ý thức riêng.",
+      "vi": "Một phần giáp Silver Sargent từng lập bao chiến tích\\nhuyền thoại. Phát sáng cứ như có ý thức riêng.",
+      "changes": [
+        {
+          "source_name": "白銀兵",
+          "alias": "Silver Soldier",
+          "target": "Silver Sargent",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025722",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 787,
+      "source": "マジンガーディアンのボディからとれた[破片/はへん]。\\n[岩石/がんせき]と[言/い]われているが　[実際/じっさい]は[非常/ひじょう]に[堅牢/けんろう]な[金属/きんぞく]。",
+      "before": "Mảnh vỡ lấy từ cơ thể Majin Guardian. Gọi là\\nđá nhưng thật ra là kim loại cực kỳ cứng chắc.",
+      "vi": "Mảnh vỡ lấy từ cơ thể Sensational Sentinhell. Gọi là\\nđá nhưng thật ra là kim loại cực kỳ cứng chắc.",
+      "changes": [
+        {
+          "source_name": "マジンガーディアン",
+          "alias": "Majin Guardian",
+          "target": "Sensational Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025806",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 788,
+      "source": "ゲッターガーディアンのボディでもある[鋼鉄/こうてつ]の[破片/はへん]。\\n[動力/どうりょく]としているらしい　[未知/みち]のマナの[波動/はどう]を[感/かん]じる。",
+      "before": "Mảnh thép từ cơ thể Getter Guardian. Cảm nhận được dao động\\ncủa loại Mana chưa rõ, có vẻ là nguồn động lực của nó.",
+      "vi": "Mảnh thép từ cơ thể Supreme Sentinhell. Cảm nhận được dao động\\ncủa loại Mana chưa rõ, có vẻ là nguồn động lực của nó.",
+      "changes": [
+        {
+          "source_name": "ゲッターガーディアン",
+          "alias": "Getter Guardian",
+          "target": "Supreme Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000258e4",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 789,
+      "source": "[強化/きょうか]されたマジンガーディアンが[落/お]とした[岩石/がんせき]。\\n[正義/せいぎ]の[光/ひかり]が　[石/いし]の[中/なか]でギラギラ[輝/かがや]いている。",
+      "before": "Đá do Majin Guardian đã cường hóa đánh rơi.\\nÁnh sáng chính nghĩa rực rỡ bên trong viên đá.",
+      "vi": "Đá do Sensational Sentinhell đã cường hóa đánh rơi.\\nÁnh sáng chính nghĩa rực rỡ bên trong viên đá.",
+      "changes": [
+        {
+          "source_name": "マジンガーディアン",
+          "alias": "Majin Guardian",
+          "target": "Sensational Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000259bf",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 790,
+      "source": "[未知/みち]のマナが[暴走/ぼうそう]したゲッターガーディアンの[欠片/かけら]。\\nボディから[離/はな]れてもなお　マナの[波動/はどう]を[感/かん]じる。",
+      "before": "Mảnh vỡ của Getter Guardian khi nguồn Mana bí ẩn mất kiểm soát.\\nDù tách khỏi cơ thể, nó vẫn tỏa ra dao động Mana.",
+      "vi": "Mảnh vỡ của Supreme Sentinhell khi nguồn Mana bí ẩn mất kiểm soát.\\nDù tách khỏi cơ thể, nó vẫn tỏa ra dao động Mana.",
+      "changes": [
+        {
+          "source_name": "ゲッターガーディアン",
+          "alias": "Getter Guardian",
+          "target": "Supreme Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025a8e",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 791,
+      "source": "[究極改造/ きゅうきょくかいぞう]されたマジンガーディアンが[落/お]とした[岩石/がんせき]。\\n[正義/せいぎ]の[心/こころ]が[宿/やど]る　[気高/けだか]いアイテムとして[有名/ゆうめい]。",
+      "before": "Viên đá do Majin Guardian được cải tạo đến cực hạn đánh rơi.\\nNổi tiếng là vật phẩm cao quý chứa đựng tinh thần chính nghĩa.",
+      "vi": "Viên đá do Sensational Sentinhell được cải tạo đến cực hạn đánh rơi.\\nNổi tiếng là vật phẩm cao quý chứa đựng tinh thần chính nghĩa.",
+      "changes": [
+        {
+          "source_name": "マジンガーディアン",
+          "alias": "Majin Guardian",
+          "target": "Sensational Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025b8b",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 792,
+      "source": "[極限強化/きょくげんきょうか]されたゲッターガーディアンの[体/からだ]の[一部/いちぶ]。\\nあふれ[出/で]るマナで　どんな[環境/かんきょう]でも[劣化/れっか]しない。",
+      "before": "Một phần cơ thể Getter Guardian được cường hóa đến cực hạn.\\nMana tuôn trào giúp nó không bị hư hại trong bất kỳ môi trường nào.",
+      "vi": "Một phần cơ thể Supreme Sentinhell được cường hóa đến cực hạn.\\nMana tuôn trào giúp nó không bị hư hại trong bất kỳ môi trường nào.",
+      "changes": [
+        {
+          "source_name": "ゲッターガーディアン",
+          "alias": "Getter Guardian",
+          "target": "Supreme Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00028bc2",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 851,
+      "source": "[聖竜/せいりゅう]デアファルコンの[胸/むね]に[光/ひか]る　[赤/あか]い[石/いし]の[欠片/かけら]。\\n[見/み]つめるだけで　[異次元/いじげん]に[飛/と]びそうな[感覚/かんかく]になる。",
+      "before": "Mảnh đá đỏ phát sáng trên ngực Dare Falgon. Chỉ nhìn\\nthôi đã có cảm giác sắp bay sang chiều không gian khác.",
+      "vi": "Mảnh đá đỏ phát sáng trên ngực Falgon. Chỉ nhìn\\nthôi đã có cảm giác sắp bay sang chiều không gian khác.",
+      "changes": [
+        {
+          "source_name": "デアファルコン",
+          "alias": "Dare Falgon",
+          "target": "Falgon",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00028ed1",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 854,
+      "source": "[黒竜/こくりゅう]ダークファルクの[力/ちから]を[宿/やど]す　[謎/なぞ]めいた[石/いし]。\\nのぞき[込/こ]むと　[暗黒/あんこく]の[心/こころ]が[増幅/ぞうふく]すると[言/い]われている。",
+      "before": "Viên đá bí ẩn chứa sức mạnh của Black Dragon Dark Falgon.\\nNghe nói nhìn sâu vào sẽ khuếch đại phần tối trong tâm hồn.",
+      "vi": "Viên đá bí ẩn chứa sức mạnh của Black Dragon Dark Falgrim.\\nNghe nói nhìn sâu vào sẽ khuếch đại phần tối trong tâm hồn.",
+      "changes": [
+        {
+          "source_name": "ダークファルク",
+          "alias": "Dark Falgon",
+          "target": "Dark Falgrim",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002929a",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 858,
+      "source": "ヤケドするほど[熱/あつ]いファイアードラゴンの[尻尾/しっぽ]。\\nちぎれた[後/あと]でも　ものすごい[熱気/ねっき]を[放/はな]っている。",
+      "before": "Đuôi Fire Dragon nóng đến bỏng tay. Đứt ra rồi vẫn tỏa hơi nóng khủng khiếp.",
+      "vi": "Đuôi Infernal Wyrm nóng đến bỏng tay. Đứt ra rồi vẫn tỏa hơi nóng khủng khiếp.",
+      "changes": [
+        {
+          "source_name": "ファイアードラゴン",
+          "alias": "Fire Dragon",
+          "target": "Infernal Wyrm",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029354",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 859,
+      "source": "[今/いま]にも[燃/も]え[上/あ]がりそうなファイアードラゴンの[尻尾/しっぽ]。\\nそばに[物/もの]を[置/お]くと　[一瞬/いっしゅん]で[燃/も]やす[力/ちから]を[秘/ひ]めている。",
+      "before": "Đuôi Fire Dragon như sắp bùng cháy. Ẩn chứa\\nsức mạnh thiêu rụi vật đặt bên cạnh trong chớp mắt.",
+      "vi": "Đuôi Infernal Wyrm như sắp bùng cháy. Ẩn chứa\\nsức mạnh thiêu rụi vật đặt bên cạnh trong chớp mắt.",
+      "changes": [
+        {
+          "source_name": "ファイアードラゴン",
+          "alias": "Fire Dragon",
+          "target": "Infernal Wyrm",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002943e",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 860,
+      "source": "[火炎/かえん]が[燃/も]えさかる　ファイアードラゴンの[尻尾/しっぽ]。\\nその[炎/ほのお]はけっして[消/き]えず　[永遠/えいえん]に[燃/も]え[続/つづ]けるという。",
+      "before": "Đuôi Fire Dragon cháy bừng bừng. Nghe nói\\nngọn lửa ấy không bao giờ tắt, cháy mãi mãi.",
+      "vi": "Đuôi Infernal Wyrm cháy bừng bừng. Nghe nói\\nngọn lửa ấy không bao giờ tắt, cháy mãi mãi.",
+      "changes": [
+        {
+          "source_name": "ファイアードラゴン",
+          "alias": "Fire Dragon",
+          "target": "Infernal Wyrm",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029519",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 861,
+      "source": "ものすごく[硬/かた]くて[重/おも]い　マシンドレイクの[尻尾/しっぽ]。\\n[電気/でんき]を[帯/お]びていて　[触/さわ]るとビリッとする。",
+      "before": "Đuôi Machine Drake cực cứng và nặng. Tích điện nên chạm vào là tê giật.",
+      "vi": "Đuôi Mechawyrm cực cứng và nặng. Tích điện nên chạm vào là tê giật.",
+      "changes": [
+        {
+          "source_name": "マシンドレイク",
+          "alias": "Machine Drake",
+          "target": "Mechawyrm",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000295d0",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 862,
+      "source": "バチバチと[放電/ほうでん]する　マシンドレイクの[尻尾/しっぽ]。\\nお[風呂/ふろ]に[沈/しず]めると　ちょうどいい[電気風呂/でんきぶろ]になる。",
+      "before": "Đuôi Machine Drake phóng điện lách tách.\\nNgâm vào bồn tắm thì thành bồn tắm điện vừa độ.",
+      "vi": "Đuôi Mechawyrm phóng điện lách tách.\\nNgâm vào bồn tắm thì thành bồn tắm điện vừa độ.",
+      "changes": [
+        {
+          "source_name": "マシンドレイク",
+          "alias": "Machine Drake",
+          "target": "Mechawyrm",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029696",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 863,
+      "source": "ものすごい[勢/いきお]いで[放電/ほうでん]する　マシンドレイクの[尻尾/しっぽ]。\\n[電気/でんき]が[刃/やいば]のように[弾/はじ]けることから　この[名/な]がついた。",
+      "before": "Đuôi Machine Drake phóng điện mãnh liệt.\\nTên gọi bắt nguồn từ tia điện bắn ra như lưỡi dao.",
+      "vi": "Đuôi Mechawyrm phóng điện mãnh liệt.\\nTên gọi bắt nguồn từ tia điện bắn ra như lưỡi dao.",
+      "changes": [
+        {
+          "source_name": "マシンドレイク",
+          "alias": "Machine Drake",
+          "target": "Mechawyrm",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002984f",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 865,
+      "source": "ギリメカラの　にぶく[光/ひか]る[鼻/はな]ラッパ。\\nぶつけるほど[輝/かがや]きを[増/ま]す　[特殊/とくしゅ]な[素材/そざい]でできている。",
+      "before": "Chiếc kèn vòi sáng mờ của Girimekhala.\\nLàm từ chất liệu đặc biệt, càng va đập càng bóng.",
+      "vi": "Chiếc kèn vòi sáng mờ của Gnasha.\\nLàm từ chất liệu đặc biệt, càng va đập càng bóng.",
+      "changes": [
+        {
+          "source_name": "ギリメカラ",
+          "alias": "Girimekhala",
+          "target": "Gnasha",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002990c",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 866,
+      "source": "[鍛錬/たんれん]を[重/かさ]ねたギリメカラの　ハデに[光/ひか]る[鼻/はな]ラッパ。\\nひとつひとつ[光/ひか]りかたに[個性/こせい]があり　[味/あじ]わい[深/ぶか]い。",
+      "before": "Chiếc kèn vòi sáng choang của Girimekhala dày công luyện tập.\\nMỗi chiếc có ánh sáng riêng, nhìn càng lâu càng thấy đẹp.",
+      "vi": "Chiếc kèn vòi sáng choang của Gnasha dày công luyện tập.\\nMỗi chiếc có ánh sáng riêng, nhìn càng lâu càng thấy đẹp.",
+      "changes": [
+        {
+          "source_name": "ギリメカラ",
+          "alias": "Girimekhala",
+          "target": "Gnasha",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000299ea",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 867,
+      "source": "[歴戦/れきせん]のギリメカラの　キンピカに[光/ひか]る[鼻/はな]ラッパ。\\nその[輝/かがや]きは　[多/おお]くの[戦/たたか]いに[勝利/しょうり]した[強者/きょうしゃ]の[証/あかし]。",
+      "before": "Chiếc kèn vòi vàng óng của Girimekhala dày dạn trận mạc.\\nÁnh vàng là minh chứng cho bao chiến thắng của kẻ mạnh.",
+      "vi": "Chiếc kèn vòi vàng óng của Gnasha dày dạn trận mạc.\\nÁnh vàng là minh chứng cho bao chiến thắng của kẻ mạnh.",
+      "changes": [
+        {
+          "source_name": "ギリメカラ",
+          "alias": "Girimekhala",
+          "target": "Gnasha",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029b8b",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 869,
+      "source": "[象魔神/ぞうまじん]タイラントの　どす[黒/くろ]い[鼻/はな]ラッパ。\\n[戦/たたか]いをこなすたびに　いいツヤが[出/で]てくる。",
+      "before": "Chiếc kèn vòi đen sì của Tyrant.\\nCàng trải qua nhiều trận chiến, nó càng bóng đẹp.",
+      "vi": "Chiếc kèn vòi đen sì của Eliphantom.\\nCàng trải qua nhiều trận chiến, nó càng bóng đẹp.",
+      "changes": [
+        {
+          "source_name": "タイラント",
+          "alias": "Tyrant",
+          "target": "Eliphantom",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029c39",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 870,
+      "source": "[象魔神/ぞうまじん]タイラントの　[黒/くろ]くつややかな[鼻/はな]ラッパ。\\n[美/うつく]しい[色/いろ]ツヤに　[収集/しゅうしゅう]を[楽/たの]しむ[愛好家/あいこうか]も[多/おお]い。",
+      "before": "Chiếc kèn vòi đen bóng của Tyrant.\\nMàu sắc và độ bóng đẹp đến mức nhiều người mê sưu tầm.",
+      "vi": "Chiếc kèn vòi đen bóng của Eliphantom.\\nMàu sắc và độ bóng đẹp đến mức nhiều người mê sưu tầm.",
+      "changes": [
+        {
+          "source_name": "タイラント",
+          "alias": "Tyrant",
+          "target": "Eliphantom",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029d2f",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "index": 871,
+      "source": "[象魔神/ぞうまじん]タイラントの　[黒光/くろびか]りしている[鼻/はな]ラッパ。\\n[酸/す]いも[甘/あま]いも[経験/けいけん]した[者/もの]だけが[出/だ]せる　[特別/とくべつ]なツヤ。",
+      "before": "Chiếc kèn vòi đen óng của Tyrant.\\nĐộ bóng đặc biệt chỉ có ở kẻ từng nếm đủ đắng cay ngọt bùi.",
+      "vi": "Chiếc kèn vòi đen óng của Eliphantom.\\nĐộ bóng đặc biệt chỉ có ở kẻ từng nếm đủ đắng cay ngọt bùi.",
+      "changes": [
+        {
+          "source_name": "タイラント",
+          "alias": "Tyrant",
+          "target": "Eliphantom",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m121o01/m121o01_npc_text_a.cfg.bin@pool00000068",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/map/m121o01/m121o01_npc_text_a.cfg.bin",
+      "index": 3,
+      "source": "ギリメカラとは\\nどういう[関係/かんけい]？",
+      "before": "Có quan hệ gì\\nvới Girimekhala vậy?",
+      "vi": "Có quan hệ gì\\nvới Gnasha vậy?",
+      "changes": [
+        {
+          "source_name": "ギリメカラ",
+          "alias": "Girimekhala",
+          "target": "Gnasha",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000f07b",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 213,
+      "source": "[元/もと]・[大/だい][人気/にんき]アイドルだった\\n「セイレーン[姉妹/しまい]」のセイ。\\n[人気絶頂/にんきぜっちょう]のときに\\nアイドルをやめた[過去/かこ]を[持/も]つ。\\n[歌/うた]をうたい　[冒険者/ぼうけんしゃ]を[惑/まど]わす。",
+      "before": "Sei của Siren Sisters,\\ncựu idol từng cực kỳ nổi tiếng.\\nTừng bỏ nghề idol\\nngay ở đỉnh cao danh vọng.\\nCất tiếng hát mê hoặc nhà phiêu lưu.",
+      "vi": "Ban của The Bandshees,\\ncựu idol từng cực kỳ nổi tiếng.\\nTừng bỏ nghề idol\\nngay ở đỉnh cao danh vọng.\\nCất tiếng hát mê hoặc nhà phiêu lưu.",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "Siren Sisters",
+          "target": "The Bandshees",
+          "count": 1
+        },
+        {
+          "source_name": "セイ",
+          "alias": "Sei",
+          "target": "Ban",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000f1b6",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 214,
+      "source": "バブル[時代/じだい]に[大/だい]ブレイクした\\n「バブリーシスターズ」の\\nアツコ。いつか[表舞台/おもてぶたい]に\\n[華麗/かれい]に[返/かえ]り[咲/ざ]くことを[夢見/ゆめみ]て\\n[今日/きょう]も[踊/おど]り[続/つづ]ける。",
+      "before": "Atsuko của Bubbly Sisters,\\ntừng nổi như cồn thời bong bóng kinh tế.\\nMơ có ngày trở lại ánh đèn sân khấu\\nmột cách huy hoàng,\\nnên hôm nay vẫn tiếp tục nhảy múa.",
+      "vi": "Prima của Bubbly Sisters,\\ntừng nổi như cồn thời bong bóng kinh tế.\\nMơ có ngày trở lại ánh đèn sân khấu\\nmột cách huy hoàng,\\nnên hôm nay vẫn tiếp tục nhảy múa.",
+      "changes": [
+        {
+          "source_name": "アツコ",
+          "alias": "Atsuko",
+          "target": "Prima",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000f2dc",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 215,
+      "source": "かつて　[大旋風/だいせんぷう]を[巻/ま]き[起/お]こした\\n「セイレーン[姉妹/しまい]」のレーン。\\n[愛/あい]する[男性/だんせい]と　はじめて[会/あ]った\\nミネストフォレストで\\n[再会/さいかい]を[信/しん]じて[待/ま]っている。",
+      "before": "Lane của Siren Sisters,\\nnhóm từng gây sốt khắp nơi.\\nỞ Minest Forest, nơi lần đầu gặp người yêu,\\ncô vẫn tin rằng hai người sẽ tái ngộ\\nvà tiếp tục chờ đợi.",
+      "vi": "Shee của The Bandshees,\\nnhóm từng gây sốt khắp nơi.\\nỞ Minest Forest, nơi lần đầu gặp người yêu,\\ncô vẫn tin rằng hai người sẽ tái ngộ\\nvà tiếp tục chờ đợi.",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "Siren Sisters",
+          "target": "The Bandshees",
+          "count": 1
+        },
+        {
+          "source_name": "レーン",
+          "alias": "Lane",
+          "target": "Shee",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000f40e",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 216,
+      "source": "「バブリーシスターズ」の\\nユウコ。[同/おな]じ[髪型/かみがた]の[女性/じょせい]が\\n[街/まち]にあふれた[時代/じだい]もあった。\\nシスターズと[名乗/なの]っているが\\nとくに[血/ち]のつながりはない。",
+      "before": "Yuko của Bubbly Sisters.\\nTừng có thời phụ nữ cùng kiểu tóc với cô\\nxuất hiện khắp thành phố.\\nTự gọi mình là Sisters,\\nnhưng thật ra không có quan hệ huyết thống.",
+      "vi": "Donna của Bubbly Sisters.\\nTừng có thời phụ nữ cùng kiểu tóc với cô\\nxuất hiện khắp thành phố.\\nTự gọi mình là Sisters,\\nnhưng thật ra không có quan hệ huyết thống.",
+      "changes": [
+        {
+          "source_name": "ユウコ",
+          "alias": "Yuko",
+          "target": "Donna",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000f654",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 218,
+      "source": "[真/ま]っ[赤/か]な[炎/ほのお]をまとい\\n「めでたい[鳥/とり]」として[有名/ゆうめい]。\\n[朱雀/すざく]の[羽/はね]は[縁起/えんぎ]がいいとされ\\n[記念日/きねんび]のお[祝/いわ]いに[欲/ほ]しいと\\n[冒険者/ぼうけんしゃ]に[依頼/いらい]する[人/ひと]が[多/おお]い。",
+      "before": "Mang ngọn lửa đỏ rực,\\nnổi tiếng là loài chim may mắn.\\nLông Suzaku được cho là mang điềm lành,\\nnên nhiều người nhờ nhà phiêu lưu tìm\\nđể mừng những dịp kỷ niệm.",
+      "vi": "Mang ngọn lửa đỏ rực,\\nnổi tiếng là loài chim may mắn.\\nLông 'Ire Bird được cho là mang điềm lành,\\nnên nhiều người nhờ nhà phiêu lưu tìm\\nđể mừng những dịp kỷ niệm.",
+      "changes": [
+        {
+          "source_name": "朱雀",
+          "alias": "Suzaku",
+          "target": "'Ire Bird",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0001035f",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 228,
+      "source": "ミスター[Ｎ/エヌ]が\\n[世界/せかい]を[守/まも]るために[作/つく]り[出/だ]した\\n[謎/なぞ]の[合金/ごうきん]のガーディアン。\\n[空/そら]にそびえる[黒/くろ]い[巨体/きょたい]には\\n[山/やま]をも[砕/くだ]くパワーがあるとか。",
+      "before": "Guardian bằng hợp kim bí ẩn\\ndo Mr. N chế tạo\\nđể bảo vệ thế giới.\\nThân hình đen khổng lồ cao vút\\nnghe nói mạnh tới mức nghiền nát cả núi.",
+      "vi": "Stone Sentinhell bằng hợp kim bí ẩn\\ndo Mr. N chế tạo\\nđể bảo vệ thế giới.\\nThân hình đen khổng lồ cao vút\\nnghe nói mạnh tới mức nghiền nát cả núi.",
+      "changes": [
+        {
+          "source_name": "ガーディアン",
+          "alias": "Guardian",
+          "target": "Stone Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0001048b",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 229,
+      "source": "ミスター[Ｎ/エヌ]が[戦闘向/せんとうむ]けに\\n[改良/かいりょう]したガーディアン。\\n[未知/みち]のマナで[動/うご]いている。\\n３[体/たい]のモンスターが[合体/がったい]した[姿/すがた]\\nというウワサがある。",
+      "before": "Guardian được Mr. N cải tiến\\nđể phục vụ chiến đấu.\\nHoạt động nhờ loại Mana chưa rõ nguồn gốc.\\nCó tin đồn đây là hình dạng\\nhợp thể của 3 quái vật.",
+      "vi": "Stone Sentinhell được Mr. N cải tiến\\nđể phục vụ chiến đấu.\\nHoạt động nhờ loại Mana chưa rõ nguồn gốc.\\nCó tin đồn đây là hình dạng\\nhợp thể của 3 quái vật.",
+      "changes": [
+        {
+          "source_name": "ガーディアン",
+          "alias": "Guardian",
+          "target": "Stone Sentinhell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool00010bf6",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "index": 235,
+      "source": "ファイアードラゴンを\\n[倒/たお]すために[作/つく]られたマシンで\\n[全身/ぜんしん]が[武器/ぶき]でできている。\\n「[最終兵器/さいしゅうへいき]」という[異名/いみょう]を[持/も]ち\\n[多彩/たさい]な[攻撃方法/こうげきほうほう]を[駆使/くし]する。",
+      "before": "Cỗ máy chế tạo để hạ Fire Dragon,\\ntoàn thân cấu thành\\ntừ đủ loại vũ khí.\\nMang biệt danh “Vũ khí tối thượng”,\\nsử dụng nhiều phương thức tấn công.",
+      "vi": "Cỗ máy chế tạo để hạ Infernal Wyrm,\\ntoàn thân cấu thành\\ntừ đủ loại vũ khí.\\nMang biệt danh “Vũ khí tối thượng”,\\nsử dụng nhiều phương thức tấn công.",
+      "changes": [
+        {
+          "source_name": "ファイアードラゴン",
+          "alias": "Fire Dragon",
+          "target": "Infernal Wyrm",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin@pool000002f3",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin",
+      "index": 10,
+      "source": "[今度/こんど]はセイレーン[姉妹討伐/しまいとうばつ]だって？\\n[気/き]をつけるんだよ！",
+      "before": "Lần này đi đánh Siren Sisters hả?\\nCẩn thận nha cháu!",
+      "vi": "Lần này đi đánh The Bandshees hả?\\nCẩn thận nha cháu!",
+      "changes": [
+        {
+          "source_name": "セイレーン",
+          "alias": "Siren Sisters",
+          "target": "The Bandshees",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00000287",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "index": 16,
+      "source": "あとはデアファルコン[様/さま]の\\n[決/き]めることだからな",
+      "before": "Còn lại là do ngài Dare Falgon\\nquyết định.",
+      "vi": "Còn lại là do ngài Falgon\\nquyết định.",
+      "changes": [
+        {
+          "source_name": "デアファルコン",
+          "alias": "Dare Falgon",
+          "target": "Falgon",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool000007f4",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "index": 30,
+      "source": "デアファルコン[様/さま]と[勝負/しょうぶ]！？\\nよーし！[燃/も]えてきたー！！",
+      "before": "Đấu với ngài Dare Falgon á!?\\nĐược! Máu chiến lên rồi đây!!",
+      "vi": "Đấu với ngài Falgon á!?\\nĐược! Máu chiến lên rồi đây!!",
+      "changes": [
+        {
+          "source_name": "デアファルコン",
+          "alias": "Dare Falgon",
+          "target": "Falgon",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00000aaa",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "index": 37,
+      "source": "ていうか…デアファルコン[様/さま]\\n[変身/へんしん]カッコよかったよね！？",
+      "before": "Mà này… ngài Dare Falgon\\nbiến hình ngầu hết sảy nhỉ!?",
+      "vi": "Mà này… ngài Falgon\\nbiến hình ngầu hết sảy nhỉ!?",
+      "changes": [
+        {
+          "source_name": "デアファルコン",
+          "alias": "Dare Falgon",
+          "target": "Falgon",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00000c85",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "index": 42,
+      "source": "デアファルコン[様/さま]の\\n[第/だい]３[形態/けいたい]　[楽/たの]しみだな～！！",
+      "before": "Tớ hóng hình dạng thứ 3\\ncủa ngài Dare Falgon quá~!!",
+      "vi": "Tớ hóng hình dạng thứ 3\\ncủa ngài Falgon quá~!!",
+      "changes": [
+        {
+          "source_name": "デアファルコン",
+          "alias": "Dare Falgon",
+          "target": "Falgon",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00001690",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "index": 75,
+      "source": "あのデアファルコン[様/さま]に\\n[勝/か]てるのか…？",
+      "before": "Liệu ta có thắng được\\nngài Dare Falgon không…?",
+      "vi": "Liệu ta có thắng được\\nngài Falgon không…?",
+      "changes": [
+        {
+          "source_name": "デアファルコン",
+          "alias": "Dare Falgon",
+          "target": "Falgon",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00001857",
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "index": 80,
+      "source": "くそっ…デアファルコン[様/さま]の\\nあの[姿/すがた]が[頭/あたま]からはなれない…！",
+      "before": "Chết tiệt… Hình dáng đó của ngài Dare Falgon\\ncứ ám ảnh trong đầu ta…!",
+      "vi": "Chết tiệt… Hình dáng đó của ngài Falgon\\ncứ ám ảnh trong đầu ta…!",
+      "changes": [
+        {
+          "source_name": "デアファルコン",
+          "alias": "Dare Falgon",
+          "target": "Falgon",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin",
+      "source_sha256": "67a1cd277fad08dd4089caba972c512d193f451e0bc3724d6ed6a839f35e2d02",
+      "candidate_sha256": "69bfa9bcb9354f357738c02c9a3919ce7119eee499bccd4084aa8c171cb39504",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin",
+      "source_sha256": "960c13a20be449c9cad1988093ae9bdaa9f8c39e75b694dcac3a3ff18e750b5c",
+      "candidate_sha256": "ad52b8ad42e2d11c8b3330046c41363589fce4d0c703b08f6d599146fa3ee4e1",
+      "changed_records": 3
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin",
+      "source_sha256": "6bc271dad5501e0032aa8fc061a2afb74401126a599450075e15c745e24e004d",
+      "candidate_sha256": "f0e1da6fb1cc335e0f0f08e023d6cdb802a67b1c3ec3a397f42f12eeea04aae9",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin",
+      "source_sha256": "d2461d2a93d3471824625fae1d756e73b78ee84c8375cce26ff49e2d17eb7c01",
+      "candidate_sha256": "84621e3f9c4fca8ff4232363b2c901c5900d3babaed451476b3d0a867f8e8f2c",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin",
+      "source_sha256": "ae7395a8147f04f2bbecbf88017b51be1504dac4d13b0299c1c1f79a27295109",
+      "candidate_sha256": "97573a01dd0b97a7449e0d9b3e05352c6e99d5feabd65744236019873d4a31d0",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "source_sha256": "0eaa3310a3ee85bb64d6fcfbf57c52372b6bcf81b554819bf3dd04946d1302d9",
+      "candidate_sha256": "59ebc141a36aa6c6d1021cc006762e118f8c64193a6703290d6efbb418462c3f",
+      "changed_records": 8
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin",
+      "source_sha256": "d6c9386e9149b9139fb1082b5ac0a4f82bce31d6bb6d95fd64b5c3ea2815cbfa",
+      "candidate_sha256": "99ef632c242be3b52ec2b882b1239cfb1b851421d911f8915675ac5733554721",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "source_sha256": "de60ba137835b40236b670ac14fbe9eeb8bb1fea6773f75d9ca7d5493689fb2e",
+      "candidate_sha256": "f702fd663087c9ac9d6849fb09a083894f572905e96a2c8ef4233f611624de7e",
+      "changed_records": 12
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "source_sha256": "d3eef55252c5639604b90746146c27f138cc8d16ab8906e9638ee879047e5ae9",
+      "candidate_sha256": "9a2d5ad837e6e262723530fd275b8837d33b9b862ec907129869acf330859bed",
+      "changed_records": 7
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin",
+      "source_sha256": "4b15b0c952ddd91b708533933c9e098189f9e8ca2ad51d7a0c0574ce7ec84c1e",
+      "candidate_sha256": "44da64ae1472edc51ab5ca6ff1cb12bb425cb67df8f19fae6deca54d4abc2417",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "source_sha256": "bf0e260ed9b25d99c7e2e76737a2e0e7911eb3770e58482bb71d362d8e9fee2d",
+      "candidate_sha256": "f88d7a671007789c709add07c73fb644de1bfa0a3ef88c840920b51b921fbeb7",
+      "changed_records": 3
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin",
+      "source_sha256": "d88556c8d35d726bc1b00b5eee244f768edcf0fb5caea6c4a3a32693291ce719",
+      "candidate_sha256": "fd5fd85a13c0f1823c34d2adf59105db1607ec0eb2cd85938eee883b3c28053c",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "source_sha256": "3e1a5acb3b201d41c617ec494a24183bab1dde4e32b9cf4ac25f96128552b02b",
+      "candidate_sha256": "e9bb14d53727b740d68ba1c23eeb416443fdd84aa544a25179ef991c5d6ad088",
+      "changed_records": 2
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin",
+      "source_sha256": "060a7ae2112910b45e74b6b54795a85e56684bf1de7ad861f2ec39dee75eb957",
+      "candidate_sha256": "a8bc5885df3c208a53d80a9770abf974ccb312aeb9597a9b242531c5567a2333",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "source_sha256": "a3e7883f8e00f3583b6b4f1b88d1ad2323716729196207744b56b2b1a7d18a55",
+      "candidate_sha256": "32a9ace35ffc13e47a621cb87d66e284e1ed1d8fb600796c40c56742f683abec",
+      "changed_records": 33
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m121o01/m121o01_npc_text_a.cfg.bin",
+      "source_sha256": "f3d3c3e47fdc026f356cfbfd076b53e1860ae714823bc48655b1066e691868da",
+      "candidate_sha256": "1fe0e8bb223e4cd8ab6c4a3f95d81be57ff819ec4c8ad08c59740c7541e40ef9",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "source_sha256": "9eed5a8cd517292309266dc77a3100fda909c7b6bbe68737020256bc0a910033",
+      "candidate_sha256": "2f3551f40b71c5fa3498328060951de1f461aac4f586d77746fdee96a449fe86",
+      "changed_records": 8
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin",
+      "source_sha256": "05f16898d9025728ff17934ee3d19bb85c86248bb710bc74c7478a4e008f514f",
+      "candidate_sha256": "9de1530c249e55bb9f1b6d571c2cf2144a3f9374251cbb53d9e776562921a006",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "source_sha256": "b84474ab2aa79b56f226f01dd8eee87a4e9779360e740f05e8a868ca4001ffd0",
+      "candidate_sha256": "e28f020e883afb0d06485f03d625cf598a57a0e33e13448bc5168d881ba3e857",
+      "changed_records": 6
+    }
+  ],
+  "canonical_dataset_unchanged": true,
+  "runtime_verified": false
+}

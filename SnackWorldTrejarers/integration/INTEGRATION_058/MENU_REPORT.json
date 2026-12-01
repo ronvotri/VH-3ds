@@ -1,0 +1,3806 @@
+{
+  "files": [
+    {
+      "kind": "base",
+      "file": "data/menu/s_skin_10_d00.xa",
+      "source_sha256": "b7dc09f6840d5722c465f3f70bff643eea2412eaa474047cecada33b71fde407",
+      "parent_sha256": "b7dc09f6840d5722c465f3f70bff643eea2412eaa474047cecada33b71fde407",
+      "candidate_sha256": "d2e1ce7ae4939068f51fa9d348fe590e6dafd2b34c486cdb8df2ff939b86d064",
+      "changes": [
+        {
+          "index": 12,
+          "member": "001.xi",
+          "source": "武盟屋カトボナーラ",
+          "vi": "Kho vũ khí Gelatto",
+          "requested": "Kho vũ khí Gelatto",
+          "rect": [
+            0,
+            240,
+            106,
+            256
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "8933a1260824b307930467607af93b4998753b0afaf56f27170aabf4e525f425"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/fp_snaport_d00.xa",
+      "source_sha256": "5677496f4e480b719e5cb20bb5b08c7ed0da9c1f5897c71498fbad35fdfd13b5",
+      "parent_sha256": "dc2b3a1a2afc028b615b4a255bb8b9533dcf2765e6b4be873af837d19c99a378",
+      "candidate_sha256": "fec5c595f93455a55910b153f21665972d23e41e4e0aedb6a111ac2165396c06",
+      "changes": [
+        {
+          "index": 14,
+          "member": "001.xi",
+          "source": "SINAPOPTスナボート",
+          "vi": "SnaPort",
+          "requested": "SnaPort",
+          "rect": [
+            10,
+            2,
+            140,
+            26
+          ],
+          "native_raster_size": 19,
+          "source_image_sha256": "139555ed9d8323a563195ce4210840a9f78a237fa96a204175a42f922762cca5"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/home_person_d00.xa",
+      "source_sha256": "0e0ac5c45bb86facbd71781c8d8c6ccce9fa968d5383d6d9bc66ccb37a4b3a68",
+      "parent_sha256": "76883cc982ff86feeb45e8d1291b865d2de2ac8fd4ed9d062afc3e2e47e5275f",
+      "candidate_sha256": "8f992cf8c63333755c9953cf3ae24b2c5ade532085f6a5f01f72077aff8716ee",
+      "changes": [
+        {
+          "index": 15,
+          "member": "001.xi",
+          "source": "プロフィールを見3",
+          "vi": "Xem hồ sơ",
+          "requested": "Xem hồ sơ",
+          "rect": [
+            0,
+            22,
+            160,
+            42
+          ],
+          "native_raster_size": 18,
+          "source_image_sha256": "1092f720d1284c12e3aad8661d0af50db23db7211462ad19a2730c66f727fcc2"
+        },
+        {
+          "index": 16,
+          "member": "001.xi",
+          "source": "フレンド1ニむる",
+          "vi": "Kết bạn",
+          "requested": "Kết bạn",
+          "rect": [
+            0,
+            44,
+            160,
+            64
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "1092f720d1284c12e3aad8661d0af50db23db7211462ad19a2730c66f727fcc2"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/mm_top_ds00_00.xa",
+      "source_sha256": "c9e38e1d5770e162bb23da6e24694cfbcaab85688b366922b4dfde411479e19b",
+      "parent_sha256": "c9e38e1d5770e162bb23da6e24694cfbcaab85688b366922b4dfde411479e19b",
+      "candidate_sha256": "42eb754f7780bf9bd996855f134d11670e26807f1c0592d238cf6b62b4b488d5",
+      "changes": [
+        {
+          "index": 17,
+          "member": "001.xi",
+          "source": "メインメニュー",
+          "vi": "Menu chính",
+          "requested": "Menu chính",
+          "rect": [
+            58,
+            4,
+            145,
+            23
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "d48b42407ffc602eefeb76e9f0426c8229ad96c4c621b3bcca4b7ed11444f767"
+        },
+        {
+          "index": 18,
+          "member": "001.xi",
+          "source": "フエフト",
+          "vi": "Nhiệm vụ",
+          "requested": "Nhiệm vụ",
+          "rect": [
+            8,
+            236,
+            66,
+            259
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "d48b42407ffc602eefeb76e9f0426c8229ad96c4c621b3bcca4b7ed11444f767"
+        },
+        {
+          "index": 19,
+          "member": "001.xi",
+          "source": "ウェフト",
+          "vi": "Nhiệm vụ",
+          "requested": "Nhiệm vụ",
+          "rect": [
+            79,
+            234,
+            133,
+            258
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "d48b42407ffc602eefeb76e9f0426c8229ad96c4c621b3bcca4b7ed11444f767"
+        },
+        {
+          "index": 20,
+          "member": "001.xi",
+          "source": "アイテムをかくにんするよ!",
+          "vi": "Xem vật phẩm!",
+          "requested": "Xem vật phẩm!",
+          "rect": [
+            0,
+            334,
+            188,
+            350
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "d48b42407ffc602eefeb76e9f0426c8229ad96c4c621b3bcca4b7ed11444f767"
+        },
+        {
+          "index": 21,
+          "member": "001.xi",
+          "source": "ツャラやスナックをとうろくするよ!",
+          "vi": "Đăng ký Jara và Snack!",
+          "requested": "Đăng ký Jara và Snack!",
+          "rect": [
+            0,
+            354,
+            188,
+            370
+          ],
+          "native_raster_size": 13,
+          "source_image_sha256": "d48b42407ffc602eefeb76e9f0426c8229ad96c4c621b3bcca4b7ed11444f767"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/home_worldmap_d00.xa",
+      "source_sha256": "bc02e821199732c0aef40f12adbb78c0c17cae6bf4ad7d3d5c9e373d54429d6f",
+      "parent_sha256": "65eea90935554f62ff10f28c1feedf5bae163c437d79efd1e5d2b9ea84faf6f8",
+      "candidate_sha256": "4aaaf3a4d501ab65f971d6aa50765d85ae160ca641d11d9ac4e905a9eb169533",
+      "changes": [
+        {
+          "index": 22,
+          "member": "000.xi",
+          "source": "コシュニケーション",
+          "vi": "Giao tiếp",
+          "requested": "Giao tiếp",
+          "rect": [
+            169,
+            478,
+            280,
+            504
+          ],
+          "native_raster_size": 21,
+          "source_image_sha256": "d6c1ced566a7d2832f96fdbc4e0cfa3cc2a0cb04ba705b9166c6fc87dbe9d27d"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/mm_top_d00.xa",
+      "source_sha256": "3a5d8bbfc504ece67153a0a2a71fa6ffbfbcefabe7f26218a8a820f5eb8cdadc",
+      "parent_sha256": "3a5d8bbfc504ece67153a0a2a71fa6ffbfbcefabe7f26218a8a820f5eb8cdadc",
+      "candidate_sha256": "97d06bacd0b0d4352acea1713bb81c53e4ccf30ce9063cfda11f52ba6f04bb95",
+      "changes": [
+        {
+          "index": 23,
+          "member": "001.xi",
+          "source": "メインメニュー",
+          "vi": "Menu chính",
+          "requested": "Menu chính",
+          "rect": [
+            58,
+            4,
+            145,
+            23
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "d48b42407ffc602eefeb76e9f0426c8229ad96c4c621b3bcca4b7ed11444f767"
+        },
+        {
+          "index": 24,
+          "member": "001.xi",
+          "source": "フエフト",
+          "vi": "Nhiệm vụ",
+          "requested": "Nhiệm vụ",
+          "rect": [
+            8,
+            236,
+            66,
+            258
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "d48b42407ffc602eefeb76e9f0426c8229ad96c4c621b3bcca4b7ed11444f767"
+        },
+        {
+          "index": 25,
+          "member": "001.xi",
+          "source": "ウェフト",
+          "vi": "Nhiệm vụ",
+          "requested": "Nhiệm vụ",
+          "rect": [
+            79,
+            234,
+            133,
+            258
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "d48b42407ffc602eefeb76e9f0426c8229ad96c4c621b3bcca4b7ed11444f767"
+        },
+        {
+          "index": 26,
+          "member": "001.xi",
+          "source": "アイテムをかくにんするよ!",
+          "vi": "Xem vật phẩm!",
+          "requested": "Xem vật phẩm!",
+          "rect": [
+            15,
+            334,
+            147,
+            352
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "d48b42407ffc602eefeb76e9f0426c8229ad96c4c621b3bcca4b7ed11444f767"
+        },
+        {
+          "index": 27,
+          "member": "001.xi",
+          "source": "ツャラやスナックをとうろくするよ!",
+          "vi": "Đăng ký Jara và Snack!",
+          "requested": "Đăng ký Jara và Snack!",
+          "rect": [
+            15,
+            353,
+            186,
+            371
+          ],
+          "native_raster_size": 13,
+          "source_image_sha256": "d48b42407ffc602eefeb76e9f0426c8229ad96c4c621b3bcca4b7ed11444f767"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/s_skin_27_d00.xa",
+      "source_sha256": "4d1c3782b003b132ccceee2960c1895b75a3368d8fcd1ea10a1fccb52a6851b2",
+      "parent_sha256": "4d1c3782b003b132ccceee2960c1895b75a3368d8fcd1ea10a1fccb52a6851b2",
+      "candidate_sha256": "e102456811c9652a066df58df858e9c107d6f434622dda3a5eee647eaf463746",
+      "changes": [
+        {
+          "index": 28,
+          "member": "001.xi",
+          "source": "クロリス",
+          "vi": "Qloris",
+          "requested": "Qloris",
+          "rect": [
+            0,
+            240,
+            49,
+            256
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "ba8fd82e42a9f8167fea029d223465b93e5fd8e40847d3549cbf7ed2ddd94d37"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/read_jyara_d00.xa",
+      "source_sha256": "e31cf8601601f179aef8e1f36b56285183cd5ca4014c49f1cd9b59985d132e2f",
+      "parent_sha256": "e31cf8601601f179aef8e1f36b56285183cd5ca4014c49f1cd9b59985d132e2f",
+      "candidate_sha256": "b487dc2648314f093745fb18aed0f0c6251a92c8810c2ca089045d7c7c9512a4",
+      "changes": [
+        {
+          "index": 29,
+          "member": "000.xi",
+          "source": "ジャラスナックを読み込みます",
+          "vi": "Đọc Jara và Snack",
+          "requested": "Đọc Jara và Snack",
+          "rect": [
+            14,
+            472,
+            166,
+            490
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "fca25e694957c35eb0b3ba9f5d0361eff157fbfe29ede2e0f7e05fc247b65931"
+        },
+        {
+          "index": 30,
+          "member": "000.xi",
+          "source": "この画面の上にタッチしてください",
+          "vi": "Chạm lên màn hình này",
+          "requested": "Chạm lên màn hình này",
+          "rect": [
+            0,
+            492,
+            166,
+            508
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "fca25e694957c35eb0b3ba9f5d0361eff157fbfe29ede2e0f7e05fc247b65931"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/charge_jyara_u00.xa",
+      "source_sha256": "70f73ec1612e8e68e2f4e5d6a7e473ece48e3eb7beed4cfa82c4ae295be2cba2",
+      "parent_sha256": "815965ec777d21f81bd40e3bb8e28fdfc3e4a945ae6eff024851f3b3c3912a8d",
+      "candidate_sha256": "e00ea35bd6d91b320322db5c85c5807b2b7032e236caf4a2bea63631d6f07057",
+      "changes": [
+        {
+          "index": 31,
+          "member": "006.xi",
+          "source": "ジャラ・スナッフと読み込みます",
+          "vi": "Đọc Jara và Snack",
+          "requested": "Đọc Jara và Snack",
+          "rect": [
+            164,
+            136,
+            356,
+            157
+          ],
+          "native_raster_size": 16,
+          "source_image_sha256": "8169a3ab589efd79ddd289d3c53a82154db77dc01dc596c1df0a8a2063a4a063"
+        },
+        {
+          "index": 32,
+          "member": "006.xi",
+          "source": "下画面にジゃラとヌッチしてくださ。",
+          "vi": "Chạm Jara vào màn hình dưới",
+          "requested": "Chạm Jara vào màn hình dưới",
+          "rect": [
+            150,
+            157,
+            363,
+            177
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "8169a3ab589efd79ddd289d3c53a82154db77dc01dc596c1df0a8a2063a4a063"
+        },
+        {
+          "index": 37,
+          "member": "006.xi",
+          "source": "持別フェスト発主!",
+          "vi": "Đã mở nhiệm vụ đặc biệt!",
+          "requested": "Đã mở nhiệm vụ đặc biệt!",
+          "rect": [
+            142,
+            213,
+            287,
+            237
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "8169a3ab589efd79ddd289d3c53a82154db77dc01dc596c1df0a8a2063a4a063"
+        },
+        {
+          "index": 38,
+          "member": "005.xi",
+          "source": "ヘビーテンプラー神殿にむかえ!",
+          "vi": "Đến Gorgonzola Ruins!",
+          "requested": "Đến Gorgonzola Ruins!",
+          "rect": [
+            27,
+            46,
+            192,
+            64
+          ],
+          "native_raster_size": 13,
+          "source_image_sha256": "3a329e64333c970c14a8f75ffcb04df22796678bee5f691d85abd70dc6020e17"
+        },
+        {
+          "index": 39,
+          "member": "004.xi",
+          "source": "フャコスサ川",
+          "vi": "Jara Skill",
+          "requested": "Jara Skill",
+          "rect": [
+            296,
+            160,
+            416,
+            206
+          ],
+          "native_raster_size": 23,
+          "source_image_sha256": "4ddf0d3eba0542468b440de141e63147a8cc42e3279e6c89a740c03e85860d68"
+        },
+        {
+          "index": 40,
+          "member": "004.xi",
+          "source": "キトラ・ドケ-1",
+          "vi": "Jara Power 1",
+          "requested": "Jara Power 1",
+          "rect": [
+            71,
+            238,
+            129,
+            256
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "4ddf0d3eba0542468b440de141e63147a8cc42e3279e6c89a740c03e85860d68"
+        },
+        {
+          "index": 41,
+          "member": "004.xi",
+          "source": "ジトラ・ドケ-3",
+          "vi": "Jara Power 3",
+          "requested": "Jara Power 3",
+          "rect": [
+            195,
+            237,
+            254,
+            255
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "4ddf0d3eba0542468b440de141e63147a8cc42e3279e6c89a740c03e85860d68"
+        },
+        {
+          "index": 42,
+          "member": "004.xi",
+          "source": "トード+ーナス",
+          "vi": "Thưởng xu hướng",
+          "requested": "Thưởng xu hướng",
+          "rect": [
+            255,
+            237,
+            317,
+            256
+          ],
+          "native_raster_size": 7,
+          "source_image_sha256": "4ddf0d3eba0542468b440de141e63147a8cc42e3279e6c89a740c03e85860d68"
+        },
+        {
+          "index": 44,
+          "member": "007.xi",
+          "source": "ジャラとうっく",
+          "vi": "Đăng ký Jara",
+          "requested": "Đăng ký Jara",
+          "rect": [
+            13,
+            114,
+            100,
+            137
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "c660942c59de3e1780c726a0e9f77488fe6e224d6dd7fbd6b8701483408607a4"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/s_skin_20_d00.xa",
+      "source_sha256": "bdb2157b72ea9358dabdda93d8a7ad3490dfbdc9249a7d03001377b1cc51a4bf",
+      "parent_sha256": "bdb2157b72ea9358dabdda93d8a7ad3490dfbdc9249a7d03001377b1cc51a4bf",
+      "candidate_sha256": "ace96a878943160e56e6015655c55665054e80ff7f886ca118f350a1cad14c53",
+      "changes": [
+        {
+          "index": 45,
+          "member": "001.xi",
+          "source": "デリタニア・エレチャント",
+          "vi": "Britannia Enchant",
+          "requested": "Britannia Enchant",
+          "rect": [
+            0,
+            240,
+            114,
+            256
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "2e694f6beff98b3bf3e90f75026aa77b4b42a3a61132e3f91bd75ac9ff9204fa"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/fp_wiki_d00.xa",
+      "source_sha256": "e2f3ea64f6162846453e5f64dd7a863137e5a35b1811fe3b8d102200dd3fd5b7",
+      "parent_sha256": "1ddb6eceb38e55a83b6c49d3f96df546cdc9798b515e41636b90e1f3978781e0",
+      "candidate_sha256": "b44e0dd597887b6dd34be8812fa11d23d0eaef0bc199f682223c7b80dc45485b",
+      "changes": [
+        {
+          "index": 46,
+          "member": "001.xi",
+          "source": "SIIAPEDIAスナペティP",
+          "vi": "SnaPedia",
+          "requested": "SnaPedia",
+          "rect": [
+            0,
+            0,
+            143,
+            16
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "1b5fd0ab2821e20cbf674b10012b1066b30b6561b89304c859a039e2d5b222c5"
+        },
+        {
+          "index": 48,
+          "member": "001.xi",
+          "source": "モンスター選択せんたく",
+          "vi": "Chọn quái vật",
+          "requested": "Chọn quái vật",
+          "rect": [
+            0,
+            112,
+            136,
+            128
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "1b5fd0ab2821e20cbf674b10012b1066b30b6561b89304c859a039e2d5b222c5"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/battle_test_d00.xa",
+      "source_sha256": "89693d9ba52cab0572b7833bcf2dca1d8f8f62b047bea8fb3c14b6e0d08cf288",
+      "parent_sha256": "d657feb4c2f71a547d7f15b3488c2e529d19b7c7016df13677551e17dbd61507",
+      "candidate_sha256": "99a2f7e06dd4c82cfb0cb4ef9a0589323fce2dbd426336e11b23d877aba103ae",
+      "changes": [
+        {
+          "index": 52,
+          "member": "002.xi",
+          "source": "メニュー",
+          "vi": "Menu",
+          "requested": "Menu",
+          "rect": [
+            29,
+            45,
+            83,
+            66
+          ],
+          "native_raster_size": 17,
+          "source_image_sha256": "c23c4b7294a34c0c8ab71e9622a9ea54e51f3a4f83a6fb07e38cc5a311dff51e"
+        },
+        {
+          "index": 53,
+          "member": "002.xi",
+          "source": "フャラ",
+          "vi": "Jara",
+          "requested": "Jara",
+          "rect": [
+            127,
+            44,
+            170,
+            66
+          ],
+          "native_raster_size": 17,
+          "source_image_sha256": "c23c4b7294a34c0c8ab71e9622a9ea54e51f3a4f83a6fb07e38cc5a311dff51e"
+        },
+        {
+          "index": 54,
+          "member": "002.xi",
+          "source": "トーウ",
+          "vi": "Trò chuyện",
+          "requested": "Trò chuyện",
+          "rect": [
+            379,
+            45,
+            420,
+            66
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "c23c4b7294a34c0c8ab71e9622a9ea54e51f3a4f83a6fb07e38cc5a311dff51e"
+        },
+        {
+          "index": 56,
+          "member": "002.xi",
+          "source": "メニュー",
+          "vi": "Menu",
+          "requested": "Menu",
+          "rect": [
+            29,
+            121,
+            81,
+            142
+          ],
+          "native_raster_size": 17,
+          "source_image_sha256": "c23c4b7294a34c0c8ab71e9622a9ea54e51f3a4f83a6fb07e38cc5a311dff51e"
+        },
+        {
+          "index": 57,
+          "member": "002.xi",
+          "source": "キャラ",
+          "vi": "Jara",
+          "requested": "Jara",
+          "rect": [
+            127,
+            120,
+            170,
+            142
+          ],
+          "native_raster_size": 17,
+          "source_image_sha256": "c23c4b7294a34c0c8ab71e9622a9ea54e51f3a4f83a6fb07e38cc5a311dff51e"
+        },
+        {
+          "index": 58,
+          "member": "002.xi",
+          "source": "作藍",
+          "vi": "Chiến thuật",
+          "requested": "Chiến thuật",
+          "rect": [
+            290,
+            119,
+            328,
+            143
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "c23c4b7294a34c0c8ab71e9622a9ea54e51f3a4f83a6fb07e38cc5a311dff51e"
+        },
+        {
+          "index": 59,
+          "member": "002.xi",
+          "source": "もビる",
+          "vi": "Quay lại",
+          "requested": "Quay lại",
+          "rect": [
+            184,
+            152,
+            252,
+            172
+          ],
+          "native_raster_size": 15,
+          "source_image_sha256": "c23c4b7294a34c0c8ab71e9622a9ea54e51f3a4f83a6fb07e38cc5a311dff51e"
+        },
+        {
+          "index": 60,
+          "member": "002.xi",
+          "source": "表テ切琶",
+          "vi": "Đổi hiển thị",
+          "requested": "Đổi hiển thị",
+          "rect": [
+            29,
+            195,
+            85,
+            219
+          ],
+          "native_raster_size": 9,
+          "source_image_sha256": "c23c4b7294a34c0c8ab71e9622a9ea54e51f3a4f83a6fb07e38cc5a311dff51e"
+        },
+        {
+          "index": 61,
+          "member": "002.xi",
+          "source": "チャリプ",
+          "vi": "Chup",
+          "requested": "Chup",
+          "rect": [
+            76,
+            376,
+            128,
+            388
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "c23c4b7294a34c0c8ab71e9622a9ea54e51f3a4f83a6fb07e38cc5a311dff51e"
+        },
+        {
+          "index": 62,
+          "member": "002.xi",
+          "source": "そうびするシゃラを選択しよう!",
+          "vi": "Chọn Jara để trang bị!",
+          "requested": "Chọn Jara để trang bị!",
+          "rect": [
+            80,
+            468,
+            228,
+            480
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "c23c4b7294a34c0c8ab71e9622a9ea54e51f3a4f83a6fb07e38cc5a311dff51e"
+        },
+        {
+          "index": 63,
+          "member": "002.xi",
+          "source": "ヘビーテンプラー神殿",
+          "vi": "Gorgonzola Ruins",
+          "requested": "Gorgonzola Ruins",
+          "rect": [
+            80,
+            482,
+            228,
+            494
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "c23c4b7294a34c0c8ab71e9622a9ea54e51f3a4f83a6fb07e38cc5a311dff51e"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/s_skin_25_d00.xa",
+      "source_sha256": "d719312b40c1de775bf0e323252f6093e00d3613f1e826a64ba8f6417dddb1c1",
+      "parent_sha256": "d719312b40c1de775bf0e323252f6093e00d3613f1e826a64ba8f6417dddb1c1",
+      "candidate_sha256": "db151cf183f17fe4fe6c2dd8bb8ce37d56978a8d4eeb2cd140c603bd326ccdf0",
+      "changes": [
+        {
+          "index": 64,
+          "member": "001.xi",
+          "source": "ペフーニー",
+          "vi": "Peffany",
+          "requested": "Peffany",
+          "rect": [
+            0,
+            240,
+            106,
+            256
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "9488b39ed79e13b2d9f778dbf7d076b9bf1ec649832b85c57f11ced8178687a9"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/result_d00.xa",
+      "source_sha256": "76a6788bec74b245fa3103d4421e83498f77b38021d8cb87260ade8eb42c5d49",
+      "parent_sha256": "e152b479bb5e2a96cc972637d503d1fd20d9d60d5226643c555722062084a2f0",
+      "candidate_sha256": "ec1f47917bf76d35ef1d002e36de2e7288307673d556cfbadba727a0f125558d",
+      "changes": [
+        {
+          "index": 65,
+          "member": "002.xi",
+          "source": "拝得ポイント",
+          "vi": "Điểm nhận được",
+          "requested": "Điểm nhận được",
+          "rect": [
+            0,
+            0,
+            104,
+            24
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "0ec08e71c2de9d423ca410dcf84744dcd1caf5e11bca73cb5c9e780e3e16948a"
+        },
+        {
+          "index": 66,
+          "member": "002.xi",
+          "source": "LE.LトLl-",
+          "vi": "Để lên hạng",
+          "requested": "Để lên hạng",
+          "rect": [
+            0,
+            26,
+            104,
+            50
+          ],
+          "native_raster_size": 17,
+          "source_image_sha256": "0ec08e71c2de9d423ca410dcf84744dcd1caf5e11bca73cb5c9e780e3e16948a"
+        },
+        {
+          "index": 67,
+          "member": "001.xi",
+          "source": "リトライペナレティ・",
+          "vi": "Phạt thử lại",
+          "requested": "Phạt thử lại",
+          "rect": [
+            266,
+            138,
+            410,
+            162
+          ],
+          "native_raster_size": 19,
+          "source_image_sha256": "57636a3c146d151db8399de35a5dcdc8ec352715e2797cc78d38ed05ce90fbba"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/lot_d00.xa",
+      "source_sha256": "2cd62e02476f461df3f22ecd529ba0f25f315bde2f1c4ce2dde3ab7b40bc1792",
+      "parent_sha256": "2cd62e02476f461df3f22ecd529ba0f25f315bde2f1c4ce2dde3ab7b40bc1792",
+      "candidate_sha256": "402ee46922293d3b4d3bcaac3b0599383674d1afa54dc4bbb368f98cb15a613a",
+      "changes": [
+        {
+          "index": 68,
+          "member": "002.xi",
+          "source": "タッチデくドと引く!",
+          "vi": "Chạm để rút xăm!",
+          "requested": "Chạm để rút xăm!",
+          "rect": [
+            0,
+            0,
+            208,
+            32
+          ],
+          "native_raster_size": 23,
+          "source_image_sha256": "7183cfc7efb4950335af312ebafe2b3faf47a92f502c828e34482a06158cd1d7"
+        },
+        {
+          "index": 69,
+          "member": "002.xi",
+          "source": "シークレット",
+          "vi": "Bí mật",
+          "requested": "Bí mật",
+          "rect": [
+            96,
+            35,
+            194,
+            64
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "7183cfc7efb4950335af312ebafe2b3faf47a92f502c828e34482a06158cd1d7"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/s_skin_22_d00.xa",
+      "source_sha256": "057796c6c27886ac94ba6b5877673f81f568a19ab394faf180fa79f007568ef2",
+      "parent_sha256": "057796c6c27886ac94ba6b5877673f81f568a19ab394faf180fa79f007568ef2",
+      "candidate_sha256": "e93fceffc6aca2505f7b90dc2f2224c244c9d8d37e26a7e8f531f6e7be1ba693",
+      "changes": [
+        {
+          "index": 70,
+          "member": "001.xi",
+          "source": "デトー",
+          "vi": "Detton",
+          "requested": "Detton",
+          "rect": [
+            0,
+            240,
+            40,
+            256
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "81d7e8b0f3b0e789583180e1fcc635bac78ce64391a8b70df1464dd537dc1207"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/fp_wiki_u00.xa",
+      "source_sha256": "ede5af299f23c9c93fe6dc7700912944b6be1e0a8aeac943513bd5ea236e5e93",
+      "parent_sha256": "ede5af299f23c9c93fe6dc7700912944b6be1e0a8aeac943513bd5ea236e5e93",
+      "candidate_sha256": "3e01daef4b9566a14e2f00f5a2c58834995ce9f96694ca74fd14969e93675481",
+      "changes": [
+        {
+          "index": 73,
+          "member": "001.xi",
+          "source": "スナペデイアはあらゆる情報を網羅した",
+          "vi": "SnaPedia tổng hợp mọi thông tin",
+          "requested": "SnaPedia tổng hợp mọi thông tin",
+          "rect": [
+            37,
+            70,
+            305,
+            90
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "f184aa309a3d73fb500f2e0a166e1aa1bcd322af7c785dc5bb1b8e0147b21639"
+        },
+        {
+          "index": 75,
+          "member": "001.xi",
+          "source": "百科事典です",
+          "vi": "Bách khoa toàn thư",
+          "requested": "Bách khoa toàn thư",
+          "rect": [
+            125,
+            93,
+            217,
+            114
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "f184aa309a3d73fb500f2e0a166e1aa1bcd322af7c785dc5bb1b8e0147b21639"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/fp_top_u00.xa",
+      "source_sha256": "9a5aab5a0a1d60adee194b9df975277aac829903a90728fe79f534a5c4bbcda8",
+      "parent_sha256": "9a5aab5a0a1d60adee194b9df975277aac829903a90728fe79f534a5c4bbcda8",
+      "candidate_sha256": "5a915495b3731daa2325f014bc7c71e229b5bab8b63e8e657fb4a29f50dc7703",
+      "changes": [
+        {
+          "index": 76,
+          "member": "004.xi",
+          "source": "オススメニュース",
+          "vi": "Tin tức đề xuất",
+          "requested": "Tin tức đề xuất",
+          "rect": [
+            0,
+            22,
+            116,
+            42
+          ],
+          "native_raster_size": 15,
+          "source_image_sha256": "9fa3e32e8c0b4ed98e1ec561bcad69c5f9b8eb6c9a5123c7b7c2cae0de398e48"
+        },
+        {
+          "index": 77,
+          "member": "002.xi",
+          "source": "注日ブラード",
+          "vi": "Hiệu nổi bật",
+          "requested": "Thương hiệu nổi bật",
+          "rect": [
+            6,
+            42,
+            75,
+            62
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "ef364fb1a5c0434fb82eb89ce1c521f68c30e09adb7141baaf1edf4200cd41ca"
+        },
+        {
+          "index": 78,
+          "member": "002.xi",
+          "source": "トレートカうー",
+          "vi": "Màu xu hướng",
+          "requested": "Màu xu hướng",
+          "rect": [
+            6,
+            70,
+            77,
+            89
+          ],
+          "native_raster_size": 9,
+          "source_image_sha256": "ef364fb1a5c0434fb82eb89ce1c521f68c30e09adb7141baaf1edf4200cd41ca"
+        },
+        {
+          "index": 79,
+          "member": "002.xi",
+          "source": "若二む",
+          "vi": "Hợp thời",
+          "requested": "Hợp thời",
+          "rect": [
+            5,
+            97,
+            55,
+            119
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "ef364fb1a5c0434fb82eb89ce1c521f68c30e09adb7141baaf1edf4200cd41ca"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/nfc_d00.xa",
+      "source_sha256": "bb9a20797ce44a948714faf6d07dbe9713ae1eb86b00a280fd22fe5ef0d92717",
+      "parent_sha256": "bb9a20797ce44a948714faf6d07dbe9713ae1eb86b00a280fd22fe5ef0d92717",
+      "candidate_sha256": "023731d04cae212e7356b0366adc4185669706854c3d1d6c989c372f04089c43",
+      "changes": [
+        {
+          "index": 80,
+          "member": "000.xi",
+          "source": "タッチ!",
+          "vi": "Chạm!",
+          "requested": "Chạm!",
+          "rect": [
+            0,
+            96,
+            112,
+            128
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "5df6222635352038d1524fa65b42ff9a2e43ee3acc5d2d5f4d7250a72df73516"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/fp_trade_d00.xa",
+      "source_sha256": "29493a345fb54a1967dbf7f37cc962eb1c268e60ae9bfcd686d267216d0603d4",
+      "parent_sha256": "6abd1b608a78f347cbdc1a51ce04914af1cc6f77f74483d079a1d50d4d722b5b",
+      "candidate_sha256": "2c75815826e91c0a64587a2731e6633f26c1c6562929cf3481fabc39864180e1",
+      "changes": [
+        {
+          "index": 81,
+          "member": "000.xi",
+          "source": "Lrade-トレ-ド-",
+          "vi": "Trao đổi",
+          "requested": "Trao đổi",
+          "rect": [
+            0,
+            184,
+            128,
+            202
+          ],
+          "native_raster_size": 15,
+          "source_image_sha256": "d09098e86802179ac9abad134a1c8c701113febe77cc0793708625457c0f329a"
+        },
+        {
+          "index": 82,
+          "member": "000.xi",
+          "source": "くの人と",
+          "vi": "Người gần đây",
+          "requested": "Người gần đây",
+          "rect": [
+            0,
+            203,
+            63,
+            223
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "d09098e86802179ac9abad134a1c8c701113febe77cc0793708625457c0f329a"
+        },
+        {
+          "index": 83,
+          "member": "000.xi",
+          "source": "フレンドと",
+          "vi": "Bạn bè",
+          "requested": "Bạn bè",
+          "rect": [
+            0,
+            224,
+            61,
+            242
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "d09098e86802179ac9abad134a1c8c701113febe77cc0793708625457c0f329a"
+        },
+        {
+          "index": 84,
+          "member": "000.xi",
+          "source": "スナッフぼてゅう",
+          "vi": "Mời Snack",
+          "requested": "Mời Snack",
+          "rect": [
+            56,
+            358,
+            112,
+            378
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "d09098e86802179ac9abad134a1c8c701113febe77cc0793708625457c0f329a"
+        },
+        {
+          "index": 85,
+          "member": "004.xi",
+          "source": "$+ラトレード",
+          "vi": "Đổi Jara",
+          "requested": "Đổi Jara",
+          "rect": [
+            52,
+            192,
+            116,
+            212
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "23315ec5bb6d04afa063c3d448857f6407ddd6b0f0398a56277a69789de6847f"
+        },
+        {
+          "index": 86,
+          "member": "004.xi",
+          "source": "スナッフトレード",
+          "vi": "Đổi Snack",
+          "requested": "Đổi Snack",
+          "rect": [
+            52,
+            214,
+            116,
+            234
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "23315ec5bb6d04afa063c3d448857f6407ddd6b0f0398a56277a69789de6847f"
+        },
+        {
+          "index": 87,
+          "member": "002.xi",
+          "source": "シャラ",
+          "vi": "Jara",
+          "requested": "Jara",
+          "rect": [
+            166,
+            150,
+            198,
+            164
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "e19866d8481ec042f132baca6a7023dc3493545cb9729c3a257b6979562a0ddf"
+        },
+        {
+          "index": 88,
+          "member": "002.xi",
+          "source": "トンクコロン",
+          "vi": "Tiêu hao",
+          "requested": "Drink/Cologne",
+          "rect": [
+            208,
+            136,
+            256,
+            164
+          ],
+          "native_raster_size": 13,
+          "source_image_sha256": "e19866d8481ec042f132baca6a7023dc3493545cb9729c3a257b6979562a0ddf"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/s_skin_23_d00.xa",
+      "source_sha256": "a46477180eb109bbeeb74ae7e1cc090988613d97b2bd4715279ac5882344b18a",
+      "parent_sha256": "a46477180eb109bbeeb74ae7e1cc090988613d97b2bd4715279ac5882344b18a",
+      "candidate_sha256": "a45f0d232fb8959dd5e395051a9ad352312db54ea5000abe842cd179cf933826",
+      "changes": [
+        {
+          "index": 89,
+          "member": "001.xi",
+          "source": "フライーヴキャット",
+          "vi": "Flying Cat",
+          "requested": "Flying Cat",
+          "rect": [
+            0,
+            240,
+            106,
+            256
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "24deb6fb4b4fedd47c23fef082b1354ad9154b5189e14671bb139bf7af4ffc55"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/s_skin_24_d00.xa",
+      "source_sha256": "8395a186a35ffb6aed4b318e63a6b71705554c2328a45526340cdeb24ebf93fa",
+      "parent_sha256": "8395a186a35ffb6aed4b318e63a6b71705554c2328a45526340cdeb24ebf93fa",
+      "candidate_sha256": "7369a40df884b87c1757d901dc3dcfd78b42b0fdaf712268346a6c4d74cba1ee",
+      "changes": [
+        {
+          "index": 90,
+          "member": "001.xi",
+          "source": "フェアリーエレウトロニウス",
+          "vi": "Fairy Electronics",
+          "requested": "Fairy Electronics",
+          "rect": [
+            0,
+            240,
+            122,
+            256
+          ],
+          "native_raster_size": 13,
+          "source_image_sha256": "4e67867e031ded0a64ef2aa002deebe74731f1fbc7716109e8dea0a47d2ca3c7"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/fp_friendbook_u00.xa",
+      "source_sha256": "f5d66cd0455e5767cbf04683202e9beafbe8137033eaf1f31635c548d9bfaafe",
+      "parent_sha256": "6d0f16567a23e299f2876fb709950e5a4f6fc12015aa55a76fd4563ad2bbb531",
+      "candidate_sha256": "6782fab0e64c49b0ef918d2f0b41041e23020cd4cf3b139e70a987eaa20b90dd",
+      "changes": [
+        {
+          "index": 92,
+          "member": "002.xi",
+          "source": "SNAPEDLAスナペティア",
+          "vi": "SnaPedia",
+          "requested": "SnaPedia",
+          "rect": [
+            348,
+            78,
+            512,
+            106
+          ],
+          "native_raster_size": 19,
+          "source_image_sha256": "a6d327000bcb43f0c5c4f21538fe07fdd7fc229f91ed3dd01e2bd7fcebe49062"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/s_skin_11_d00.xa",
+      "source_sha256": "7136984350bb3e2a5a04dac6793514707577d6117368695412cb611e8ace8c52",
+      "parent_sha256": "7136984350bb3e2a5a04dac6793514707577d6117368695412cb611e8ace8c52",
+      "candidate_sha256": "43818a8933a0985b461152cbcdc786232cd3c9d05ee700ace8a8a8b9c7ee33b5",
+      "changes": [
+        {
+          "index": 94,
+          "member": "001.xi",
+          "source": "ヒーローーート",
+          "vi": "Hero Mart",
+          "requested": "Hero Mart",
+          "rect": [
+            0,
+            240,
+            106,
+            256
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "1411daef31e152789ccf93b90b12ec49bd40ae9ea19146ad1d835b1ae26c2fd0"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/fp_config_u00.xa",
+      "source_sha256": "f1ed51511fedac53c3e4bcb15e38206537577c970c7da9314405c578ad9c2b06",
+      "parent_sha256": "f1ed51511fedac53c3e4bcb15e38206537577c970c7da9314405c578ad9c2b06",
+      "candidate_sha256": "ced145e0ff7aeff55939d35825ee4e529b5f5293468274c3cf32f48a99068a4e",
+      "changes": [
+        {
+          "index": 97,
+          "member": "004.xi",
+          "source": "せってい",
+          "vi": "Tùy chọn",
+          "requested": "Tùy chọn",
+          "rect": [
+            24,
+            0,
+            456,
+            112
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "557444a23fc63a4a049437068ae3e86d12410bdd88672509890490acf7e5273e"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/mm_top_us00_00.xa",
+      "source_sha256": "8a615f084fce270ba4ec7a23cb6482f9f4c7c37f4a3ee473fa1fc0b5f26791e7",
+      "parent_sha256": "8a615f084fce270ba4ec7a23cb6482f9f4c7c37f4a3ee473fa1fc0b5f26791e7",
+      "candidate_sha256": "c8f062cde6b4554c9a74e5bfba9935e65f896105104213238b8009dcd6949d89",
+      "changes": [
+        {
+          "index": 98,
+          "member": "001.xi",
+          "source": "チャツプ",
+          "vi": "Chup",
+          "requested": "Chup",
+          "rect": [
+            40,
+            72,
+            80,
+            84
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "d8991073627d55973374e7108a86010986d3b6f3cf77ba6fa1a114ee7676fc7d"
+        },
+        {
+          "index": 99,
+          "member": "001.xi",
+          "source": "マヨネ",
+          "vi": "Mayonna",
+          "requested": "Mayonna",
+          "rect": [
+            40,
+            88,
+            80,
+            100
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "d8991073627d55973374e7108a86010986d3b6f3cf77ba6fa1a114ee7676fc7d"
+        },
+        {
+          "index": 100,
+          "member": "001.xi",
+          "source": "コプさん",
+          "vi": "Gobson",
+          "requested": "Gobson",
+          "rect": [
+            40,
+            120,
+            80,
+            132
+          ],
+          "native_raster_size": 9,
+          "source_image_sha256": "d8991073627d55973374e7108a86010986d3b6f3cf77ba6fa1a114ee7676fc7d"
+        },
+        {
+          "index": 101,
+          "member": "001.xi",
+          "source": "ステーヌス",
+          "vi": "Trạng thái",
+          "requested": "Trạng thái",
+          "rect": [
+            40,
+            136,
+            108,
+            154
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "d8991073627d55973374e7108a86010986d3b6f3cf77ba6fa1a114ee7676fc7d"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/home_coop_d00.xa",
+      "source_sha256": "b0239f6365f7e8699f1981da4d9a0c0c9dfe21e4f869c4a0a9bea9aea0d0d35c",
+      "parent_sha256": "c38e5c9ccf84dd48a823b558e0b3d2e0e51b87178f67fbd33c4e7fafdf6e0c0e",
+      "candidate_sha256": "de92713a0812ce99c66895556ae9b810aea04717acd42d4830260fc291ad82f2",
+      "changes": [
+        {
+          "index": 102,
+          "member": "001.xi",
+          "source": "しとニと",
+          "vi": "Thông điệp",
+          "requested": "Thông điệp",
+          "rect": [
+            130,
+            210,
+            178,
+            228
+          ],
+          "native_raster_size": 7,
+          "source_image_sha256": "92a338bead976577de7bfebe3e797b4abab91dc3a56e1f3135de8b1b9ce558aa"
+        },
+        {
+          "index": 103,
+          "member": "001.xi",
+          "source": "ぼしゅう開始!",
+          "vi": "Bắt đầu tìm đội!",
+          "requested": "Bắt đầu tìm đội!",
+          "rect": [
+            0,
+            366,
+            128,
+            386
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "92a338bead976577de7bfebe3e797b4abab91dc3a56e1f3135de8b1b9ce558aa"
+        },
+        {
+          "index": 104,
+          "member": "001.xi",
+          "source": "ぼゅう条性",
+          "vi": "Điều kiện tìm đội",
+          "requested": "Điều kiện tìm đội",
+          "rect": [
+            130,
+            368,
+            242,
+            386
+          ],
+          "native_raster_size": 13,
+          "source_image_sha256": "92a338bead976577de7bfebe3e797b4abab91dc3a56e1f3135de8b1b9ce558aa"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/s_skin_21_d00.xa",
+      "source_sha256": "dff18842f8f6be6cde06fc89cf06fa197a7b6c2aed532de371466db723a6e355",
+      "parent_sha256": "dff18842f8f6be6cde06fc89cf06fa197a7b6c2aed532de371466db723a6e355",
+      "candidate_sha256": "78968fbc83071ca4f2982a9bea44efa8291958150a7d3235dea612910813da04",
+      "changes": [
+        {
+          "index": 105,
+          "member": "001.xi",
+          "source": "ウランーリーネ",
+          "vi": "Clanarine",
+          "requested": "Clanarine",
+          "rect": [
+            0,
+            240,
+            106,
+            256
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "3a70b08cfc41f11f4bcfc3470e571d1549f336c53b80f2d32b25c9afc907e8f3"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/charge_jyara_d00.xa",
+      "source_sha256": "e31cf8601601f179aef8e1f36b56285183cd5ca4014c49f1cd9b59985d132e2f",
+      "parent_sha256": "e31cf8601601f179aef8e1f36b56285183cd5ca4014c49f1cd9b59985d132e2f",
+      "candidate_sha256": "b487dc2648314f093745fb18aed0f0c6251a92c8810c2ca089045d7c7c9512a4",
+      "changes": [
+        {
+          "index": 106,
+          "member": "000.xi",
+          "source": "ジャラスナックを読み込みます",
+          "vi": "Đọc Jara và Snack",
+          "requested": "Đọc Jara và Snack",
+          "rect": [
+            14,
+            472,
+            166,
+            490
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "fca25e694957c35eb0b3ba9f5d0361eff157fbfe29ede2e0f7e05fc247b65931"
+        },
+        {
+          "index": 107,
+          "member": "000.xi",
+          "source": "この画面の上にタッチしてください",
+          "vi": "Chạm lên màn hình này",
+          "requested": "Chạm lên màn hình này",
+          "rect": [
+            0,
+            492,
+            166,
+            508
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "fca25e694957c35eb0b3ba9f5d0361eff157fbfe29ede2e0f7e05fc247b65931"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/change_chr_d00.xa",
+      "source_sha256": "35990cb99a4eebe883016fc303479d0e7942c7988b242907b5c36e981cc992eb",
+      "parent_sha256": "35990cb99a4eebe883016fc303479d0e7942c7988b242907b5c36e981cc992eb",
+      "candidate_sha256": "192d2becd13a7bb7e41f7da7780631c8060c0178ec13d03d90bfe562b043d158",
+      "changes": [
+        {
+          "index": 108,
+          "member": "000.xi",
+          "source": "おまえ",
+          "vi": "Tên",
+          "requested": "Tên",
+          "rect": [
+            92,
+            76,
+            138,
+            98
+          ],
+          "native_raster_size": 20,
+          "source_image_sha256": "3b813469f8e4dca4f16f71f3f645de5b0de811d306a94822c8b56e2b961c14c3"
+        },
+        {
+          "index": 109,
+          "member": "000.xi",
+          "source": "ルッウス",
+          "vi": "Đổi diện mạo",
+          "requested": "Đổi diện mạo",
+          "rect": [
+            78,
+            102,
+            142,
+            114
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "3b813469f8e4dca4f16f71f3f645de5b0de811d306a94822c8b56e2b961c14c3"
+        },
+        {
+          "index": 110,
+          "member": "000.xi",
+          "source": "フェコース",
+          "vi": "Trọn gói",
+          "requested": "Trọn gói",
+          "rect": [
+            78,
+            116,
+            142,
+            128
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "3b813469f8e4dca4f16f71f3f645de5b0de811d306a94822c8b56e2b961c14c3"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/win_talk_select_d00.xa",
+      "source_sha256": "3eb61dde9b581fbc6022c64d3c37ab4e0e2f83832b4952be41b17a9bdb3b2edc",
+      "parent_sha256": "a0c443f11376a4c2f9b22631c81e0267b653c551188b0e3900e94fba96731434",
+      "candidate_sha256": "1d4bdc589d0d14805924eeeaa3ce4ad56e2c393075b6cf714d3e4f49eab19536",
+      "changes": [
+        {
+          "index": 111,
+          "member": "004.xi",
+          "source": "空員のスキップを まつています.",
+          "vi": "Chờ mọi người chọn bỏ qua...",
+          "requested": "Chờ mọi người chọn bỏ qua...",
+          "rect": [
+            24,
+            2,
+            234,
+            31
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "660800352d9edf0f35e3acee5405a661ab145f236d5f9235e608c67ffc5b7839"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/telop_mini_battle/telop_mini_battle00.xa",
+      "source_sha256": "07e80bb274a1dbf8f4e184f7660e0068ce9515fda2d371805474599b9230ae44",
+      "parent_sha256": "07e80bb274a1dbf8f4e184f7660e0068ce9515fda2d371805474599b9230ae44",
+      "candidate_sha256": "2d512ea87011a340d51a20ad292039eb09f5223882b05a0f0b98655a432c989e",
+      "changes": [
+        {
+          "index": 115,
+          "member": "000.xi",
+          "source": "や人+人勝負:",
+          "vi": "Oẳn tù tì!",
+          "requested": "Oẳn tù tì!",
+          "rect": [
+            59,
+            18,
+            310,
+            54
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "9201634b06c43633daf2397bfe1f6e85a9f0d320717f68467338fffb6f3da1a5"
+        },
+        {
+          "index": 116,
+          "member": "000.xi",
+          "source": "順番さ決めろ!",
+          "vi": "Quyết định thứ tự!",
+          "requested": "Quyết định thứ tự!",
+          "rect": [
+            384,
+            0,
+            512,
+            56
+          ],
+          "native_raster_size": 21,
+          "source_image_sha256": "9201634b06c43633daf2397bfe1f6e85a9f0d320717f68467338fffb6f3da1a5"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/img/nfc_image01.xi",
+      "source_sha256": "a7531f373ca665992c5bd8e1ba9339b62138519e543bf8f2e6e3e8f55c192c52",
+      "parent_sha256": "a7531f373ca665992c5bd8e1ba9339b62138519e543bf8f2e6e3e8f55c192c52",
+      "candidate_sha256": "a7701dceb236927a4bb73c7b20ddc0053d4f4092b3bcf729f4e158514127f2e1",
+      "changes": [
+        {
+          "index": 143,
+          "member": "",
+          "source": "LEVELS TOUGH喜用!",
+          "vi": "Hãy kết nối thiết bị đọc/ghi di động dành cho LEVEL5 TOUCH.",
+          "requested": "Hãy kết nối thiết bị đọc/ghi di động dành cho LEVEL5 TOUCH.",
+          "rect": [
+            77,
+            16,
+            408,
+            78
+          ],
+          "native_raster_size": 18,
+          "source_image_sha256": "a7531f373ca665992c5bd8e1ba9339b62138519e543bf8f2e6e3e8f55c192c52"
+        },
+        {
+          "index": 145,
+          "member": "",
+          "source": "LEVEL5 TOUCH専用",
+          "vi": "Thiết bị đọc/ghi di động",
+          "requested": "Thiết bị đọc/ghi di động",
+          "rect": [
+            110,
+            172,
+            244,
+            204
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "a7531f373ca665992c5bd8e1ba9339b62138519e543bf8f2e6e3e8f55c192c52"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/img/nfc_image02.xi",
+      "source_sha256": "c9e25579c26af234590402fc2dfd77414d373e3ab270b652e76a48fb98c940d9",
+      "parent_sha256": "c9e25579c26af234590402fc2dfd77414d373e3ab270b652e76a48fb98c940d9",
+      "candidate_sha256": "252da3afa7a314b475bf8277df6445196f55a9af020d62fa7a4c81a9e138b6a7",
+      "changes": [
+        {
+          "index": 148,
+          "member": "",
+          "source": "フヤラスナックを",
+          "vi": "Chạm Jara hoặc Snack vào thiết bị đọc/ghi di động dành cho LEVEL5 TOUCH.",
+          "requested": "Chạm Jara hoặc Snack vào thiết bị đọc/ghi di động dành cho LEVEL5 TOUCH.",
+          "rect": [
+            82,
+            16,
+            426,
+            98
+          ],
+          "native_raster_size": 15,
+          "source_image_sha256": "c9e25579c26af234590402fc2dfd77414d373e3ab270b652e76a48fb98c940d9"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/telop_fp/fp_trade_finish.xi",
+      "source_sha256": "598af2ccee0f4aab93570fd48c47d9fd38a8586e4e01994ca8e16994fb03764f",
+      "parent_sha256": "598af2ccee0f4aab93570fd48c47d9fd38a8586e4e01994ca8e16994fb03764f",
+      "candidate_sha256": "e35d48f3b934966f0257c62f47c7b8965ce37a9a4d64f6ff742d89832db8e9ea",
+      "changes": [
+        {
+          "index": 153,
+          "member": "",
+          "source": "かんりよう",
+          "vi": "Hoàn tất",
+          "requested": "Hoàn tất",
+          "rect": [
+            280,
+            41,
+            347,
+            63
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "598af2ccee0f4aab93570fd48c47d9fd38a8586e4e01994ca8e16994fb03764f"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/battle_telop/tbox_roulette00.xa",
+      "source_sha256": "42aa42ad797c630250a561faa02160e49cc3ec93c268a09ac44d0dd5645fce25",
+      "parent_sha256": "42aa42ad797c630250a561faa02160e49cc3ec93c268a09ac44d0dd5645fce25",
+      "candidate_sha256": "3d85e84c94acea2d87d54e1ed74d30eb3344840e9172a410f0dfc6032878c87e",
+      "changes": [
+        {
+          "index": 154,
+          "member": "000.xi",
+          "source": "在にがでāかな宅",
+          "vi": "Sẽ nhận được gì nhỉ?",
+          "requested": "Sẽ nhận được gì nhỉ?",
+          "rect": [
+            186,
+            339,
+            345,
+            364
+          ],
+          "native_raster_size": 15,
+          "source_image_sha256": "b0b385bddf5ddc9f7eae68841fa71de247e4c5e1ff156f7a28d8f68b82456bf0"
+        },
+        {
+          "index": 155,
+          "member": "000.xi",
+          "source": "ルーレツト",
+          "vi": "Vòng quay",
+          "requested": "Vòng quay",
+          "rect": [
+            159,
+            369,
+            368,
+            404
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "b0b385bddf5ddc9f7eae68841fa71de247e4c5e1ff156f7a28d8f68b82456bf0"
+        },
+        {
+          "index": 156,
+          "member": "000.xi",
+          "source": "宝箱",
+          "vi": "Rương báu",
+          "requested": "Rương báu",
+          "rect": [
+            218,
+            405,
+            308,
+            449
+          ],
+          "native_raster_size": 19,
+          "source_image_sha256": "b0b385bddf5ddc9f7eae68841fa71de247e4c5e1ff156f7a28d8f68b82456bf0"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/battle_telop/room_treasury00.xa",
+      "source_sha256": "cc3e6387d0df9b2901d4f3c638236bb914816a6cf6b72ab207014625e46af9a3",
+      "parent_sha256": "cc3e6387d0df9b2901d4f3c638236bb914816a6cf6b72ab207014625e46af9a3",
+      "candidate_sha256": "767db6b1021eff1c7bf6bdef9201d17e7fece8c05c59ff208aac9ac6f8517ddb",
+      "changes": [
+        {
+          "index": 158,
+          "member": "000.xi",
+          "source": "お宝部屋",
+          "vi": "Phòng kho báu",
+          "requested": "Phòng kho báu",
+          "rect": [
+            158,
+            18,
+            351,
+            74
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "53923ebb1529b80001edb3ef581d904f04bc7bbdc06cf6cda352f7bc5b24891e"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/battle_telop/tbox_jinnies00.xa",
+      "source_sha256": "82479b49dfa37361c1565d32765b375b8ddd508c895d203759fe36d8ea6dd006",
+      "parent_sha256": "82479b49dfa37361c1565d32765b375b8ddd508c895d203759fe36d8ea6dd006",
+      "candidate_sha256": "6fddee0447e2f568af2d892c58d5b9a681b27e6efdc992ddb44eb055d4b1fce6",
+      "changes": [
+        {
+          "index": 160,
+          "member": "002.xi",
+          "source": "スッゴいレア でちゃっかもつ",
+          "vi": "Có thể ra đồ cực hiếm!",
+          "requested": "Có thể ra đồ cực hiếm!",
+          "rect": [
+            0,
+            0,
+            306,
+            32
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "8e068bc5db864c7fed5b05d56dda0136df1690aec568d7390acddfe8278219af"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/battle_telop/tbox_escape00.xa",
+      "source_sha256": "fb7b29474d8358235799eccef345f36f254747a9ba824be4d2fbc1cb2207f55b",
+      "parent_sha256": "fb7b29474d8358235799eccef345f36f254747a9ba824be4d2fbc1cb2207f55b",
+      "candidate_sha256": "de2a7bc1d818cb8aa9d23b78e07935399a08c25d1ca4971908adc45e6b71ee6c",
+      "changes": [
+        {
+          "index": 162,
+          "member": "000.xi",
+          "source": "宝を追え！",
+          "vi": "Đuổi theo kho báu!",
+          "requested": "Đuổi theo kho báu!",
+          "rect": [
+            729,
+            339,
+            826,
+            365
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "789f59556ef637bc51feea0fd1b927f02efd6002c2fa56a0eab88109af8209c2"
+        },
+        {
+          "index": 163,
+          "member": "000.xi",
+          "source": "エスケープ",
+          "vi": "Truy đuổi",
+          "requested": "Truy đuổi",
+          "rect": [
+            671,
+            368,
+            881,
+            403
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "789f59556ef637bc51feea0fd1b927f02efd6002c2fa56a0eab88109af8209c2"
+        },
+        {
+          "index": 164,
+          "member": "000.xi",
+          "source": "宝箱",
+          "vi": "Rương báu",
+          "requested": "Rương báu",
+          "rect": [
+            730,
+            404,
+            822,
+            450
+          ],
+          "native_raster_size": 20,
+          "source_image_sha256": "789f59556ef637bc51feea0fd1b927f02efd6002c2fa56a0eab88109af8209c2"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/battle_telop/tbox_melora00.xa",
+      "source_sha256": "23c6ae21125887b96d94e7490de2b21041ffc6ca3b96737b712c2cbc54f65dfb",
+      "parent_sha256": "23c6ae21125887b96d94e7490de2b21041ffc6ca3b96737b712c2cbc54f65dfb",
+      "candidate_sha256": "58c50bc80f1a459d8e3378d478ebeb860f606617831bb3767a2db51c9c10cb3b",
+      "changes": [
+        {
+          "index": 166,
+          "member": "002.xi",
+          "source": "もういつご・了ゲちやう",
+          "vi": "Thêm một món nữa!",
+          "requested": "Thêm một món nữa!",
+          "rect": [
+            3,
+            0,
+            314,
+            32
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "9c28048bca123f4e259d30a25d6af67fa6a1d24d36fbdc5e80d829dbbd899f98"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/battle_telop/tbox_dream00.xa",
+      "source_sha256": "38e4c9cd5590e9e87fd236d19eedbaf9bffa4a3dd2faa164d1492455e2a8102b",
+      "parent_sha256": "38e4c9cd5590e9e87fd236d19eedbaf9bffa4a3dd2faa164d1492455e2a8102b",
+      "candidate_sha256": "4ea685f6e76b4d65fed6e353fd865576737249f3411f598b108f9b4a488503ed",
+      "changes": [
+        {
+          "index": 169,
+          "member": "000.xi",
+          "source": "でつかレ1夢をサよ司！",
+          "vi": "Ước một giấc mơ lớn!",
+          "requested": "Ước một giấc mơ lớn!",
+          "rect": [
+            169,
+            340,
+            354,
+            364
+          ],
+          "native_raster_size": 17,
+          "source_image_sha256": "98aa4923a24ef56f0938a40568d2e51fd7b36075f9f20b849e841acad5d7e35b"
+        },
+        {
+          "index": 170,
+          "member": "000.xi",
+          "source": "スナックジャンボ",
+          "vi": "Snack Jumbo",
+          "requested": "Snack Jumbo",
+          "rect": [
+            114,
+            369,
+            416,
+            404
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "98aa4923a24ef56f0938a40568d2e51fd7b36075f9f20b849e841acad5d7e35b"
+        },
+        {
+          "index": 171,
+          "member": "000.xi",
+          "source": "宝箱",
+          "vi": "Rương báu",
+          "requested": "Rương báu",
+          "rect": [
+            219,
+            405,
+            307,
+            448
+          ],
+          "native_raster_size": 19,
+          "source_image_sha256": "98aa4923a24ef56f0938a40568d2e51fd7b36075f9f20b849e841acad5d7e35b"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/battle_telop/tbox_number00.xa",
+      "source_sha256": "26d1eb316fbdddbe65ef1b17e38099d97058cd210b758cfcf9ea3bafc8d3fd6b",
+      "parent_sha256": "26d1eb316fbdddbe65ef1b17e38099d97058cd210b758cfcf9ea3bafc8d3fd6b",
+      "candidate_sha256": "07da8efea9c3414909b656908ae1d2119d542d0279a531b242e8bd7e2dcfb4cb",
+      "changes": [
+        {
+          "index": 172,
+          "member": "001.xi",
+          "source": "1番デカL1数字が勝ち！",
+          "vi": "Số lớn nhất thắng!",
+          "requested": "Số lớn nhất thắng!",
+          "rect": [
+            676,
+            338,
+            877,
+            365
+          ],
+          "native_raster_size": 20,
+          "source_image_sha256": "8bc145a6ae52b12854f8280015c3c5bd7c3634eee5061a32c48f964a7bc53f4d"
+        },
+        {
+          "index": 174,
+          "member": "001.xi",
+          "source": "宝箱",
+          "vi": "Rương báu",
+          "requested": "Rương báu",
+          "rect": [
+            731,
+            405,
+            822,
+            448
+          ],
+          "native_raster_size": 19,
+          "source_image_sha256": "8bc145a6ae52b12854f8280015c3c5bd7c3634eee5061a32c48f964a7bc53f4d"
+        }
+      ]
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/battle_telop/tbox_roulette01.xa",
+      "source_sha256": "e55e37dc6e76938f7515c34dca54cbdaac03ba388a82fcabfc320bf2397c867c",
+      "parent_sha256": "be47e114231e7c9e9e1cb8535ba105110e7854a191b64fd4b20760a23ca50676",
+      "candidate_sha256": "4052ce73f0d905478b0c7c38158a0d6c324fa3a8e19a22fc5abbcf348bacc649",
+      "changes": [
+        {
+          "index": 176,
+          "member": "002.xi",
+          "source": "夫当たり!",
+          "vi": "Trúng lớn!!",
+          "requested": "Trúng lớn!!",
+          "rect": [
+            0,
+            0,
+            256,
+            64
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "e703dfa56000973245dcd152fa71b5cc2e5bfcc4b3769c831db5cf0bac5043a7"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/shop_d00.xa",
+      "source_sha256": "24ced915b881758e3c7b40793275c6ac6b67f2d8e1109133516b34570a2c89c3",
+      "parent_sha256": "b9a2eab4c07eb2a3f5d005b79495455ba5844ae3869b90bf8aff39aaef7924d6",
+      "candidate_sha256": "091393c13ca4e4b4a1006d09f4d10c8b8f3d6ccbf1ceef714f14a5d65a75aa98",
+      "changes": [
+        {
+          "index": 179,
+          "member": "002.xi",
+          "source": "クルスクルソード",
+          "vi": "Crystal Sword",
+          "requested": "Crystal Sword",
+          "rect": [
+            0,
+            50,
+            120,
+            97
+          ],
+          "native_raster_size": 21,
+          "source_image_sha256": "5df069b054e83c1722f3fd92113e8cbb3679f1b5b804acbd62e72d80b68cfb5d"
+        },
+        {
+          "index": 180,
+          "member": "002.xi",
+          "source": "当てろ！",
+          "vi": "Trúng ngay!",
+          "requested": "Trúng ngay!",
+          "rect": [
+            192,
+            87,
+            238,
+            111
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "5df069b054e83c1722f3fd92113e8cbb3679f1b5b804acbd62e72d80b68cfb5d"
+        },
+        {
+          "index": 181,
+          "member": "002.xi",
+          "source": "ダークワンド",
+          "vi": "Dark Wand",
+          "requested": "Dark Wand",
+          "rect": [
+            0,
+            179,
+            120,
+            215
+          ],
+          "native_raster_size": 20,
+          "source_image_sha256": "5df069b054e83c1722f3fd92113e8cbb3679f1b5b804acbd62e72d80b68cfb5d"
+        },
+        {
+          "index": 182,
+          "member": "002.xi",
+          "source": "当てろ!",
+          "vi": "Trúng ngay!",
+          "requested": "Trúng ngay!",
+          "rect": [
+            72,
+            216,
+            114,
+            238
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "5df069b054e83c1722f3fd92113e8cbb3679f1b5b804acbd62e72d80b68cfb5d"
+        },
+        {
+          "index": 183,
+          "member": "002.xi",
+          "source": "当てろ!",
+          "vi": "Trúng ngay!",
+          "requested": "Trúng ngay!",
+          "rect": [
+            192,
+            216,
+            237,
+            238
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "5df069b054e83c1722f3fd92113e8cbb3679f1b5b804acbd62e72d80b68cfb5d"
+        },
+        {
+          "index": 184,
+          "member": "002.xi",
+          "source": "当てろ!",
+          "vi": "Trúng ngay!",
+          "requested": "Trúng ngay!",
+          "rect": [
+            313,
+            216,
+            356,
+            237
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "5df069b054e83c1722f3fd92113e8cbb3679f1b5b804acbd62e72d80b68cfb5d"
+        },
+        {
+          "index": 185,
+          "member": "002.xi",
+          "source": "ロ-に-",
+          "vi": "Bốc xăm một lượt",
+          "requested": "Bốc xăm một lượt",
+          "rect": [
+            149,
+            231,
+            184,
+            248
+          ],
+          "native_raster_size": 7,
+          "source_image_sha256": "5df069b054e83c1722f3fd92113e8cbb3679f1b5b804acbd62e72d80b68cfb5d"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/status_01_u00.xa",
+      "source_sha256": "9f16d2755a91baa76ff49f0ddf4006cab6bb9427fc15260de883be54b38a00f7",
+      "parent_sha256": "89a5484a12fda504fc589e0e8cbee6bd411ee1abe546f5c4c250f1c01beb0f6c",
+      "candidate_sha256": "3950130e8b3b5f9a2b2bb2a0f39bb0be4b0bc0ed9803124355e4acff91e41124",
+      "changes": [
+        {
+          "index": 189,
+          "member": "006.xi",
+          "source": "キューサイ",
+          "vi": "Q' Sai",
+          "requested": "Q' Sai",
+          "rect": [
+            0,
+            0,
+            132,
+            28
+          ],
+          "native_raster_size": 22,
+          "source_image_sha256": "0127ca94327db0ffdb76cf7c372646558d8273d2902d59f77d77220599e6f1fc"
+        },
+        {
+          "index": 193,
+          "member": "005.xi",
+          "source": "心要Ｐ",
+          "vi": "Điểm cần",
+          "requested": "Điểm cần",
+          "rect": [
+            29,
+            30,
+            74,
+            48
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "23ada8f2a0dec54380c794512c4c27ab97c97b183cfb57fbdf85ce7cddf17552"
+        },
+        {
+          "index": 195,
+          "member": "005.xi",
+          "source": "ポイト",
+          "vi": "Điểm cần",
+          "requested": "Điểm cần",
+          "rect": [
+            99,
+            38,
+            128,
+            54
+          ],
+          "native_raster_size": 7,
+          "source_image_sha256": "23ada8f2a0dec54380c794512c4c27ab97c97b183cfb57fbdf85ce7cddf17552"
+        },
+        {
+          "index": 196,
+          "member": "005.xi",
+          "source": "心要豊",
+          "vi": "SL cần",
+          "requested": "Số lượng cần",
+          "rect": [
+            29,
+            49,
+            76,
+            64
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "23ada8f2a0dec54380c794512c4c27ab97c97b183cfb57fbdf85ce7cddf17552"
+        },
+        {
+          "index": 197,
+          "member": "004.xi",
+          "source": "トラース：",
+          "vi": "Biến hình",
+          "requested": "Biến hình",
+          "rect": [
+            294,
+            153,
+            350,
+            173
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 198,
+          "member": "004.xi",
+          "source": "廃王ワザ",
+          "vi": "Chiêu Ma Vương",
+          "requested": "Chiêu Ma Vương",
+          "rect": [
+            136,
+            160,
+            224,
+            176
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 199,
+          "member": "004.xi",
+          "source": "いりょく",
+          "vi": "Uy lực",
+          "requested": "Uy lực",
+          "rect": [
+            136,
+            178,
+            190,
+            188
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 200,
+          "member": "004.xi",
+          "source": "庄王",
+          "vi": "Ma Vương",
+          "requested": "Chiêu Ma Vương",
+          "rect": [
+            136,
+            190,
+            168,
+            212
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/home_snack_00_u00.xa",
+      "source_sha256": "a03b36bd20d5f15ac28f4f18c47c3fa9f07127c4ff88b64238a71e414d5287d7",
+      "parent_sha256": "3f7f803ae590f9a19b152a4672b68dec9bd3e73cece0f508097fe2952a434715",
+      "candidate_sha256": "fee6f61d09ccc30ea4019a769facf77765cc210c58bc1c60a1ab013557286cf9",
+      "changes": [
+        {
+          "index": 202,
+          "member": "000.xi",
+          "source": "ほんみよう",
+          "vi": "Tên thật",
+          "requested": "Tên thật",
+          "rect": [
+            154,
+            110,
+            199,
+            125
+          ],
+          "native_raster_size": 9,
+          "source_image_sha256": "b6ca860df52f46f62265f8273918d8bf274ef658492a99c21e93347b4b0f56ce"
+        },
+        {
+          "index": 203,
+          "member": "000.xi",
+          "source": "ホ名：",
+          "vi": "Tên thật",
+          "requested": "Tên thật",
+          "rect": [
+            199,
+            140,
+            247,
+            160
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "b6ca860df52f46f62265f8273918d8bf274ef658492a99c21e93347b4b0f56ce"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/mini_battle_u00.xa",
+      "source_sha256": "98a8f4b4a6d0ff82f0624b29780bf8a5f42b1eb3c9bc787e2a0f2c4b808cb293",
+      "parent_sha256": "98a8f4b4a6d0ff82f0624b29780bf8a5f42b1eb3c9bc787e2a0f2c4b808cb293",
+      "candidate_sha256": "32ac844ab3994033351b560dc80eb368ffa9876af815ac109eaffb74b56ac490",
+      "changes": [
+        {
+          "index": 204,
+          "member": "000.xi",
+          "source": "めたまぼうしゅう",
+          "vi": "Thưởng",
+          "requested": "Phần thưởng chính",
+          "rect": [
+            224,
+            154,
+            234,
+            208
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "7dad8e4d4fa2eea9330550800a0796a69aedb9af2acfee31e67822261cfb29be"
+        },
+        {
+          "index": 205,
+          "member": "000.xi",
+          "source": "三羅酬",
+          "vi": "Chọn tay ra",
+          "requested": "Chọn tay ra",
+          "rect": [
+            236,
+            148,
+            256,
+            222
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "7dad8e4d4fa2eea9330550800a0796a69aedb9af2acfee31e67822261cfb29be"
+        },
+        {
+          "index": 206,
+          "member": "000.xi",
+          "source": "報西ラインナップ",
+          "vi": "Danh sách thưởng",
+          "requested": "Danh sách thưởng",
+          "rect": [
+            0,
+            190,
+            212,
+            222
+          ],
+          "native_raster_size": 23,
+          "source_image_sha256": "7dad8e4d4fa2eea9330550800a0796a69aedb9af2acfee31e67822261cfb29be"
+        },
+        {
+          "index": 207,
+          "member": "000.xi",
+          "source": "出す手と決めよう",
+          "vi": "Đấu 3 ván",
+          "requested": "Đấu 3 ván",
+          "rect": [
+            162,
+            258,
+            202,
+            482
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "7dad8e4d4fa2eea9330550800a0796a69aedb9af2acfee31e67822261cfb29be"
+        },
+        {
+          "index": 208,
+          "member": "000.xi",
+          "source": "もい",
+          "vi": "Oẳn",
+          "requested": "Oẳn",
+          "rect": [
+            209,
+            271,
+            256,
+            348
+          ],
+          "native_raster_size": 20,
+          "source_image_sha256": "7dad8e4d4fa2eea9330550800a0796a69aedb9af2acfee31e67822261cfb29be"
+        },
+        {
+          "index": 209,
+          "member": "000.xi",
+          "source": "ん",
+          "vi": "tù",
+          "requested": "tù",
+          "rect": [
+            0,
+            300,
+            160,
+            340
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "7dad8e4d4fa2eea9330550800a0796a69aedb9af2acfee31e67822261cfb29be"
+        },
+        {
+          "index": 210,
+          "member": "000.xi",
+          "source": "かち",
+          "vi": "Thắng!",
+          "requested": "Thắng!",
+          "rect": [
+            0,
+            384,
+            160,
+            436
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "7dad8e4d4fa2eea9330550800a0796a69aedb9af2acfee31e67822261cfb29be"
+        },
+        {
+          "index": 211,
+          "member": "000.xi",
+          "source": "まけ.",
+          "vi": "Thua...",
+          "requested": "Thua...",
+          "rect": [
+            0,
+            438,
+            160,
+            490
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "7dad8e4d4fa2eea9330550800a0796a69aedb9af2acfee31e67822261cfb29be"
+        },
+        {
+          "index": 212,
+          "member": "000.xi",
+          "source": "たいほちゃう",
+          "vi": "Đang chờ",
+          "requested": "Đang chờ",
+          "rect": [
+            205,
+            488,
+            250,
+            500
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "7dad8e4d4fa2eea9330550800a0796a69aedb9af2acfee31e67822261cfb29be"
+        },
+        {
+          "index": 213,
+          "member": "002.xi",
+          "source": "おたかうチラ見せ!",
+          "vi": "Hé lộ báu vật!",
+          "requested": "Hé lộ báu vật!",
+          "rect": [
+            0,
+            215,
+            251,
+            256
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "cdb96477943df28bb0b0e8ecef059ab4829a165ff1c3f046ea2a447700a7f1d2"
+        },
+        {
+          "index": 214,
+          "member": "001.xi",
+          "source": "ショッ!",
+          "vi": "tì!",
+          "requested": "tì!",
+          "rect": [
+            18,
+            35,
+            145,
+            91
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "0f0eed0c498c95e45f49faad5fccd50621d2493a5a9d118e5115661b672af6c1"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/rpg_common00.xa",
+      "source_sha256": "84529b8b337de15cecfba3fb61ec3c8d9cf904be493cb59c0e288c2dd106a90b",
+      "parent_sha256": "dcb2eebb740c7a507d5175b2dd4e7458394926dab0687d1cadb4f02bdc32762f",
+      "candidate_sha256": "13e291165f3da37462ee3934add3daba005dc769536b0642df2bf1decc92cbb2",
+      "changes": [
+        {
+          "index": 215,
+          "member": "000.xi",
+          "source": "のニリ",
+          "vi": "Còn lại",
+          "requested": "Còn lại",
+          "rect": [
+            224,
+            134,
+            255,
+            146
+          ],
+          "native_raster_size": 7,
+          "source_image_sha256": "178c980fa70235cef7c1feb51f907f5a8b98cf31549beac70992227fa62d782a"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/vending_d00.xa",
+      "source_sha256": "dd2e1183fbf91d160a65632f1bc41f58ef0152260c9470d1c00302c1529ef470",
+      "parent_sha256": "dd2e1183fbf91d160a65632f1bc41f58ef0152260c9470d1c00302c1529ef470",
+      "candidate_sha256": "c511ded1ba5ee6cbca05510f61c7f874c312a13a183a2c9acc03ce5f94eaf40b",
+      "changes": [
+        {
+          "index": 218,
+          "member": "002.xi",
+          "source": "在庫ち山",
+          "vi": "Còn hàng!",
+          "requested": "Còn hàng!",
+          "rect": [
+            171,
+            232,
+            241,
+            256
+          ],
+          "native_raster_size": 13,
+          "source_image_sha256": "7fc0135a0dde671c580968ebf9b5b0cb2055118df06499b4738e03073e32ae73"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/home_quest_d00.xa",
+      "source_sha256": "a5baa59d491e1ceff739a3fa316203966d866009608627db0582533865b4ea47",
+      "parent_sha256": "c70ad11357f89a5116c2db22ffde6ee57e0e22e8a30536986eae657c56fc251e",
+      "candidate_sha256": "9a40bcee7d0ea127b99f8740e40918235eaac594584005ff5b5badb9487f4dfa",
+      "changes": [
+        {
+          "index": 219,
+          "member": "003.xi",
+          "source": "眼界究砺!ドラゴンナイトク試舗!!",
+          "vi": "Vượt giới hạn! Thử thách Dragon Knight!!",
+          "requested": "Vượt giới hạn! Thử thách Dragon Knight!!",
+          "rect": [
+            0,
+            0,
+            209,
+            16
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "5288ee5f3aa990ecc70bc1591044e109f41b13e3206703a4893476fafa47169a"
+        },
+        {
+          "index": 222,
+          "member": "003.xi",
+          "source": "疎減り廃王！デミヴラス薩臨!",
+          "vi": "Ma vương hủy diệt! Aldante giáng thế!!",
+          "requested": "Ma vương hủy diệt! Aldante giáng thế!!",
+          "rect": [
+            0,
+            18,
+            209,
+            34
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "5288ee5f3aa990ecc70bc1591044e109f41b13e3206703a4893476fafa47169a"
+        },
+        {
+          "index": 223,
+          "member": "003.xi",
+          "source": "ディーブブーー",
+          "vi": "Hầm ngục sâu",
+          "requested": "Hầm ngục sâu",
+          "rect": [
+            0,
+            36,
+            128,
+            52
+          ],
+          "native_raster_size": 13,
+          "source_image_sha256": "5288ee5f3aa990ecc70bc1591044e109f41b13e3206703a4893476fafa47169a"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/nfc_u00.xa",
+      "source_sha256": "46a67a16d6117bfe4920c14f43a354e987a58748e675226d85025e3257eb4eea",
+      "parent_sha256": "46a67a16d6117bfe4920c14f43a354e987a58748e675226d85025e3257eb4eea",
+      "candidate_sha256": "bc3ca7068747df2a132efd623ddc409ab76b8d4e9ad406f8f58b2a5584a07b66",
+      "changes": [
+        {
+          "index": 226,
+          "member": "000.xi",
+          "source": "電池残量が",
+          "vi": "Pin đang",
+          "requested": "Pin đang",
+          "rect": [
+            34,
+            108,
+            100,
+            123
+          ],
+          "native_raster_size": 13,
+          "source_image_sha256": "9939f4428253b3a787a27912a545c4cdbd71c1b07007f784f47942fb50bcffcb"
+        },
+        {
+          "index": 228,
+          "member": "000.xi",
+          "source": "小きくきつているよ!",
+          "vi": "Sắp hết pin!",
+          "requested": "Sắp hết pin!",
+          "rect": [
+            4,
+            124,
+            126,
+            143
+          ],
+          "native_raster_size": 13,
+          "source_image_sha256": "9939f4428253b3a787a27912a545c4cdbd71c1b07007f784f47942fb50bcffcb"
+        },
+        {
+          "index": 229,
+          "member": "003.xi",
+          "source": "セーブ中",
+          "vi": "Đang lưu",
+          "requested": "Đang lưu",
+          "rect": [
+            17,
+            5,
+            94,
+            31
+          ],
+          "native_raster_size": 16,
+          "source_image_sha256": "78de06ff2ff10278252dc58a6c8b51c4c3f221853a9332eada7b725b287ef6af"
+        },
+        {
+          "index": 230,
+          "member": "003.xi",
+          "source": "フキップ",
+          "vi": "Bỏ qua",
+          "requested": "Bỏ qua",
+          "rect": [
+            34,
+            108,
+            87,
+            128
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "78de06ff2ff10278252dc58a6c8b51c4c3f221853a9332eada7b725b287ef6af"
+        },
+        {
+          "index": 231,
+          "member": "002.xi",
+          "source": "疏率リ戸中!",
+          "vi": "Tăng tỷ lệ rơi đồ!",
+          "requested": "Tăng tỷ lệ rơi đồ!",
+          "rect": [
+            62,
+            13,
+            143,
+            36
+          ],
+          "native_raster_size": 9,
+          "source_image_sha256": "cbe3efac426ec01725f66625595640d632605e9be69737802834df4dc7e331cd"
+        },
+        {
+          "index": 232,
+          "member": "002.xi",
+          "source": "\"'ほガにもイロイロ!",
+          "vi": "Còn nhiều món khác!",
+          "requested": "Còn nhiều món khác!",
+          "rect": [
+            48,
+            56,
+            176,
+            74
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "cbe3efac426ec01725f66625595640d632605e9be69737802834df4dc7e331cd"
+        },
+        {
+          "index": 233,
+          "member": "001.xi",
+          "source": "チャーシ元ゴ",
+          "vi": "Nạp xong!",
+          "requested": "Nạp xong!",
+          "rect": [
+            0,
+            0,
+            256,
+            64
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "357f70ad8638f32fb8708cf35e94b31f24215330cab5720ff287c56af8548fcb"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/battle_u00.xa",
+      "source_sha256": "6619254c38d85fd84b8cac898d53b0f0798cc0c002f297ea07fc00c68a86eab2",
+      "parent_sha256": "6619254c38d85fd84b8cac898d53b0f0798cc0c002f297ea07fc00c68a86eab2",
+      "candidate_sha256": "05ea8854617facbd6c1e85ea34152383ba25a957da94572f6df2681b2a302d1b",
+      "changes": [
+        {
+          "index": 236,
+          "member": "005.xi",
+          "source": "ながおし",
+          "vi": "Nhấn giữ",
+          "requested": "Nhấn giữ",
+          "rect": [
+            0,
+            0,
+            50,
+            16
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "2c049c5f8dda79d95b15cd185a3f138f9a01d95c19fbcfaecab8aaddc11b668c"
+        },
+        {
+          "index": 237,
+          "member": "004.xi",
+          "source": "ブレイトP",
+          "vi": "Break P",
+          "requested": "Break P",
+          "rect": [
+            73,
+            1,
+            119,
+            20
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "7c0ecac5cbad4817b9de57e4371fc2c6244703ffde6966fdded7a81fe211d5a8"
+        },
+        {
+          "index": 238,
+          "member": "004.xi",
+          "source": "スピーhUP!",
+          "vi": "Tăng tốc độ!",
+          "requested": "Tăng tốc độ!",
+          "rect": [
+            72,
+            64,
+            128,
+            76
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "7c0ecac5cbad4817b9de57e4371fc2c6244703ffde6966fdded7a81fe211d5a8"
+        },
+        {
+          "index": 239,
+          "member": "004.xi",
+          "source": "カlo\"y?",
+          "vi": "Bẫy",
+          "requested": "Bẫy",
+          "rect": [
+            0,
+            76,
+            56,
+            88
+          ],
+          "native_raster_size": 9,
+          "source_image_sha256": "7c0ecac5cbad4817b9de57e4371fc2c6244703ffde6966fdded7a81fe211d5a8"
+        },
+        {
+          "index": 240,
+          "member": "004.xi",
+          "source": "封印",
+          "vi": "Phong ấn",
+          "requested": "Phong ấn",
+          "rect": [
+            72,
+            100,
+            128,
+            112
+          ],
+          "native_raster_size": 9,
+          "source_image_sha256": "7c0ecac5cbad4817b9de57e4371fc2c6244703ffde6966fdded7a81fe211d5a8"
+        },
+        {
+          "index": 241,
+          "member": "002.xi",
+          "source": "ナス!",
+          "vi": "Hay lắm!",
+          "requested": "Hay lắm!",
+          "rect": [
+            0,
+            66,
+            80,
+            88
+          ],
+          "native_raster_size": 16,
+          "source_image_sha256": "6927988d77a017d6185b42c81f4c310db0038f79cf5176f3ffc39ba32aa501f5"
+        },
+        {
+          "index": 243,
+          "member": "001.xi",
+          "source": "ながまし",
+          "vi": "Nhấn giữ",
+          "requested": "Nhấn giữ",
+          "rect": [
+            146,
+            88,
+            190,
+            98
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "a3e6d4e1a6d153f09fca3f6c4c747d4de2bf69d47fa464fa6b431b09362122a3"
+        },
+        {
+          "index": 245,
+          "member": "001.xi",
+          "source": "ながまし",
+          "vi": "Nhấn giữ",
+          "requested": "Nhấn giữ",
+          "rect": [
+            120,
+            386,
+            164,
+            396
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "a3e6d4e1a6d153f09fca3f6c4c747d4de2bf69d47fa464fa6b431b09362122a3"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/status_03_u00.xa",
+      "source_sha256": "a576049aec89e7e02e9ccaa8688256d46c2c0f9df4a5e1d299bc0bc539b7e03b",
+      "parent_sha256": "a724c0d745b038824862ab6a47b0aab42ac20142384fab0f3a462c29f2ad1613",
+      "candidate_sha256": "205b1b21906c50b3ddc8b85200832fdbb37a949f285a0cc6a892350550c14bec",
+      "changes": [
+        {
+          "index": 246,
+          "member": "003.xi",
+          "source": "トラース：",
+          "vi": "Biến hình",
+          "requested": "Biến hình",
+          "rect": [
+            294,
+            153,
+            350,
+            173
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 247,
+          "member": "003.xi",
+          "source": "廃王ワザ",
+          "vi": "Chiêu Ma Vương",
+          "requested": "Chiêu Ma Vương",
+          "rect": [
+            136,
+            160,
+            224,
+            176
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 248,
+          "member": "003.xi",
+          "source": "いりょく",
+          "vi": "Uy lực",
+          "requested": "Uy lực",
+          "rect": [
+            136,
+            178,
+            190,
+            188
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 249,
+          "member": "003.xi",
+          "source": "庄王",
+          "vi": "Ma Vương",
+          "requested": "Chiêu Ma Vương",
+          "rect": [
+            136,
+            190,
+            168,
+            212
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 250,
+          "member": "006.xi",
+          "source": "強化完コ田",
+          "vi": "Cường hóa xong!!",
+          "requested": "Cường hóa xong!!",
+          "rect": [
+            0,
+            0,
+            200,
+            40
+          ],
+          "native_raster_size": 22,
+          "source_image_sha256": "3d24afdd2159966a35de10a298d3164963bd708191646933ab6bb6277fb31695"
+        },
+        {
+          "index": 251,
+          "member": "006.xi",
+          "source": "ちょうぱんガい",
+          "vi": "Vượt giới hạn!!",
+          "requested": "Vượt giới hạn!!",
+          "rect": [
+            58,
+            81,
+            118,
+            92
+          ],
+          "native_raster_size": 7,
+          "source_image_sha256": "3d24afdd2159966a35de10a298d3164963bd708191646933ab6bb6277fb31695"
+        },
+        {
+          "index": 253,
+          "member": "005.xi",
+          "source": "キューサイ",
+          "vi": "Q' Sai",
+          "requested": "Q' Sai",
+          "rect": [
+            0,
+            0,
+            132,
+            28
+          ],
+          "native_raster_size": 22,
+          "source_image_sha256": "0127ca94327db0ffdb76cf7c372646558d8273d2902d59f77d77220599e6f1fc"
+        },
+        {
+          "index": 257,
+          "member": "004.xi",
+          "source": "心要Ｐ",
+          "vi": "Điểm cần",
+          "requested": "Điểm cần",
+          "rect": [
+            29,
+            30,
+            74,
+            48
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "4c24396f8fc3ea083a020eb9cfa1d908ff486ce86c6f787cf943bd7cfddc5166"
+        },
+        {
+          "index": 259,
+          "member": "004.xi",
+          "source": "ポト",
+          "vi": "Điểm cần",
+          "requested": "Điểm cần",
+          "rect": [
+            99,
+            38,
+            128,
+            54
+          ],
+          "native_raster_size": 7,
+          "source_image_sha256": "4c24396f8fc3ea083a020eb9cfa1d908ff486ce86c6f787cf943bd7cfddc5166"
+        },
+        {
+          "index": 260,
+          "member": "004.xi",
+          "source": "心要豊",
+          "vi": "SL cần",
+          "requested": "Số lượng cần",
+          "rect": [
+            29,
+            49,
+            76,
+            64
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "4c24396f8fc3ea083a020eb9cfa1d908ff486ce86c6f787cf943bd7cfddc5166"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/home_snack_02_u00.xa",
+      "source_sha256": "091adbf4bbc19dc5b1c87ccb948e3638b66ccd78df7a3f58634e4ea708bbb3ba",
+      "parent_sha256": "2973bf2c9d060617351693fc012f0f50e95c382882b8327eedcd950d872d9af3",
+      "candidate_sha256": "4aaeb1f2418f9143c68882e56fd0bf9d048dcb2720771271266b27b561e806a3",
+      "changes": [
+        {
+          "index": 262,
+          "member": "000.xi",
+          "source": "ほんみよう",
+          "vi": "Tên thật",
+          "requested": "Tên thật",
+          "rect": [
+            157,
+            110,
+            199,
+            125
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "2faf556ef4f63099c56d283ddddeb056fea17b20a53ee61890d0542467390bed"
+        },
+        {
+          "index": 264,
+          "member": "000.xi",
+          "source": "本客：",
+          "vi": "Tên thật",
+          "requested": "Tên thật",
+          "rect": [
+            206,
+            139,
+            248,
+            160
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "2faf556ef4f63099c56d283ddddeb056fea17b20a53ee61890d0542467390bed"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/list_cmn_d00.xa",
+      "source_sha256": "988e0be99c63551ab0f8ad5ff33301cc6a49ddb70ec2cd3829986d3cfc2ec1db",
+      "parent_sha256": "ac8ada14946940f7a0f36ff6f3709d53be477d347927d8b4a79a1a7bfb5b4ac6",
+      "candidate_sha256": "dffef33fd03630df31bf89f519e6c2069a3eb7e8ad4147589cedaa0c18b18135",
+      "changes": [
+        {
+          "index": 265,
+          "member": "000.xi",
+          "source": "ドリンクコロン!",
+          "vi": "Tiêu hao",
+          "requested": "Drink/Cologne",
+          "rect": [
+            201,
+            46,
+            243,
+            58
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "1532348b11d8dc76dd86471dc20ef32829d408690462fa3f95a8a45df28ac7e3"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/result_u00.xa",
+      "source_sha256": "37bc8a9a0c135ca4afaddfd4b0b35be13ea67fcff1e05659c4a4f91b34a8b31f",
+      "parent_sha256": "8a580a8f08eafa45714f030a847d0baa7c655650e49822623b01c180df0d5eea",
+      "candidate_sha256": "f76da7bac88f5567b64135620729dec948219599e1d8d75bc43e5a7c358fa8eb",
+      "changes": [
+        {
+          "index": 267,
+          "member": "000.xi",
+          "source": "リトライペナルティ・.",
+          "vi": "Phạt thử lại",
+          "requested": "Phạt thử lại",
+          "rect": [
+            263,
+            140,
+            412,
+            165
+          ],
+          "native_raster_size": 20,
+          "source_image_sha256": "4caff29820a15ca1985bbd978c8572306b888f57e29a0174b36d7617b83c4c93"
+        },
+        {
+          "index": 268,
+          "member": "003.xi",
+          "source": "話+な・スヌー尾性と入モ!",
+          "vi": "Thuộc tính Buster mới!",
+          "requested": "Thuộc tính Buster mới!",
+          "rect": [
+            0,
+            0,
+            222,
+            20
+          ],
+          "native_raster_size": 16,
+          "source_image_sha256": "4a6bdf631db5626e9ad55378e80783fa9e7f45cf02de4ad3bbb32aea3d0a4de0"
+        },
+        {
+          "index": 269,
+          "member": "003.xi",
+          "source": "話やな謝男も入手!",
+          "vi": "Nhận hiệu ứng mới!",
+          "requested": "Nhận hiệu ứng mới!",
+          "rect": [
+            22,
+            22,
+            171,
+            42
+          ],
+          "native_raster_size": 15,
+          "source_image_sha256": "4a6bdf631db5626e9ad55378e80783fa9e7f45cf02de4ad3bbb32aea3d0a4de0"
+        },
+        {
+          "index": 270,
+          "member": "003.xi",
+          "source": "歴王リカとキランャラた入手!",
+          "vi": "Nhận Jara có sức mạnh Ma Vương!",
+          "requested": "Nhận Jara có sức mạnh Ma Vương!",
+          "rect": [
+            0,
+            66,
+            194,
+            86
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "4a6bdf631db5626e9ad55378e80783fa9e7f45cf02de4ad3bbb32aea3d0a4de0"
+        },
+        {
+          "index": 271,
+          "member": "002.xi",
+          "source": "テイー",
+          "vi": "Hạng T",
+          "requested": "Hạng T",
+          "rect": [
+            2,
+            1,
+            38,
+            23
+          ],
+          "native_raster_size": 9,
+          "source_image_sha256": "edbbc4256db65183894ebdb37d1e2a0dfef7ff5fe0de4227a1980cb678b4e965"
+        },
+        {
+          "index": 272,
+          "member": "002.xi",
+          "source": "アップ",
+          "vi": "Lên hạng!",
+          "requested": "Lên hạng!",
+          "rect": [
+            105,
+            53,
+            151,
+            81
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "edbbc4256db65183894ebdb37d1e2a0dfef7ff5fe0de4227a1980cb678b4e965"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/status_02_u00.xa",
+      "source_sha256": "96ae2bf8ebd1e6b1a952c22c91abe8a0a5bc35142fecba221c7216f4a8c6cd81",
+      "parent_sha256": "ca246db0fc6d81c7f85ba1bffde09a6dc6f42826d885f5834bd24cd67f1df10d",
+      "candidate_sha256": "9532bbee7c161cf343549a57f1a71bc9bedb9893584af8995a68b21235893a68",
+      "changes": [
+        {
+          "index": 274,
+          "member": "006.xi",
+          "source": "キューサイ",
+          "vi": "Q' Sai",
+          "requested": "Q' Sai",
+          "rect": [
+            0,
+            0,
+            132,
+            28
+          ],
+          "native_raster_size": 22,
+          "source_image_sha256": "0127ca94327db0ffdb76cf7c372646558d8273d2902d59f77d77220599e6f1fc"
+        },
+        {
+          "index": 278,
+          "member": "005.xi",
+          "source": "心要Ｐ",
+          "vi": "Điểm cần",
+          "requested": "Điểm cần",
+          "rect": [
+            29,
+            30,
+            74,
+            48
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "4c24396f8fc3ea083a020eb9cfa1d908ff486ce86c6f787cf943bd7cfddc5166"
+        },
+        {
+          "index": 280,
+          "member": "005.xi",
+          "source": "ポト",
+          "vi": "Điểm cần",
+          "requested": "Điểm cần",
+          "rect": [
+            99,
+            38,
+            128,
+            54
+          ],
+          "native_raster_size": 7,
+          "source_image_sha256": "4c24396f8fc3ea083a020eb9cfa1d908ff486ce86c6f787cf943bd7cfddc5166"
+        },
+        {
+          "index": 281,
+          "member": "005.xi",
+          "source": "心要豊",
+          "vi": "SL cần",
+          "requested": "Số lượng cần",
+          "rect": [
+            29,
+            49,
+            76,
+            64
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "4c24396f8fc3ea083a020eb9cfa1d908ff486ce86c6f787cf943bd7cfddc5166"
+        },
+        {
+          "index": 282,
+          "member": "004.xi",
+          "source": "トラース：",
+          "vi": "Biến hình",
+          "requested": "Biến hình",
+          "rect": [
+            294,
+            153,
+            350,
+            173
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 283,
+          "member": "004.xi",
+          "source": "廃王ワザ",
+          "vi": "Chiêu Ma Vương",
+          "requested": "Chiêu Ma Vương",
+          "rect": [
+            136,
+            160,
+            224,
+            176
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 284,
+          "member": "004.xi",
+          "source": "いりょく",
+          "vi": "Uy lực",
+          "requested": "Uy lực",
+          "rect": [
+            136,
+            178,
+            190,
+            188
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 285,
+          "member": "004.xi",
+          "source": "庄王",
+          "vi": "Ma Vương",
+          "requested": "Chiêu Ma Vương",
+          "rect": [
+            136,
+            190,
+            168,
+            212
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/battle_d00.xa",
+      "source_sha256": "c006c34d716958f6adc3192a1cfcbd9407c21e6bbd84f8670fb23f00f077ae32",
+      "parent_sha256": "1930244d331ce689c2f2a696ccfabd55f01fb3eadb11afc24382467b59fca78e",
+      "candidate_sha256": "eead178dcbeec3b96612a2cc004692a9b4be967e2d37f041f3277f6752d864e0",
+      "changes": [
+        {
+          "index": 288,
+          "member": "000.xi",
+          "source": "考加する!",
+          "vi": "Tham gia!",
+          "requested": "Tham gia!",
+          "rect": [
+            250,
+            180,
+            350,
+            204
+          ],
+          "native_raster_size": 19,
+          "source_image_sha256": "2bb515ccd3e744037f5631f6ab5039c477adfcdd8738efaf1cee5bbd1fc43786"
+        },
+        {
+          "index": 289,
+          "member": "000.xi",
+          "source": "考加むい",
+          "vi": "Không tham gia",
+          "requested": "Không tham gia",
+          "rect": [
+            284,
+            206,
+            364,
+            230
+          ],
+          "native_raster_size": 9,
+          "source_image_sha256": "2bb515ccd3e744037f5631f6ab5039c477adfcdd8738efaf1cee5bbd1fc43786"
+        },
+        {
+          "index": 290,
+          "member": "000.xi",
+          "source": "デカナシoーチャレク!",
+          "vi": "Thử thách số lớn!",
+          "requested": "Thử thách số lớn!",
+          "rect": [
+            188,
+            234,
+            352,
+            254
+          ],
+          "native_raster_size": 18,
+          "source_image_sha256": "2bb515ccd3e744037f5631f6ab5039c477adfcdd8738efaf1cee5bbd1fc43786"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/nfc_u01.xa",
+      "source_sha256": "074c82854fc5af746ea60bbfbaa8bac588a1929be1446d6535b9c6f6e0884f78",
+      "parent_sha256": "074c82854fc5af746ea60bbfbaa8bac588a1929be1446d6535b9c6f6e0884f78",
+      "candidate_sha256": "e1b48bb359fb788856535f77e18e0e48768ac09488380a8639ecb3497b5d90eb",
+      "changes": [
+        {
+          "index": 292,
+          "member": "000.xi",
+          "source": "もラひとつオマケじゃ!",
+          "vi": "Thêm một món quà!",
+          "requested": "Thêm một món quà!",
+          "rect": [
+            0,
+            208,
+            256,
+            256
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "7de0018eb3b64e1c35b80f1a94e21daa365803ae07e70df3ae72d9bfa7fcf9c5"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/fp_mymenu_u00.xa",
+      "source_sha256": "e234ee522f472d288dccda48fd022a225dd7febc9c03603d82f69c79ce587f91",
+      "parent_sha256": "66946051141a2d335dab963ee0c2176ce8d4c33d4b77cd20a4495903c4095747",
+      "candidate_sha256": "a50b4d2f3d6e0329dcb834a5742a9514d861c21953873624e8eac417bb528943",
+      "changes": [
+        {
+          "index": 294,
+          "member": "003.xi",
+          "source": "ブロンズ",
+          "vi": "Đồng",
+          "requested": "Đồng",
+          "rect": [
+            256,
+            72,
+            336,
+            92
+          ],
+          "native_raster_size": 14,
+          "source_image_sha256": "eea242871b38ebc16abf1c9a8b09415a298ad9cd32ba31ff65cb58ea18b9323b"
+        },
+        {
+          "index": 295,
+          "member": "003.xi",
+          "source": "ゴーレド",
+          "vi": "Vàng",
+          "requested": "Vàng",
+          "rect": [
+            256,
+            112,
+            336,
+            132
+          ],
+          "native_raster_size": 16,
+          "source_image_sha256": "eea242871b38ebc16abf1c9a8b09415a298ad9cd32ba31ff65cb58ea18b9323b"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/home_snack_01_u00.xa",
+      "source_sha256": "8d0934b57a30a8d3a7d7fa7eaf72028d0581b24c9601960acd765ad85bfa95c5",
+      "parent_sha256": "bf707a35e568074c5c1f1db003a357eb7aa2e1d3057d41304159b73a15c249a3",
+      "candidate_sha256": "b13f058cb4a5e2e723f4da2cf8bfede564f69ca02db467caed54aecb208a6783",
+      "changes": [
+        {
+          "index": 298,
+          "member": "000.xi",
+          "source": "ほんみよう",
+          "vi": "Tên thật",
+          "requested": "Tên thật",
+          "rect": [
+            157,
+            110,
+            199,
+            125
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "59ce5097aee78c9830216f2f02635ddf9648b72a3dce4fdc0bc341c13bbb148b"
+        },
+        {
+          "index": 300,
+          "member": "000.xi",
+          "source": "ホ名:",
+          "vi": "Tên thật",
+          "requested": "Tên thật",
+          "rect": [
+            203,
+            140,
+            247,
+            160
+          ],
+          "native_raster_size": 9,
+          "source_image_sha256": "59ce5097aee78c9830216f2f02635ddf9648b72a3dce4fdc0bc341c13bbb148b"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/status_00_u00.xa",
+      "source_sha256": "700a370c4cea35fc5d35c3edcec7bb58d817fbe1e864eb20eb12b3bc6fa16c90",
+      "parent_sha256": "49f0bc13b6b334f21bd50d06bd08438a0c436be4fcd032278c11bb478dfd9c6b",
+      "candidate_sha256": "7474c5b4d30377ba559785707b68481cb5d09bbe873d897aeb4a4bb2d160552f",
+      "changes": [
+        {
+          "index": 301,
+          "member": "003.xi",
+          "source": "トラース：",
+          "vi": "Biến hình",
+          "requested": "Biến hình",
+          "rect": [
+            294,
+            153,
+            350,
+            173
+          ],
+          "native_raster_size": 11,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 302,
+          "member": "003.xi",
+          "source": "廃王ワザ",
+          "vi": "Chiêu Ma Vương",
+          "requested": "Chiêu Ma Vương",
+          "rect": [
+            136,
+            160,
+            224,
+            176
+          ],
+          "native_raster_size": 10,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 303,
+          "member": "003.xi",
+          "source": "いりょく",
+          "vi": "Uy lực",
+          "requested": "Uy lực",
+          "rect": [
+            136,
+            178,
+            190,
+            188
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 304,
+          "member": "003.xi",
+          "source": "庄王",
+          "vi": "Ma Vương",
+          "requested": "Chiêu Ma Vương",
+          "rect": [
+            136,
+            190,
+            168,
+            212
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "287a9b16c350d79744359d34f59161d01b0a286d78a0e9bac426be0bf0ef119c"
+        },
+        {
+          "index": 305,
+          "member": "006.xi",
+          "source": "強化完コ田",
+          "vi": "Cường hóa xong!!",
+          "requested": "Cường hóa xong!!",
+          "rect": [
+            0,
+            0,
+            200,
+            40
+          ],
+          "native_raster_size": 22,
+          "source_image_sha256": "3d24afdd2159966a35de10a298d3164963bd708191646933ab6bb6277fb31695"
+        },
+        {
+          "index": 306,
+          "member": "006.xi",
+          "source": "ちょうぱんガい",
+          "vi": "Vượt giới hạn!!",
+          "requested": "Vượt giới hạn!!",
+          "rect": [
+            58,
+            81,
+            118,
+            92
+          ],
+          "native_raster_size": 7,
+          "source_image_sha256": "3d24afdd2159966a35de10a298d3164963bd708191646933ab6bb6277fb31695"
+        },
+        {
+          "index": 308,
+          "member": "005.xi",
+          "source": "キューサイ",
+          "vi": "Q' Sai",
+          "requested": "Q' Sai",
+          "rect": [
+            0,
+            0,
+            132,
+            28
+          ],
+          "native_raster_size": 22,
+          "source_image_sha256": "0127ca94327db0ffdb76cf7c372646558d8273d2902d59f77d77220599e6f1fc"
+        },
+        {
+          "index": 312,
+          "member": "004.xi",
+          "source": "心要Ｐ",
+          "vi": "Điểm cần",
+          "requested": "Điểm cần",
+          "rect": [
+            29,
+            30,
+            74,
+            48
+          ],
+          "native_raster_size": 8,
+          "source_image_sha256": "4c24396f8fc3ea083a020eb9cfa1d908ff486ce86c6f787cf943bd7cfddc5166"
+        },
+        {
+          "index": 314,
+          "member": "004.xi",
+          "source": "ポト",
+          "vi": "Điểm cần",
+          "requested": "Điểm cần",
+          "rect": [
+            99,
+            38,
+            128,
+            54
+          ],
+          "native_raster_size": 7,
+          "source_image_sha256": "4c24396f8fc3ea083a020eb9cfa1d908ff486ce86c6f787cf943bd7cfddc5166"
+        },
+        {
+          "index": 315,
+          "member": "004.xi",
+          "source": "心要豊",
+          "vi": "SL cần",
+          "requested": "Số lượng cần",
+          "rect": [
+            29,
+            49,
+            76,
+            64
+          ],
+          "native_raster_size": 12,
+          "source_image_sha256": "4c24396f8fc3ea083a020eb9cfa1d908ff486ce86c6f787cf943bd7cfddc5166"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/telop_mini_battle/telop_mini_battle01.xa",
+      "source_sha256": "943d8ca3e1b7ce7a987d7625a1670735c75cacc5508370c669c040b6a61436ac",
+      "parent_sha256": "943d8ca3e1b7ce7a987d7625a1670735c75cacc5508370c669c040b6a61436ac",
+      "candidate_sha256": "057f325f7cb2286276eb8b00c29b490d99b7333f54b46e0775d4d36a9483c28c",
+      "changes": [
+        {
+          "index": 317,
+          "member": "000.xi",
+          "source": "おたから自動販売機!",
+          "vi": "Máy bán báu vật!",
+          "requested": "Máy bán báu vật!",
+          "rect": [
+            26,
+            18,
+            339,
+            54
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "8c1f540ff3b9d52df0093b508aa3af0f3b712d178597092a69073865626eb99e"
+        },
+        {
+          "index": 318,
+          "member": "000.xi",
+          "source": "ドッキドキロ3",
+          "vi": "Hồi hộp chưa!?",
+          "requested": "Hồi hộp chưa!?",
+          "rect": [
+            384,
+            0,
+            512,
+            56
+          ],
+          "native_raster_size": 21,
+          "source_image_sha256": "8c1f540ff3b9d52df0093b508aa3af0f3b712d178597092a69073865626eb99e"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/telop_plus_ultra/telop_plus_ultra.xi",
+      "source_sha256": "7ab13c3c721491cabd35f86424c5072bee1c58248c227b9cf121682f7aa0f0a4",
+      "parent_sha256": "7ab13c3c721491cabd35f86424c5072bee1c58248c227b9cf121682f7aa0f0a4",
+      "candidate_sha256": "4d16a8d02d2e08012bd7d8493fe74dec703dcd89efaade9fa8b5014958034c38",
+      "changes": [
+        {
+          "index": 319,
+          "member": "",
+          "source": "けん力レとつぱ!",
+          "vi": "Vượt giới hạn!!",
+          "requested": "Vượt giới hạn!!",
+          "rect": [
+            169,
+            87,
+            344,
+            109
+          ],
+          "native_raster_size": 17,
+          "source_image_sha256": "7ab13c3c721491cabd35f86424c5072bee1c58248c227b9cf121682f7aa0f0a4"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/img/sc_cb000120_jp.xi",
+      "source_sha256": "ecae15d67388c542e2b1bc202895684c2bb8460269a9eccdb34774b740db6e68",
+      "parent_sha256": "ecae15d67388c542e2b1bc202895684c2bb8460269a9eccdb34774b740db6e68",
+      "candidate_sha256": "0abcd5a7bd410f6b81c03b18dbe3b46b8fe7dd86685dc474d5657dd1ea1097a0",
+      "changes": [
+        {
+          "index": 323,
+          "member": "",
+          "source": "スタソプカード",
+          "vi": "Thẻ tích dấu",
+          "requested": "Thẻ tích dấu",
+          "rect": [
+            114,
+            8,
+            413,
+            89
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "ecae15d67388c542e2b1bc202895684c2bb8460269a9eccdb34774b740db6e68"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/img/sc_cv004100_jp.xi",
+      "source_sha256": "58cf31d166fe94ca4029b13234f20d13c6dc77e037a78748044e853adc0d5160",
+      "parent_sha256": "58cf31d166fe94ca4029b13234f20d13c6dc77e037a78748044e853adc0d5160",
+      "candidate_sha256": "7f0a55baf8947e673d4bdc44bea82ad0d6b2551934e64f87ce378cff0d37c55d",
+      "changes": [
+        {
+          "index": 324,
+          "member": "",
+          "source": "スタソプカード",
+          "vi": "Thẻ tích dấu",
+          "requested": "Thẻ tích dấu",
+          "rect": [
+            127,
+            10,
+            383,
+            87
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "58cf31d166fe94ca4029b13234f20d13c6dc77e037a78748044e853adc0d5160"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/img/sc_cv001310_jp.xi",
+      "source_sha256": "e39415529b31dd1912afbbcb03d216051a0afbbc1754321061c8538ff1b1356c",
+      "parent_sha256": "e39415529b31dd1912afbbcb03d216051a0afbbc1754321061c8538ff1b1356c",
+      "candidate_sha256": "026227587551cb603f6f715be07beb8092557758687a23642f0da45a2dce9077",
+      "changes": [
+        {
+          "index": 325,
+          "member": "",
+          "source": "スタソプカードへ",
+          "vi": "Thẻ tích dấu",
+          "requested": "Thẻ tích dấu",
+          "rect": [
+            124,
+            10,
+            404,
+            88
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "e39415529b31dd1912afbbcb03d216051a0afbbc1754321061c8538ff1b1356c"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/img/sc_cb000110_jp.xi",
+      "source_sha256": "392f89b2def9f23e131300ed6403637fd954863cc4a837299ea09dc166d7bd1e",
+      "parent_sha256": "392f89b2def9f23e131300ed6403637fd954863cc4a837299ea09dc166d7bd1e",
+      "candidate_sha256": "f7e45dd5e13ca0ab6e5b8198d96bdb11bf3dc9001afd2cd5d924409b6d984461",
+      "changes": [
+        {
+          "index": 326,
+          "member": "",
+          "source": "スタソプカードク",
+          "vi": "Thẻ tích dấu",
+          "requested": "Thẻ tích dấu",
+          "rect": [
+            114,
+            8,
+            411,
+            89
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "392f89b2def9f23e131300ed6403637fd954863cc4a837299ea09dc166d7bd1e"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/img/sc_cb000210_jp.xi",
+      "source_sha256": "136bcceaec758254c4344840366b539dbd1902e1e4216fe48a04c13e34088005",
+      "parent_sha256": "136bcceaec758254c4344840366b539dbd1902e1e4216fe48a04c13e34088005",
+      "candidate_sha256": "a9ae3db05508d25c2b1c79fba562742661ce042253839e5b53812197db3fa7a0",
+      "changes": [
+        {
+          "index": 327,
+          "member": "",
+          "source": "スタソプカード",
+          "vi": "Thẻ tích dấu",
+          "requested": "Thẻ tích dấu",
+          "rect": [
+            128,
+            8,
+            385,
+            88
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "136bcceaec758254c4344840366b539dbd1902e1e4216fe48a04c13e34088005"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/img/sc_cv001200_jp.xi",
+      "source_sha256": "1732e7465e149743c924ddcefee97d5076d9b31bc6ac9478d5e4993bb4236e0c",
+      "parent_sha256": "1732e7465e149743c924ddcefee97d5076d9b31bc6ac9478d5e4993bb4236e0c",
+      "candidate_sha256": "a4cad1242ca88cd8009a7fd29696d8e8204267d7a900aed4c46caa240bf9a011",
+      "changes": [
+        {
+          "index": 328,
+          "member": "",
+          "source": "スタソプカードク",
+          "vi": "Thẻ tích dấu",
+          "requested": "Thẻ tích dấu",
+          "rect": [
+            127,
+            8,
+            411,
+            89
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "1732e7465e149743c924ddcefee97d5076d9b31bc6ac9478d5e4993bb4236e0c"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/img/sc_cv001830_jp.xi",
+      "source_sha256": "2db2bfb250cff3216829edbb351832a3b1f3c97c987a8a0a39c61a84811c4e12",
+      "parent_sha256": "2db2bfb250cff3216829edbb351832a3b1f3c97c987a8a0a39c61a84811c4e12",
+      "candidate_sha256": "3aa90ef75308e061c873c5415fa0aaa766e9be8cd4340e5a3c9020d5f1f833e2",
+      "changes": [
+        {
+          "index": 330,
+          "member": "",
+          "source": "スタソプカード",
+          "vi": "Thẻ tích dấu",
+          "requested": "Thẻ tích dấu",
+          "rect": [
+            114,
+            8,
+            384,
+            88
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "2db2bfb250cff3216829edbb351832a3b1f3c97c987a8a0a39c61a84811c4e12"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/img/sc_cv001300_jp.xi",
+      "source_sha256": "e5fe8f2964a83cc5979ec99bf7a5e1a47345cdd60a4c084d6040bce56cbdbe94",
+      "parent_sha256": "e5fe8f2964a83cc5979ec99bf7a5e1a47345cdd60a4c084d6040bce56cbdbe94",
+      "candidate_sha256": "21dee74e8104222b625471ce645d7ba97244ed698c778ad69fe3666a68c87953",
+      "changes": [
+        {
+          "index": 331,
+          "member": "",
+          "source": "スタソプカードス",
+          "vi": "Thẻ tích dấu",
+          "requested": "Thẻ tích dấu",
+          "rect": [
+            127,
+            10,
+            407,
+            88
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "e5fe8f2964a83cc5979ec99bf7a5e1a47345cdd60a4c084d6040bce56cbdbe94"
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/battle_telop/floor_rule01.xi",
+      "source_sha256": "8278b09f21d99dab2a453015f4f3d35cecdd549642123a40702f95ff25b85ef0",
+      "parent_sha256": "8278b09f21d99dab2a453015f4f3d35cecdd549642123a40702f95ff25b85ef0",
+      "candidate_sha256": "39422a2d6426b4bd6d8b3dc2aeb5161958cdfd8a086c1a7af8358adebd7f261d",
+      "changes": [
+        {
+          "index": 332,
+          "member": "",
+          "source": "フロフ",
+          "vi": "Tầng",
+          "requested": "Tầng",
+          "rect": [
+            29,
+            0,
+            138,
+            64
+          ],
+          "native_raster_size": 24,
+          "source_image_sha256": "8278b09f21d99dab2a453015f4f3d35cecdd549642123a40702f95ff25b85ef0"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "index": 159,
+      "file": "data/menu/battle_telop/room_treasury00.xa",
+      "text": "ヘ市宝きゲットレょう!～",
+      "target": "Cùng săn báu vật!",
+      "reason": "overlapping reviewed region; inspect parent UV cell"
+    },
+    {
+      "index": 173,
+      "file": "data/menu/battle_telop/tbox_number00.xa",
+      "text": "デカナンパー",
+      "target": "Số khổng lồ",
+      "reason": "overlapping reviewed region; inspect parent UV cell"
+    },
+    {
+      "index": 187,
+      "file": "data/menu/shop_d00.xa",
+      "text": "一発くじ限足品!",
+      "target": "Giới hạn bốc xăm",
+      "reason": "overlapping reviewed region; inspect parent UV cell"
+    }
+  ],
+  "approved_xf_fonts_unchanged": true,
+  "runtime_verified": false
+}
