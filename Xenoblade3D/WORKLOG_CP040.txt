@@ -1,0 +1,68 @@
+XENOBLADE CHRONICLES 3D USA | CLOUD_CP040 | 01/12/2026
+Tiếp từ CLOUD_CP039: commit 85402bc88dd405dae66ca20f88873680cf14aead
+
+Đã rà 4444 mục BDAT qua 55 batch: 1804 EDITED, 2640 KEEP. 490 mục rà trực tiếp (228 sửa, 262 giữ), 7 mục tái sử dụng CP039, 3947 mục tái sử dụng trong CP040.
+
+BATCH 0442 (common/en/bdat_qs1601/MNU_qt1601.json): 100; {'EDITED': 43, 'KEEP': 57}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0443 (common/en/bdat_qs1601/MNU_qt1601.json): 30; {'EDITED': 12, 'KEEP': 18}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0444 (common/en/bdat_qs1701/MNU_qt1701.json): 34; {'KEEP': 14, 'EDITED': 20}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0445 (common/en/bdat_qs1901/MNU_qt1901.json): 64; {'EDITED': 31, 'KEEP': 33}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0446 (common/en/bdat_qs2001/MNU_qt2001.json): 34; {'KEEP': 18, 'EDITED': 16}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0447 (common/en/bdat_qs2101/MNU_qt2101.json): 100; {'KEEP': 100}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0448 (common/en/bdat_qs2101/MNU_qt2101.json): 10; {'KEEP': 10}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0449 (common/en/bdat_qs2201/MNU_qt2201.json): 100; {'KEEP': 100}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0450 (common/en/bdat_qs2201/MNU_qt2201.json): 10; {'KEEP': 10}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0451 (mapbdat/en/bdat_ma0101/autotalklist0101.json): 56; {'KEEP': 32, 'EDITED': 24}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0452 (mapbdat/en/bdat_ma0101/extalklist0101.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0453 (mapbdat/en/bdat_ma0101/extalklist0101.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0454 (mapbdat/en/bdat_ma0101/extalklist0101.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0455 (mapbdat/en/bdat_ma0201/extalklist0201.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0456 (mapbdat/en/bdat_ma0201/extalklist0201.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0457 (mapbdat/en/bdat_ma0201/extalklist0201.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0458 (mapbdat/en/bdat_ma0301/extalklist0301.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0459 (mapbdat/en/bdat_ma0301/extalklist0301.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0460 (mapbdat/en/bdat_ma0301/extalklist0301.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0461 (mapbdat/en/bdat_ma0401/autotalklist0401.json): 43; {'EDITED': 22, 'KEEP': 21}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0462 (mapbdat/en/bdat_ma0401/extalklist0401.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0463 (mapbdat/en/bdat_ma0401/extalklist0401.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0464 (mapbdat/en/bdat_ma0401/extalklist0401.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0465 (mapbdat/en/bdat_ma0402/extalklist0402.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0466 (mapbdat/en/bdat_ma0402/extalklist0402.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0467 (mapbdat/en/bdat_ma0402/extalklist0402.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0468 (mapbdat/en/bdat_ma0501/autotalklist0501.json): 1; {'EDITED': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0469 (mapbdat/en/bdat_ma0501/extalklist0501.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0470 (mapbdat/en/bdat_ma0501/extalklist0501.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0471 (mapbdat/en/bdat_ma0501/extalklist0501.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0472 (mapbdat/en/bdat_ma0601/extalklist0601.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0473 (mapbdat/en/bdat_ma0601/extalklist0601.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0474 (mapbdat/en/bdat_ma0601/extalklist0601.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0475 (mapbdat/en/bdat_ma0701/autotalklist0701.json): 16; {'EDITED': 11, 'KEEP': 5}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0476 (mapbdat/en/bdat_ma0701/extalklist0701.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0477 (mapbdat/en/bdat_ma0701/extalklist0701.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0478 (mapbdat/en/bdat_ma0701/extalklist0701.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0479 (mapbdat/en/bdat_ma1001/extalklist1001.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0480 (mapbdat/en/bdat_ma1001/extalklist1001.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0481 (mapbdat/en/bdat_ma1001/extalklist1001.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0482 (mapbdat/en/bdat_ma1101/autotalklist1101.json): 19; {'KEEP': 11, 'EDITED': 8}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0483 (mapbdat/en/bdat_ma1101/extalklist1101.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0484 (mapbdat/en/bdat_ma1101/extalklist1101.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0485 (mapbdat/en/bdat_ma1101/extalklist1101.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0486 (mapbdat/en/bdat_ma1301/autotalklist1301.json): 3; {'EDITED': 3}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0487 (mapbdat/en/bdat_ma1301/extalklist1301.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0488 (mapbdat/en/bdat_ma1301/extalklist1301.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0489 (mapbdat/en/bdat_ma1301/extalklist1301.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0490 (mapbdat/en/bdat_ma1601/autotalklist1601.json): 2; {'EDITED': 1, 'KEEP': 1}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0491 (mapbdat/en/bdat_ma1601/extalklist1601.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0492 (mapbdat/en/bdat_ma1601/extalklist1601.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0493 (mapbdat/en/bdat_ma1601/extalklist1601.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0494 (mapbdat/en/bdat_ma1701/extalklist1701.json): 100; {'KEEP': 59, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0495 (mapbdat/en/bdat_ma1701/extalklist1701.json): 100; {'EDITED': 42, 'KEEP': 58}; TEXT_STRUCTURE_PASS_ONLY.
+BATCH 0496 (mapbdat/en/bdat_ma1701/extalklist1701.json): 94; {'KEEP': 53, 'EDITED': 41}; TEXT_STRUCTURE_PASS_ONLY.
+
+- Rà hết phần BDAT còn lại 0442–0496: nhiệm vụ Tay Rời, Đồng Mechonis, Agniratha, Nhà Máy Trung Tâm; thông báo mẫu; auto_mes và exc_talk1/2/3 của các bản đồ. Đã đọc 497 cặp nguồn Việt/Anh khác nhau, trong đó 7 cặp thông báo mẫu đã có kết quả CP039. Tái sử dụng chỉ khi cả nguồn Việt lẫn nguồn Anh trùng nguyên văn; kiểm tra riêng từng ID và mã điều khiển.
+- Khôi phục điều kiện nhiệm vụ tìm Silver Wreckage, nguyên liệu làm thuốc, chip ký ức, lời thề của Karlos, nỗi sợ độ cao của Zarkort, hệ thống điện và ống thông hơi của Nhà Máy Trung Tâm. Sửa thoại trao đổi bị lược mất nội dung, câu Hoko nấu dở, tin đồn Monica, các câu quảng cáo Nopon và bản dịch đảo nghĩa về tin xấu/thoái hóa High Entia. Giữ nguyên tên vật phẩm, quái, Art tiếng Anh.
+- Dùng Tay Rời, Làng Bí Ẩn, Đồng Mechonis, Nhà Máy Trung Tâm và Hệ Thống Xả Ether theo quy ước hiện hành. Khu Phế Liệu Bạc/Bãi Phế Liệu, Mái Bãi Tập, Quận Judicial, Ngón Tay 2/4 và hệ điều khiển thang cần đối chiếu nhãn bản đồ khi tổng duyệt. Câu burials ở auto_mes của Tay Rời giữ nghĩa chôn chung chung theo nguồn; cần metadata nếu muốn xác định chính xác hành động đang diễn ra. Giữ nguyên số ký hiệu @ và tag của nguồn, không tự thêm phân trang BDAT.
+- Toàn bộ 496 batch đã được đưa vào ledger hoàn thành rà văn bản. Hai NEEDS_CONTEXT cũ (Dorothy, Dregs/Impurity) còn nguyên, không được tính là đã giải quyết. Đây không phải bản patch hoàn chỉnh: chưa xác nhận độ rộng font 292px/3 dòng, ảnh/texture, lệnh build SB/BDAT/REV, fsize.dat, runtime hoặc thiết bị thật. Các nhãn thông báo mẫu và chuỗi cũ dành cho Wii vẫn cần kiểm tra mức độ sử dụng.
+- 519/519 checksum nguồn khớp; 18/18 file kết quả CP039 và 264 batch cũ trong các ZIP hiện có khớp SHA-256 với ledger CP039; 55/55 validator batch mới TEXT_STRUCTURE_PASS_ONLY. Kiểm tra tập toàn bộ 27.370 key của 496 batch và 9.506 mục khóa, không giao nhau, không trùng. Không sửa snapshot, manifest, mục khóa hoặc kết quả cũ.
+
+MỐC SAU CP040: hết batch PENDING theo manifest; tổng 36.876/36.876 mục đã được rà (36.874 resolved, 2 NEEDS_CONTEXT). Tổng duyệt thuật ngữ SB/BDAT/caption, các mục thiếu ngữ cảnh và ảnh thực tế, sau đó giao local tích hợp và kiểm thử. ZIP này là delta CP040; cần giữ 441 batch trước trên GitHub và snapshot gốc. Không có ROM/CIA, binary hoặc font trong ZIP.
