@@ -1,0 +1,622 @@
+{
+  "changed_records": 194,
+  "cfg_files": 60,
+  "files": [
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev03_0400_ja.cfg.bin",
+      "source_sha256": "ef71bf0cb3eaf2af1c8edba7bfa1d867152387402a7b83af11f3a28677109752",
+      "candidate_sha256": "84e1a0f65259c427b4d630ef7aa0ee32f7707180340519feb95c8aae7cda63e1",
+      "changed_records": 4
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev11_4500_ja.cfg.bin",
+      "source_sha256": "895a1ed8c9d88371b22d16741e2932b74d887ea89375a6a3562cac4dc0274812",
+      "candidate_sha256": "48aa4b4b88682e834437827546b116779c04d3f325ce366e45c4ec6a49e2d090",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev03_1100_ja.cfg.bin",
+      "source_sha256": "01f14ef5dde0938b6606e1be143b8c218045b4d15e80a632177afc1f0564c8c8",
+      "candidate_sha256": "20d5ae6169265f933ce3cc6a151fdf3040165fbd6f199e60303288c31a1735b0",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev11_0400_ja.cfg.bin",
+      "source_sha256": "e5348f0be7c9c39b863e7c992b4e24310cc1dee240fbf16f9494732649a3b410",
+      "candidate_sha256": "ef61bd6d3cc5930195598f61866f33eec32591331e7b23e622450f48effef62a",
+      "changed_records": 2
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev08_0100_ja.cfg.bin",
+      "source_sha256": "466abbe6bfe35804b8507930b4704bce1851ce7fd380e00dd16084276b1edb1a",
+      "candidate_sha256": "849d0146ad09c99c7d61fe0b6376c11b6bab15af420447de30fc68668f5fd918",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev11_0300_ja.cfg.bin",
+      "source_sha256": "a380a151d6f75a769b4e765a98d0122b14b0d3f845c5b316b0a5448c13579873",
+      "candidate_sha256": "e3521831346f97381ccc7084409526a100c0eca12266c8122e461a22df0af338",
+      "changed_records": 7
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev07_7100_ja.cfg.bin",
+      "source_sha256": "624d571da7fb498e70755c927ae19e4dc6b7d8e0f11e0a88a2e7110cbce1e7e3",
+      "candidate_sha256": "d7f613f77904b7d4341edc8f104274dc4de02eed6b0e94d13e8273518fed4d28",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev02_0200_ja.cfg.bin",
+      "source_sha256": "670480714daaaba7a785570b7672f6b17c5084123f961692713dfbda83ef1fac",
+      "candidate_sha256": "bb0739cf15c0cd85a038ec2f3aa0bc3e2c36b6adac49e15dbd0726d1c41b614c",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev03_3300_ja.cfg.bin",
+      "source_sha256": "be4722a5b5b901da4f6a1bc27c0e8ee3eb20f40ecc139213757f0c99f52a217e",
+      "candidate_sha256": "b39daf8304b41ee7e8e3385cde11045f51fbdb749b8c183bb26af8137c6002c4",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev06_0100_ja.cfg.bin",
+      "source_sha256": "45468bee415019a1b8d940b4ae87a411710bc05a6885095c4e3bb2f248a9ff7a",
+      "candidate_sha256": "ec0202a7af2612e820578b7feb2b538be3d5106226a8340e7954338351e0ce6a",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev07_0200_ja.cfg.bin",
+      "source_sha256": "f635eb914ccdc24f57079d21d210b8f2dd195c4b02eb3e42659912e234d2c054",
+      "candidate_sha256": "f2e0458d4d7ae265c31537db804c27b0aeac1481fdfaab468400741a3008c42e",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev10_0800_ja.cfg.bin",
+      "source_sha256": "c8ba6c9faeaf10ad588bc597ad1021f6435a86fd8624659fdbe9644f7a66d09e",
+      "candidate_sha256": "8320c4862473548f5632e095b55173dd74648b4e296708357447d1ea9e599a71",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev11_0500_ja.cfg.bin",
+      "source_sha256": "c75eaf4bf4c0dda09df57bcf9d6d9e2a795662c2eb0710ca9f3813f9c44c73e1",
+      "candidate_sha256": "5285b3c0cf5d89970a067f822b6bcc5997dac58d8c64155dae5f13e4d8a9a8f1",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev10_0300_ja.cfg.bin",
+      "source_sha256": "44530b3a89198e028ccf053f2bc4ec2be7f1d0a5efc22874f70d11a92fd8ca40",
+      "candidate_sha256": "8fe7b0c52db8635c208cfb40374bfbc6c1d2781dafc9e76b6099746dee181e45",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev11_0600_ja.cfg.bin",
+      "source_sha256": "904781b9a49d3765b0521421d2bad2ef28f7681b762a2676dfa6715fcdfb1e63",
+      "candidate_sha256": "1f14aa21cdf88d97873086205e5a6c42df561cb5fff287dad51be7be7bbf6b78",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev21_0400_ja.cfg.bin",
+      "source_sha256": "8cfb4063d18c7b41fb160c49ca96baad2bba4f223e9a9edebb2b4db8825b757e",
+      "candidate_sha256": "2fe4da7f62b8d7866cc259a5913d2ac7f5455a073aae15d2d45d75acadaa2d5a",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev03_3200_ja.cfg.bin",
+      "source_sha256": "5a441d691a04989a4822155ea1e91d0110e081a5a9675584666b6a59fd12790f",
+      "candidate_sha256": "ec686b0d7de03a41e46b7b8d2dee59a31c8bccc6104087d7827aa84a3e824fa2",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev03_0600_ja.cfg.bin",
+      "source_sha256": "f9c3cb16fa70427c868fac9bafb690b08288f32df740df18a70ae7f920897ae4",
+      "candidate_sha256": "2f036163901fdd5cbdc22844d5d38a3e36ce718d520e68651076c9ef2281cce7",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev03_0200_ja.cfg.bin",
+      "source_sha256": "f8759b26b20d8dfdd6ccbcffb5c3c3a0aa2fa1c4a1d11d4b9291d90630ceb54a",
+      "candidate_sha256": "3218fb984e765694fe0499faa94a4704b477375b8b1e5a583b594c2453036ef3",
+      "changed_records": 4
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev11_5200_ja.cfg.bin",
+      "source_sha256": "8ed6c93eff28c58ddb532db582ecd6adb46de42eabfba4c6e2129af687ceb7db",
+      "candidate_sha256": "d72a44696b735aaf298f4d25d33f107bc58b6ccca9d343659402c554c17a79b9",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/ev/ev07_7000_ja.cfg.bin",
+      "source_sha256": "b56e132e4f399c4279ea4fd7691a57ceafffb7d2b2423e48ef7b806074b2ac30",
+      "candidate_sha256": "9ee8aef7ffbc1453533ac6b0ecf8611be0e0f536e3a589096fa3b2b5fa528643",
+      "changed_records": 2
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/quest/qu111000_quest_text.cfg.bin",
+      "source_sha256": "cc8e61622aa0868c8f8b2ed0f835e02826559116060be562fbab2ce0469a2c7c",
+      "candidate_sha256": "f9ad0df66c8ab1ab79a317a0a2466fa46eab57745fae2b84673e221c3e62c452",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/quest/qu110500_quest_text.cfg.bin",
+      "source_sha256": "c46acdeb7d4b5636adc13543e9b2306f10991238f1832451c15fcac30f9fa50a",
+      "candidate_sha256": "b9925e70409a994326b0f38852a882cf45c8c242e16f84e35228750338f654d6",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/quest/qu030300_quest_text.cfg.bin",
+      "source_sha256": "196f056dd1a40d7edcd8d0b8374423be3e8e16b9493ef09106e5c7fbdd1802ff",
+      "candidate_sha256": "8d5d650439729b92978fcc7f216879d7ba50f223c4876a2134aa1f987757355f",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/pps/phase_purpose_text_c03_ja.cfg.bin",
+      "source_sha256": "e0dc41535b3a5d2cbd38106403c23473a2bdcd58b7837e394056a37d82ec191c",
+      "candidate_sha256": "3450db89df28c7aaf9eefeee306dfc7fa6b94a8ec382273b532d0b9ee03912cd",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/phs/c03_phase_text.cfg.bin",
+      "source_sha256": "caa992d0e0b956d481b8a11edacbaef2d2d3484afe8ffe2844ca2ae5e07c448c",
+      "candidate_sha256": "771363fc4ffdb5612f878ae82c22f2dee20f6e1ca181eb6a6e4aa661f626470d",
+      "changed_records": 3
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin",
+      "source_sha256": "67a1cd277fad08dd4089caba972c512d193f451e0bc3724d6ed6a839f35e2d02",
+      "candidate_sha256": "22982383b99c3c821b13826df9c24b3683d59ce1a88604bd19a92f233daad237",
+      "changed_records": 2
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/ev/ev13_0120_ja.cfg.bin",
+      "source_sha256": "880ded9ca262158f7b0c39f1d42101d20a9c33597be614cc247c97dc883ec028",
+      "candidate_sha256": "e5d8d88145f7cd1af7ce5a01d5be980fd7f28bd7cb83daf2402044b8b25dd66e",
+      "changed_records": 3
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/ev/ev22_1000_ja.cfg.bin",
+      "source_sha256": "2fe28f2a309370a0a4f97cb5cd3b7eac6f4b0d48aa55be6b831e8e4cd22dd656",
+      "candidate_sha256": "79efdeca76145a8fc5599142df56a31f6e968f24b3e37f5b9e185053f84c2720",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/ev/ev22_0900_ja.cfg.bin",
+      "source_sha256": "bb0c1cfa13d61987f8b55518ad18a9378bf153549298ab55471cbea83190e8da",
+      "candidate_sha256": "5551df47c4cb5164bb1699ab83a34d3a68ab5698cc9cf7d4d14a06e97e7ed55d",
+      "changed_records": 2
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/ev/ev13_0340_ja.cfg.bin",
+      "source_sha256": "ee44141d191a5f11b25e97644d6a45a284b8df6c3db78411f90f0c644e5fce2f",
+      "candidate_sha256": "b9d34741fb5b8516b070f27d615a1aee7199005a26929702bde3b96a11eb9435",
+      "changed_records": 4
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/ev/ev22_1900_ja.cfg.bin",
+      "source_sha256": "4a8ab68351c01b85c1a2bbf585b69c6a47bcde9229384f6e166ec016ab4c04a4",
+      "candidate_sha256": "95605481b5455140d6a4a77951674ed663533ff4844935f437bb357860c86aa6",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/ev/ev22_0400_ja.cfg.bin",
+      "source_sha256": "951ea068378c608eca059db56c8628c209c22ea134846641e3d44c451568cd1c",
+      "candidate_sha256": "a8c5d0d45f197a1075b2ba9fdb9aba04e20a264d643830fd0ee82a3f72187fbd",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/ev/ev22_0000_ja.cfg.bin",
+      "source_sha256": "b2e7b96f589c60b688f58776764aec8a3a8c71d080a91b2d00ea57756aa4c584",
+      "candidate_sha256": "bbe8a7652d442cd8532b85248100154c5a8f2965587116bb874d4f10a524fdbe",
+      "changed_records": 3
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin",
+      "source_sha256": "960c13a20be449c9cad1988093ae9bdaa9f8c39e75b694dcac3a3ff18e750b5c",
+      "candidate_sha256": "04f873d58b784794ebca89436c072e17b511c2616e0628865a439a4ded383946",
+      "changed_records": 17
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin",
+      "source_sha256": "6bc271dad5501e0032aa8fc061a2afb74401126a599450075e15c745e24e004d",
+      "candidate_sha256": "f0e1da6fb1cc335e0f0f08e023d6cdb802a67b1c3ec3a397f42f12eeea04aae9",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin",
+      "source_sha256": "d2461d2a93d3471824625fae1d756e73b78ee84c8375cce26ff49e2d17eb7c01",
+      "candidate_sha256": "082053b665b307b021723f190e8e705d10373c596432c893540487149601fd61",
+      "changed_records": 9
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/menu/myinfo_menu_text.cfg.bin",
+      "source_sha256": "39488fec8f170ed693d8a5f32a1f7136b1d2711c239e4a7b77aa2c1887b73ac2",
+      "candidate_sha256": "390505c72cfedb8a93badf3d166717c92aff6d6dabaeee7d71001fc328dee190",
+      "changed_records": 2
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin",
+      "source_sha256": "ae7395a8147f04f2bbecbf88017b51be1504dac4d13b0299c1c1f79a27295109",
+      "candidate_sha256": "97573a01dd0b97a7449e0d9b3e05352c6e99d5feabd65744236019873d4a31d0",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "source_sha256": "0eaa3310a3ee85bb64d6fcfbf57c52372b6bcf81b554819bf3dd04946d1302d9",
+      "candidate_sha256": "76f41fea4a31093efe76713c7a088edbb0fd4d50e23b87be236039cae497a090",
+      "changed_records": 9
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin",
+      "source_sha256": "d6c9386e9149b9139fb1082b5ac0a4f82bce31d6bb6d95fd64b5c3ea2815cbfa",
+      "candidate_sha256": "99ef632c242be3b52ec2b882b1239cfb1b851421d911f8915675ac5733554721",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "source_sha256": "de60ba137835b40236b670ac14fbe9eeb8bb1fea6773f75d9ca7d5493689fb2e",
+      "candidate_sha256": "766bd353f59f66a36f206d14f2f3d4908a87dacddece341c9a283d78e1169389",
+      "changed_records": 11
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "source_sha256": "d3eef55252c5639604b90746146c27f138cc8d16ab8906e9638ee879047e5ae9",
+      "candidate_sha256": "22434ef2b8b9be3328b22f3b3916d007233319f4b3959d382100ad4c14ee8543",
+      "changed_records": 7
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin",
+      "source_sha256": "4b15b0c952ddd91b708533933c9e098189f9e8ca2ad51d7a0c0574ce7ec84c1e",
+      "candidate_sha256": "44da64ae1472edc51ab5ca6ff1cb12bb425cb67df8f19fae6deca54d4abc2417",
+      "changed_records": 1
+    },
+    {
+      "kind": "base",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "source_sha256": "bf0e260ed9b25d99c7e2e76737a2e0e7911eb3770e58482bb71d362d8e9fee2d",
+      "candidate_sha256": "f88d7a671007789c709add07c73fb644de1bfa0a3ef88c840920b51b921fbeb7",
+      "changed_records": 3
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/menu/myinfo_menu_text.cfg.bin",
+      "source_sha256": "61fba3b61c9706b09a5b8ab9ee02bbe9b3c74ad46eaa008e8f62d5adf5db7ddd",
+      "candidate_sha256": "df1f451588bcc0e39d4a67581ff2cf397799fe489a30a5827e4485d42a0f7039",
+      "changed_records": 3
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/menu/movie_app_menu_text.cfg.bin",
+      "source_sha256": "8defc1fa950694a545cac0e4424483d3ef58c081fb467b7d33eeb44c80a0b8eb",
+      "candidate_sha256": "b9eabfa0926bb79ba19cc8e9097d7b62f608b61a111a77e8f22a558e3b50d74f",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin",
+      "source_sha256": "d88556c8d35d726bc1b00b5eee244f768edcf0fb5caea6c4a3a32693291ce719",
+      "candidate_sha256": "fd5fd85a13c0f1823c34d2adf59105db1607ec0eb2cd85938eee883b3c28053c",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/quest/qu121100_quest_text.cfg.bin",
+      "source_sha256": "5fb4952b68464a2751c596dd81035dfa20cee49054d74958cae64538838f605c",
+      "candidate_sha256": "ffbbca576314e52d4a7901e22c78eb3083efb2cfc4cbc8ea3fda404c844f6069",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/quest/quest_common_text.cfg.bin",
+      "source_sha256": "3e1a5acb3b201d41c617ec494a24183bab1dde4e32b9cf4ac25f96128552b02b",
+      "candidate_sha256": "8b6440758b02c2e7259f06467268706ed6d8775a87dd6a70719c39f866199cb6",
+      "changed_records": 11
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/quest/qu130900_quest_text.cfg.bin",
+      "source_sha256": "0545ef4ae3f393879024ae1aa46ec166ca3fa21fca1f69bd99d09e3df8d5200e",
+      "candidate_sha256": "d0f962ca52c2ac1ae51432b9e123dc3ff4a7e134780e671876ca70ef6acbd797",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin",
+      "source_sha256": "060a7ae2112910b45e74b6b54795a85e56684bf1de7ad861f2ec39dee75eb957",
+      "candidate_sha256": "a8bc5885df3c208a53d80a9770abf974ccb312aeb9597a9b242531c5567a2333",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/item/item_text_ja.cfg.bin",
+      "source_sha256": "a3e7883f8e00f3583b6b4f1b88d1ad2323716729196207744b56b2b1a7d18a55",
+      "candidate_sha256": "05f71fb089127425fc4fc2d96b640232a39f162399b296ed0ce2357ea100f78a",
+      "changed_records": 34
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m121o01/m121o01_npc_text_a.cfg.bin",
+      "source_sha256": "f3d3c3e47fdc026f356cfbfd076b53e1860ae714823bc48655b1066e691868da",
+      "candidate_sha256": "1fe0e8bb223e4cd8ab6c4a3f95d81be57ff819ec4c8ad08c59740c7541e40ef9",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_text.cfg.bin",
+      "source_sha256": "9c81c4f538d75ecc07b3c49d4004b772b1f9cf3dd27857ddafa6edcaf59e27ac",
+      "candidate_sha256": "26b50a07fad8e9f0948c8e204ea270d5d5dc974c8e350e90a14ecfa5fafbfc6c",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin",
+      "source_sha256": "9eed5a8cd517292309266dc77a3100fda909c7b6bbe68737020256bc0a910033",
+      "candidate_sha256": "70a1f377f9358d01e6088d14350798415f1d50d419bb9e9725ea18d5c375f345",
+      "changed_records": 8
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin",
+      "source_sha256": "05f16898d9025728ff17934ee3d19bb85c86248bb710bc74c7478a4e008f514f",
+      "candidate_sha256": "9de1530c249e55bb9f1b6d571c2cf2144a3f9374251cbb53d9e776562921a006",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin",
+      "source_sha256": "391066cf49d4414b2b37fb5b35430f403f1864eb3df2a8f5a114bd832644f810",
+      "candidate_sha256": "13a71d186914df9097c9badad4ba827ef2e226f3280163449ca92a5d3e67e3ab",
+      "changed_records": 2
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/battle/hackslash_technic_text_ja.cfg.bin",
+      "source_sha256": "9372f5c85d92bffbe21fb67611cb56ca24b071a4590e2c97bf42e86ec24edb8d",
+      "candidate_sha256": "b8780db7c7cf25845b0e2daa5f059e50056e73c40ca1c986c8241beee56cbffe",
+      "changed_records": 1
+    },
+    {
+      "kind": "update",
+      "file": "data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin",
+      "source_sha256": "b84474ab2aa79b56f226f01dd8eee87a4e9779360e740f05e8a868ca4001ffd0",
+      "candidate_sha256": "e28f020e883afb0d06485f03d625cf598a57a0e33e13448bc5168d881ba3e857",
+      "changed_records": 6
+    }
+  ],
+  "ids": [
+    "base::data/txt/ja/gamedata/ev/ev03_0400_ja.cfg.bin@pool0000004f",
+    "base::data/txt/ja/gamedata/ev/ev03_0400_ja.cfg.bin@pool000001b7",
+    "base::data/txt/ja/gamedata/ev/ev03_0400_ja.cfg.bin@pool000001f7",
+    "base::data/txt/ja/gamedata/ev/ev03_0400_ja.cfg.bin@pool000004fd",
+    "base::data/txt/ja/gamedata/ev/ev11_4500_ja.cfg.bin@pool00000000",
+    "base::data/txt/ja/gamedata/ev/ev03_1100_ja.cfg.bin@pool00000000",
+    "base::data/txt/ja/gamedata/ev/ev11_0400_ja.cfg.bin@pool00000082",
+    "base::data/txt/ja/gamedata/ev/ev11_0400_ja.cfg.bin@pool00000196",
+    "base::data/txt/ja/gamedata/ev/ev08_0100_ja.cfg.bin@pool00000237",
+    "base::data/txt/ja/gamedata/ev/ev11_0300_ja.cfg.bin@pool000000bb",
+    "base::data/txt/ja/gamedata/ev/ev11_0300_ja.cfg.bin@pool00000192",
+    "base::data/txt/ja/gamedata/ev/ev11_0300_ja.cfg.bin@pool00000322",
+    "base::data/txt/ja/gamedata/ev/ev11_0300_ja.cfg.bin@pool00000371",
+    "base::data/txt/ja/gamedata/ev/ev11_0300_ja.cfg.bin@pool000004cf",
+    "base::data/txt/ja/gamedata/ev/ev11_0300_ja.cfg.bin@pool0000054c",
+    "base::data/txt/ja/gamedata/ev/ev11_0300_ja.cfg.bin@pool0000063d",
+    "base::data/txt/ja/gamedata/ev/ev07_7100_ja.cfg.bin@pool00000000",
+    "base::data/txt/ja/gamedata/ev/ev02_0200_ja.cfg.bin@pool0000057b",
+    "base::data/txt/ja/gamedata/ev/ev03_3300_ja.cfg.bin@pool00000009",
+    "base::data/txt/ja/gamedata/ev/ev06_0100_ja.cfg.bin@pool00000000",
+    "base::data/txt/ja/gamedata/ev/ev07_0200_ja.cfg.bin@pool000001a9",
+    "base::data/txt/ja/gamedata/ev/ev10_0800_ja.cfg.bin@pool0000022d",
+    "base::data/txt/ja/gamedata/ev/ev11_0500_ja.cfg.bin@pool00000000",
+    "base::data/txt/ja/gamedata/ev/ev10_0300_ja.cfg.bin@pool00000159",
+    "base::data/txt/ja/gamedata/ev/ev11_0600_ja.cfg.bin@pool00000000",
+    "base::data/txt/ja/gamedata/ev/ev21_0400_ja.cfg.bin@pool00000000",
+    "base::data/txt/ja/gamedata/ev/ev03_3200_ja.cfg.bin@pool00000000",
+    "base::data/txt/ja/gamedata/ev/ev03_0600_ja.cfg.bin@pool0000074e",
+    "base::data/txt/ja/gamedata/ev/ev03_0200_ja.cfg.bin@pool0000028e",
+    "base::data/txt/ja/gamedata/ev/ev03_0200_ja.cfg.bin@pool0000030d",
+    "base::data/txt/ja/gamedata/ev/ev03_0200_ja.cfg.bin@pool00000398",
+    "base::data/txt/ja/gamedata/ev/ev03_0200_ja.cfg.bin@pool000006f2",
+    "base::data/txt/ja/gamedata/ev/ev11_5200_ja.cfg.bin@pool00000000",
+    "base::data/txt/ja/gamedata/ev/ev07_7000_ja.cfg.bin@pool00000142",
+    "base::data/txt/ja/gamedata/ev/ev07_7000_ja.cfg.bin@pool00000214",
+    "base::data/txt/ja/gamedata/quest/qu111000_quest_text.cfg.bin@pool00000029",
+    "base::data/txt/ja/gamedata/quest/qu110500_quest_text.cfg.bin@pool00000000",
+    "base::data/txt/ja/gamedata/quest/qu030300_quest_text.cfg.bin@pool00000000",
+    "base::data/txt/ja/gamedata/pps/phase_purpose_text_c03_ja.cfg.bin@pool00000087",
+    "base::data/txt/ja/gamedata/phs/c03_phase_text.cfg.bin@pool00000010",
+    "base::data/txt/ja/gamedata/phs/c03_phase_text.cfg.bin@pool00000070",
+    "base::data/txt/ja/gamedata/phs/c03_phase_text.cfg.bin@pool000000e4",
+    "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00000236",
+    "update::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001752",
+    "update::data/txt/ja/gamedata/ev/ev13_0120_ja.cfg.bin@pool00000000",
+    "update::data/txt/ja/gamedata/ev/ev13_0120_ja.cfg.bin@pool000000b5",
+    "update::data/txt/ja/gamedata/ev/ev13_0120_ja.cfg.bin@pool00000198",
+    "update::data/txt/ja/gamedata/ev/ev22_1000_ja.cfg.bin@pool000002c9",
+    "update::data/txt/ja/gamedata/ev/ev22_0900_ja.cfg.bin@pool0000042b",
+    "update::data/txt/ja/gamedata/ev/ev22_0900_ja.cfg.bin@pool00000482",
+    "update::data/txt/ja/gamedata/ev/ev13_0340_ja.cfg.bin@pool0000026b",
+    "update::data/txt/ja/gamedata/ev/ev13_0340_ja.cfg.bin@pool000002c1",
+    "update::data/txt/ja/gamedata/ev/ev13_0340_ja.cfg.bin@pool000002ff",
+    "update::data/txt/ja/gamedata/ev/ev13_0340_ja.cfg.bin@pool0000033d",
+    "update::data/txt/ja/gamedata/ev/ev22_1900_ja.cfg.bin@pool000003da",
+    "update::data/txt/ja/gamedata/ev/ev22_0400_ja.cfg.bin@pool0000001b",
+    "update::data/txt/ja/gamedata/ev/ev22_0000_ja.cfg.bin@pool00000141",
+    "update::data/txt/ja/gamedata/ev/ev22_0000_ja.cfg.bin@pool0000017a",
+    "update::data/txt/ja/gamedata/ev/ev22_0000_ja.cfg.bin@pool00000445",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00001262",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000143d",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00001502",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00003b5e",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00004a8c",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00004b18",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00004bc9",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00004c8c",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00004d46",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00005dba",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000998a",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000a52c",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000adf6",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000aff7",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000b2be",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000b81a",
+    "update::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000bf99",
+    "base::data/txt/ja/gamedata/map/m102g01/m102g01_npc_text_a.cfg.bin@pool00001180",
+    "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000214b",
+    "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000253a",
+    "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool000026cd",
+    "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00007937",
+    "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00007c4f",
+    "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00009272",
+    "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00009415",
+    "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool0000958f",
+    "base::data/txt/ja/gamedata/menu/quest_menu_text.cfg.bin@pool00009718",
+    "base::data/txt/ja/gamedata/menu/myinfo_menu_text.cfg.bin@pool0000181c",
+    "base::data/txt/ja/gamedata/menu/myinfo_menu_text.cfg.bin@pool00002fe3",
+    "base::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00001141",
+    "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001610",
+    "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001bbe",
+    "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001d0a",
+    "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001eea",
+    "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000020d1",
+    "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000021c9",
+    "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000021fb",
+    "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000223e",
+    "base::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000226f",
+    "base::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool000016c3",
+    "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001afef",
+    "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001b4ba",
+    "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001b57a",
+    "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c021",
+    "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c117",
+    "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c21c",
+    "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c2d6",
+    "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c3de",
+    "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c4d4",
+    "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0001c5b8",
+    "base::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029a98",
+    "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000bfe1",
+    "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000c11c",
+    "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000c242",
+    "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000c374",
+    "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000c5ba",
+    "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000cff5",
+    "base::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000d121",
+    "base::data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin@pool000002af",
+    "base::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool0000009f",
+    "base::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool0000045f",
+    "base::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00000c05",
+    "update::data/txt/ja/gamedata/menu/myinfo_menu_text.cfg.bin@pool00000d6a",
+    "update::data/txt/ja/gamedata/menu/myinfo_menu_text.cfg.bin@pool00001b97",
+    "update::data/txt/ja/gamedata/menu/myinfo_menu_text.cfg.bin@pool00003004",
+    "update::data/txt/ja/gamedata/menu/movie_app_menu_text.cfg.bin@pool0000027f",
+    "update::data/txt/ja/gamedata/map/m101g01/m101g01_npc_text_a.cfg.bin@pool00001488",
+    "update::data/txt/ja/gamedata/quest/qu121100_quest_text.cfg.bin@pool0000000f",
+    "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000007f4",
+    "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000c06",
+    "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000c7a",
+    "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000e71",
+    "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000e84",
+    "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00000ea1",
+    "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000102a",
+    "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool00001040",
+    "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000011b1",
+    "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool000012c4",
+    "update::data/txt/ja/gamedata/quest/quest_common_text.cfg.bin@pool0000131f",
+    "update::data/txt/ja/gamedata/quest/qu130900_quest_text.cfg.bin@pool0000002f",
+    "update::data/txt/ja/gamedata/map/m101i01/m101i01_npc_text_a.cfg.bin@pool000020b9",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00023136",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000238bf",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002397f",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00023a66",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00024ea3",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00024f99",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002509e",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025191",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002524b",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025353",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002541f",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025515",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025620",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025722",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025806",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000258e4",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000259bf",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025a8e",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00025b8b",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00028bc2",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00028ed1",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002929a",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029354",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002943e",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029519",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000295d0",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029696",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002984f",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool0002990c",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool000299ea",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029b8b",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029c39",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00029d2f",
+    "update::data/txt/ja/gamedata/item/item_text_ja.cfg.bin@pool00033990",
+    "update::data/txt/ja/gamedata/map/m121o01/m121o01_npc_text_a.cfg.bin@pool00000068",
+    "update::data/txt/ja/gamedata/chara/chara_text.cfg.bin@pool00000ce0",
+    "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000f07b",
+    "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000f1b6",
+    "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000f2dc",
+    "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000f40e",
+    "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0000f654",
+    "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0001035f",
+    "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool0001048b",
+    "update::data/txt/ja/gamedata/chara/chara_desc_text_ja.cfg.bin@pool00010bf6",
+    "update::data/txt/ja/gamedata/map/m101i14/m101i14_npc_text_a.cfg.bin@pool000002f3",
+    "update::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool0000011f",
+    "update::data/txt/ja/gamedata/phs/c11_phase_text.cfg.bin@pool00000706",
+    "update::data/txt/ja/gamedata/battle/hackslash_technic_text_ja.cfg.bin@pool00002241",
+    "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00000287",
+    "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool000007f4",
+    "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00000aaa",
+    "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00000c85",
+    "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00001690",
+    "update::data/txt/ja/gamedata/map/m103i01/m103i01_npc_text_a.cfg.bin@pool00001857"
+  ]
+}
