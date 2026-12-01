@@ -1,0 +1,254 @@
+[
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_2700_c0010.xi",
+    "text": "The Chipotle Caldera",
+    "provenance": "canonical localized location name",
+    "source_sha256": "346b0e7a16f10a89d792c90e39afa91b5f2ba3cf446b8f3e27fac81ad14e95e7",
+    "candidate_sha256": "3b127c7bdb8de68499fd3e4e152b397426d9446561718fd00ea427e2b82ad730",
+    "changed_tiles": 301
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_2300_c0010.xi",
+    "text": "The Macaroon Mountains",
+    "provenance": "canonical localized location name",
+    "source_sha256": "3c20d070c3ab278d215835aa89ca27b6f98763c8b4cd42584a6049f07bdc092a",
+    "candidate_sha256": "f26a0f5b50b37cf7097143f1315f065cbabff12d79ca594b11e42763f2b24f8d",
+    "changed_tiles": 296
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_1200_c0010.xi",
+    "text": "Metrufflis",
+    "provenance": "canonical localized location name",
+    "source_sha256": "09e4c0eb219e4296d2d82b0fd7ac961a13ef5db00a3900aca3594132a4d9414a",
+    "candidate_sha256": "698fdc870448c477363cabb57645c00a83b471f0f419a3200633d8fdac1572f4",
+    "changed_tiles": 267
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ep08.xi",
+    "text": "Bắt đầu tu luyện! Chowlin Temple!",
+    "provenance": "canonical system_text chapter title",
+    "source_sha256": "2e6dabd475cdc03314cf38e36d01cd8fc0207f65c776b0a7c7b92d0ca3d7415c",
+    "candidate_sha256": "d36d437984be081a9e866a0e016cc6e8fe96c0ec401e2fc3895a985568dec408",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ep01.xi",
+    "text": "SNACK WORLD! Đại phiêu lưu bắt đầu!",
+    "provenance": "canonical system_text chapter title",
+    "source_sha256": "fcefee9f32e78308592a87919849a1b532e022b217114fbe0782b863c52aa88f",
+    "candidate_sha256": "8d3c108ee4444ff0b0049910aa3d09bb22e528fb6867e540910a88ac227517ff",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ep02.xi",
+    "text": "Sự thật cấm kỵ! Kem dưỡng ẩm tối thượng!",
+    "provenance": "canonical system_text chapter title",
+    "source_sha256": "9e025afd9a8e5109319a8f922799289ac9125f0607f51827e52ffde425c153f9",
+    "candidate_sha256": "02ad88b7b502a54bf54c1681e2ea60dd6aeb4363d20090ef35832ca0765334ee",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_1100_c0010.xi",
+    "text": "Tutti-Frutti",
+    "provenance": "canonical localized location name",
+    "source_sha256": "7364c1382750fd8bf9a5c1dd8c9ecbb15446d7efe780cec6861746579b43b271",
+    "candidate_sha256": "30ae73480e1f0fb79f9e01b608fc6cdc6dc7c170ca11767c15dcd78f13966902",
+    "changed_tiles": 286
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ep07.xi",
+    "text": "Thủ phạm là ai!? Hồ sơ vụ án của thanh tra Mussel",
+    "provenance": "canonical system_text chapter title",
+    "source_sha256": "2e1ac2d481ad6bba3f5fd18700df127e4aabda65f982ff2086655b171ba28f25",
+    "candidate_sha256": "d04c6e96bd874d77c438601df015a3a35b322459b84bb8fbbced90e626465f20",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_2000_c0010.xi",
+    "text": "The Gorgonzola Ruins",
+    "provenance": "canonical localized location name",
+    "source_sha256": "7e2b2fc76d3d832d0e201b0addb3408dfd98ed3c92b9ec87f16e2bebffb65090",
+    "candidate_sha256": "35dbb2b0ace23d4bc38e9d1db2d6a038fbae5dc36a442249a8126a7c8402d00c",
+    "changed_tiles": 300
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ep04.xi",
+    "text": "Cứu công chúa Melonia! Sự sống vĩnh cửu sẽ thuộc về ai?",
+    "provenance": "canonical system_text chapter title",
+    "source_sha256": "dc5b03cc75fa2defe45fbb0af48fd176009e34ea22c872efb36c4dcdcc3e8ce6",
+    "candidate_sha256": "cec8246c7824de98f1e0fbdb7a512bebab35923aaadc51fe045b92f42e6b4492",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_2400_c0010.xi",
+    "text": "The Ancient City of Chickén Itzá",
+    "provenance": "canonical localized location name",
+    "source_sha256": "331eb338ee1c58074ac9c9f39c7313905912d22e5e141bda732ad1fcb44794cb",
+    "candidate_sha256": "21af930380aee77ea71224b8e3f6da299c61517b6f70d8fb74ee31d6a4db7872",
+    "changed_tiles": 323
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ep11.xi",
+    "text": "Trejarers! Đại phiêu lưu chưa kết thúc!",
+    "provenance": "canonical system_text chapter title",
+    "source_sha256": "5ebe71bda150d7b3e5bcded5609131cbda0337113c019a481620f352707b72a3",
+    "candidate_sha256": "54c09fbc877c225194e5066cc21e5fdc8e1851ce3781f435ca80738ac861e0bc",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ep09.xi",
+    "text": "Vượt qua thử thách Dragon Knight!",
+    "provenance": "canonical system_text chapter title",
+    "source_sha256": "e31edbb71dd215770d67de67df72b37d39b219846a3026252fa106ecd09159bc",
+    "candidate_sha256": "4817fea21e3f6fe5f565e4876d58b1d2551259f485e3e6fc9f26063eea8c3f17",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_2200_c0010.xi",
+    "text": "The Black Forest",
+    "provenance": "canonical localized location name",
+    "source_sha256": "beb7e9c8f890dca8d3b761daea8445e4ec49f1041231479b1f72510ae547b1d1",
+    "candidate_sha256": "741f89878bdc017c452133298ced148b103eacf194edd1898502ab193afd0710",
+    "changed_tiles": 291
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_2600_c0010.xi",
+    "text": "Minestrone Mines",
+    "provenance": "canonical localized location name",
+    "source_sha256": "d68111bc27e4bb30fc1cba1059e9740fed3a2a06139ae960fd58054def58ad70",
+    "candidate_sha256": "61b480baf5531d2f07add9443ec20be60f3f84ec632361342d72cd7aa9ebf204",
+    "changed_tiles": 287
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_3000_c0010.xi",
+    "text": "Al-Dante's Alcazar",
+    "provenance": "canonical localized location name",
+    "source_sha256": "ca0a2e79fcb41310141774c890fe23ac8ea5ce3e5030226e6d386873df33968f",
+    "candidate_sha256": "6fe6ef57d52509fee0bd82342bce1e76d9b23cb435028612a171f822c55cbacc",
+    "changed_tiles": 298
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_1300_c0010.xi",
+    "text": "Chowlin Temple",
+    "provenance": "canonical localized location name",
+    "source_sha256": "3580f6a0b79a10ae36b8b830fc87b0ad6a6cc3562d76c4ee3a71a21dd9ffa2a3",
+    "candidate_sha256": "98277b50f2972d3e7d00c9101ebe2505a98790d9f5ccfa90f3b052d03542edc4",
+    "changed_tiles": 283
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ep10.xi",
+    "text": "Trận quyết chiến cuối cùng! Liệu có trả đũa gấp 1.000 lần được không?!",
+    "provenance": "canonical system_text chapter title",
+    "source_sha256": "566be1b1f405094e516c7133832268aa06da2fcc272999d5c19dd28f630f04be",
+    "candidate_sha256": "0a15b8e1fea78992c5f8bb33e0e8190d881f23f831dc7a7c71ca899a163e081f",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ep05.xi",
+    "text": "Giành lại báu vật cổ đại Dragon Heart!",
+    "provenance": "canonical system_text chapter title",
+    "source_sha256": "cd4041df2b5aba34d2a384072a8d1a5995b865d05df68b61c71bbe7189134099",
+    "candidate_sha256": "e4d91d9f78188087d109deda73b0f34989dc05a51aee163903876882d6dcaf84",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ep06.xi",
+    "text": "Vùng đất mới! Metrufflis!",
+    "provenance": "canonical system_text chapter title",
+    "source_sha256": "70449dd00f1e6f4327fffe881a4a29cbed04757366c47b04cbb54059479a599e",
+    "candidate_sha256": "406db2cdc11a66c77e4cdae14c0c9cd2c7c04077c695e970069dd5af22b1f73a",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_2100_c0010.xi",
+    "text": "Gumbo Grotto",
+    "provenance": "canonical localized location name",
+    "source_sha256": "cee875645611d4b04bd4687c5b7943aa0646afab4d0c856dbeb591c96756c9ee",
+    "candidate_sha256": "d2feb61cb2305044dca4522685768ea5e242a7640534b2663b59c0d2d1b857b1",
+    "changed_tiles": 294
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ep03.xi",
+    "text": "Tim đập thình thịch!? Thuốc tình yêu của hai chị em trong rừng!",
+    "provenance": "canonical system_text chapter title",
+    "source_sha256": "731fcdeac515ad919fe28e1d5ae7d2f5636d6631f8b02457bd8b91cc4ec86428",
+    "candidate_sha256": "9a0c3d724222a76a6a787bd4c9ca71b69d30aeb54cf1e00b17807dde0f333671",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/ev_pic/ev50_2900_c0010.xi",
+    "text": "The Distillery",
+    "provenance": "canonical localized location name",
+    "source_sha256": "f5e21f1db7a899b8b9b18848028b1bb3641746f4518e7f7d97b326f7c1ac3798",
+    "candidate_sha256": "9dadbdf43210cad5c3001050f8d8214432ccd9def7f5afb284e70fa1615d4168",
+    "changed_tiles": 300
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/ev_pic/ev50_3500_c0010.xi",
+    "text": "Lemonade Lagoon",
+    "provenance": "canonical localized location name",
+    "source_sha256": "4d1778a7126d8089128cd2e112b105366756f90ba0cff9f61c51255d60651a41",
+    "candidate_sha256": "8e50bece196200b05042bf3df369e8832250ff90dbf9071c2ee2d58dd89e183a",
+    "changed_tiles": 295
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/ev_pic/ep12.xi",
+    "text": "Vượt giới hạn! Thử thách Dragon Knight!!",
+    "provenance": "DLC title translated consistently with canonical dialogue",
+    "source_sha256": "bb4a9963de3cf84624214e32c6ab6fef8bb60c23458d76e4f90545ad9b833f41",
+    "candidate_sha256": "a8e66a55015f4312082b30de4dc99c88b22ac0d3eee89a8e572f4a6fb04c45a7",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/ev_pic/ev50_2800_c0010.xi",
+    "text": "Shrine of Shishkebob",
+    "provenance": "canonical localized location name",
+    "source_sha256": "0c691f034355c98670d48f996c6a8fa15c2affb308a4750a200a6a64c3d0f093",
+    "candidate_sha256": "d5ea78eeffbcf4c0daa71f47b6992a3d1223ebe7408c9d32baa4c85a930da801",
+    "changed_tiles": 284
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/ev_pic/ep13.xi",
+    "text": "Ma vương hủy diệt! Aldante giáng thế!!",
+    "provenance": "DLC title translated consistently with canonical dialogue",
+    "source_sha256": "6a084a21a74c6e79e4e02b17a7c3050f936ab770aa0102eb7c4b16ef5659b136",
+    "candidate_sha256": "db43b8a4127aa1529b4a025f549aaf5ca698853fa39aeaed40c9b998267782ee",
+    "changed_tiles": 1024
+  },
+  {
+    "kind": "update",
+    "file": "data/menu/ev_pic/ev50_2500_c0010.xi",
+    "text": "Foie Gras Labyrinth",
+    "provenance": "canonical localized location name",
+    "source_sha256": "c7ad67d669f36be6330e2a197b3498c35268e678414fee7f6b3e4cd64f10d8cb",
+    "candidate_sha256": "1df409a2a490b7b5d9ab3c3ad602e4d661cbe9d40081469e23b8d35e632d57e7",
+    "changed_tiles": 293
+  }
+]

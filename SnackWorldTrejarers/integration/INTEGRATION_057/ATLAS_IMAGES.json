@@ -1,0 +1,284 @@
+{
+  "archives": [
+    {
+      "kind": "base",
+      "file": "data/menu/battle_test_d00.xa",
+      "changes": [
+        {
+          "member": "002.xi",
+          "source": "マヨネ",
+          "vi": "Mayonna",
+          "rect": [
+            76,
+            392,
+            128,
+            404
+          ],
+          "size": 8,
+          "confidence": 0.9865
+        },
+        {
+          "member": "002.xi",
+          "source": "フレンチトースター",
+          "vi": "Tutti-Frutti",
+          "rect": [
+            80,
+            454,
+            228,
+            466
+          ],
+          "size": 10,
+          "confidence": 0.9707
+        }
+      ],
+      "source_sha256": "89693d9ba52cab0572b7833bcf2dca1d8f8f62b047bea8fb3c14b6e0d08cf288",
+      "candidate_sha256": "d657feb4c2f71a547d7f15b3488c2e529d19b7c7016df13677551e17dbd61507"
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/result_d00.xa",
+      "changes": [
+        {
+          "member": "001.xi",
+          "source": "Results",
+          "vi": "Kết quả",
+          "rect": [
+            324,
+            108,
+            452,
+            136
+          ],
+          "size": 21,
+          "confidence": 0.9979
+        },
+        {
+          "member": "001.xi",
+          "source": "Reward",
+          "vi": "Phần thưởng",
+          "rect": [
+            160,
+            150,
+            264,
+            174
+          ],
+          "size": 15,
+          "confidence": 0.9956
+        },
+        {
+          "member": "001.xi",
+          "source": "Total",
+          "vi": "Tổng",
+          "rect": [
+            160,
+            202,
+            264,
+            226
+          ],
+          "size": 17,
+          "confidence": 0.9278
+        }
+      ],
+      "source_sha256": "76a6788bec74b245fa3103d4421e83498f77b38021d8cb87260ade8eb42c5d49",
+      "candidate_sha256": "e152b479bb5e2a96cc972637d503d1fd20d9d60d5226643c555722062084a2f0"
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/home_quest_u00.xa",
+      "changes": [
+        {
+          "member": "002.xi",
+          "source": "CLEAR!",
+          "vi": "Hoàn thành!",
+          "rect": [
+            0,
+            56,
+            68,
+            80
+          ],
+          "size": 10,
+          "confidence": 0.9829
+        }
+      ],
+      "source_sha256": "8de21fb2de5c8569a5a217be437502c3c8a1d9f8adb8e6f1a18d0b20355d2981",
+      "candidate_sha256": "7d7697d493baaf2b7137b60664102c8c8cdb368bee55ec789d7f34c64d00d2f2"
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/fp_trade_d00.xa",
+      "changes": [
+        {
+          "member": "000.xi",
+          "source": "トレード!",
+          "vi": "Trao đổi!",
+          "rect": [
+            10,
+            282,
+            130,
+            306
+          ],
+          "size": 21,
+          "confidence": 0.9939
+        },
+        {
+          "member": "000.xi",
+          "source": "トレード!",
+          "vi": "Trao đổi!",
+          "rect": [
+            10,
+            308,
+            130,
+            332
+          ],
+          "size": 21,
+          "confidence": 0.9992
+        }
+      ],
+      "source_sha256": "29493a345fb54a1967dbf7f37cc962eb1c268e60ae9bfcd686d267216d0603d4",
+      "candidate_sha256": "6abd1b608a78f347cbdc1a51ce04914af1cc6f77f74483d079a1d50d4d722b5b"
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/win_talk_select_d00.xa",
+      "changes": [
+        {
+          "member": "003.xi",
+          "source": "Skip",
+          "vi": "Bỏ qua",
+          "rect": [
+            48,
+            56,
+            96,
+            104
+          ],
+          "size": 12,
+          "confidence": 0.9997
+        }
+      ],
+      "source_sha256": "3eb61dde9b581fbc6022c64d3c37ab4e0e2f83832b4952be41b17a9bdb3b2edc",
+      "candidate_sha256": "a0c443f11376a4c2f9b22631c81e0267b653c551188b0e3900e94fba96731434"
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/map_caption/m101i11.xa",
+      "changes": [
+        {
+          "member": "000.xi",
+          "source": "ヒーローマート",
+          "vi": "Hero Mart",
+          "rect": [
+            0,
+            24,
+            140,
+            44
+          ],
+          "size": 18,
+          "confidence": 0.9945
+        }
+      ],
+      "source_sha256": "66c52d6f912c29ced101ebdf7598bf9e7b62ecb168d46e97304ee152225502ae",
+      "candidate_sha256": "f0b71435355c0179fa185bb067b34e90e81d586a244ef18438a9a1f41284c322"
+    },
+    {
+      "kind": "base",
+      "file": "data/menu/battle_telop/tbox_roulette01.xa",
+      "changes": [
+        {
+          "member": "001.xi",
+          "source": "今回のお宝",
+          "vi": "Kho báu lần này",
+          "rect": [
+            304,
+            0,
+            432,
+            48
+          ],
+          "size": 15,
+          "confidence": 0.9823
+        }
+      ],
+      "source_sha256": "e55e37dc6e76938f7515c34dca54cbdaac03ba388a82fcabfc320bf2397c867c",
+      "candidate_sha256": "be47e114231e7c9e9e1cb8535ba105110e7854a191b64fd4b20760a23ca50676"
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/shop_d00.xa",
+      "changes": [
+        {
+          "member": "001.xi",
+          "source": "Buy",
+          "vi": "Mua",
+          "rect": [
+            120,
+            0,
+            184,
+            20
+          ],
+          "size": 18,
+          "confidence": 0.9953
+        }
+      ],
+      "source_sha256": "24ced915b881758e3c7b40793275c6ac6b67f2d8e1109133516b34570a2c89c3",
+      "candidate_sha256": "b9a2eab4c07eb2a3f5d005b79495455ba5844ae3869b90bf8aff39aaef7924d6"
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/home_quest_u00.xa",
+      "changes": [
+        {
+          "member": "002.xi",
+          "source": "CLEAR!",
+          "vi": "Hoàn thành!",
+          "rect": [
+            0,
+            56,
+            68,
+            80
+          ],
+          "size": 10,
+          "confidence": 0.9829
+        }
+      ],
+      "source_sha256": "a95833831df4f8f2db141bb5e03090ad647ff88c96bb3f314230c1f08da2f1b6",
+      "candidate_sha256": "96b1e41b2b1fc4c39c596e140513974c82effdfc20ec44995b7c71ab2b30c266"
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/talk_d00.xa",
+      "changes": [
+        {
+          "member": "004.xi",
+          "source": "Chat",
+          "vi": "Trò chuyện",
+          "rect": [
+            68,
+            202,
+            124,
+            218
+          ],
+          "size": 9,
+          "confidence": 0.9954
+        }
+      ],
+      "source_sha256": "f3e98523b1ab1c1020db62b8ec29ac183fe1b23b3b58232fe2a6187d50226817",
+      "candidate_sha256": "8e415747f44930b4fbdf5ecd5031e772a00dc8c1d3e43b53099d50d5a5fcc743"
+    }
+  ],
+  "rejected": [
+    {
+      "kind": "base",
+      "file": "data/menu/win_talk_select_d00.xa",
+      "member": "003.xi",
+      "source": "START",
+      "vi": "Bắt đầu",
+      "reason": "does not fit at >=8 pixels"
+    },
+    {
+      "kind": "update",
+      "file": "data/menu/battle_u00.xa",
+      "member": "004.xi",
+      "source": "封印",
+      "vi": "Phong ấn",
+      "reason": "does not fit at >=8 pixels"
+    }
+  ]
+}

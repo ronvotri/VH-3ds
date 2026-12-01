@@ -1,0 +1,43 @@
+{
+  "canonical_dataset_unchanged": true,
+  "integrated_records": 32067,
+  "translated_chara_records": 322,
+  "original_approved_fonts": [
+    {
+      "kind": "base",
+      "file": "fnt/ft_nrm.xf",
+      "sha256": "a54c5462741093d5e1cb2db033c0f47a3130d26ca12657db1c491e9f947e1098"
+    },
+    {
+      "kind": "base",
+      "file": "fnt/ft_sml.xf",
+      "sha256": "c495c63fd80bc7cbfc6c4dee26deb1fa3accefc6541c5b7c8afdd15ad2c436a2"
+    },
+    {
+      "kind": "update",
+      "file": "fnt/ft_nrm.xf",
+      "sha256": "f381ddd986bdd3c754c0f732a6a193b243e968b39a7c743ad1ef18d5380b186a"
+    },
+    {
+      "kind": "update",
+      "file": "fnt/ft_sml.xf",
+      "sha256": "899df227f614f9acd67cff9b5b0622ccc41cb677ddc747125d9f3f7145e1461f"
+    }
+  ],
+  "new_image_archive_payloads": 622,
+  "native_formats_checked": {
+    "28": 611,
+    "0": 15
+  },
+  "rgba_writer_one_tile_checks": [
+    0
+  ],
+  "all_image_dimensions_and_format_headers_preserved": true,
+  "unsupported_image_letters": [],
+  "star_symbol_drawn_geometrically": true,
+  "all_arc0_payloads_checked": true,
+  "runtime_verified": false,
+  "full_image_localization_complete": false,
+  "base_changed_payloads": 2060,
+  "update_changed_payloads": 474
+}

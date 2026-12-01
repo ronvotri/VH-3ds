@@ -1,0 +1,614 @@
+[
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2060_002.xi",
+    "labels": [
+      {
+        "rect": [
+          108,
+          54,
+          159,
+          69
+        ],
+        "vi": "Báo hiệu",
+        "raster_size": 10
+      },
+      {
+        "rect": [
+          69,
+          69,
+          160,
+          111
+        ],
+        "vi": "Báo vị trí cho\nngười chơi khác",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          358,
+          54,
+          445,
+          79
+        ],
+        "vi": "Bản đồ quanh đây",
+        "raster_size": 10
+      },
+      {
+        "rect": [
+          358,
+          91,
+          446,
+          109
+        ],
+        "vi": "Giao tiếp",
+        "raster_size": 12
+      },
+      {
+        "rect": [
+          358,
+          114,
+          446,
+          140
+        ],
+        "vi": "Thu/phóng bản đồ",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          358,
+          147,
+          446,
+          172
+        ],
+        "vi": "Tua nhanh hội thoại",
+        "raster_size": 11
+      }
+    ],
+    "source_sha256": "6a9b31927dd0f2937b1de910906f7c03882cf495af16cd490ebca408b3fabc3f",
+    "candidate_sha256": "487dc4c7288c79a086677a0df41856dae7e9908610f76fcd72261ba0fdcb5234",
+    "changed_tiles": 217
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2070_001.xi",
+    "labels": [
+      {
+        "rect": [
+          308,
+          52,
+          410,
+          77
+        ],
+        "vi": "Tấn công",
+        "raster_size": 12
+      },
+      {
+        "rect": [
+          308,
+          81,
+          410,
+          100
+        ],
+        "vi": "Jara Skill",
+        "raster_size": 12
+      },
+      {
+        "rect": [
+          336,
+          116,
+          438,
+          140
+        ],
+        "vi": "Giữ để tích lực",
+        "raster_size": 12
+      },
+      {
+        "rect": [
+          308,
+          153,
+          370,
+          172
+        ],
+        "vi": "Đỡ",
+        "raster_size": 12
+      }
+    ],
+    "source_sha256": "c6c8c8368a7b8d0adad60ff8f2b3dce40d44e289e7170216cf6f5b700cd716a6",
+    "candidate_sha256": "f7cf13e90db30d56369bb80e96d3a80280fd6568d9d38ec05959b9d3948e750c",
+    "changed_tiles": 118
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2060_001.xi",
+    "labels": [
+      {
+        "rect": [
+          95,
+          49,
+          263,
+          76
+        ],
+        "vi": "JP: dùng cho đòn đánh và Jara Skill",
+        "raster_size": 10
+      },
+      {
+        "rect": [
+          95,
+          78,
+          180,
+          105
+        ],
+        "vi": "Thanh kinh nghiệm",
+        "raster_size": 10
+      },
+      {
+        "rect": [
+          146,
+          149,
+          265,
+          170
+        ],
+        "vi": "HP: về 0 sẽ bất tỉnh",
+        "raster_size": 11
+      }
+    ],
+    "source_sha256": "3f3d88f23ba3e81c39a86d06a6137807c39829f9c110b38c05c078116d87c2cd",
+    "candidate_sha256": "f8606cabb2b68d6113e9f9f16096205bc4c653c746b6973d56a16552dd0fc473",
+    "changed_tiles": 154
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2070_002.xi",
+    "labels": [
+      {
+        "rect": [
+          282,
+          53,
+          439,
+          81
+        ],
+        "vi": "Mục tiêu của địch",
+        "raster_size": 13
+      },
+      {
+        "rect": [
+          300,
+          98,
+          349,
+          122
+        ],
+        "vi": "Giữ +",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          375,
+          93,
+          448,
+          126
+        ],
+        "vi": "Đổi mục tiêu",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          300,
+          146,
+          349,
+          169
+        ],
+        "vi": "Giữ +",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          375,
+          140,
+          438,
+          171
+        ],
+        "vi": "Khiêu khích",
+        "raster_size": 11
+      }
+    ],
+    "source_sha256": "6051afae03dec4e1279f2c0dfc529238e8f23cb04d9fdfb71405f1e0f8084790",
+    "candidate_sha256": "d1f10ad7a6472e79932b6f92e9708e559ca9cba3332ce19a0c8943acde5b93b4",
+    "changed_tiles": 146
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2040_001.xi",
+    "labels": [
+      {
+        "rect": [
+          264,
+          155,
+          392,
+          176
+        ],
+        "vi": "Người giao nhiệm vụ phụ",
+        "raster_size": 10
+      }
+    ],
+    "source_sha256": "b99dacc5651882567fe790a8d74528f3f12adf46fc1a479b244b944abd685c25",
+    "candidate_sha256": "6e490f33001be35aac229f628674fdaf69e49142efd8cde37cfe3ea1a88f0a36",
+    "changed_tiles": 48
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_0060_001.xi",
+    "labels": [
+      {
+        "rect": [
+          178,
+          152,
+          304,
+          187
+        ],
+        "vi": "Thiết bị đọc/ghi di động\ncho LEVEL5 TOUCH",
+        "raster_size": 10
+      }
+    ],
+    "source_sha256": "2e11647e27c3dc4e30d495e2a2e450252f72ee7c0f6bd827b6bf65cd2254d940",
+    "candidate_sha256": "073ad4ba8dfd42132a683c049a8f8b306e0c39ae20fe8e0b2eb0178ea3d9be2a",
+    "changed_tiles": 64
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_0070_002.xi",
+    "labels": [
+      {
+        "rect": [
+          178,
+          152,
+          304,
+          187
+        ],
+        "vi": "Thiết bị đọc/ghi di động\ncho LEVEL5 TOUCH",
+        "raster_size": 10
+      },
+      {
+        "rect": [
+          316,
+          47,
+          430,
+          81
+        ],
+        "vi": "Nạp Mana!",
+        "raster_size": 17
+      }
+    ],
+    "source_sha256": "5d726597636362d58e8278f292982ac95516cb77939301849636653af2037c7b",
+    "candidate_sha256": "825deab29cc9e234173b7cee61b1966003d5344b5adee6d2e17878f20d3f7281",
+    "changed_tiles": 154
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_0070_002_n.xi",
+    "labels": [
+      {
+        "rect": [
+          222,
+          46,
+          288,
+          78
+        ],
+        "vi": "Chạm!",
+        "raster_size": 16
+      },
+      {
+        "rect": [
+          327,
+          146,
+          441,
+          180
+        ],
+        "vi": "Nạp Mana!",
+        "raster_size": 17
+      }
+    ],
+    "source_sha256": "158a84db5be2073037ffc5afb003d16f0075e660a6bae65a502d2957237bc875",
+    "candidate_sha256": "7746fb3fceec1bcd0919569ccfe1d4d40c3a6e70397249348674b0407a08ca83",
+    "changed_tiles": 125
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2110_002.xi",
+    "labels": [
+      {
+        "rect": [
+          299,
+          47,
+          445,
+          104
+        ],
+        "vi": "Bất tỉnh trong chơi mạng?\nBạn sẽ hóa thành hồn ma!",
+        "raster_size": 10
+      }
+    ],
+    "source_sha256": "2624fb970c2b5f55fa50f01f7cb5940b42fdb16dfe9bbf43bc6f261dc2176f0e",
+    "candidate_sha256": "c76bcb3b7a72b8b596569991c543c9289585b0050cc1e8e5769475b167efb29d",
+    "changed_tiles": 149
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2100_001.xi",
+    "labels": [
+      {
+        "rect": [
+          102,
+          89,
+          223,
+          113
+        ],
+        "vi": "Cologne: hỗ trợ",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          315,
+          88,
+          450,
+          115
+        ],
+        "vi": "Heal Drink: hồi HP",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          319,
+          161,
+          449,
+          192
+        ],
+        "vi": "Nạp năng lượng để hồi lượt",
+        "raster_size": 10
+      }
+    ],
+    "source_sha256": "04c838e012583fa7a90ee4f86b341cbe3583afab25c358a2aa609e8099d95eb0",
+    "candidate_sha256": "e5ab78a7994a7607a105cfd81ca2d7c7d5d271c2ecec11c2c12a54f14183de86",
+    "changed_tiles": 192
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2110_001.xi",
+    "labels": [
+      {
+        "rect": [
+          96,
+          46,
+          223,
+          99
+        ],
+        "vi": "Nếu bạn bất tỉnh...\nHãy chờ đồng đội cứu!",
+        "raster_size": 12
+      },
+      {
+        "rect": [
+          264,
+          40,
+          455,
+          83
+        ],
+        "vi": "Cứu đồng đội:\nđược tăng sức mạnh!",
+        "raster_size": 12
+      },
+      {
+        "rect": [
+          199,
+          158,
+          240,
+          185
+        ],
+        "vi": "Nhấn\nliên tục",
+        "raster_size": 9
+      },
+      {
+        "rect": [
+          393,
+          158,
+          443,
+          185
+        ],
+        "vi": "Nhấn giữ",
+        "raster_size": 10
+      }
+    ],
+    "source_sha256": "2e495a899fcbb685e9270088629c4d33bd670b8530d3b49f9ddeb6fa0c9f5d26",
+    "candidate_sha256": "69b4d3d0d148a4322c65a41c9d5c5069ac39c0d337b8f457b433d696c7493dfa",
+    "changed_tiles": 333
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2070_003.xi",
+    "labels": [
+      {
+        "rect": [
+          370,
+          56,
+          444,
+          83
+        ],
+        "vi": "Xoay",
+        "raster_size": 12
+      },
+      {
+        "rect": [
+          370,
+          99,
+          445,
+          125
+        ],
+        "vi": "Đặt lại góc nhìn",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          370,
+          143,
+          445,
+          169
+        ],
+        "vi": "Đổi mức phóng",
+        "raster_size": 11
+      }
+    ],
+    "source_sha256": "29c1397cd7755abeca65f83197b1edf3c986153c2753aeff4faaebdf93fd1fc7",
+    "candidate_sha256": "fdc4b330db785f7e9ef700b56bff3e09caee77d31c72d1b4575bae55395fb271",
+    "changed_tiles": 83
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2060_003.xi",
+    "labels": [
+      {
+        "rect": [
+          82,
+          85,
+          192,
+          113
+        ],
+        "vi": "Mục tiêu nhiệm vụ",
+        "raster_size": 12
+      }
+    ],
+    "source_sha256": "0e47c15552f5b38d15f48fe42c16ad502960686d2282a7a56e89315b927879f9",
+    "candidate_sha256": "d407650f001461f78a143b9e72e9f24f125731ca36c38ebb0b4136e251db07d0",
+    "changed_tiles": 33
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_0060_001_n.xi",
+    "labels": [
+      {
+        "rect": [
+          223,
+          46,
+          290,
+          78
+        ],
+        "vi": "Chạm!",
+        "raster_size": 16
+      }
+    ],
+    "source_sha256": "722a01cf2d4563230194d69dcbc5f81f837213c023485b28c00b6f69aa54ea57",
+    "candidate_sha256": "1002f0e923d40ebe607ad999563809611f16be18806385646bc0336b915fa8e6",
+    "changed_tiles": 50
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2150_001.xi",
+    "labels": [
+      {
+        "rect": [
+          176,
+          167,
+          316,
+          184
+        ],
+        "vi": "Khi lấy nét chuẩn, nhấn",
+        "raster_size": 10
+      }
+    ],
+    "source_sha256": "bf74d5209d35755757a73ce08b049b699a8192583813b38a7323af63c4789ba7",
+    "candidate_sha256": "a1e15cd3e176d297ac87e3a73bca76c4506e24f8a6d95a2687b3f06375e33630",
+    "changed_tiles": 39
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2090_001.xi",
+    "labels": [
+      {
+        "rect": [
+          332,
+          53,
+          416,
+          75
+        ],
+        "vi": "Jara Break",
+        "raster_size": 12
+      }
+    ],
+    "source_sha256": "b99788da421a91fb68a701c7c679dbdd2be2ef5a461d6a8f22f7bae5d1bda2c9",
+    "candidate_sha256": "345ea22326d53a0052cd862bc6d8abffb2f0b25df9be7875d81b13b2004bdf73",
+    "changed_tiles": 22
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2150_002.xi",
+    "labels": [
+      {
+        "rect": [
+          340,
+          48,
+          442,
+          75
+        ],
+        "vi": "Có cơ hội chụp",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          340,
+          77,
+          442,
+          96
+        ],
+        "vi": "Quái vật thường",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          340,
+          98,
+          442,
+          131
+        ],
+        "vi": "Quái vật không thể chụp",
+        "raster_size": 11
+      }
+    ],
+    "source_sha256": "5fe5d08ce8ad4ebde8fbd842a978b20fafe5bed2fc3929d613e6f7ab240af3d5",
+    "candidate_sha256": "105a83f89aa397d40710e4071a0421d64573a53025d2a7037876fca85533fd41",
+    "changed_tiles": 131
+  },
+  {
+    "kind": "base",
+    "file": "data/menu/help/hlp_2160_002.xi",
+    "labels": [
+      {
+        "rect": [
+          74,
+          47,
+          257,
+          77
+        ],
+        "vi": "Thanh Snack: thời gian triệu hồi",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          151,
+          113,
+          239,
+          134
+        ],
+        "vi": "HP của Snack",
+        "raster_size": 11
+      },
+      {
+        "rect": [
+          348,
+          48,
+          444,
+          73
+        ],
+        "vi": "Special Skill",
+        "raster_size": 12
+      }
+    ],
+    "source_sha256": "2bcafce6a77c639a02ea184e3870fae8f6732e44c06fc88b1d091330701202b1",
+    "candidate_sha256": "b5444ebeafca409e1e7075a08744978a6b8ae12629b6996e85c9195ae24d334a",
+    "changed_tiles": 164
+  }
+]

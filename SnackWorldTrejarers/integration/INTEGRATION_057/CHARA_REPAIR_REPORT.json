@@ -1,0 +1,32 @@
+{
+  "source_sha256": "f420ad7663093898530e08d88c2db66d01c7220f73cc065a29809beaa59085e1",
+  "repaired_sha256": "cf30862adc63f419f366cead192148cd74686b4698ed15619432ef0d184dea2b",
+  "candidate_sha256": "9c81c4f538d75ecc07b3c49d4004b772b1f9cf3dd27857ddafa6edcaf59e27ac",
+  "rows": 322,
+  "changed": 21,
+  "header_count_corrected_from": 323,
+  "header_count_corrected_to": 322,
+  "optional_fields_replaced_with_valid_null": [
+    21740,
+    21812,
+    21884,
+    21956,
+    22028,
+    22100,
+    22172
+  ],
+  "evidence": [
+    {
+      "source_kind": "base",
+      "valid_null_optional_fields": 292
+    },
+    {
+      "source_kind": "update",
+      "valid_null_optional_fields": 324
+    }
+  ],
+  "pool_and_key_preserved_during_source_repair": true,
+  "missing_optional_text_not_reconstructed": true,
+  "all_final_pointers_valid": true,
+  "runtime_verified": false
+}
