@@ -1,0 +1,9 @@
+[
+  {
+    "source_kind": "update",
+    "file": "data/txt/ja/gamedata/chara/chara_text.cfg.bin",
+    "rows": 322,
+    "status": "blocked",
+    "reason": "physical string count mismatch"
+  }
+]

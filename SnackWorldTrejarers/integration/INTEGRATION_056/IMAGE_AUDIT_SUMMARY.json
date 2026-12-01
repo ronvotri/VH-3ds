@@ -1,0 +1,51 @@
+{
+  "all_source_image_references": 3360,
+  "all_unique_source_images": 3025,
+  "original_unique_images_OCR_scanned": 3023,
+  "effective_v32_image_references": 3195,
+  "effective_unique_after_patch": 2959,
+  "patched_UI_image_references": 290,
+  "images_with_possible_remaining_text": 429,
+  "remaining_groups": {
+    "help": 66,
+    "icon_snack": 13,
+    "img_fp_banner": 7,
+    "mini_name": 51,
+    "m101i13": 1,
+    "telop_nfc": 1,
+    "m124d02": 1,
+    "nested_menu_atlas": 145,
+    "telop_skill": 55,
+    "icon_item": 23,
+    "telop_result": 3,
+    "img_photo": 16,
+    "ev_pic": 21,
+    "img": 12,
+    "m122d01": 1,
+    "battle_telop": 10,
+    "m135d02": 1,
+    "telop_plus_ultra": 2
+  },
+  "tiny_effect_masks_not_OCR_scanned": [
+    {
+      "source_kind": "base",
+      "file": "data/menu/fp_help_u00.xa",
+      "member": "001.xi",
+      "sha256": "ecffc81ef76109de46b6d9d2e0e0d6442184a17347862d53b2ff0bc63f966d85",
+      "bytes": 120,
+      "reason": "32px effect/mask inspected separately; normal decoder unsupported"
+    },
+    {
+      "source_kind": "update",
+      "file": "data/menu/talk_d00.xa",
+      "member": "000.xi",
+      "sha256": "97ea7fb13d8e7ef42a7aa2b0d31a1192a35b2aeb578380808f6befd0e2c1c011",
+      "bytes": 476,
+      "reason": "32px effect/mask inspected separately; normal decoder unsupported"
+    }
+  ],
+  "OCR_is_not_translation_or_visual_completion_proof": true,
+  "manual_image_archives": 13,
+  "extra_image_archives": 51,
+  "extra_labels": 251
+}

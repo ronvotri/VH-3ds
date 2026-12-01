@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "base",
+    "font": "ft_nrm",
+    "all_dataset_characters_mapped": true,
+    "all_approved_glyph_mappings_preserved": true
+  },
+  {
+    "kind": "base",
+    "font": "ft_sml",
+    "all_dataset_characters_mapped": true,
+    "all_approved_glyph_mappings_preserved": true
+  },
+  {
+    "kind": "update",
+    "font": "ft_nrm",
+    "all_dataset_characters_mapped": true,
+    "all_approved_glyph_mappings_preserved": true
+  },
+  {
+    "kind": "update",
+    "font": "ft_sml",
+    "all_dataset_characters_mapped": true,
+    "all_approved_glyph_mappings_preserved": true
+  }
+]

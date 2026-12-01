@@ -1,0 +1,170 @@
+[
+  {
+    "id": "base::data/txt/ja/gamedata/menu/config_menu_text.cfg.bin@pool00000013",
+    "source": "Chat",
+    "old_vi": "Chat",
+    "vi": "Trò chuyện",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "base::data/txt/ja/gamedata/menu/config_menu_text.cfg.bin@pool0000003a",
+    "source": "Camera",
+    "old_vi": "Camera",
+    "vi": "Góc nhìn",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002490",
+    "source": "Elegant",
+    "old_vi": "Elegant",
+    "vi": "Thanh lịch",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002498",
+    "source": "Casual",
+    "old_vi": "Casual",
+    "vi": "Đời thường",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool0000249f",
+    "source": "Cool",
+    "old_vi": "Cool",
+    "vi": "Cá tính",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024a4",
+    "source": "Sporty",
+    "old_vi": "Sporty",
+    "vi": "Thể thao",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024ab",
+    "source": "Smart",
+    "old_vi": "Smart",
+    "vi": "Lịch lãm",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024b1",
+    "source": "Natural",
+    "old_vi": "Natural",
+    "vi": "Tự nhiên",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024b9",
+    "source": "Formal",
+    "old_vi": "Formal",
+    "vi": "Trang trọng",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024c0",
+    "source": "Futuristic",
+    "old_vi": "Futuristic",
+    "vi": "Tương lai",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024cb",
+    "source": "Pop",
+    "old_vi": "Pop",
+    "vi": "Sôi động",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024cf",
+    "source": "Work",
+    "old_vi": "Work",
+    "vi": "Lao động",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a4e",
+    "source": "Poison",
+    "old_vi": "Poison",
+    "vi": "Nhiễm độc",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a55",
+    "source": "Dizzy",
+    "old_vi": "Dizzy",
+    "vi": "Choáng váng",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a5b",
+    "source": "Paralysis",
+    "old_vi": "Paralysis",
+    "vi": "Tê liệt",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a65",
+    "source": "Sleep",
+    "old_vi": "Sleep",
+    "vi": "Ngủ",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a6b",
+    "source": "Petrified",
+    "old_vi": "Petrified",
+    "vi": "Hóa đá",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a75",
+    "source": "Blinded",
+    "old_vi": "Blinded",
+    "vi": "Mù",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a7d",
+    "source": "Chaos",
+    "old_vi": "Chaos",
+    "vi": "Hỗn loạn",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a83",
+    "source": "Farts",
+    "old_vi": "Farts",
+    "vi": "Xì hơi",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a89",
+    "source": "Spirited ♪",
+    "old_vi": "Spirited ♪",
+    "vi": "Hứng khởi ♪",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a96",
+    "source": "Slimey",
+    "old_vi": "Slimey",
+    "vi": "Nhớt nháp",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a9d",
+    "source": "Germs",
+    "old_vi": "Germs",
+    "vi": "Vi khuẩn",
+    "reason": "verified untranslated generic UI label"
+  },
+  {
+    "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002aa3",
+    "source": "Masochistic",
+    "old_vi": "Masochistic",
+    "vi": "Khổ dâm",
+    "reason": "verified untranslated generic UI label"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "dataset_sha256": "59890d439ac893cd9de370e5e9c4fa38dabe2367f60c9cf74beaa2a30e71dab8",
+  "records": 32067,
+  "files": 1868,
+  "counts": {
+    "verified": 1867,
+    "blocked": 1
+  },
+  "changed": 28225,
+  "font": "Approved Be Vietnam Pro glyphs retained exactly; missing punctuation and symbols appended only",
+  "runtime_verified": false,
+  "ui_manual_archives": 13,
+  "ui_extra_archives": 51,
+  "ui_extra_labels": 251
+}
