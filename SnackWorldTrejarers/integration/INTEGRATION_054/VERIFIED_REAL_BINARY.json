@@ -1,0 +1,225 @@
+{
+  "starting_commit": "b62cf8224ab8eeab14a1aad3024b410dac7b88d5",
+  "translation_records": 32067,
+  "translation_sha256": "59890d439ac893cd9de370e5e9c4fa38dabe2367f60c9cf74beaa2a30e71dab8",
+  "source_files": [
+    {
+      "kind": "update",
+      "title_id": "0004000E001C1800",
+      "tmd_version": 5264,
+      "cia_sha256": "74be1e9caf878af2e8a473132f8d3229bbf307e9d80fbaab275e1306f153f0aa",
+      "archive_sha256": "720137ebf41877c711ac8f0c4f6c64264518cedd1892b278dbae73f9c5c752e4",
+      "archive_bytes": 141101840,
+      "cfg_and_font_files_extracted": 418
+    },
+    {
+      "kind": "base",
+      "title_id": "00040000001C1800",
+      "tmd_version": 0,
+      "cia_sha256": "253ac9078b5a2de0ecd5f2db0d50c9e108d646a75cacee3a34aac7c6a34540b0",
+      "archive_sha256": "95e636648936358ee4d4e5dd8943150ab12d2622b12d3c3718ff4ae08baf337a",
+      "archive_bytes": 338497540,
+      "cfg_and_font_files_extracted": 1491
+    }
+  ],
+  "cfg_source_exact_matches": 1868,
+  "pilot_files_verified": 7,
+  "pilot_records": 123,
+  "pilot_changed_records": 108,
+  "pilot": {
+    "all_pilot_passed": true,
+    "candidates_written": true,
+    "counts": {
+      "candidate_verified_static": 7
+    },
+    "runtime_verified": false,
+    "files": [
+      {
+        "source_kind": "base",
+        "file": "data/txt/ja/gamedata/ev/ev01_0010_ja.cfg.bin",
+        "status": "candidate_verified_static",
+        "rows": 5,
+        "changed": 5,
+        "typed_refs": 5,
+        "known_refs": 5,
+        "no_change_byte_identical": true,
+        "source_sha256": "8844548197a98fcf866e6c48ee01a6db9517d62221433bde2089d612551748cb",
+        "candidate_sha256": "af22c634e64cde404e4502e8d4a191aaf87e4f71b7ca88116fc050383f4415f0",
+        "source_bytes": 400,
+        "candidate_bytes": 400,
+        "runtime_verified": false
+      },
+      {
+        "source_kind": "base",
+        "file": "data/txt/ja/gamedata/ev/ev90_4050_ja.cfg.bin",
+        "status": "candidate_verified_static",
+        "rows": 2,
+        "changed": 0,
+        "typed_refs": 2,
+        "known_refs": 2,
+        "no_change_byte_identical": true,
+        "source_sha256": "5f5358e4dac38c78501a95fe299f53a107a65ca6caec1f94ad421859d000bc0d",
+        "candidate_sha256": "5f5358e4dac38c78501a95fe299f53a107a65ca6caec1f94ad421859d000bc0d",
+        "source_bytes": 288,
+        "candidate_bytes": 288,
+        "runtime_verified": false
+      },
+      {
+        "source_kind": "base",
+        "file": "data/txt/ja/gamedata/ev/ev01_0900_ja.cfg.bin",
+        "status": "candidate_verified_static",
+        "rows": 8,
+        "changed": 8,
+        "typed_refs": 8,
+        "known_refs": 8,
+        "no_change_byte_identical": true,
+        "source_sha256": "b8e7d3d025a823c6defeec4d7e1f8f302b95f2a6dab19936b20ea94d79f82ffc",
+        "candidate_sha256": "5a988eba1f987eaab7405467b25109b4e3241cd70e968267175356e4f5271578",
+        "source_bytes": 768,
+        "candidate_bytes": 832,
+        "runtime_verified": false
+      },
+      {
+        "source_kind": "base",
+        "file": "data/txt/ja/gamedata/menu/trade_menu_text.cfg.bin",
+        "status": "candidate_verified_static",
+        "rows": 18,
+        "changed": 16,
+        "typed_refs": 18,
+        "known_refs": 18,
+        "no_change_byte_identical": true,
+        "source_sha256": "4e5cfdb4903210baff0c57863d234cdce74d71a1b8457efb8f55596c1a9571f8",
+        "candidate_sha256": "d8b745d15230a015d52f302fcfd8d072b00f920e3811879529eb1233c3c3d984",
+        "source_bytes": 1264,
+        "candidate_bytes": 1312,
+        "runtime_verified": false
+      },
+      {
+        "source_kind": "base",
+        "file": "data/txt/ja/gamedata/menu/config_menu_text.cfg.bin",
+        "status": "candidate_verified_static",
+        "rows": 34,
+        "changed": 32,
+        "typed_refs": 37,
+        "known_refs": 37,
+        "no_change_byte_identical": true,
+        "source_sha256": "05145b7d809ff0b9597bf5290ffe54bde3a114344f28fdf319954c77b19e74b5",
+        "candidate_sha256": "66c2896b328ade986d367ff406d49d173fbac0abff3834affddefbeef6a18eeb",
+        "source_bytes": 1744,
+        "candidate_bytes": 1952,
+        "runtime_verified": false
+      },
+      {
+        "source_kind": "base",
+        "file": "data/txt/ja/gamedata/menu/quest_result_text.cfg.bin",
+        "status": "candidate_verified_static",
+        "rows": 26,
+        "changed": 22,
+        "typed_refs": 26,
+        "known_refs": 26,
+        "no_change_byte_identical": true,
+        "source_sha256": "84c0273e19f96151eeb405bc3fcb7d975b5374eb51f62daf4d5dd56e3bb3dd87",
+        "candidate_sha256": "533649a0f88cc24f564aec9748728008b3d3ca1d1aa7cee0a7cbbb0dc0ea97bd",
+        "source_bytes": 2192,
+        "candidate_bytes": 1696,
+        "runtime_verified": false
+      },
+      {
+        "source_kind": "update",
+        "file": "data/txt/ja/gamedata/menu/quest_result_text.cfg.bin",
+        "status": "candidate_verified_static",
+        "rows": 30,
+        "changed": 25,
+        "typed_refs": 30,
+        "known_refs": 30,
+        "no_change_byte_identical": true,
+        "source_sha256": "fcda7b812645261b5024d1955677141372d880368350435147ecb9a1f9ab16fd",
+        "candidate_sha256": "76bf516f6f004203789d018fac0b76f7095876c033b0455f8aeb9011d825c443",
+        "source_bytes": 2112,
+        "candidate_bytes": 1792,
+        "runtime_verified": false
+      }
+    ]
+  },
+  "full_cfg_roundtrip_counts": {
+    "byte_identical_roundtrip": 1867,
+    "blocked": 1
+  },
+  "new_typed_reference_ids_resolved": 3419,
+  "full_cfg_blocked": [
+    {
+      "source_kind": "update",
+      "file": "data/txt/ja/gamedata/chara/chara_text.cfg.bin",
+      "status": "blocked",
+      "reason": "ValueError('pointer to non-string boundary')"
+    }
+  ],
+  "blocked_source_analysis": {
+    "file": "update/data/txt/ja/gamedata/chara/chara_text.cfg.bin",
+    "sha256": "f420ad7663093898530e08d88c2db66d01c7220f73cc065a29809beaa59085e1",
+    "declared_strings": 323,
+    "physical_pool_strings": 322,
+    "pool_bytes": 3803,
+    "out_of_pool_pointer": 6487,
+    "pointer_fields": [
+      21740,
+      21812,
+      21884,
+      21956,
+      22028,
+      22100,
+      22172
+    ],
+    "action": "retain strict rejection; original remains unchanged"
+  },
+  "font_candidates": [
+    {
+      "source_kind": "base",
+      "font": "ft_nrm.xf",
+      "source_sha256": "c0b03f5605584db01076fa1f59c238d98d5144bfa97ba9c1b57057ca009f987a",
+      "candidate_sha256": "7d9be61b4950f52b6623d129482939d31dabf68750f12124d4553440b821c9a2",
+      "added_primary_codepoints": 107,
+      "original_maps_metrics_pixels_preserved": true,
+      "pilot_primary_glyphs_missing": 0,
+      "secondary_ruby_mapping_preserved": true
+    },
+    {
+      "source_kind": "base",
+      "font": "ft_sml.xf",
+      "source_sha256": "23a86e35347b9e89bcccf7eff6aed0af40b5bf53f90cda52889d1c5f9c1f8120",
+      "candidate_sha256": "323a7e45255c78e17d0588d9df4ab9a619dc8dea9f471043754987812bce161b",
+      "added_primary_codepoints": 107,
+      "original_maps_metrics_pixels_preserved": true,
+      "pilot_primary_glyphs_missing": 0,
+      "secondary_ruby_mapping_preserved": true
+    },
+    {
+      "source_kind": "update",
+      "font": "ft_nrm.xf",
+      "source_sha256": "66e4fd5522a19059a1de6a7c78d12851f4d2797b3e69817ba05f57b2f1d05721",
+      "candidate_sha256": "501f2e5213910195fc753b9f239d27809e05422f5c5ca6e5924ae47b587556b5",
+      "added_primary_codepoints": 107,
+      "original_maps_metrics_pixels_preserved": true,
+      "pilot_primary_glyphs_missing": 0,
+      "secondary_ruby_mapping_preserved": true
+    },
+    {
+      "source_kind": "update",
+      "font": "ft_sml.xf",
+      "source_sha256": "9dedf330b9c120f748c1d7f725af971f55dc75c9f361a3a9753d145867ca709b",
+      "candidate_sha256": "3e44bae448598d00e8ef07902eafa99c11f1b9294cc52b42eac1d2e5c7cabf06",
+      "added_primary_codepoints": 107,
+      "original_maps_metrics_pixels_preserved": true,
+      "pilot_primary_glyphs_missing": 0,
+      "secondary_ruby_mapping_preserved": true
+    }
+  ],
+  "synthetic_regression_tests_passed": 32,
+  "arc0_repacked": false,
+  "luma_patch_created": false,
+  "title_credit_embedded_in_game": false,
+  "japanese_images_localized": false,
+  "emulator_tested": false,
+  "hardware_tested": false,
+  "missing_polish_028": true
+}
