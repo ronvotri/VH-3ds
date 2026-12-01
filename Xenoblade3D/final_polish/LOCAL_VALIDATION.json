@@ -1,0 +1,36 @@
+{
+  "base_commit": "0ba1ff924b06ca16c7d6b51aebb7f3e6039dc685",
+  "source_checksums_verified": 519,
+  "locked_preserved": 9506,
+  "validated_original_batches": 486,
+  "missing_original_batches": [
+    "0001",
+    "0002",
+    "0003",
+    "0004",
+    "0005",
+    "0006",
+    "0007",
+    "0008",
+    "0009",
+    "0010"
+  ],
+  "source_key_count": 36876,
+  "available_text_count": 36120,
+  "applied_overlay_count": 94,
+  "source_validated_pending_base_overlay_count": 1,
+  "original_status": {
+    "EDITED": 20928,
+    "KEEP": 5685,
+    "NEEDS_CONTEXT": 1
+  },
+  "effective_unlocked_status": {
+    "EDITED": 20975,
+    "KEEP": 5638,
+    "NEEDS_CONTEXT": 1
+  },
+  "font_fit_verified": false,
+  "runtime_verified": false,
+  "image_verified": false,
+  "patch_ready": false
+}

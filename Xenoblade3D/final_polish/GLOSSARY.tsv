@@ -1,0 +1,32 @@
+English	Vietnamese	Scope / exception
+Art	Art	Loại kỹ năng chiến đấu; tên Art giữ tiếng Anh; art đời thường dịch theo ngữ cảnh
+Talent Art	Đặc Kỹ	Phân biệt ordinary Art; dựa trên thoại khóa 0101c2pm:118
+Break	Phá Thế	Trạng thái chiến đấu; không đổi nghĩa break đời thường
+Topple	Đánh Ngã	Trạng thái; caption locked còn Topple, chờ duyệt riêng
+Daze	Choáng	Phân biệt Paralysis/Tê Liệt
+Tension	Khí Thế	Chỉ khi cơ chế chiến đấu; tension đời thường là căng thẳng/bất hòa
+Spike	Phản Kích	Hiệu ứng chiến đấu, không đổi gai vật lý; locked Rage còn Gai
+Chain Attack	Chuỗi Tấn Công	Nhãn UI; trong câu viết thường tùy ngữ pháp
+Party Gauge	Thanh Tổ Đội	Phân biệt nạp thêm và tăng giới hạn
+Affinity	độ tương hợp	Cơ chế; thân thiết khi nói đời thường; compound có nhãn riêng
+Affinity Coin	Xu Tương Hợp	Tên cơ chế
+Burst Affinity	Bùng Nổ Liên Kết	Tên cơ chế, không đổi thành độ tương hợp thông thường
+Battle Start Affinity	Liên Kết Đầu Trận	Tên cơ chế
+Skill Link	Liên Kết Kỹ Năng	Tên cơ chế
+Skill Tree	Nhánh Kỹ Năng	Tên cơ chế
+Collectopaedia	Sổ Sưu Tập	Theo MNU_col6; thống nhất hội thoại
+Pollen Works	Xưởng Ngọc	Theo BDAT nhiệm vụ
+Ether Planter	bồn thu ether	Thiết bị thu ether; không phải bồn trồng cây
+Ether Mine	Mỏ Ether	Nhãn địa danh, đối chiếu local
+High Entia Tomb	Lăng Mộ High Entia	Theo MNU_scenario, quest
+Fallen Arm	Tay Rời	Nhãn địa danh, đối chiếu map local
+Frontier Village	Làng Frontier	Theo quy ước dự án
+Eryth Sea	Biển Eryth	Theo quy ước dự án
+Prison Island	Đảo Cầm Tù	Theo quy ước dự án
+Sororal Statues	Tượng Sororal	Tạm giữ, chờ nhãn bản đồ local
+Hovering Reef	San Hô Cạn	Tạm giữ, chờ nhãn bản đồ local
+Watchpoint Junction	Ngã Ba Watchpoint	Tạm giữ, chờ nhãn bản đồ local
+Central Factory	Nhà Máy Trung Tâm	Theo quy ước hiện hành
+Colony 6	Thuộc Địa 6	Không đổi chữ số
+aggro	aggro	Cơ chế chiến đấu
+Dregs	NEEDS_CONTEXT	BTL_skilllist:98:rvs_caption; chưa xác định vai trò hiển thị
