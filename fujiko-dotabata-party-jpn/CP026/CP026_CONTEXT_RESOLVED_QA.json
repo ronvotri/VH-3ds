@@ -1,0 +1,48 @@
+[
+  {
+    "id": "FFF-IMG-0803",
+    "method": "context-resolved-UV-prompt",
+    "vi": "Chọn người chơi để xem đồng đội.",
+    "original_png_sha256": "181e3c759f1d11e1d22dc3f4c7ab509065072573b646068f03201824bba76dee",
+    "edited_png_sha256": "561844c29d17ddeaeedfcb8c7cb1f754a06e112670ccfd60c73c0d0aa1642939",
+    "size": [
+      128,
+      128
+    ],
+    "runtime_verified": false,
+    "full_source_recovered": "なかまを見たいプレイヤーを選んでください",
+    "context": "OtherMenu_00 textL/text_00/textR",
+    "physical_texture_windows": [
+      [
+        0,
+        0,
+        128,
+        32
+      ],
+      [
+        0,
+        32,
+        128,
+        64
+      ],
+      [
+        0,
+        64,
+        128,
+        96
+      ]
+    ],
+    "layout_and_animation_unchanged": true,
+    "font_pixels": 22,
+    "lines": [
+      "Chọn người chơi để xem đồng đội."
+    ],
+    "format": 3,
+    "changed_units": 12218,
+    "changed_compressed_blocks": 0,
+    "dimensions_format_footer_unchanged": true,
+    "source_sha256": "6d8d9b648b0dfe9dd610442bbc78a458071bebbe3034597dca8fd96d3f411cd2",
+    "result_sha256": "345d2704f0e8288ef264a525a934e9d494b3b20f0cd11f457bd56efd1cf49104",
+    "readback_png_sha256": "561844c29d17ddeaeedfcb8c7cb1f754a06e112670ccfd60c73c0d0aa1642939"
+  }
+]

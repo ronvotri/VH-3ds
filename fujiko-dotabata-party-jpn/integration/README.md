@@ -1,3 +1,9 @@
+# Tích hợp hiện tại: CP026
+
+Xem [CP026/README.md](../CP026/README.md) để biết tiến độ hiện tại.
+Build mới: `python integration/build_cp026.py --project "DU_AN_GOC" --out "THU_MUC_MOI"`.
+Các mục CP025 dưới đây được giữ làm lịch sử kỹ thuật, không phải số liệu hiện tại.
+
 # CP025 — tích hợp kỹ thuật từ dữ liệu CP024
 
 **Chưa phải bản Việt hóa hoàn chỉnh hoặc bản đã test game.**

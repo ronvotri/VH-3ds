@@ -2,3 +2,4 @@ Pillow>=10
 numpy>=1.26
 fonttools>=4.0
 texture2ddecoder>=1.0
+etcpak

@@ -1,0 +1,19 @@
+{
+  "source": "https://github.com/google/fonts/tree/main/ofl/notosans",
+  "source_sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+  "instance_axes": {
+    "wght": 600,
+    "wdth": 75
+  },
+  "instance_sha256": "c1205d013e48f0f227d6d03a63fcd539e0d395debab35be99eaa02b2b64ec420",
+  "license": "SIL OFL 1.1",
+  "usage": "Small image captions only; no change to three embedded CP025 game fonts",
+  "additional_instance": {
+    "file": "NotoSansExtraCondensed-SemiBold.ttf",
+    "axes": {
+      "wght": 600,
+      "wdth": 62.5
+    },
+    "sha256": "f85b41f58c9727657c3a40326cbe2394f2c90035fc9ed0b24e9c30e9a7621e9b"
+  }
+}

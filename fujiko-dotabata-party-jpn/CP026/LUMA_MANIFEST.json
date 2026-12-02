@@ -1,0 +1,3832 @@
+[
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/DiceAppearance_00.nwptl",
+    "bytes": 35584,
+    "sha256": "8e70e519cec6dd8b061a9d5622d9c7c16c80994433330c7756f4a918a7398cb5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/gionCrossing_00.nwptl",
+    "bytes": 14720,
+    "sha256": "ec17a3e658fc0de5327933a64fd1e6f5afc0839efa258e4326838bf8bd01d91c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/gionCrossing_01.nwptl",
+    "bytes": 14720,
+    "sha256": "8663d5208583a614d943ab17db8f437c9fa729e405407e217fb9ae4a3d5d3776"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/gionGakkuri_00.nwptl",
+    "bytes": 23808,
+    "sha256": "a795a683b7fa7ab11f3cfc13c953db3603a32e5126470a928a219e2f21b4674c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/gionGet_00.nwptl",
+    "bytes": 22656,
+    "sha256": "af1d865a794aa146b92186f864d641cb1de0128838c38eb8a1a20a49cb9ab9ab"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/gionMove_00.nwptl",
+    "bytes": 26240,
+    "sha256": "0b7a0d65762952e28d9a99cdada33e8caa530d472e4281bce284fb94490068ea"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/gionPage_00.nwptl",
+    "bytes": 22912,
+    "sha256": "232eb936c6d4ae7e5a346ab0cbfc5ade3e3c4dcfaeb5ecca66fd40de02b0893b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/gionPass_00.nwptl",
+    "bytes": 21504,
+    "sha256": "7214ebfd13a2daae60b861abdde1af15e2b57cf10386f7ce5597fc19e1aae83c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/gionWappen_00.nwptl",
+    "bytes": 28672,
+    "sha256": "506b7a3e3c054d2cc9d9bdbeb5e40baf4b719e2b56d0ed31aac7258279c71d21"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/gionWappen_01.nwptl",
+    "bytes": 26624,
+    "sha256": "2f0e1e854dc9b609fe5119129e9c7914f501f2091b1b7ba974ff3ffd8332e60a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/ItemPurchase_00.nwptl",
+    "bytes": 41344,
+    "sha256": "fee922365102ac48a5b247119c1b9463b50d9e1c8c0fc3fecc293fe0e36d8635"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/MistMove_00.nwptl",
+    "bytes": 14720,
+    "sha256": "b1e972f8b3a1b7733621b3c0368e327d4c3eff5b7247d437c8b248d19555b7c4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/RobotBuilding_00.nwptl",
+    "bytes": 184704,
+    "sha256": "b348ffd62820136219278032ab921e27e93eeb24531e152d40d357fe58c686bc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/effect/VehicleRemodeling_00.nwptl",
+    "bytes": 102784,
+    "sha256": "a02e5dc06f6a79a3055560eb9b08fcb147c9767a3cf5cb242b284eb89f253384"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/ActionSelect_00.nwlyt",
+    "bytes": 202280,
+    "sha256": "f08e27aacd20fe0ed3145470ad741325217f389e1e1ccfef17949ec2bbce71ba"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/ComboComp_00.nwlyt",
+    "bytes": 340008,
+    "sha256": "49a8f4eabd6227fbe30b50e335ba81cf5d549e314a04f4ee9bea1fca4f8db356"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/CountIcon_00.nwlyt",
+    "bytes": 41128,
+    "sha256": "2816f8774adc8e2c677cff5f01a5306f81d33bdfdc68ef45cb6fcd64b7009c2c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/CountStep_00.nwlyt",
+    "bytes": 34344,
+    "sha256": "fb94aa188e7c981fcb779025e2e7377258db78ff938500033320d0d5fa69086e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/DiceAdd_00.nwlyt",
+    "bytes": 64936,
+    "sha256": "8c9455bc40d0d784489ff951703d80f0e7c6d079c9ffb44812bfbd3a78cb8c23"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/EventCaption_00.nwlyt",
+    "bytes": 102824,
+    "sha256": "3abf02fa6d082e1205b335c8c9b3fff1e19a4d8795f1fa38e947d68cafa777cc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_001.nwlyt",
+    "bytes": 253736,
+    "sha256": "a0dc6f7db6bd68a856c180b94ac6ab45ebdd9aff72dfd6120ba23e3ffd35e58a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_002.nwlyt",
+    "bytes": 176680,
+    "sha256": "7d9b642d0e113a0632ca3d8eaae84803e33264803c9082f3032508d40164449f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_003.nwlyt",
+    "bytes": 634536,
+    "sha256": "5a9a2a679d90df6e0684215997add3ba055d9cf419c3d158d49d84c56ef52997"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_004.nwlyt",
+    "bytes": 821160,
+    "sha256": "64d439160e31ae38b2ebd746c4a0bdde3472fc95d1ea3cc8c3f666c7fee67b89"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_005.nwlyt",
+    "bytes": 298920,
+    "sha256": "93928b7196c8bad1be236308ab3a06e5a28bb9db9acc239c37f25edbfd8e89ab"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_006.nwlyt",
+    "bytes": 835752,
+    "sha256": "24544f7901b6ec254fccd8e5c4e7950b5952fe5d4ed83e998c10369c68b336c6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_008.nwlyt",
+    "bytes": 177832,
+    "sha256": "2fd76b2abaadec762a7bce31d272a09ee251766bbc9f810cb79c3849ea708132"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_009.nwlyt",
+    "bytes": 595240,
+    "sha256": "ce6789236ab5563938bef93d483606c68d405c973d7aeb02392a8f4fc22d4ce7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_011.nwlyt",
+    "bytes": 208424,
+    "sha256": "2a84cc3cdcfc369401702270999716abdbdc09c8cdd9a506e8e8d299f5c2b3c5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_013.nwlyt",
+    "bytes": 234024,
+    "sha256": "be079a8467c82ea26606a2dfed1d5186a6dc96e1936483a7daadba80c7b08627"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_015.nwlyt",
+    "bytes": 565928,
+    "sha256": "446ad8f71370bc69ffc1e4c39a1c058032caee20dcdad89d7279e8a1a2579e0a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_020.nwlyt",
+    "bytes": 213288,
+    "sha256": "649b627c9670db144637382766e29ecbaf62e427a6bf2ff539ee0ba91a0e2ee8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_022.nwlyt",
+    "bytes": 201000,
+    "sha256": "e72ad35b3f70d048891bfedda512cf37cb74bfb2ad72908ca8e8b3056619350d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_025.nwlyt",
+    "bytes": 247336,
+    "sha256": "261ccf775d874974f9b891afe014b1670cf154660f430d484d1077c07c7e67d2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_026.nwlyt",
+    "bytes": 120488,
+    "sha256": "bc504d10e82ce6ae554c8d0e09b967bf7166d6a13f13a00e317be772407bb581"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_027.nwlyt",
+    "bytes": 152488,
+    "sha256": "2cb10bda3344bf05444c5b5e8542a4eea44ca1cdfc0dc01af99698d2044da868"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_028.nwlyt",
+    "bytes": 243240,
+    "sha256": "6db54d3f88ccd2107b4f85c90d0f50449d785b51bed1946e9fd1d1497df9d706"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_029.nwlyt",
+    "bytes": 188200,
+    "sha256": "b544259803e35c60228f9ab005c776bdb0e22856ccb448aeb6168c0fe735b736"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_030.nwlyt",
+    "bytes": 326184,
+    "sha256": "0f8863ef02af6a4f961884e4fbee09087565f16ae176ceb091c363aa3feebad5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_031.nwlyt",
+    "bytes": 173736,
+    "sha256": "d9a376ff9fba7db267be6ecf6ec93da195d01c232e19b3f2b16d73de80dea1d0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_032.nwlyt",
+    "bytes": 189992,
+    "sha256": "91ecc611e862369e2973d92c588bf1c4c1086f0f085aaaf455f60d3660ec0322"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_033.nwlyt",
+    "bytes": 175784,
+    "sha256": "dbcba34f5eec9e3ac0240988df60f78957b1f699232655554319b7a1c356461a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_034.nwlyt",
+    "bytes": 265640,
+    "sha256": "c112c3104a4d626e41a15f2b51f89d18ccbaa68c3bd8fc5ecd1f3e04dd78bcf6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_035.nwlyt",
+    "bytes": 435752,
+    "sha256": "df9d2629ceee8d0ca57f0f265398e3d938414d41a51b8cbd3c8a42777d42c99a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_036.nwlyt",
+    "bytes": 142504,
+    "sha256": "ccb5b64e53cc04d2a59e568370a1ed33eaafeac83e2bb7d33a1428db597bf0e3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_037.nwlyt",
+    "bytes": 217000,
+    "sha256": "7745a553a2936783febae575ab2348dff48a228b37081ab34a85cd346dbaf619"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_038.nwlyt",
+    "bytes": 315176,
+    "sha256": "675430b9a56c71b70c429357f358a25ba84a3311671e309796e89110afb75b21"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_040.nwlyt",
+    "bytes": 252072,
+    "sha256": "df84bd93d9711eb4e020eb00684c31de2b51e958d51cde1aacc069e4c3d43f46"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_041.nwlyt",
+    "bytes": 219176,
+    "sha256": "82bd894497e3dd45fc5e77b61bb0abd0f0b43fe1d3bf376284679cf3b427703d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_042.nwlyt",
+    "bytes": 265896,
+    "sha256": "299c8470eaa972de92ccd26742b2a33b3f4d6130f13710942794a8e7cabfb456"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_044.nwlyt",
+    "bytes": 231336,
+    "sha256": "e1c894c68c8e69803506f82a942c5410948cbd1d80cf97172eb444d84edd1f38"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_045.nwlyt",
+    "bytes": 184232,
+    "sha256": "2890ef9395f196d204c0beb1eb27f0e7fd9dc36b65f3834b289eef63c7a0aae4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_047.nwlyt",
+    "bytes": 245544,
+    "sha256": "de129b09c0a9c84949d5b99ae57fae768f2f856b766abcf40f9684bd13759421"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_048.nwlyt",
+    "bytes": 210728,
+    "sha256": "5b3530167da04373e3c985eb51f1d3098bb03a74e17dd0d40e07e2e8af99da23"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_049.nwlyt",
+    "bytes": 324520,
+    "sha256": "695d99cf3d3cd83b9d1dc545d75ac878081f6649e700a36a4fecad5c05f53339"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/eventillust/eventillust_050.nwlyt",
+    "bytes": 210216,
+    "sha256": "2e6ce61269688a1dc4036caeb2c8adf82714ca65bc15658fd8bd539d7ca0d530"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/FinalBattle_00.nwlyt",
+    "bytes": 619688,
+    "sha256": "34f779152af8dad240666ffb70298fe91ea195fe62be2a9ab731db0c3128bb42"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/GoldRush_00.nwlyt",
+    "bytes": 91560,
+    "sha256": "a9c3916d8105d3e5b95e356efea6f61cf775b6c939257327184d3afcaed8b10d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Help_01.nwlyt",
+    "bytes": 128296,
+    "sha256": "15864d7eec87d02a8e22ebbba27565eaee2917c98f93407143fb571a4a72d13a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/helpTex_07.nwlyt",
+    "bytes": 262440,
+    "sha256": "fd102a9739f3668f43407d0d25a297cf2736932aec539a54771d6c2ac8047450"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/map01Logo_00.nwlyt",
+    "bytes": 280744,
+    "sha256": "d90374edc0655b4c285421de17f9c83b52ed870ae8c1dcfbe1e6254b8b544dcd"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/map02Logo_00.nwlyt",
+    "bytes": 280744,
+    "sha256": "3118eda56e539572334d4f0451b48a768ee7010eaaf9e19c7cccc631ae0c9ae8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/map03Logo_00.nwlyt",
+    "bytes": 280744,
+    "sha256": "f2ac578b898f28807fbea2fd0b8a518eddac4404c035df0adcdc84a5b37af195"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/map04Logo_00.nwlyt",
+    "bytes": 280744,
+    "sha256": "710c742443260ce20bc4dbcfe85c088ed3bf20de000947da5e7f44b32ddcf10b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/map05Logo_00.nwlyt",
+    "bytes": 280744,
+    "sha256": "cefe0f78ba46ae271c9aa9dd9fa25f163ffaee8cd0fbef0596b85e99bfbbebca"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/map06Logo_00.nwlyt",
+    "bytes": 280744,
+    "sha256": "20700a4af697e8f0cb65d0caaba59d7e3215bcab7a3c61e7e30a14f8de25099c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/MasuBattle_00.nwlyt",
+    "bytes": 160808,
+    "sha256": "ddc5f2a523a4d7bf0db928b0ff85b5915a3ef1396943e76fd68660d9c1890272"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/MasuShop_00.nwlyt",
+    "bytes": 107560,
+    "sha256": "a43c78c868ff2416e6629d94e717edcf7f4d1fd859222e8207101fcc206b90f4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/MasuWaru_00.nwlyt",
+    "bytes": 132520,
+    "sha256": "2069fdf1e260f38e9f8f44617cc9bc1bd4cc7363cb2375e8bcbb29dae7f68250"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Nakama_00.nwlyt",
+    "bytes": 267816,
+    "sha256": "4bf6472791b0118efbbce5aece3bb3d85f645a3199c0a40bb9217b91767b0d47"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/NakamaPower_00.nwlyt",
+    "bytes": 948392,
+    "sha256": "00f0656895db9df0f7bfe2e5e867adf4e5ec95c6891de99559e5ec1f010339dc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/OtherMenu_00.nwlyt",
+    "bytes": 240808,
+    "sha256": "e29cbbd4a3a6e3a47a1dcd453b9ccbe94829fa7c96e3bdf8cb7401add2c5bb0d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/RoboComp_00.nwlyt",
+    "bytes": 193320,
+    "sha256": "a7f3733ac300c1f575d99a19aa29d4418731ee8cf2cf1c92238fe8a69c669284"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/RoboParts_00.nwlyt",
+    "bytes": 45864,
+    "sha256": "71a9c031d299cd7cb028fc648bb3e54834d73e30fdc8d2b45206f8c0217f4d60"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Status.nwlyt",
+    "bytes": 556456,
+    "sha256": "ff399b07ccf1882aab65587f29074bf4f76ff92e4c0e5240899f8d23f229509a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub01_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "dad5bedce18223f72e0532f0496dda33024761fdf075d36a42c0af9c127e952c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub02_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "687d64ff11e4ed672a5384b58a25f8ec4f7a20b3bb606b83a588c020337ee110"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub03_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "abb0d0e22548652cffc840b2d067c07ca9c47e9aa135d87228c04df9d247cedf"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub04_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "b7fd1e970b11dae84c9836b9c53de1228b4a5291f9c02792c079d265493fa3b9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub05_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "ed8ece666b5a596a1b97fe46494322568686e375593a033c3e46f6473916f4b0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub06_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "aa0448b729b52dda360d8435bee24a17cb1385754a181043d30c839e46d581df"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub07_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "16ae89beb74f330ff8cde8a4d25d2725ce80054fd9434a24078925ab664eb60b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub08_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "ed3fc84330254b7a536ce7cd23fbba6110cacc1640f73a62ec7dbebb81525519"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub09_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "d8ec270a9df3da50ca5c233ed41871a2a09f0dbb880e5ae6a9151c69f59ccd42"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub10_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "2b851f003060343c670dbd763b9d5b799e6c56e9e2728eba0ef847d3c2adac30"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub11_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "3129324439b49324f47c60e946b4fc1968a4a802d64d1cad61ee88c7727c15ff"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub12_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "439aa4929d67c9746f135e2a608e481c4b313cf79066ce38de8d3897948ed061"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub13_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "715f0f5ff8a5ec7a08567ca11069871ca3c467f02d204a4c033ea97c07851579"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub14_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "b1e98d6015302f54d68ed2374b31731d52f10ba1f289218e1d3d8b6374dd0eec"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub15_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "72ddedb3adc26d1c644f791ce081deb3044ec78a850b4b6aedd8068bdbd415c6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub16_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "6070b1bdb91838fbcd1072563da5364ac378137fa1a1b4bc81a86c1ae3845478"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub17_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "6ed665624870fe9133fe90c3427ce2724ea632127e93ad297f2bab76d93dc89d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub18_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "29d848ea7aa282fe6a1d6472af2238474828627d0bb386a7976880ecf6a0942e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub19_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "e47aab73c46601b8b3c4968198b6e8f08a8831f381bd54cb0ca1ee558294d870"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub20_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "8e805d4f53ba31c9d45fa625834723cdf624da1f915a6854ffc449b5b945080e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub21_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "059751442ed872913f0a00b51b3a8896c402daac3547266cf9a5b6ecd18926fc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub22_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "651983522626a0bae4556a918d353547ddd71eeb43f1dca6434eb8f5e9e1551f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub23_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "0369975e72c765e88594846f29fc2e2273b68ca3ad618c48d5a8829d403652b8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub24_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "536fedc00dd4133b156176c14666a12f27fb784b1a4638c5da78278843a95565"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub25_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "fa72f531eb840b7330c1573f2826e91b1c4b30b849810a836a9b178f49b3decc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub26_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "86f1dde30d779c85edae84b6b7e099cc1326494d9d1b5cbf451d56cbee652517"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub27_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "d51a79630174daef762167364a0434ed38c3c20d0d744b91673aa3b0ee78be07"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub28_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "25aa45ca857fd007216a3794fcf978077a28dc8a8633917ac5d3bbfc8d1a21b4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub29_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "1c79d102ec911a5e92b494483dda21a1ad92c204afebfbada1139092198ca579"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub30_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "c93588f9b498960618dc2d458b790fd7345244f46941389bb37ba522bbd39fd9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub31_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "9e1041db23643e7b2aaf169ed79185e736596a627b22864a8a1d7f0a004d133c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub32_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "34e184c8fcf5a7beb59b421174342b2eada04a66349ecea77b9e72e1211137e5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub33_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "9552909b1bb38c37f8a07976744bd38be389c8645d8b1e87bf3701dc589d7caa"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub34_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "fdafe75c78f0a715893d84b56046a087f2ad32a0680633aa7a2581d6802d3a55"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub35_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "55ed4a6057002ef659cdde75400b48414672207ec521ac497a0a15c0b623de3c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub36_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "8a1b7c39c2b13a0b9c2f7dd746e6db818c2ee195005c14a05934daf6921f105c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub37_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "59f6f81af622bfc78880a1c71319a93131955cb260503aaa865405c06c8a848d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub38_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "c4a4dbbe040316997efb61d938b241d480259e2174480f39ab690903821afaf8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub39_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "b6654ee4c6204ca438f7b5d19134d7c710feab684a563da4f44f96949bd48c65"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub40_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "d3227dd0809e29c7cea3ffff7cb6ffc000cd7eb3bbdaa5346b634970803b1372"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub41_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "34e7b75f96c1554818c1ea9956c2de40deacb7f89ff74424525ec437f694e084"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub42_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "4d32430ea553b3532e74197f231c32292f08039d9fc618fadcbf5a6a014da6c8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub43_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "e9ac529819a3c62bf3ba49953e617e1c7b5faaf135067de25ab33072d7339b98"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub44_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "68a722c12e8d6a55cefe9ed51be5b61708ce5c6ee222be90222b454839a8dc8f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub45_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "de52e22422776ee1968d0aaf2630fe285487171dda0fd1e7c6faf2b406634755"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub46_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "c170864058ea2d5d19cec4956a2309f6badd1445b47ca8bce7135cd9a803e238"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub47_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "c4f797af760e6f13e61038e5e9100f3426e7dd67f1bc55664b416ffb7528be28"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub48_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "52f375dbee133a7927d01c74f3b5bdd5a33d52f404cf23cf934bf89d1a22d523"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub49_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "5423122bda7982ed4ed2bfee8b9bcddc64b3e18ab3cfd9486cd6b3d3ee45228f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub50_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "2790d82611350016fe249abe0f9e06d6e2593901f128afe108f51fd8d64af3c3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub51_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "1b31a2e8ef2ec147599c2a61a180802fc762a95f019cd3262f4861e542ee8710"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub52_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "4418ffa5af217bbd6349392bcbe42771fb9c39c790bca37733301109a4b29fdc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub53_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "aacc188b8820b935df7dcb4cb2af4a142d4687b876c161a915b8d73ad3810a4a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub54_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "387b590af6e5690bd2961c9c82b414313a0b438ac71d859d4c948d16c30d682d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub55_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "0b89a69a957f4d6268c757e5b43af7b70fc9725ca201296c05e4e36d94fcbde9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub56_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "46431ed46c4f6cd3d0ac755e18fecc43ab22b94367cfa1e82d4e44a2659ac4a7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub57_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "bff3b54115b2842c90e1eec5294bad7eb1c668aa2378fbb1c18e065c6f87b1e9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub58_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "3cae57dd32e3c801bb7dcb6162f6b6e2e0ffde70b627f82d10735033134f79c2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub59_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "1bde39300ac9bbae12ce8bf3dfa360d5c299a62aab53cfdf35de4d7eac78c397"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub60_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "7d92472138a509173f1f0ad5fa6b116b3c42d4ab42fb840f96a765a6ce10a3fd"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub61_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "4624d83dd9941402cb70a46dbff0811d511ffc46c0e00003051253435b9eba43"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub62_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "6f85bbd9c1f569c9f0637108ee50a2bb592ee6754dc7e346b2047935e997e6ae"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub63_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "a7cbf60b5fae2bd001d26caf63571a40de06e40330e059d285a997164c96218e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub64_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "8e69ae1be7a092cf2503618d6b7a748922d74aba14583ed47b46d1d389f6a3db"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub65_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "400ba2236e92f63593243fe1ed7dae03f571a54cafe25f0ba720a4e1ac583b11"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub66_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "e93914bdcac76e96ed0ed05773234aa067af9c66c2eacc6affaeb397c3313f8e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/Subchara/sub67_00.nwlyt",
+    "bytes": 83112,
+    "sha256": "7373c3501e350a52f244956d43fd2d12e586be8aaddc81a07c6a3b8056edf3c6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/SubcharaCard_01.nwlyt",
+    "bytes": 448936,
+    "sha256": "7c9de1be4d7c106e204d1a1e7dc995c7ff7eb0d254f9907db71eb401aecbe416"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/SubcharaGet_00.nwlyt",
+    "bytes": 247080,
+    "sha256": "26c1cd7bc06b0fe9139519c24198866ecab80a7cd97d94ac57a6c039a36aac70"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/TimesAnnounce_00.nwlyt",
+    "bytes": 198952,
+    "sha256": "a4caed535ca912ba11c09f81703ce70c13ef1c2f8b9f208a3b0ed372195c4ae1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/TurnStart_00.nwlyt",
+    "bytes": 357416,
+    "sha256": "a44460ff3a54200e40087bc04960cdac068c09e2da1e862684441f06d8e60dd5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/layout/uni_eventillust/uni_eventillust_01.nwlyt",
+    "bytes": 1207464,
+    "sha256": "e38700ab2c1c74a0b3d08127d1a6d89e402d04ce0855a0bbfb354641fb6a20e5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/model/event/ev_BookRoulette.nwmdl",
+    "bytes": 100224,
+    "sha256": "d63648307f1d1364ce40931458c98dc88758714a1c4b7c653a7f7389774800d0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/model/item/item02Omamori_00.nwmdl",
+    "bytes": 36096,
+    "sha256": "6674270368d1baf17529e0617295201726c1f4875fc1a5905f123dd2dca8ac39"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/model/map/map01Board_00.nwmdl",
+    "bytes": 1686144,
+    "sha256": "7a861b3136ba9b5744dd4627911fb15438922d9281002d2eb176ad830df8d2fa"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/model/object/map03Mist_00.nwmdl",
+    "bytes": 40960,
+    "sha256": "e6819e9000322e5e82d1e70f99846c3092c6cd8d6ba863b7b294db8c01127cf2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/model/Order_00.nwmdl",
+    "bytes": 22656,
+    "sha256": "ef005460c30288118aa7d4f0661f436e86170cf988e288005f9eaa568dd81cc5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/model/Pcount_00.nwmdl",
+    "bytes": 73344,
+    "sha256": "d686613ad79a0e6fe28fab604ad5f584d49175daf4ec6d716693f4691b84febf"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/boardgame/model/roulette/darts/DartsMato_02.nwmdl",
+    "bytes": 38528,
+    "sha256": "575316a42d8b85708dfefc28dad562460caf39605132b4be9da8a10a67ccc33f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Collection/layout/Gacha_00.nwlyt",
+    "bytes": 760360,
+    "sha256": "0bf1ff911ddbb889dfe3c7258a3fe5c9dc05c0920eb8f29b3c804110c1518d17"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Collection/layout/Gacha_01.nwlyt",
+    "bytes": 77864,
+    "sha256": "a1fcc971bb6a81042778f5cbe4ef930b5d51804987ac1c648fe2cdebad0ad1a5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Collection/layout/Gallery_00.nwlyt",
+    "bytes": 361768,
+    "sha256": "604f16fa336dc1d68c52efe18683bf1b9349ccb92a2b774fb3ef7c4653322cc4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Collection/layout/Gallery_01.nwlyt",
+    "bytes": 66984,
+    "sha256": "ad822b74e8e1c6276b3c8d8af9eb7cf0e11f0333d81143ee189be56d6739e836"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Collection/layout/Gallery_02.nwlyt",
+    "bytes": 171816,
+    "sha256": "8a1fe4818bda74ae40fae0dd5ae36d411af4f7cf6702b7e08cde83f7aaa58c26"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Collection/layout/GalleryBg_00.nwlyt",
+    "bytes": 559912,
+    "sha256": "e170c272ba1978f2797e53440c898e7ef756ae0e562b53f0c418ffd74181b33e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Collection/layout/GalleryS_00.nwlyt",
+    "bytes": 100648,
+    "sha256": "589b478cd4e0a7823ca51cbcdf5d2ea288e9ec4eefd81d369e952df5fe200e06"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/final_result/layout/FinalResult_00.nwlyt",
+    "bytes": 787368,
+    "sha256": "8de456efc681e15d4f8c6ce747fad627f316026380813f805f632571c1b16095"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/font/boldfont.nwlyt",
+    "bytes": 281816,
+    "sha256": "0f3d9c973be6da7cb01eaa5f150c60b77fe4acd4343db30092f976c47b145d81"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/font/font.nwlyt",
+    "bytes": 2252404,
+    "sha256": "339e107847e3f2fe2a9b4ddcde7b4c542a376030adceceef72e3684cafe76f6b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/font/minifont.nwlyt",
+    "bytes": 314292,
+    "sha256": "c1a2f43b607c066cfebfdf2bf9eb73a552ecfec923224e40f19d6f8fbb95d77b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/Claycharacter_00.nwptl",
+    "bytes": 39296,
+    "sha256": "1f1aff31994d2c40962aa5c3658c7593bd22c88d706e3d42f04b742f0425bbf1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionBoundShock_00.nwptl",
+    "bytes": 39552,
+    "sha256": "00c889970d32ee63eed02c260430706d6bcffcc75d4d4bd6c83b479065d913ae"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionCheer_00.nwptl",
+    "bytes": 77568,
+    "sha256": "4e917dd0f40c183dba2381714afa89ba626a008f371ed12aeaaeb79289666304"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionClap_00.nwptl",
+    "bytes": 71296,
+    "sha256": "dfca3a761c3f9e8fc3365d5837a08b620c5dc0daec6ca5c067dbfcd55d732913"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionClap_01.nwptl",
+    "bytes": 60928,
+    "sha256": "40751e3902bc1441c64fe302a5b2c13b08638f093bceeeae5b9526f62df464e9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionCyu_00.nwptl",
+    "bytes": 28288,
+    "sha256": "32a407e482a9480b58f8737035762d837cead1313590d51f44cc1a3db9a09a64"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionDokan_00.nwptl",
+    "bytes": 22528,
+    "sha256": "0f700e02cba089c30f523ef41db1ee8e3a8db9bc889fe51b0ded51843adac2ed"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionDown_00.nwptl",
+    "bytes": 22784,
+    "sha256": "4cb9ede74ee03c2e83374756359fa80a62d206f60cad10bb68d83e7858e02080"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionMuku_00.nwptl",
+    "bytes": 14592,
+    "sha256": "b292f01e45804864611bc60d9931d6ffa17e2c82f726660226208d4c2f30c299"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionRoll_00.nwptl",
+    "bytes": 14720,
+    "sha256": "8748de1cabdae2e194dac75d58d061541dbe864d66208b32c76f2289d1bad7b3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionShout_00.nwptl",
+    "bytes": 22784,
+    "sha256": "d35af6e8168585a94a7a76de7e44f367a8ff9c940f9141acf6c2a66d4ca75515"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionSilence_00.nwptl",
+    "bytes": 137472,
+    "sha256": "1b01228dd0a2ab44279817c3cfbfbb76f2c3d4ae591da7a9211a6108764c288f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionSpeedUp_00.nwptl",
+    "bytes": 22656,
+    "sha256": "d995498e95f6f070689e6d8bd9c947b4ff26265c23cff249100eff8a85ae88fc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionSpeedUp_01.nwptl",
+    "bytes": 39296,
+    "sha256": "c4ffb00f197fca0c1799248313033a69af4fa89662746ebf5075e25be3877309"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionSuka_00.nwptl",
+    "bytes": 17024,
+    "sha256": "f879dfef7f540d63d11cf42dcb8fe388ff87930917beb74e0a0683c9d2cb34fd"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionSwing_00.nwptl",
+    "bytes": 72192,
+    "sha256": "01265c5787dbc98feff8856546e7639b9a7a3505245d9c6a7eb709f223836134"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionUmatake_00.nwptl",
+    "bytes": 38656,
+    "sha256": "4635333ace5405614cc4a5d03f0ba69da0963e969b77b2ffece448791a61aae4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionUmatake_01.nwptl",
+    "bytes": 47488,
+    "sha256": "77accf1e83feb2626902ac35ae8fbefdb7ec5c5a997f5a8675619ee536995fdc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionUmatake_02.nwptl",
+    "bytes": 46720,
+    "sha256": "647f19353414d14ca338269e6c1224c4170ed879e1c4968d6081b614269c5491"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/gionYell_00.nwptl",
+    "bytes": 44672,
+    "sha256": "0325de15edf74d99bcb3f9ee46ce84d03e790c4c9b44ee1694e25d70b0137387"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/effect/SnoemanComplete_00.nwptl",
+    "bytes": 53248,
+    "sha256": "3826f201f0f524df94fe3ce1787648d8ce99bfb379fb80d2de301363eac21ba2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/cokBar_00.nwlyt",
+    "bytes": 43816,
+    "sha256": "e8d2af452335ea765aac33c38fd32ff9023c43485ca3bc1229cbaae1014e8fac"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg01Tex_00.nwlyt",
+    "bytes": 722088,
+    "sha256": "2d05f5f09443019a7bebfcb1a8dc4c77174f4ba5ae0340a1d27b188e7cea0ed2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg02Tex_00.nwlyt",
+    "bytes": 721960,
+    "sha256": "bbe3341eb578d330d704323ae076bfb57e32f68c61c51807c06500df34b425cd"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg03Tex_00.nwlyt",
+    "bytes": 394024,
+    "sha256": "3e03d53418c27c7695ef24934cfcd6101dfce3d4664136cf315c7879c3eae9b2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg04Tex_00.nwlyt",
+    "bytes": 459688,
+    "sha256": "8f90b98234cd934010847dd70c6c23e724a55f9de4b90d657b0c990756513bc2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg05Tex_00.nwlyt",
+    "bytes": 984488,
+    "sha256": "1c3a13e8d1e2fcddb855ad945069e9c8b26bed5fec34f6e77ff282b4a0073655"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg06Tex_00.nwlyt",
+    "bytes": 721960,
+    "sha256": "ff59c51a09ad47feaec174a22650fa7056010e870ccf3a4ff154725711870b2a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg07Tex_00.nwlyt",
+    "bytes": 460712,
+    "sha256": "aecb9c46539480495c750f4f6268c120baf893151e8764025a4f97bd617ece1c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg09Tex_00.nwlyt",
+    "bytes": 1115688,
+    "sha256": "9850a871975f5b0771eb7d98fe24b4250ed27b5ec6543bcec247b6b550119b59"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg10Tex_00.nwlyt",
+    "bytes": 721960,
+    "sha256": "d2ce82cf9f04d9b5585c17db112bc559de6f17d5219e75ebd168d80793005e93"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg11Tex_00.nwlyt",
+    "bytes": 459560,
+    "sha256": "5e541405414764ae808416336a3709398e78f70b48a30f3fa7c65407e411f288"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg12Tex_00.nwlyt",
+    "bytes": 459560,
+    "sha256": "d98803a5b9a8204cb7fd3219cfd434f309ff5de453a9ab5f885b6dad6d9b10ad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg13Tex_00.nwlyt",
+    "bytes": 984488,
+    "sha256": "181c2d8706a15f24547e2f3de9ba0760176c3ae921a4f55e080adae600fc2a14"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg14Tex_00.nwlyt",
+    "bytes": 984488,
+    "sha256": "1aeec63987638e55e9011e86c6a9aa7f5e30da2e7f42375cf5af11c1e85608f0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg15Tex_00.nwlyt",
+    "bytes": 590760,
+    "sha256": "e2c98d4a88f8fcb0377a956c5048cf963d47ee3b4cdda3e7cc52afcf2350a127"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg17Tex_00.nwlyt",
+    "bytes": 460712,
+    "sha256": "c7707ebdd525fbf523167c5dcc24a763260f771ac66c6c17bf2b0dbb0853b9e1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg19Tex_00.nwlyt",
+    "bytes": 984488,
+    "sha256": "f12388834c18bdbc8f7b3e1109a0c0e3655489966410bb73831e43d91f84ca89"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg20Tex_00.nwlyt",
+    "bytes": 722088,
+    "sha256": "c500f3824d37d3af3cce6677da4bdfaf309613fe9f1995fa2186e8eed097ba84"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg21Tex_00.nwlyt",
+    "bytes": 853288,
+    "sha256": "5eb6fc8a359569fdd49b01c3e5e400187e31cdc7085dd7089170f0e0ee50c3a9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mg22Tex_00.nwlyt",
+    "bytes": 853288,
+    "sha256": "10a2de87fa04d7f39508ae3ba8336241363dd0dfc596f9a36f4d9e4ae442e636"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mgComStartend_00.nwlyt",
+    "bytes": 526632,
+    "sha256": "1bc79f8693662e44093585ec85463ff43602495eef78b9c8770a76852b67e6a5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mgResult_00.nwlyt",
+    "bytes": 408872,
+    "sha256": "5e9730e8ad458a80982da4b5edb70885bb52942294c0962efc0dba7616e8681f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mgTutorialUp_00.nwlyt",
+    "bytes": 511272,
+    "sha256": "b1c839d17df2132a99d598e298573d159243ea0a1460e83c7fb4d7678a3a1430"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/mgWinner_00.nwlyt",
+    "bytes": 176808,
+    "sha256": "498203a23c7d273380754c451e46fe61ac0ede914c7ab72fe756313b026c9b6b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/PracticeEnd_00.nwlyt",
+    "bytes": 35240,
+    "sha256": "1710f31005fc6f88238be922560fb45a28cb0be6ec791e3e7fe76d7a0130740b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/common/layout/SpPower_00.nwlyt",
+    "bytes": 182440,
+    "sha256": "2dd93c29ee56423bb13af8e78528daee9f78c6e5e0b7df1730be0478dc5e0e00"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg01_MiniDora/layout/cokButton_00.nwlyt",
+    "bytes": 122152,
+    "sha256": "4580533fb346b4da95f6666c94271fc62bb49a73531b2af075336d7f587e44c3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg01_MiniDora/layout/cokCombo_00.nwlyt",
+    "bytes": 55336,
+    "sha256": "3fb7679545f49c93c9a56f933a6643cbcf6e796f5831332e849c4d5b27549c4f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg01_MiniDora/layout/cokCutinP_00.nwlyt",
+    "bytes": 582440,
+    "sha256": "45fd6a060e7f88fd641bf79e02b2f5df416384e1f1953b06ca7187e2d7edcfd7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg02_Battle/layout/cokBattle_00.nwlyt",
+    "bytes": 3231912,
+    "sha256": "c4d0c8f0ee80da9a2c535d492dbbaad832df324e63bb3c11afde8f28c3d6d9b9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg02_Battle/layout/cokVScutin_00.nwlyt",
+    "bytes": 831400,
+    "sha256": "742292b2d43cd193e6dd2fd2274f554c322cc3b2befea5f47e5c28d12793ff4a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg06_Hyonhyoro/layout/Cutin.nwlyt",
+    "bytes": 3150120,
+    "sha256": "00949ec974ae2855dc100a620bbac72b34efb11b3aea599199afb24cfc7bd2aa"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg06_Hyonhyoro/layout/Eff.nwlyt",
+    "bytes": 97064,
+    "sha256": "c524f1aacf4642b1ef84e467ec7df8af75974bb7fffc45b90c5babf4494ec9a1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg07_ESPCard/layout/cokESP_00.nwlyt",
+    "bytes": 275368,
+    "sha256": "8d820f97c16f131a4ad9f9878c50b993b227746828a41611d482125d22108dd2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg09_Board/layout/cokRank_00.nwlyt",
+    "bytes": 340008,
+    "sha256": "b5672d1749e23939cf1882721ff34150bad728f9ee637005c0cdc42b941a83c5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg09_Board/layout/cokSpeed_00.nwlyt",
+    "bytes": 20648,
+    "sha256": "b9de7fc5119552ccfb7d349fed5344da79c37ced57ece3fd72f42f5fe7160427"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg10_Umatake/layout/cokRank_00.nwlyt",
+    "bytes": 76072,
+    "sha256": "faaddf816079f47f505a5e1f48c6357ad1b4854b03a4514e601479407988ef74"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg10_Umatake/model/bgUmatake_03.nwmdl",
+    "bytes": 75136,
+    "sha256": "4896f1d28a84ff796ee190f1fa1faaa430997cda60f4f4e4db9e2aed2823248a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg11_CupNoodles/layout/cokCup_00.nwlyt",
+    "bytes": 273960,
+    "sha256": "d5e9be8e2d31371a92295a9694e9b2d3c43e61565200be7664b488218af06f1b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg12_StretchHand/layout/cokHand_00.nwlyt",
+    "bytes": 98728,
+    "sha256": "fc335eca4a88c9203a3471cf13ca4d91b6d3a0fcb8a36aa88b473b4895b5568b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg12_StretchHand/layout/Cutin.nwlyt",
+    "bytes": 822952,
+    "sha256": "13b65740c445bccdacca7c8e97abd8f542ea682d4522d2f0898f0200e6105d7e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg13_AlienCount/layout/cokAddup_00.nwlyt",
+    "bytes": 254632,
+    "sha256": "d5f2de48cb38ffb01489ec4830753543b305711d9f10b9ee061273a2d4df140f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg14_Clay/layout/cokClay_00.nwlyt",
+    "bytes": 913448,
+    "sha256": "d5b3a84b6b53e113cd1c32d6bd7f5d05af753b35db9976fe9b1a2e0a6cf45bb3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg15_Snowman/layout/cokDirectSnow_00.nwlyt",
+    "bytes": 268072,
+    "sha256": "c6584bd7213ce4fe6dc8903606aee4b7a8dfe83c7a67294d7364d3aa5e780ecf"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg15_Snowman/layout/cokSnow_00.nwlyt",
+    "bytes": 149544,
+    "sha256": "e638b6a17bed57e1d46958ebe413d58324140a38eaf814dbe8d0dd3f3334039a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg15_Snowman/model/Kanban_00.nwmdl",
+    "bytes": 9984,
+    "sha256": "2dba9623e5ede58c080168c61ec0608dba35fec6e6f21547a2a1357f52fb7dc4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg17_Circuit/layout/cokCircuit_00.nwlyt",
+    "bytes": 260904,
+    "sha256": "fcfaf69c23b436d0fbc250eef2eca04933468bcc917fc1a5c29f2dd62610371b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg19_Pelmanism/layout/Card.nwlyt",
+    "bytes": 1118632,
+    "sha256": "39952855549649da79c1e0d0024ddad5c56643b01a48c31aab612e92af4fd230"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg19_Pelmanism/layout/OkNgMark.nwlyt",
+    "bytes": 299816,
+    "sha256": "dccf4727b46120916450d339695fe705d29ff219f9b842b01f409df83400545f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg19_Pelmanism/layout/Pel_00.nwlyt",
+    "bytes": 269608,
+    "sha256": "dd67af312298d84ac551a09fd958269e3d5fd2b8c504b972681dd43096897c5e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg19_Pelmanism/layout/Pel_01.nwlyt",
+    "bytes": 465320,
+    "sha256": "5ed8ceb73d859761b9ecef53ba5d1692f62d6996aa0f2bdb18273abdc94b86d4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg19_Pelmanism/layout/StartCard.nwlyt",
+    "bytes": 444456,
+    "sha256": "ceb13f844370002a0e94f69951ad8ebb7c15d787845f3cd75e72fb7e4c1f40ac"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/minigame/mg22_Concert/model/bgAkiti_00.nwmdl",
+    "bytes": 366848,
+    "sha256": "849d9fb8218d3743f7d45a5a73978e371dd435e13262ff63d6ac894be078d347"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/BGECheckPointGrid.btxt",
+    "bytes": 268,
+    "sha256": "91be8a63a22993776194ddbc62c743ea25739645e053ed8a973420c2e5216db1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/BGEMap03SmokersEnterGrid.btxt",
+    "bytes": 476,
+    "sha256": "585c01e2dd0cf977b1d1b572e5a5f0d89125ef3b0645fe4d58e4a478ca2d1410"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/BGEMap03SmokersExitGrid.btxt",
+    "bytes": 334,
+    "sha256": "870990ecc8ce19dec47187e7d8e789f0991a7f9e642f9161ebdd10b53742706b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/BGEMap03SmokersGoalGrid.btxt",
+    "bytes": 398,
+    "sha256": "99ec9f61e2ecb9f46e5073b7e55a92c89960b94b4b22e96f6a1fdeaf27077171"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/BGEVehicleCustomBefor.btxt",
+    "bytes": 468,
+    "sha256": "539b27d3630e716d5a9627395335cbb3d4f8c1b7b9dd08a2a9a1efb931594dbc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/FinalResult.btxt",
+    "bytes": 2098,
+    "sha256": "55327410b3af1554e277f18f8d09a3cff5607dc2ca3832beca5f8cb990852736"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/OpeningCommon01.btxt",
+    "bytes": 342,
+    "sha256": "a51ca30a7e99dff3a451af8415e4c931bec2168f6827f61c77ccd5d4831139fb"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/OpeningCommon02.btxt",
+    "bytes": 658,
+    "sha256": "c1599c578c7d540d3a76f24f92c5fb6ddfdb1d499b47996ecbe3b53c7bb55641"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/OpeningCommon03.btxt",
+    "bytes": 412,
+    "sha256": "2afbf1699aa1b2d6bd93518372b7445082867747f6073820208412595d6f5878"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/OpeningStage01.btxt",
+    "bytes": 10440,
+    "sha256": "0e9d4e8e3cd8848c0a848fff71d6ce0715d3c226b69e78ad4b7c94cc63ca42ea"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/OpeningStage02.btxt",
+    "bytes": 8184,
+    "sha256": "caa9f8cb233bd3e76e06aa500d1ef7db7051c370b79f1e0f945c1c9eaf67a45e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/OpeningStage03.btxt",
+    "bytes": 9614,
+    "sha256": "2f209cb66565230eda97cfb2c15f815af6c4202d5002fcd52cb1fb606e15de6c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/OpeningStage04.btxt",
+    "bytes": 9844,
+    "sha256": "3fc10d6b9e342b8343651001bba6c20405cbafbf581d116cb04bafa8a84fc931"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/OpeningStage05.btxt",
+    "bytes": 6368,
+    "sha256": "0df3ce09d64b08ddbff3d3a1cc864832fd35c24381fe0e4a5b833edffe6a99f3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/OpeningStage06.btxt",
+    "bytes": 7836,
+    "sha256": "ee0388d648922eff5ee399ee5a5fab08971ad0cb37c0ae345122e6450a278e23"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/RoundStart.btxt",
+    "bytes": 11854,
+    "sha256": "edbac420b363a9f3eac8941d5bcf27de96aa0b1c688c0b59776fb5077d0a6955"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route01Demo01.btxt",
+    "bytes": 3434,
+    "sha256": "4c06cd3eb5096ec475c1b3c7a05394a9b260185ef59d8944f55f17f712c5ccba"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route01Demo02.btxt",
+    "bytes": 3056,
+    "sha256": "2ec3bc03fc579e87d9102151b40d1c1e92bd4e35867290149be505024104c44f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route01Demo03.btxt",
+    "bytes": 5136,
+    "sha256": "2a3689de56f628985045dd4571df95067e1cb5f37ee454472a185e15d8618cff"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route01Demo04.btxt",
+    "bytes": 5194,
+    "sha256": "fd6d7afc49cc60d0a9102b600287edefc97cc5134304b7b4b16136f090d30234"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route01GameOver.btxt",
+    "bytes": 110,
+    "sha256": "d9b943365219f966af3ced54a2fce23e2ea3c09982b9cc61c36693591f86db5a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route02Demo01.btxt",
+    "bytes": 4236,
+    "sha256": "d5412b7cb0571e3d11c1a482559554098cd2d608e520c9a28c2e6f5cf338daa3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route02Demo02.btxt",
+    "bytes": 5936,
+    "sha256": "1f5ceb1fe6b116432a1450f42d96f47ad5c5e73a3c761a7a761ccf86ba9aa0fa"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route02Demo03.btxt",
+    "bytes": 6532,
+    "sha256": "028d4a00eebfab94ab9234802bc635aa46147ec5966947e5d2f4b4bb474e69d3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route02Demo04.btxt",
+    "bytes": 7834,
+    "sha256": "1fbf0f993dc9be09a554635055d52169a4a1d24141bb1529e7e71747a9a9365b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route02GameOver.btxt",
+    "bytes": 188,
+    "sha256": "f7716c13e821886ef15a2e56d0405b5a2418f488c715013057f42338ea275d21"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route03Demo01.btxt",
+    "bytes": 2916,
+    "sha256": "aeea46436e1bd366fa31b9a4c714ac357b3ead3107173c3bf4d2a7e914a3b327"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route03Demo02.btxt",
+    "bytes": 4618,
+    "sha256": "6925ff9a5378c5d711f13fbe627761b49ebdd59c2cf430d35caacf3e53e5de10"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route03Demo03.btxt",
+    "bytes": 5638,
+    "sha256": "6e1d4c73708553d3519749eb8a5d4b804606b16acda2b4442e7927f928ef177e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route03Demo04.btxt",
+    "bytes": 8292,
+    "sha256": "78af0dbbd0ca908e5e61439059e3a4870f5ad84921376d63869d65ee778db897"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route03GameOver.btxt",
+    "bytes": 194,
+    "sha256": "f52c2b006f1c7d1bf1fdf48d35adab3d7cfe1027d439e3152c5acfa8a5023650"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route04Demo01.btxt",
+    "bytes": 4438,
+    "sha256": "5afc323fb7571b0705bd9f901ef8a3ee846d5e6387f02c209146962c0cfba5d0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route04Demo02.btxt",
+    "bytes": 4396,
+    "sha256": "8d4e6a3a8db89ba715cdba1c56b35809a743844982f6efb8717760ecbcd2241f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route04Demo03.btxt",
+    "bytes": 5266,
+    "sha256": "0d9ad292a013089195ad4190284943b7e29737a782baaf481b7246f19b3f24b3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route04Demo04.btxt",
+    "bytes": 6858,
+    "sha256": "d445306c2ff8b034aabecaa495e1eefa9b396de212d0afbe26c1abe7a46f1a4a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route04GameOver.btxt",
+    "bytes": 260,
+    "sha256": "69bd6dba6324bdcc400bd80b97fff6537b73bfc6875d39d739978591b7a5f18d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route05Demo01.btxt",
+    "bytes": 4326,
+    "sha256": "77898c1f35ab56b780ca1059a2689a54416c9b34f15202e2b4066c006abc94f0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route05Demo02.btxt",
+    "bytes": 4272,
+    "sha256": "b6b38de40aac00bd598e742c296fea47742c29770981da2834f6345c3e2a07d2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route05Demo03.btxt",
+    "bytes": 4168,
+    "sha256": "8decca73d3f164617fdf6d34c7a014c755ee8ded573270d7e25cf3046c09c062"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route05Demo04.btxt",
+    "bytes": 9922,
+    "sha256": "9477c3eff63f188748765a50cc2d8b84abf9a59d87ae12b3ece32a6770b65357"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route05GameOver.btxt",
+    "bytes": 236,
+    "sha256": "ea2cb99dc8d53463511ce6afc5b9aac174f69b3ea920d816b02002e2be3a6367"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route06Demo01.btxt",
+    "bytes": 3718,
+    "sha256": "63bbfda69172941be03048e3f73c77612be0c2d7b8ab9ee797e253f712d4a26c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route06Demo02.btxt",
+    "bytes": 4732,
+    "sha256": "d1428523b25e3a4628679a52bb495e6d744ee41653003856e5f74ec0b2afd976"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route06Demo03.btxt",
+    "bytes": 4538,
+    "sha256": "49a6408616224c0b8ccc67f85ba053b5c10f29e744481a030852348655035ae3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route06Demo04.btxt",
+    "bytes": 6756,
+    "sha256": "1497c3f791891e19a2b790f0886c23ba657757c16c52c33ae71fe262ad8c1088"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/Route06GameOver.btxt",
+    "bytes": 222,
+    "sha256": "aec39b3ec6e78b5e0d586f2f7eecfce36a039a8e11e552ccc093091d185fd696"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/StoryFirstPlay.btxt",
+    "bytes": 2338,
+    "sha256": "8e143994f2339db767db175f818b20dbd8a1473bbb67f8539eade261a2accf42"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/TalkCharaName.btxt",
+    "bytes": 1574,
+    "sha256": "498a538c42505f2d6e8a0039eacedae8e5e92f021637f0ff456becc6327447f7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/TurnFinal.btxt",
+    "bytes": 1200,
+    "sha256": "b4304419a5fbb87742290b02f7669c36c70c48a6ddb81aaecddaaeeda6afa379"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/talk/text/TurnHalf.btxt",
+    "bytes": 1290,
+    "sha256": "ddf33eb6a16d7fe16d80b2cd7647898adcba19f476b4c231f925c3eba74cf1f5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BackupCheckText.btxt",
+    "bytes": 1272,
+    "sha256": "b4f6a18b3dd0c496c9e5d01337ae88c8609bbaa8186b49e3e6f2c4b5b31d05de"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGDiceCtrl.btxt",
+    "bytes": 146,
+    "sha256": "1d568f0029a21facbf84758b72c36d7cf69ee59a6151b2594c9b9f4ab646c426"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEAsteroidGoalText.btxt",
+    "bytes": 560,
+    "sha256": "5533e51a21d2af693b474c363b3bdc5d59b5ceae41b17e87fee5b43ba9ed2d08"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEAsteroidGridText.btxt",
+    "bytes": 500,
+    "sha256": "d83a2a8d413b51b3c77f80dcc6d44e803626a538e14d7f12d0c13017b38a9984"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEBattleGridText.btxt",
+    "bytes": 452,
+    "sha256": "df8e25f8fd005128138022e3693877c974d00016ceb66e59ccdf057dd683f707"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEBossGridText.btxt",
+    "bytes": 874,
+    "sha256": "cef97992f90cbc47e76933ef1d08c63a62b3331c100aa7a525c930b2b23c7681"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEDeliverGridText.btxt",
+    "bytes": 1016,
+    "sha256": "535ce6488beabf06df785177965fb03f4e40dbaf7a7d529d8cf6121f6df427e6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEnemyGridText.btxt",
+    "bytes": 510,
+    "sha256": "e562e574f6f98fa7afb063e88681cc80b44a4c2b8a39c467598f5b61aebb10dc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent001Text.btxt",
+    "bytes": 364,
+    "sha256": "8b55e00bbdc07ce6d3bb132a2a3eb432d4fac108d0d7970c4c808b6a1b8edddd"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent002Text.btxt",
+    "bytes": 334,
+    "sha256": "f38d9e03ba69224bdcb645acfc06ba7e48e23c97feaafac7ed251a86e31e6083"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent003Text.btxt",
+    "bytes": 358,
+    "sha256": "9c31bb29bb4f07d6abfa74bcc7e1c4fb949874e161b9b820534220419f78a793"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent004Text.btxt",
+    "bytes": 368,
+    "sha256": "af09b622496e458aa0265bbe79c38720959cf5c650fe7b257527beccc364feab"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent005Text.btxt",
+    "bytes": 294,
+    "sha256": "4429be836dbe61ae730b9d12539b826affaf8df77830426b55335ff315029486"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent006Text.btxt",
+    "bytes": 358,
+    "sha256": "deb53772007e7d95cd68172f2c04134b54c13b97d495ef54734b4d2a7ef5c5f0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent007Text.btxt",
+    "bytes": 326,
+    "sha256": "98b1f7271aab2d8158d1e5dc459304182792116ed19dd9144ab400f5c618fb07"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent008Text.btxt",
+    "bytes": 322,
+    "sha256": "01f234a65ddda3a43040e5d5315b422f66c6f685992eb561bcec30d692946a2f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent009Text.btxt",
+    "bytes": 332,
+    "sha256": "31cbac2adef6cbc87f97528e83426ec7d3b84d70c7e21766451b2e49c49be53d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent010Text.btxt",
+    "bytes": 318,
+    "sha256": "6ae1838a5dd668d5b3537c5e214db9931cbb907b3331e6dcc81b47ffae6925a1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent011Text.btxt",
+    "bytes": 378,
+    "sha256": "402fea165d51e760b8c3d126426c8fbe27fbd54141e70abe407a654cc118c151"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent012Text.btxt",
+    "bytes": 368,
+    "sha256": "442cae255775c26bcf877f38081b54c39244e020a5d975178aefd9c63156b944"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent013Text.btxt",
+    "bytes": 340,
+    "sha256": "d13a9efec65b3a1968851bc3892f8b8d1bb285bc5c4dee0071fceab138424c6a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent014Text.btxt",
+    "bytes": 394,
+    "sha256": "be6c9d8fd9ac10aba78cb632221e387a9e1281adf7af503fc6a75313ca5bdfcc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent015Text.btxt",
+    "bytes": 358,
+    "sha256": "2e1e830356b5a329a3994033617460470f940bcb2e6aa3abda6ae3972d8af1a7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent016Text.btxt",
+    "bytes": 428,
+    "sha256": "6f13d854528fe3080461352180dcbbd3452dfe4bcf342bbb9cf8eaadb2d930a3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent017Text.btxt",
+    "bytes": 392,
+    "sha256": "afff91cc576b9849fdb0edac07450d2cf47dd130191f7fa8b417a8960cb7deed"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent018Text.btxt",
+    "bytes": 436,
+    "sha256": "7f0802725b12d5edeb8b87f61a953e3d8954b41323161ee8ed91c70a9b29408c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent019Text.btxt",
+    "bytes": 382,
+    "sha256": "f3e01662070daf47a586bd71f208a132a7460a488151de59ccdb4bae62a92451"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent020Text.btxt",
+    "bytes": 374,
+    "sha256": "63f595ae9aed37a9b1bd0a8e989200908c47ecdfdd8093935a2b5cea344483a2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent021Text.btxt",
+    "bytes": 420,
+    "sha256": "9c60aacccd7ec96832e9d3d2298a050cd3e2c64acf49745c73feb44539bd6e46"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent022Text.btxt",
+    "bytes": 374,
+    "sha256": "cdf49324caa1b9df953d681181d623d1f43d2c67f7a793546ef86b1e215634a8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent023Text.btxt",
+    "bytes": 462,
+    "sha256": "ab9c10dcd4378a73a476d0ffbc74034da2540acfa228eb2ecb59267e05a7b09c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent024Text.btxt",
+    "bytes": 408,
+    "sha256": "cd6b293af27790e64355fd3041a01d4e463b3a22e4ea3940794238633fcdcdf3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent025Text.btxt",
+    "bytes": 336,
+    "sha256": "208fcfcba400e43dae8333d27cf9b55ef17844add8c384a1384a36558487a4a7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent026Text.btxt",
+    "bytes": 324,
+    "sha256": "31e46d446ea0fc19823aa1a1ceb2a40b336ce9ad2387d5f7b697bcc8f6b678b9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent027Text.btxt",
+    "bytes": 336,
+    "sha256": "6fe3d4496761b5925de4949662a8def224bb61d45f93bf1f35a005281a902f96"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent028Text.btxt",
+    "bytes": 378,
+    "sha256": "15bc9b17c3d56427a80e641a0d5ea549e19dc095da9384ecf5212fd363ea62ea"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent029Text.btxt",
+    "bytes": 392,
+    "sha256": "91e92588ba6ea1b55249c23d55a93b08f08951b61a37110f84766510ad69fcfb"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent030Text.btxt",
+    "bytes": 386,
+    "sha256": "8ae7b8e242e2bab4b079b559b055afbc90f4ca6e45c322bc7efe5e7667e71480"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent031Text.btxt",
+    "bytes": 322,
+    "sha256": "d3397f76ce490fcb17e875ec427a048754cb77e11611e0adcff76e25897f0f83"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent032Text.btxt",
+    "bytes": 300,
+    "sha256": "8d0172c4eb679ed88382ae6fca95376493751582545776b3c7150788ced751b1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent033Text.btxt",
+    "bytes": 400,
+    "sha256": "2ded3ef16bff04319c98102f66a06c881291a225055ee8bd2eaefcff4e6e13ef"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent034Text.btxt",
+    "bytes": 330,
+    "sha256": "55aabeaedb1f55c1047b4777569d5ce13b8b2883f90976bf6f8ae172007a4b5c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent035Text.btxt",
+    "bytes": 396,
+    "sha256": "c20d7aa7be5534150c76af63a67d8c9ef2f11ef2d9f2d5c1a8a4c30b278f96ef"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent036Text.btxt",
+    "bytes": 316,
+    "sha256": "29eb2c3b500f6469af63643d437f96070d42f74acf0a2c7adb41abd0cd7a7250"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent037Text.btxt",
+    "bytes": 356,
+    "sha256": "08fd473e5867aa0d8389bd2bd33a2c6e6ce7854e2dbfb34acf2e57f721dc43c5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent038Text.btxt",
+    "bytes": 360,
+    "sha256": "11827a6b0b6c89e48046e3703f1b87dcdedce0655d4c2531d84f32a71e363571"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent039Text.btxt",
+    "bytes": 402,
+    "sha256": "21635ffb145c88d8626ce696c35cecdea4da3b3acf6de85e017ef6132f564910"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent040Text.btxt",
+    "bytes": 364,
+    "sha256": "b44c620ac2bc28001b47bd51b0fb9f04a913d13bfebe238426966a0d1753366b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent041Text.btxt",
+    "bytes": 384,
+    "sha256": "1c5b533f55caa681078ae29c721631fd301e04e0cdac3074a1a33b73b17b29b8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent042Text.btxt",
+    "bytes": 398,
+    "sha256": "23c2620f839c29fef9b9bb34fb64503b694f3d51b452128cf7089c1abf7b1bb5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent043Text.btxt",
+    "bytes": 396,
+    "sha256": "ed6c8e055308f812428d50b1ede9e8f1015e92836a3ea68101aeb97aeb499fce"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent044Text.btxt",
+    "bytes": 408,
+    "sha256": "a1028be1a99ed2b388e804fca5db450f695b7a35a168500690adfd79f98b8e03"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent045Text.btxt",
+    "bytes": 346,
+    "sha256": "5867e44a612625fe360ff3abd0e668138de816a8070b1e4863bd79abf731492a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent046Text.btxt",
+    "bytes": 396,
+    "sha256": "42e69d539bacc2263036e0f39582eb77ea45844bea1804b24db8759bfb1b2aea"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent047Text.btxt",
+    "bytes": 356,
+    "sha256": "81d09be503b0e69a320d67706c0e6603b6bbfa385f0181d1fc90813c325a90a7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent048Text.btxt",
+    "bytes": 364,
+    "sha256": "de5a5e68fd6a275c18eb008bf0bdd63058b929ff7d69a1162e64cc0ae789f103"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent049Text.btxt",
+    "bytes": 434,
+    "sha256": "c2e7c7b6c5c1b98131a6e8067df2ae173241bd69ba97febf0536b73dc49ec556"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEEvent/BGEEvent050Text.btxt",
+    "bytes": 456,
+    "sha256": "6e6fa3c208b0766d4420b2703e9bb57eca79a9a2f0975a2dbe11f765072aa9ae"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEItemAmuletText.btxt",
+    "bytes": 264,
+    "sha256": "bc53acbaf6042f73932dcef31791c441f22d1babf67a8e184ce95d8deecfe265"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEItemCapsuleText.btxt",
+    "bytes": 146,
+    "sha256": "ceeb6ef5b85bd4465e06f91809ea8659ca3d92c657afc84b5f7204c1c8616fb1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEItemCCCSText.btxt",
+    "bytes": 146,
+    "sha256": "ceeb6ef5b85bd4465e06f91809ea8659ca3d92c657afc84b5f7204c1c8616fb1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEItemDumpText.btxt",
+    "bytes": 248,
+    "sha256": "76aa3b95e867cb29e8f8300ccc861eb9a2c1e5614b33e5f19ac5305eec4b1241"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEItemGet.btxt",
+    "bytes": 114,
+    "sha256": "d7aeb032dd6906c072e57fb86f3eaa48decbe33be997036dfb5585f749e54667"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEItemSelect.btxt",
+    "bytes": 190,
+    "sha256": "51b2dd08dd384d5616ad452f9f616d2788cd27a4e685a8787e94e710b88d2b26"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEItemShuffleText.btxt",
+    "bytes": 178,
+    "sha256": "20dd3d3819d0618e0d8a95122239a2a11f24cb926fcf22aa16784d91a6a74e5b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEItemSnatch.btxt",
+    "bytes": 312,
+    "sha256": "937d1c7fce45aa469b06b11a79232c12ff02bb1bd88fe9ccdc6d0257b4cd6572"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEItemWappenText.btxt",
+    "bytes": 154,
+    "sha256": "0859012830f6d238dd73aa85f7b28cb2adee2e8e81a655949425f10e8aae6937"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEPointAverageText.btxt",
+    "bytes": 190,
+    "sha256": "55b0ef4e4f003d6cb678c716f7ea43ac71f59fdfc7b21f56e05f822dd52f8d61"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEPointSnatch.btxt",
+    "bytes": 174,
+    "sha256": "22d59b62593963652df9d602a48f8a61453fe91d9f5d407ca25b3cde78c2e79c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGERailwayCrossingGridText.btxt",
+    "bytes": 184,
+    "sha256": "75ac211d8edbc57a69b11e770f33140b34c7eb33c042fe6061d0fbf2bdcccb09"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGERecoverText.btxt",
+    "bytes": 190,
+    "sha256": "ed9ffa369156025e32e7be0d2addd0cef4d40ec4921647702548e2f42f6e84c8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGERomeGridText.btxt",
+    "bytes": 198,
+    "sha256": "4fec01ddf99495938ca3a3de5e1f29cb8212ebacee6e1e208cf4ede2cb25cac0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEScoutGridText.btxt",
+    "bytes": 1748,
+    "sha256": "6f4874ba4758d405a97372050361b4f1c4297193081b53afb4e643132207c117"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEShopBonus.btxt",
+    "bytes": 256,
+    "sha256": "1faef9e8b978927afc9f6d7055a03e0d51ef7a293d59fbb601913644c48a7b92"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEShopText.btxt",
+    "bytes": 1112,
+    "sha256": "35ba557aa8c5575f003481549dfdb6b8c882db96282ae0b797e49af0e4c2028b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGESnatchText.btxt",
+    "bytes": 138,
+    "sha256": "fbe7af8432503d8ca02a8936e49406f1c61f4e37ed2cc821a52d64e722c6d3d9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGESubCharaCopy.btxt",
+    "bytes": 190,
+    "sha256": "243a531075328d035b119498cf32f267523838595c370aefd3cd87ebf0ac87df"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGESubCharaDump.btxt",
+    "bytes": 194,
+    "sha256": "8611f79c1f2a4e446c8f87224bb91afe5e26470f602bd343facc5a3f2c37ea98"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGESubCharaGetShareText.btxt",
+    "bytes": 206,
+    "sha256": "4aa2f79367c981ca52f85c46140b8ed58e0592bae40e260c4607f3e0e744694a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGESubCharaGetText.btxt",
+    "bytes": 110,
+    "sha256": "7ebf45637b9d0adc11a760fddd0d8b3a01bc3ad7f1cfdf758bae56c5648e59a1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGESubCharaLost.btxt",
+    "bytes": 94,
+    "sha256": "64a7d0fc66a399e71278d454749c360aa0a26d36102485f0a33ae068614875cb"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGESubCharaLostOther.btxt",
+    "bytes": 192,
+    "sha256": "ad49aa56272532649cd185431de607c6ac0ee4ec1379489183b2bd923d7bf413"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGESubCharaSelect.btxt",
+    "bytes": 212,
+    "sha256": "5459532cb6c8068beb82b996f5fce86e92008106bda421350d655e673246be06"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGESubCharaSnatch.btxt",
+    "bytes": 186,
+    "sha256": "f3e185e0be7e259f1f291cd1d58c3785bb96a51e643bac99c02b031f875dbcdf"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGESubCharaTrade.btxt",
+    "bytes": 406,
+    "sha256": "65db8512ccde651dcb65cc1eabab8ee4d426843522d969101e2ce4d1fdd6ab9f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGEtcCtrl.btxt",
+    "bytes": 90,
+    "sha256": "66404fa4d3b1baa6497849413e795e51e7fa776086b7c1eaf7c3a438799e468f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/BGETradeAbilityText.btxt",
+    "bytes": 208,
+    "sha256": "26141d74081eed43157ff660049fffa06f58d528746939df242ffd0bae0df137"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo01Text.btxt",
+    "bytes": 602,
+    "sha256": "6a477d5f6d73125d9d9ef9ba5eae206fed52b0c956996f553b96eb720f33ec68"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo02Text.btxt",
+    "bytes": 624,
+    "sha256": "13ba4ab8d18b7b65dee88545bb21e737e14b2d158399ccef120f6d101517c51b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo03Text.btxt",
+    "bytes": 606,
+    "sha256": "e22d00f2ca74153753a645ccbfeca74e1dfabed6cf63df9b0acac9a84e69e05d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo04Text.btxt",
+    "bytes": 476,
+    "sha256": "4a2082fcecc1ede37133da166e7274729938a30427785d400c3efa52b8a86315"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo05Text.btxt",
+    "bytes": 596,
+    "sha256": "0e3b9e2586ae87d6299e9aef5600f1193565a2cd87efefcf9539efb7d0e7269a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo06Text.btxt",
+    "bytes": 462,
+    "sha256": "3b3403dcd1d700b7f71dc0d1b56a12190eca2c12b6603158ef87c7dc2910929d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo07Text.btxt",
+    "bytes": 526,
+    "sha256": "f0d921ca45d4b6780a282c8448847012297086db7d203171bdc81b6057894e24"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo08Text.btxt",
+    "bytes": 504,
+    "sha256": "6b0c4aa2390e9750ee14ae59c9af935f6628efe1ed9bfbb7d1199648fc6490a8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo09Text.btxt",
+    "bytes": 648,
+    "sha256": "0c480844c4d885ec668437bc2cd4e303971ed61aabcd4562778d78b4857fe235"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo10Text.btxt",
+    "bytes": 498,
+    "sha256": "70ba5d95b59f9c78e074e978a4c83eebbb41ca05806fecf0272277886b87cf0c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo11Text.btxt",
+    "bytes": 504,
+    "sha256": "89059578cf779cfb372d18856df361165296de9512040ff4190f35afa68b5790"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo12Text.btxt",
+    "bytes": 630,
+    "sha256": "fe6610c680a4c80670631016e899acf713c83466bc03edea4fda15e943dd154f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo13Text.btxt",
+    "bytes": 496,
+    "sha256": "12c33628f96ef465aeebddc13088d38c26349186bf5909d00d9796f2423d2631"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo14Text.btxt",
+    "bytes": 474,
+    "sha256": "73a8e88178a8d32829b40a7b29a4732ec81e3cc2b6b49a90698919b42b190f1b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpInfo15Text.btxt",
+    "bytes": 446,
+    "sha256": "7e4786da559c2feafb1e322704b441c94adb280f03537272e77a19db0ca01da0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle01Text.btxt",
+    "bytes": 114,
+    "sha256": "602f8313d2d20b86b0c777843ab8d45900008a4d5877e41073f3d6db92f9bc83"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle02Text.btxt",
+    "bytes": 104,
+    "sha256": "e88eb37d041dab73249386b3683486b09fc0abd09d349c3c5d5bb820e35e73ec"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle03Text.btxt",
+    "bytes": 140,
+    "sha256": "0b8d9ad4da9dc42617a425a2a3cc720ce302c100568448554e769410983642a7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle04Text.btxt",
+    "bytes": 98,
+    "sha256": "630ee7a2f2e3b61047fa0820e62c34574482215e819b9e0b4770b25c3aeb7f61"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle05Text.btxt",
+    "bytes": 98,
+    "sha256": "0cb10a648c1364960ae0d22a90168b2e3460b3cb9a1c819d72558455c66d50fa"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle06Text.btxt",
+    "bytes": 72,
+    "sha256": "f27c9abe1e0bffac91689bed24fbbd3383796134200156b3bbdecabbc20224ae"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle07Text.btxt",
+    "bytes": 94,
+    "sha256": "73667ffa29b9c1de99afe4b8cd183bb22fe29d2121335b43f05cedd99ea13c0b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle08Text.btxt",
+    "bytes": 74,
+    "sha256": "c3069a403ca90c7717c6d064f65eede486a89cf8505545290e6ddf3b0dffc882"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle09Text.btxt",
+    "bytes": 80,
+    "sha256": "6ac9b0e8db87cb673067d4492cc7e26eca578cdf64379d18474751595056ccd7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle10Text.btxt",
+    "bytes": 100,
+    "sha256": "476775fa2716dc876a68910602f4e2beccbab5229b5f2701178cbc04859e188d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle11Text.btxt",
+    "bytes": 70,
+    "sha256": "a3b4bdb66500bd6ac6488690f14839b1cce02a9a617644396389ce82747a6b24"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle12Text.btxt",
+    "bytes": 170,
+    "sha256": "2fd103ae05c710bbd6b03bd6d976e29f28e29fd18f375995e5f9d64495ea734f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle13Text.btxt",
+    "bytes": 104,
+    "sha256": "8be75941a98c5a7d97ebc991a8354ba245d8709cbb382fc838f1e7bb50aeaad5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle14Text.btxt",
+    "bytes": 96,
+    "sha256": "deca53919a3a7e16940136861cf67084db4cdfff32ffb410969611f4b2d24dea"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitle15Text.btxt",
+    "bytes": 84,
+    "sha256": "7557da10eea08d503fca20216ea0c78b41ab89bd731bea581c62991d7cd45266"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Help/BGHelpTitleMainText.btxt",
+    "bytes": 152,
+    "sha256": "50471ec40499249a913cfcb2777179e8c38f8f3ef7b0227a06345450ffce9f8a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Item/Item01.btxt",
+    "bytes": 308,
+    "sha256": "65562ffde80f2f1092ed2fd42c0e6306ce47c3cc668c46cf094dfb76f1dd2738"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Item/Item02.btxt",
+    "bytes": 360,
+    "sha256": "9c0c2cc0d92b0aa5810fa01fbe62abeea7a9d8ef74df8aed8f05870ae4e94553"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Item/Item03.btxt",
+    "bytes": 322,
+    "sha256": "fb760f4982984f37421fc0bbca81197f04546024b17e9261b5e3c4ed7e87fd1f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Item/Item04.btxt",
+    "bytes": 372,
+    "sha256": "8490a217029c7707095666074f7eeaee9225a11d2442a1927e314b64b2ef467f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Item/Item05.btxt",
+    "bytes": 200,
+    "sha256": "d41f005dc6320c34aa82a70d7bcd03f38835816d78ed2206d68451adb947faa9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Item/Item06.btxt",
+    "bytes": 322,
+    "sha256": "936899abcae0e80f733d7d3b2a13d32c76d931c81eeeef64cf213dac347568ef"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Item/Item07.btxt",
+    "bytes": 306,
+    "sha256": "5a4389f5313c5b3ffee448b7981d8fe66051ff8fbfde256eedb9b85c9b162e99"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Item/Item08.btxt",
+    "bytes": 426,
+    "sha256": "695137e7c99c99a21d6b7fd18d238492e9bedd0949a297f888ab599d9709266f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Item/Item09.btxt",
+    "bytes": 450,
+    "sha256": "401d8aebf6d717a1bc904e3a8d1158066569772d20c6be3c7867789ffab579e9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/Item/Item10.btxt",
+    "bytes": 328,
+    "sha256": "e91ac1658611c3df3f46b625bcf60d8a5127cb0d4d70d690bb814790325479b4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub01Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub01Caption.btxt",
+    "bytes": 114,
+    "sha256": "0aae8c8cb1d8ba78429fb3200173dd81067a967f944d3b166086eb2cd39c5757"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub01Cutin.btxt",
+    "bytes": 104,
+    "sha256": "4ddb676efa430cb85d004cc7179c1049d1c728e7b74eb1532881bce671b2f662"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub01Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub02Ability.btxt",
+    "bytes": 164,
+    "sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub02Caption.btxt",
+    "bytes": 102,
+    "sha256": "2fb1574f4000e411f43ff12ecc8d104a0b13ae16fe45c5087a94c3f21a51ac23"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub02Cutin.btxt",
+    "bytes": 152,
+    "sha256": "ec18ad3a52fd429581d1ee65d78e53c9311c45ea34703a74c969e9354d96d071"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub02Scout.btxt",
+    "bytes": 176,
+    "sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub03Ability.btxt",
+    "bytes": 102,
+    "sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub03Caption.btxt",
+    "bytes": 110,
+    "sha256": "799186f0b18e5bd4d22fe6656309951e4b29bd5f198f641fcaa725a9036f19fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub03Cutin.btxt",
+    "bytes": 102,
+    "sha256": "0d46fc7ffb97566c0b000dee51742af511d1d5fcca80a5d9b88c10b0183fd551"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub03Scout.btxt",
+    "bytes": 114,
+    "sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub04Ability.btxt",
+    "bytes": 248,
+    "sha256": "21927973a3f662dc274d3b4636455bff5a9507f90cee043211be45707f1f84fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub04Caption.btxt",
+    "bytes": 110,
+    "sha256": "29a585d3958d053d9622011e9bfab437ed6db9588dafdb408c91ef0dbddbb292"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub04Cutin.btxt",
+    "bytes": 136,
+    "sha256": "5a0f491531d341b91e9576bba217e28f6833d13791ecfd6c3b844d656d34cf7d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub04Scout.btxt",
+    "bytes": 256,
+    "sha256": "6b457c8b455dea3a2e80297ff639ef9a21d6bfb9021cb6db5cb2b62ff7aa14c5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub05Ability.btxt",
+    "bytes": 206,
+    "sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub05Caption.btxt",
+    "bytes": 124,
+    "sha256": "e2b073ab41693140e877355c5093fc8b3f68864be480612203be5c591d35807e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub05Cutin.btxt",
+    "bytes": 142,
+    "sha256": "17abb74af190b3b3a762cf1b372208ec944580a3835d046b29de895bc8628851"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub05Scout.btxt",
+    "bytes": 218,
+    "sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub06Ability.btxt",
+    "bytes": 240,
+    "sha256": "19fa00023b514e737816b9d2b4f461af42f9fda4453c3f458122d40da8c7f317"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub06Caption.btxt",
+    "bytes": 124,
+    "sha256": "8bf4cfd4cd5ff5bbd50f4391af42caa7161c43d6fff2f0ecc7945e4792cba3ec"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub06Cutin.btxt",
+    "bytes": 146,
+    "sha256": "cbf1e482e9e18cf5614376f663d564227108f02412812655446008b0786c5aeb"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub06Scout.btxt",
+    "bytes": 248,
+    "sha256": "ff0842745d5ad53509d63b040de457dac45760641fbe3815166eb3db4e527528"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub07Ability.btxt",
+    "bytes": 102,
+    "sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub07Caption.btxt",
+    "bytes": 106,
+    "sha256": "0048073e718294c0578d734d1335558ba99de96fd282dd69d6569f4aab061635"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub07Cutin.btxt",
+    "bytes": 152,
+    "sha256": "ad6f82430f66671626f4eee302671a5204740920e241ff3602a8437630d8a6b4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub07Scout.btxt",
+    "bytes": 114,
+    "sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub08Ability.btxt",
+    "bytes": 88,
+    "sha256": "05b085f5962d91103b3e2855c956e19761ff9efc5270bead9a98d2d48e2fa7d8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub08Caption.btxt",
+    "bytes": 108,
+    "sha256": "e56934d3f1c3dc2f918159f6ae4125c0f98c8db3f571dbb36e2cc32d4d3feddf"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub08Cutin.btxt",
+    "bytes": 218,
+    "sha256": "f6e38362cdd2a0244a3e535b5689a5c614b936e06e77f22d15a0d7aa06392a34"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub08Scout.btxt",
+    "bytes": 100,
+    "sha256": "9b6ec5268358fbd0f96873e69f53e6f7cfdae7c6c8892c69e54e5056a7f850b6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub09Ability.btxt",
+    "bytes": 94,
+    "sha256": "0187d9a485ce7b58752128af2db7d9460fe83b59b1caeb06bc4dc23af5f15a13"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub09Caption.btxt",
+    "bytes": 120,
+    "sha256": "448a6902313a538dda4176f6d0d4343373059fca2d4d14031fa466b22975baef"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub09Cutin.btxt",
+    "bytes": 130,
+    "sha256": "37411918d8cf7d4a892740021bc086b1ea34256656bfa54ccc9dd18a931ab66d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub09Scout.btxt",
+    "bytes": 102,
+    "sha256": "84e1a3d7709893ead9a2ffbd13e7d90156fe9f94138bc5690b9980db0cc96b7f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub10Ability.btxt",
+    "bytes": 206,
+    "sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub10Caption.btxt",
+    "bytes": 124,
+    "sha256": "a66f27e49c1467e402e49c52ec15a7401fc70bce8bce9920c2548b69abb25300"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub10Cutin.btxt",
+    "bytes": 144,
+    "sha256": "5c04581c43f97fe3739125ed7947a04398822260f01e4e977081bddb9acf0c5d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub10Scout.btxt",
+    "bytes": 218,
+    "sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub11Ability.btxt",
+    "bytes": 206,
+    "sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub11Caption.btxt",
+    "bytes": 134,
+    "sha256": "6a8b694fad3ab3eb93d96c0213f3d4125be93e2e88286372484b597561cfc55d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub11Cutin.btxt",
+    "bytes": 114,
+    "sha256": "b8bd6d40ce514dfe67af993d4f30c166eb098b462b30dc7e2bad04b0f13f67f1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub11Scout.btxt",
+    "bytes": 218,
+    "sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub12Ability.btxt",
+    "bytes": 88,
+    "sha256": "15c33b1b3cca7be086c63535482e36bcf005e45c54765bc0153375ed0bc296e9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub12Caption.btxt",
+    "bytes": 114,
+    "sha256": "2948b3f0a7bcfc2b8b574a6181287e7233256b8ed7ae0f3501d4aad35332ec3e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub12Cutin.btxt",
+    "bytes": 160,
+    "sha256": "5574ebe6500603b6510135561874bbd1f66929e731c3db74d042555bb8e5e2fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub12Scout.btxt",
+    "bytes": 100,
+    "sha256": "bda1b046dd0653d2485bc2b6a52104668c02fd701ef16895eccd2746cc34fa54"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub13Ability.btxt",
+    "bytes": 240,
+    "sha256": "19fa00023b514e737816b9d2b4f461af42f9fda4453c3f458122d40da8c7f317"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub13Caption.btxt",
+    "bytes": 112,
+    "sha256": "3ef9ca78c0947b06da70f68c012ab9393cb5af548eec3518fc376612f7790494"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub13Cutin.btxt",
+    "bytes": 132,
+    "sha256": "c926b13f21d12ddc3ea437d862aa3af79b20634ad8132098df395d212867a394"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub13Scout.btxt",
+    "bytes": 248,
+    "sha256": "ff0842745d5ad53509d63b040de457dac45760641fbe3815166eb3db4e527528"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub14Ability.btxt",
+    "bytes": 288,
+    "sha256": "44e90b553f8b1aa63cb4082272608842a828abac4d196b3f7b786941f711ec3f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub14Caption.btxt",
+    "bytes": 120,
+    "sha256": "a2fa841baf537ccc1d6d30a206208c1e1f44783bd86daf736d5d47b412f8c140"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub14Cutin.btxt",
+    "bytes": 118,
+    "sha256": "5bdc4f43f78bbb541627fa2643aa2fcd3b1efb0fb8bf874e84a3d6db859cb26d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub14Scout.btxt",
+    "bytes": 296,
+    "sha256": "36e938fe19898cb479466f21b52d51d7de54c04fedcae848238faae1a69ebee7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub15Ability.btxt",
+    "bytes": 240,
+    "sha256": "19fa00023b514e737816b9d2b4f461af42f9fda4453c3f458122d40da8c7f317"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub15Caption.btxt",
+    "bytes": 140,
+    "sha256": "d7e0ff348e3d1fac4e804444c144c74cda10fdb1091950efede8588a50e8f6e6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub15Cutin.btxt",
+    "bytes": 198,
+    "sha256": "610fa228405346f9f48a4416f5155117c5d8db60c9fb8a3cbd8987cf6f8e8e61"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub15Scout.btxt",
+    "bytes": 248,
+    "sha256": "ff0842745d5ad53509d63b040de457dac45760641fbe3815166eb3db4e527528"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub16Ability.btxt",
+    "bytes": 166,
+    "sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub16Caption.btxt",
+    "bytes": 160,
+    "sha256": "71c984f211312345df7093810683595e71be0efeae3661a0e4523b55ae5fd47e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub16Cutin.btxt",
+    "bytes": 68,
+    "sha256": "68f586db8edc6e8a7adac0b0ff52ee8c962a8778c7fea275ae95ac4c7f58c988"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub16Scout.btxt",
+    "bytes": 174,
+    "sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub17Ability.btxt",
+    "bytes": 166,
+    "sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub17Caption.btxt",
+    "bytes": 148,
+    "sha256": "c0b1c37d4144ed9e290988c037a821050f31f609fcef8baa15565f16696a2a3c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub17Cutin.btxt",
+    "bytes": 148,
+    "sha256": "a4f35f930d5f8eb59a3475517028420133876466f3f672996e8a6db2c42e6be8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub17Scout.btxt",
+    "bytes": 174,
+    "sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub18Ability.btxt",
+    "bytes": 166,
+    "sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub18Caption.btxt",
+    "bytes": 164,
+    "sha256": "729049ceb1b4fb3e1b901d1a04543a48b68530f1bf8e295fb229af895d8ae0fc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub18Cutin.btxt",
+    "bytes": 128,
+    "sha256": "02fa3f26c5ddd182b3e31a2fbf86ded8411af0fad2c9a834d42d64e64b60fddf"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub18Scout.btxt",
+    "bytes": 174,
+    "sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub19Ability.btxt",
+    "bytes": 164,
+    "sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub19Caption.btxt",
+    "bytes": 152,
+    "sha256": "4478557447061cd66ccb6e1e62c6e5c66ed42d189c95ded1b0a0d5b9b9fa748e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub19Cutin.btxt",
+    "bytes": 112,
+    "sha256": "29e9a7bac089b4f9235b582c0fbe3903d8c58dd0a183076ba6193a68a66e5118"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub19Scout.btxt",
+    "bytes": 176,
+    "sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub20Ability.btxt",
+    "bytes": 88,
+    "sha256": "cfbf5f7eada3f935d19a32835c223efb5a74a95e0b918a26de50489812805825"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub20Caption.btxt",
+    "bytes": 156,
+    "sha256": "bb287810a4888c162ef518658d085adf13c3f983ccca9d8bf6b6ef8da8655aaa"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub20Cutin.btxt",
+    "bytes": 88,
+    "sha256": "cebaed75201976d937daa2a99d29e9c39961ab7b1ca89f130059d5a52188d5ed"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub20Scout.btxt",
+    "bytes": 100,
+    "sha256": "1235598437a1633947adbfd0a0169551032aca9880b8e00628bd496dea0c1883"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub21Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub21Caption.btxt",
+    "bytes": 122,
+    "sha256": "dab6b1670e1d480acae99ef23553cb62a14cc2cf7584115398e22b337ffc59b6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub21Cutin.btxt",
+    "bytes": 120,
+    "sha256": "d3f5c043a8d5631291dbd2192bc3279543179c77fd695ecc9a10a1e976b51b56"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub21Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub22Ability.btxt",
+    "bytes": 164,
+    "sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub22Caption.btxt",
+    "bytes": 126,
+    "sha256": "f4698b9c7922f9970eed40612e2071e969a241c43c1960bb4387ec56f3f2cdc0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub22Cutin.btxt",
+    "bytes": 124,
+    "sha256": "c4fb2f53979e0006d7070e98ecf936ea16f94abc45ef8aac7c414da77515f896"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub22Scout.btxt",
+    "bytes": 176,
+    "sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub23Ability.btxt",
+    "bytes": 288,
+    "sha256": "44e90b553f8b1aa63cb4082272608842a828abac4d196b3f7b786941f711ec3f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub23Caption.btxt",
+    "bytes": 124,
+    "sha256": "5fe6dbf97e9288ef6b7e2bca18b90c9e98158d1bb42ed579e88d13d8532df077"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub23Cutin.btxt",
+    "bytes": 162,
+    "sha256": "2ee309645bb7825a5af22d0182a0dd7b7c8508d175e67aebc66cc0bdc470f074"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub23Scout.btxt",
+    "bytes": 296,
+    "sha256": "36e938fe19898cb479466f21b52d51d7de54c04fedcae848238faae1a69ebee7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub24Ability.btxt",
+    "bytes": 102,
+    "sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub24Caption.btxt",
+    "bytes": 126,
+    "sha256": "7445b89acba8730557088a8d393ae941977e24279bb26c5dfa573034da0e986c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub24Cutin.btxt",
+    "bytes": 164,
+    "sha256": "0510a7120d9221065eeffac46745f6e2d41573ea592d6250dbe73d3de94cf963"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub24Scout.btxt",
+    "bytes": 114,
+    "sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub25Ability.btxt",
+    "bytes": 88,
+    "sha256": "3642593a9ac9b0c7e0290828188663a76c97f490734e79bdd12ffb42ded16d64"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub25Caption.btxt",
+    "bytes": 128,
+    "sha256": "61d570a25a4804f35452c29c957aafb0146b3e0a70f06370ecd4c23bb425f169"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub25Cutin.btxt",
+    "bytes": 136,
+    "sha256": "8e87e913af10969d449955d269b2112a9e9ce1c7f50e830ce3cdfa16cf4715db"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub25Scout.btxt",
+    "bytes": 100,
+    "sha256": "fca6cea5a4922095beae231077f72c7c02f8d2f0e757551bd56706c4e87e9c2c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub26Ability.btxt",
+    "bytes": 194,
+    "sha256": "fe255cfb6619bdf3bfbdaa09fedeb454ffce65d71b90b5e33a107e49b3b1c3ec"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub26Caption.btxt",
+    "bytes": 126,
+    "sha256": "8b8a95887d1716e22d4fdbc3d8e50efe15f8583860fc3200295128f109512c6e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub26Cutin.btxt",
+    "bytes": 184,
+    "sha256": "350ab26a5f4a1d76dad80213074a35725de18d5dc08e01399c2a9fcddd6024c3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub26Scout.btxt",
+    "bytes": 202,
+    "sha256": "72cbb45be6642b2ad891baed61b01d12610b3cc82576b9685c8d0f28fa222370"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub27Ability.btxt",
+    "bytes": 248,
+    "sha256": "21927973a3f662dc274d3b4636455bff5a9507f90cee043211be45707f1f84fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub27Caption.btxt",
+    "bytes": 118,
+    "sha256": "d0b395b5f4e0ea71be580a7e270a79cf64c33f8b4851d6efffe0ca7a73651c4d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub27Cutin.btxt",
+    "bytes": 222,
+    "sha256": "e4233b2dc8a3f222f0f93f0cf77833c6b161a3d8f9d697cc1123b483220e2e2c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub27Scout.btxt",
+    "bytes": 256,
+    "sha256": "6b457c8b455dea3a2e80297ff639ef9a21d6bfb9021cb6db5cb2b62ff7aa14c5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub28Ability.btxt",
+    "bytes": 194,
+    "sha256": "fe255cfb6619bdf3bfbdaa09fedeb454ffce65d71b90b5e33a107e49b3b1c3ec"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub28Caption.btxt",
+    "bytes": 116,
+    "sha256": "051edb52e64d9f21eb78503cf623a1ecbe7cfcec3144ecfdb060d7a56fdd38b0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub28Cutin.btxt",
+    "bytes": 124,
+    "sha256": "0d99a1355c893d65144f996149754d012b5ef1c56f1ac3ace6e7bac095ec34d6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub28Scout.btxt",
+    "bytes": 206,
+    "sha256": "924507e0de69cd363e32e1da2bc57b65ab09a495336acbeb4fe7853338629792"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub29Ability.btxt",
+    "bytes": 294,
+    "sha256": "369a35eaef96966ee905ea4055052b2c23bc4cfe9f69976d8569d29e487c347c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub29Caption.btxt",
+    "bytes": 148,
+    "sha256": "1a31f158e595f40cb4515827d362a7c0eb2ad540e6ec6aaa38915fe2f856f0f1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub29Cutin.btxt",
+    "bytes": 186,
+    "sha256": "5fa9af407116308c6b065900a8c6367c791c985dab3b382f34e57d36019f9e5c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub29Scout.btxt",
+    "bytes": 302,
+    "sha256": "20692dc5a95fb8d2735b22fa11a65db019fd211639fe4ed7daffaa602079b1b9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub30Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub30Caption.btxt",
+    "bytes": 158,
+    "sha256": "fbb99fc86e32564e58530edf8e94d117eff335b293f4e1569b97cdbef3215c63"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub30Cutin.btxt",
+    "bytes": 204,
+    "sha256": "eaf482bc059173021227ccfb8a3c593a57c57964a2a02df3593243b2e3380497"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub30Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub31Ability.btxt",
+    "bytes": 164,
+    "sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub31Caption.btxt",
+    "bytes": 148,
+    "sha256": "d1b169610161e406a28651e57d7c4173a86543af70dc72ae9136ea6c0c5d98a4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub31Cutin.btxt",
+    "bytes": 108,
+    "sha256": "b7d4bdf5c42a380fbe5be3231d4370574d73bf008184f17c8e72f13f0ddd827f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub31Scout.btxt",
+    "bytes": 176,
+    "sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub32Ability.btxt",
+    "bytes": 88,
+    "sha256": "c9977f78f9a5af95d3e9315f3f513bd1f918a3db8afa712133f53512e650d953"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub32Caption.btxt",
+    "bytes": 154,
+    "sha256": "f6f61346f5297ae44fed64fa7a1cf63444f3869b1ec752bedea0d61d337a02bf"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub32Cutin.btxt",
+    "bytes": 102,
+    "sha256": "5282e374ef1e4d3adfed5adb31c75e58bc862e890992897f64268419457d534f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub32Scout.btxt",
+    "bytes": 100,
+    "sha256": "3ba7fcff0022b24965896a38d0284662a1e5525204a314cafcdf5fd427321b05"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub33Ability.btxt",
+    "bytes": 248,
+    "sha256": "21927973a3f662dc274d3b4636455bff5a9507f90cee043211be45707f1f84fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub33Caption.btxt",
+    "bytes": 162,
+    "sha256": "87304f72a6c2e44284431102913a77f810c2dc033cac6cc05bf239f98050bc02"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub33Cutin.btxt",
+    "bytes": 124,
+    "sha256": "587d86ad9ae75920adc3d4db87377e3f89cc7380ed5d70d205e9b57865508447"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub33Scout.btxt",
+    "bytes": 256,
+    "sha256": "6b457c8b455dea3a2e80297ff639ef9a21d6bfb9021cb6db5cb2b62ff7aa14c5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub34Ability.btxt",
+    "bytes": 88,
+    "sha256": "916fa3e4214099284e8e4d9b32b332bcb832a7ce80bb8436286fa100f3e09313"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub34Caption.btxt",
+    "bytes": 170,
+    "sha256": "45ecef59860f3bf44b31863b38453942b3156ffadb1d524b03d414b55dc6e6ff"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub34Cutin.btxt",
+    "bytes": 186,
+    "sha256": "8e9f9ed8addd41b94aa1dfc0c73829f2fbd0a4310ef72148236e5764f4b14a0f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub34Scout.btxt",
+    "bytes": 100,
+    "sha256": "9ae371389ed1782e5be2662afa16f004708a780ba687516057c20119d708960a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub35Ability.btxt",
+    "bytes": 102,
+    "sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub35Caption.btxt",
+    "bytes": 176,
+    "sha256": "b43e129cb57fefa15e21239283072a8f53f9d422063117833975eaf4380c1946"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub35Cutin.btxt",
+    "bytes": 172,
+    "sha256": "f6c7bee581a97914acd92ee7fd12daf8444c6583cd3caeead4bc83dc4f97b794"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub35Scout.btxt",
+    "bytes": 114,
+    "sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub36Ability.btxt",
+    "bytes": 102,
+    "sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub36Caption.btxt",
+    "bytes": 152,
+    "sha256": "758a31f81fa208da10f50af5bf4e91805630467eda5aac824fe422570ac6efe3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub36Cutin.btxt",
+    "bytes": 154,
+    "sha256": "8115f4c161f9a283dd54470c1eebca9827877afd494b1e59f5c2ee61b9907187"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub36Scout.btxt",
+    "bytes": 114,
+    "sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub37Ability.btxt",
+    "bytes": 88,
+    "sha256": "581ffe0dfb25fb7479f90956e06c10eaabccc536b20b106844bbbfd36dae05ec"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub37Caption.btxt",
+    "bytes": 134,
+    "sha256": "37d4c1726d59dd277ae0a848f281b1d0be6327709220493d6a962464a214c561"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub37Cutin.btxt",
+    "bytes": 84,
+    "sha256": "1028b18f74c33fc7a573bc03ac13c44037eabd568b3320afa7a87ed97ea777d6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub37Scout.btxt",
+    "bytes": 100,
+    "sha256": "c62066a7b57dbc9f6997e8c655f7484f5c368899e72a47a049d3eac33ce70909"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub38Ability.btxt",
+    "bytes": 206,
+    "sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub38Caption.btxt",
+    "bytes": 146,
+    "sha256": "f754a86ceb91884d2ade57e149946c84a69d9b2ef79c1ebeca6af1aefd715b5f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub38Cutin.btxt",
+    "bytes": 242,
+    "sha256": "211cd1be1a64aedc08e9ad1a88e136745bdf144913159268b86c7f7c7fc61ae9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub38Scout.btxt",
+    "bytes": 218,
+    "sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub39Ability.btxt",
+    "bytes": 240,
+    "sha256": "19fa00023b514e737816b9d2b4f461af42f9fda4453c3f458122d40da8c7f317"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub39Caption.btxt",
+    "bytes": 146,
+    "sha256": "31b015b1e332b97e8c248f4152548dd0ce9b250ddd4b0d0ed045c2420057d6c5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub39Cutin.btxt",
+    "bytes": 126,
+    "sha256": "bce48524b4df2a62320e88055db3b33fc9db6edb8bc4da687396d0afce6f44ff"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub39Scout.btxt",
+    "bytes": 248,
+    "sha256": "ff0842745d5ad53509d63b040de457dac45760641fbe3815166eb3db4e527528"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub40Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub40Caption.btxt",
+    "bytes": 110,
+    "sha256": "3a022e6ae56e597ac23e422b528740f82fad2a54f95d260988ea2c23727c38a9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub40Cutin.btxt",
+    "bytes": 108,
+    "sha256": "f66b0d062df504039bf2e93797072e7bc304a23b8ca435056acc492ac6dc77c3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub40Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub41Ability.btxt",
+    "bytes": 102,
+    "sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub41Caption.btxt",
+    "bytes": 118,
+    "sha256": "0bc513173ab799e3f7dceba95c42e6236853370a7703f59f93b50fd5b3062766"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub41Cutin.btxt",
+    "bytes": 144,
+    "sha256": "68eec617b04a476cd0cfc479bcbaa05350b11c5bedcaee71c27d3d5e91c759b5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub41Scout.btxt",
+    "bytes": 114,
+    "sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub42Ability.btxt",
+    "bytes": 88,
+    "sha256": "c810a7530c13db3684610d1ecfb3d2ae9f9270da921fcfb635696e0aa0e03514"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub42Caption.btxt",
+    "bytes": 128,
+    "sha256": "d14e5ba7edbb7b137b892bdb6a3ad62a2c8a0878c89c057b4f58b0f242cf39a8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub42Cutin.btxt",
+    "bytes": 164,
+    "sha256": "e059b437cfd5427489b5cb9bf5f3909a28e68b862f35f81b5c85bac9de4fc548"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub42Scout.btxt",
+    "bytes": 100,
+    "sha256": "6a0fbf8a7e34140642c9e8bdd6dee77aed1b7009996dc742df72cdf5532e1059"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub43Ability.btxt",
+    "bytes": 248,
+    "sha256": "21927973a3f662dc274d3b4636455bff5a9507f90cee043211be45707f1f84fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub43Caption.btxt",
+    "bytes": 116,
+    "sha256": "f3961ae33d48b1c75d41cc85a4fd2d07fa6b3f99071e7e37b47222df5cd1380e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub43Cutin.btxt",
+    "bytes": 164,
+    "sha256": "65bae452d759481e3f75daf525692df85673069ea1d97fee04e589ddd0eb9010"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub43Scout.btxt",
+    "bytes": 256,
+    "sha256": "6b457c8b455dea3a2e80297ff639ef9a21d6bfb9021cb6db5cb2b62ff7aa14c5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub44Ability.btxt",
+    "bytes": 166,
+    "sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub44Caption.btxt",
+    "bytes": 104,
+    "sha256": "3cd9004c637650f027a5aac09da7a5de608df5d3ee626819ae7ae41fa28acc6b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub44Cutin.btxt",
+    "bytes": 80,
+    "sha256": "915d8ebe9c68855a17efd7bb7651196475f1c362237278d6797ecb218118a4a5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub44Scout.btxt",
+    "bytes": 174,
+    "sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub45Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub45Caption.btxt",
+    "bytes": 106,
+    "sha256": "8911dc406a31635c903ce5e58daed814bbd645cb0fc273217088d9fddebfcd0b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub45Cutin.btxt",
+    "bytes": 88,
+    "sha256": "53b8b9e0391678f131bd9699d1ad288cb189dbbfd41a8382a2bf1be379c2c13f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub45Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub46Ability.btxt",
+    "bytes": 206,
+    "sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub46Caption.btxt",
+    "bytes": 102,
+    "sha256": "fc70b06812731320af7fe4d503e43654dfe0a1e786392f330dab9e86378605e1"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub46Cutin.btxt",
+    "bytes": 162,
+    "sha256": "e028bc22c98205105ff64415c0506684f84139e4c58947fc604b81a0b9102907"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub46Scout.btxt",
+    "bytes": 218,
+    "sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub47Ability.btxt",
+    "bytes": 288,
+    "sha256": "44e90b553f8b1aa63cb4082272608842a828abac4d196b3f7b786941f711ec3f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub47Caption.btxt",
+    "bytes": 96,
+    "sha256": "7d872383082f9d0694f8d96ad8c82e184d4daf1d384e12038c2d1093843bcf66"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub47Cutin.btxt",
+    "bytes": 144,
+    "sha256": "4a137307e7d5a6b96c22ca0197f058e2eca49c14f62914f43a52891dbcb6838d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub47Scout.btxt",
+    "bytes": 296,
+    "sha256": "36e938fe19898cb479466f21b52d51d7de54c04fedcae848238faae1a69ebee7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub48Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub48Caption.btxt",
+    "bytes": 124,
+    "sha256": "be81196acdc285e7a2a14abda9af16221384f1ecff82550e2be83968c3fd6917"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub48Cutin.btxt",
+    "bytes": 150,
+    "sha256": "7e6eae8f68f292c666394f05cdae5bc773ba2e33c67b930bb9c2d858f25148ec"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub48Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub49Ability.btxt",
+    "bytes": 166,
+    "sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub49Caption.btxt",
+    "bytes": 110,
+    "sha256": "81009ec0d607b196c088622c3bb10db2cc5fae79b313605fda86aa7592a921b3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub49Cutin.btxt",
+    "bytes": 92,
+    "sha256": "1623ee5f8cc36016b10fe16acdd27b7b9c22bf93f80db91b81cac5c95be083bb"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub49Scout.btxt",
+    "bytes": 174,
+    "sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub50Ability.btxt",
+    "bytes": 166,
+    "sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub50Caption.btxt",
+    "bytes": 118,
+    "sha256": "74db455bb85d2faab22efbb242f95705db187608cb6e3ce3f50ef14e20378b47"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub50Cutin.btxt",
+    "bytes": 144,
+    "sha256": "4d7cd6e7db0bfd52e726c87466b1c35274e408902dcdec2699396548b7831765"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub50Scout.btxt",
+    "bytes": 174,
+    "sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub51Ability.btxt",
+    "bytes": 294,
+    "sha256": "369a35eaef96966ee905ea4055052b2c23bc4cfe9f69976d8569d29e487c347c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub51Caption.btxt",
+    "bytes": 108,
+    "sha256": "5ec91912cbbdc74e3fc1b81eb6b2f6beac4b385a11bf17e0bd5f83cfde7649b4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub51Cutin.btxt",
+    "bytes": 212,
+    "sha256": "30099662a3f46a9ca28e155755924dd78ec6539a79ef2dc957b160b5d4812ae2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub51Scout.btxt",
+    "bytes": 302,
+    "sha256": "20692dc5a95fb8d2735b22fa11a65db019fd211639fe4ed7daffaa602079b1b9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub52Ability.btxt",
+    "bytes": 166,
+    "sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub52Caption.btxt",
+    "bytes": 122,
+    "sha256": "0edff1a349adb565025a7659827bd25d8f9405e81b2524114c5cf59da31ccf52"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub52Cutin.btxt",
+    "bytes": 126,
+    "sha256": "713264510f56970285c91320c59cf8507ff731f7c842f0343d2087c8c626f88e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub52Scout.btxt",
+    "bytes": 174,
+    "sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub53Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub53Caption.btxt",
+    "bytes": 116,
+    "sha256": "793e423b2d07064f48a4ec86192a4ea6f81c9ef3d2f88efe34c32952fd3bbabf"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub53Cutin.btxt",
+    "bytes": 64,
+    "sha256": "be66f87280c852d1703b9aa040f7aafc087f4003bcee2a39477fe8a2a311cff3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub53Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub54Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub54Caption.btxt",
+    "bytes": 184,
+    "sha256": "15ebd33fa721f967d247920da430205f0143e98e48ae6c9f03899e464c2f07ff"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub54Cutin.btxt",
+    "bytes": 132,
+    "sha256": "d43ee2df05ecf1c47340ced386180990b0da3ddeef7a7633353f991242290f2a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub54Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub55Ability.btxt",
+    "bytes": 102,
+    "sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub55Caption.btxt",
+    "bytes": 148,
+    "sha256": "9ed1962f95b9d1c2dc9846a60226301009412d117d900d5447b971d7fa79b7d6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub55Cutin.btxt",
+    "bytes": 176,
+    "sha256": "64f288ef338b30cb93040f52bacfe961480ff12eb6d1d3d4b26c9c21eb624891"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub55Scout.btxt",
+    "bytes": 114,
+    "sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub56Ability.btxt",
+    "bytes": 164,
+    "sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub56Caption.btxt",
+    "bytes": 160,
+    "sha256": "bd5a0714d236de3f02227b5395ac8f71f178d963bfab0bfcc37f2a67f27504b9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub56Cutin.btxt",
+    "bytes": 86,
+    "sha256": "f26071b12580279abef5dd0ad9a094bc86bd78ed24fa8724c87a72346b162c78"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub56Scout.btxt",
+    "bytes": 176,
+    "sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub57Ability.btxt",
+    "bytes": 166,
+    "sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub57Caption.btxt",
+    "bytes": 158,
+    "sha256": "6bffb3dda4b2b71f1e16c2b31aba6616934fe201b88dc44253fad76ef916d9c6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub57Cutin.btxt",
+    "bytes": 152,
+    "sha256": "684510b9ca6770dff775d0d27b213b375c27610f9e18fa543c9ffe28980aaf3e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub57Scout.btxt",
+    "bytes": 174,
+    "sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub58Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub58Caption.btxt",
+    "bytes": 138,
+    "sha256": "aa360b665eda89b57dacb371ce8b675511f8db1ff73bc106f9a452d35193338f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub58Cutin.btxt",
+    "bytes": 136,
+    "sha256": "ed7374dde318ab6bcfb0b1c3048cf42698d7afcdc56ab2aa231ebdb7dc924b59"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub58Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub59Ability.btxt",
+    "bytes": 206,
+    "sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub59Caption.btxt",
+    "bytes": 146,
+    "sha256": "3430506db0b44e5a04ef79ce44d16b99d90d3305f11831b9c99d6c167c75f843"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub59Cutin.btxt",
+    "bytes": 160,
+    "sha256": "e859e672fe5ef8d7db3e31b26a824770f6e9c78de150962c386fb91e0133e111"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub59Scout.btxt",
+    "bytes": 218,
+    "sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub60Ability.btxt",
+    "bytes": 240,
+    "sha256": "19fa00023b514e737816b9d2b4f461af42f9fda4453c3f458122d40da8c7f317"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub60Caption.btxt",
+    "bytes": 146,
+    "sha256": "1b59c0f9b45677e1e0cd1ef0b11b3aa92d8188631c37e938f8e96f823475eb4b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub60Cutin.btxt",
+    "bytes": 134,
+    "sha256": "7fec234f7501e722294822c9c3d31c0a273b0ffeb46a54e41375986f2db8eed4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub60Scout.btxt",
+    "bytes": 248,
+    "sha256": "ff0842745d5ad53509d63b040de457dac45760641fbe3815166eb3db4e527528"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub61Ability.btxt",
+    "bytes": 248,
+    "sha256": "21927973a3f662dc274d3b4636455bff5a9507f90cee043211be45707f1f84fe"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub61Caption.btxt",
+    "bytes": 146,
+    "sha256": "4b08b37107966d6dd61da865c8dd60d755776afd9b0ef7ae428336a6dddeecc3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub61Cutin.btxt",
+    "bytes": 180,
+    "sha256": "e5ebad0231c1026891d1a536fa63d647359d4f0be1dabe76a3ccf5453555ab84"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub61Scout.btxt",
+    "bytes": 256,
+    "sha256": "6b457c8b455dea3a2e80297ff639ef9a21d6bfb9021cb6db5cb2b62ff7aa14c5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub62Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub62Caption.btxt",
+    "bytes": 126,
+    "sha256": "c283cba15e6ca12d4319aaa47e2e47489e28a47d0b9a2746172c17ead1157f33"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub62Cutin.btxt",
+    "bytes": 172,
+    "sha256": "0ae550e1acb8da29071e7ebf61a2b69f2ecf895fe100aa25ffa9ecafadbcd008"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub62Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub63Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub63Caption.btxt",
+    "bytes": 114,
+    "sha256": "3c73b5b78c21c94def1fd5f406053ca0b9e58f12dedcc54f34f76786dc0aa47b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub63Cutin.btxt",
+    "bytes": 94,
+    "sha256": "e2675689359dd04cf036f48b6e57b7c55dce3933aeee91ebae65a42cb55fa2d9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub63Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub64Ability.btxt",
+    "bytes": 164,
+    "sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub64Caption.btxt",
+    "bytes": 122,
+    "sha256": "2ac4b6ff2902a2e4589bce69ee164a8a7e8ce17049f6840c179be9b8f23afd4b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub64Cutin.btxt",
+    "bytes": 108,
+    "sha256": "33fba80f93361ba91a0236c42b2796f83cdb1c1e85b1781434cd498c9f6e79b8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub64Scout.btxt",
+    "bytes": 176,
+    "sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub65Ability.btxt",
+    "bytes": 88,
+    "sha256": "20cd1d0a805ffb5fbdcc2c92e44539b8c57d81fc76a467624a07528cf5f77f31"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub65Caption.btxt",
+    "bytes": 112,
+    "sha256": "4a73c9701aff2ebfedd4908b6e0122957add72706f6b40dff3505093c7d72a45"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub65Cutin.btxt",
+    "bytes": 174,
+    "sha256": "24d2e4de6aee5fd42028be5367d6147598eab70c81287c3a204cf566a090e898"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub65Scout.btxt",
+    "bytes": 100,
+    "sha256": "14a92668cfb72da4a074a5128084670e535a83b06bc716ed4c6381e44c6ff948"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub66Ability.btxt",
+    "bytes": 100,
+    "sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub66Caption.btxt",
+    "bytes": 138,
+    "sha256": "21a4bc3a87d042fd4812446f827ad79823db5ca14aff63f5353c16c9edd854d0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub66Cutin.btxt",
+    "bytes": 174,
+    "sha256": "96d6a2501c7862b96067299196468724d1851c22f35e788b2123dc163354b4b8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub66Scout.btxt",
+    "bytes": 112,
+    "sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub67Ability.btxt",
+    "bytes": 164,
+    "sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub67Caption.btxt",
+    "bytes": 138,
+    "sha256": "2679f6209e556df1c240e8b7b746d0f9a615aaf3c0b1b82f4087e7418557702b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub67Cutin.btxt",
+    "bytes": 144,
+    "sha256": "9b63ff553fbe525e150fa531d51d68f0c6b4ffd2b26e3c7bc0d8f0933220df30"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubChara/Sub67Scout.btxt",
+    "bytes": 176,
+    "sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubCharaCtrl/SubCharaCopyCtrl.btxt",
+    "bytes": 154,
+    "sha256": "e2efa6d20701066e8ba5b64ab3da6b181682b44413aac6922142c4d14c9892a4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubCharaCtrl/SubCharaDownCtrl.btxt",
+    "bytes": 182,
+    "sha256": "b9b6adf0fb84ea75e722d7b7eebc27dbb739ce4b857e423f19bf26ab227d070f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubCharaCtrl/SubCharaDumpCtrl.btxt",
+    "bytes": 180,
+    "sha256": "a2e7da37b81242d7f382b88f77d835ce7e8bbdfc1e6d0a3d8abcc69e5bf1ae4c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubCharaCtrl/SubCharaSelectCtrl.btxt",
+    "bytes": 180,
+    "sha256": "665d67c23e93b8a838390604b8b240548ab2cc417521be0d40d7be0775731d59"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubCharaCtrl/SubCharaSnatchCtrl.btxt",
+    "bytes": 176,
+    "sha256": "47783380a76294a0b5b4ef0ed18fe3bd1f51b60fbf4d138df2b04c0446502795"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubCharaCtrl/SubCharaStatusCtrl.btxt",
+    "bytes": 84,
+    "sha256": "31876041712430c904f4fc6722ed22a821589863feb72f6ef28c33682d951907"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/BoardGame/SubCharaName.btxt",
+    "bytes": 4074,
+    "sha256": "2341e868445cc8d87ab7afd33d8301252ee798c5ba38ed38648f0bc643caac4a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/CollectionText.btxt",
+    "bytes": 112958,
+    "sha256": "27208cb6ebd2cd6e904b12b4e745bc7e06dcf2196ae43543afcf15103ccfc14a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/CommonText.btxt",
+    "bytes": 392,
+    "sha256": "8f3e174b143d1c6c63fd93b1fcacff08f7ad4dc18b42f7d2117d74994f41f475"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/CommuText.btxt",
+    "bytes": 558,
+    "sha256": "8940b1b5ede67d6c9e1fd26b17c8071f4cb1798b23d4ee9209f3027b677ab765"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/FinalResultText.btxt",
+    "bytes": 2754,
+    "sha256": "013a4155e4f761151ef23284b3d941418641e96c01529a6f2e2bbead4bfe9f3e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx01.btxt",
+    "bytes": 1564,
+    "sha256": "0e83bdffcedfcfd2d17b06a9224a0f28770f04719858ceebefe48654a22a7c37"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx02.btxt",
+    "bytes": 1402,
+    "sha256": "965fef55bb6ab7b4aed5b210197bdec5b5b28b613c5f703c4d35d9b6fd0c42eb"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx03.btxt",
+    "bytes": 1276,
+    "sha256": "6e390426f5c67051c1dc885cb2e12c0aa746c92e741824286b1ee1dda57e061a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx04.btxt",
+    "bytes": 892,
+    "sha256": "42e8632b344c2ca5bf491a421944eda8dc2fc861503077df744365c2e068202d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx05.btxt",
+    "bytes": 1522,
+    "sha256": "bca97d15e98f94ba08603f71db4b822a12d1905af2141e8b5e7fffc5be8d15c7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx06.btxt",
+    "bytes": 520,
+    "sha256": "4d87523e6f6c44f34b87a03476706f2ae890e8e15608132161e12552e2e0f368"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx07.btxt",
+    "bytes": 1070,
+    "sha256": "3a7bdcfa65199e2167a0aa31f15b83f3a782f29541d4541dba1641a8deda18ff"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx09.btxt",
+    "bytes": 894,
+    "sha256": "439cdd420a23fad631ecffb7c9cabf7b4ecf73e8fc53d3853e7d062ddb2d389d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx10.btxt",
+    "bytes": 678,
+    "sha256": "d6e33f6d563157befeff8e16fe5c46b87fa62b77c59140192d356912320517b2"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx11.btxt",
+    "bytes": 714,
+    "sha256": "d884c33f54404032c143cb1e71c0af1c36733a860fc2cd4bea3d4bd5d81677c5"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx12.btxt",
+    "bytes": 1008,
+    "sha256": "fc00550c01ca521762b8e26d9af77eb7b74b22e92bff0dbbb20c63b02fe268d7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx13.btxt",
+    "bytes": 814,
+    "sha256": "8de97c13d3432f999a093f8c665aa1ae52abe1b29ce3a863989a3c487e4376b0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx14.btxt",
+    "bytes": 1278,
+    "sha256": "6987bc287c6ea17a82e692456bb29e7262002968806cf61b58ea365d34b6dc29"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx15.btxt",
+    "bytes": 704,
+    "sha256": "b24b7805bd4dc7524579868777387f1f73e25896a3f35754b0b19593780d0592"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx17.btxt",
+    "bytes": 1052,
+    "sha256": "d3c09d95cd010a75b52f7fdd2357d565a0d447ac9e8ae83b1a52a3cace264ce4"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx19.btxt",
+    "bytes": 1178,
+    "sha256": "782916335bb0874fb54116ac124fa7d48aef9347019618d0ce8a0b0182a4a773"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx20.btxt",
+    "bytes": 1078,
+    "sha256": "297d91207420bb8af23e8a8db6eb331b75438e3e4e0bfed7b68a72d97be23b70"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx21.btxt",
+    "bytes": 1880,
+    "sha256": "96462611592780f5cdf147caaf38af550158ab41fa5b94512484bfdf6ffb34de"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MGEx22.btxt",
+    "bytes": 2086,
+    "sha256": "504a8c9f3fdb5908b49880b2f0a397ec784aeb08d450e35802e9166c25b26cfc"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MiniGameExplain/MiniGameExplain.btxt",
+    "bytes": 158,
+    "sha256": "44af2f04cb12a641ac302a47534b3f1ead40f7d92b5da4ae077029d5ff0878ab"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/MinigameName.btxt",
+    "bytes": 3400,
+    "sha256": "cb1ec897a83113ed6f906bccc0264bd669f7159a994560256ea64785ed678ec9"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/ModeSelectText.btxt",
+    "bytes": 604,
+    "sha256": "a5041f2efbfd1e4dfc6150f63ecd552b97cf891de3ff460ecad74c66c627149e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/SkillSelectText.btxt",
+    "bytes": 2222,
+    "sha256": "8becc464f1abad23337dce6b914e76aa2b5a7d1c8e97dc7e2f3832da3855e576"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/StaffRoll/StaffRollText.btxt",
+    "bytes": 6928,
+    "sha256": "c1e1f5b224f5f3e062ecc39274edc2ff3d9c3f01b354d871dff8e91840f54988"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/System/AchievementText.btxt",
+    "bytes": 1900,
+    "sha256": "8c99bfd2851ac9d00e0cb207a88f77b3d4f5bfa6cd52eeddfcc347544c72a578"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/System/CoinText.btxt",
+    "bytes": 232,
+    "sha256": "ce0e8231e2d64dc2b4fcb1e247428b4658c9a3c9806594eea2dca92dd6962875"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/System/DataSelectText.btxt",
+    "bytes": 484,
+    "sha256": "f0939464c4836fbadcf4c7b2259ad4c6cfb19cbe69828ed5950a0238f204251d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/Text/TurnSelectText.btxt",
+    "bytes": 3354,
+    "sha256": "b7ab330787918bdb89b255dfd0c32889699b8156ad6aacccc92f2a7cc56ef8d6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/CharaSelect_00.nwlyt",
+    "bytes": 348456,
+    "sha256": "b3a1a81fd1079a460148f1217b206ffcc2dd23adf2707245c54dc9c499186871"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/CharaSelect_03.nwlyt",
+    "bytes": 241320,
+    "sha256": "73d1e0be27d282eae68c5e85a9d0dcfe989d1a7826d75990bed4ae7ef94a9154"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Common_00.nwlyt",
+    "bytes": 221224,
+    "sha256": "65574228746d7dd0311f925a900173339e13396156913c37f73b75121322a3e6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/CommonTalk_00.nwlyt",
+    "bytes": 108456,
+    "sha256": "1d616b3c197dbb7112df4fa13eac051d241b1040dfd1e2c87ea2fda1f0f5e271"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Continue_00.nwlyt",
+    "bytes": 303784,
+    "sha256": "2dc1378362442586d968f3989b9a6ac5f79cb5c4f2e61256712d8099bc061c0c"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/CorpoLogoUp_00.nwlyt",
+    "bytes": 1973416,
+    "sha256": "5aeee408f9addc7805d99704163daf0a5cb9fc0acd5d3360f45f7a2996fb80a0"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Difficulty_00.nwlyt",
+    "bytes": 175784,
+    "sha256": "a66d2cd293ac940ca954521509fb8ea39b9abdaf56222139630d321ebda1587a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Difficulty_01.nwlyt",
+    "bytes": 139432,
+    "sha256": "efe36abeb21de2901c4ddc46a13cbc2924bd8e06afae07f2243393632b087785"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/EpisodeSelect_00.nwlyt",
+    "bytes": 285096,
+    "sha256": "c7120d0ca8e7105704075c9f03167cb93d105c8c20a138b85a380c829249bdc8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/GuideSelect_00.nwlyt",
+    "bytes": 161448,
+    "sha256": "42a7e744d44e0e995e97880d839a0fccf7d7fca88664cc1cd50181ca91babced"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/HomeButton_00.nwlyt",
+    "bytes": 66344,
+    "sha256": "36832b2e6719ee8ff54a7bda46008855f14121ca52411332b1822f1c899f4cd7"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/LoadData_00.nwlyt",
+    "bytes": 948392,
+    "sha256": "bd41ce7f6a6d19f55d607c6ba65efaa8859ec7b28c9cb50c95d0d311dc70cfe8"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Loading_00.nwlyt",
+    "bytes": 35240,
+    "sha256": "98550e56ac2bfa9c8deea1a9a40e11dba8ee1682ef718474627b72183b56c287"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/MapSelect_00.nwlyt",
+    "bytes": 1610408,
+    "sha256": "10e5dcd6fdfb246910294ce30b8c942366f3b050258931a96ab773c2179bbd4a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/MinigameSele_00.nwlyt",
+    "bytes": 755368,
+    "sha256": "69d2e175466c2b4c51334eae08042b1695f1f6dcebe2f4e71d3caaa8b8792bb3"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/MiniWindow_00.nwlyt",
+    "bytes": 53160,
+    "sha256": "fee792b9d5054f26ec3a515579bf16eaf71d51ebc63f98e27d7a9c9d94ef5e7b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/ModeSel_00.nwlyt",
+    "bytes": 1171240,
+    "sha256": "78bc89c1cb23532e9a5832a3732290f6b988f23dd5155a1c2777f3d315f35c24"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/MultiPlaySelect_00.nwlyt",
+    "bytes": 311208,
+    "sha256": "22a91b3225a10fd4e7ad922ab3d3384415a07a3d8de8c356fb250f7bd01246aa"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Next_00.nwlyt",
+    "bytes": 18344,
+    "sha256": "15090e4ea7e4e094fc530fe3e19fe4e1179b9010ed360e485fb9776990709817"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl01_00.nwlyt",
+    "bytes": 133160,
+    "sha256": "1fa6942e97deaaeca4edf6b2edab66900124d7392bda8f65bb8c1f55391f669a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl01_01.nwlyt",
+    "bytes": 133160,
+    "sha256": "0eea2e3c704cf46416e21d8a634ca2137d1a0a8dd7c25118646438436a23101f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl02_00.nwlyt",
+    "bytes": 133160,
+    "sha256": "d17c0cce1f573d95c1ab75372b99cd1d8827e09d9c2d4b1e40456e59b2021113"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl02_01.nwlyt",
+    "bytes": 133160,
+    "sha256": "5c6ba23e8314c1c70e3a313fd548fe445c787460e9f1b79dfca1fd3e1fc00c4b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl03_00.nwlyt",
+    "bytes": 133160,
+    "sha256": "6a220ff510821f6d0abb724e8a60f09430ad6056042ce13e4ec808673f1246cf"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl03_01.nwlyt",
+    "bytes": 133160,
+    "sha256": "40f0392ff195a07895c9f5425962f83a44e2c6b77436a04cd447e3865c8a095d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl04_00.nwlyt",
+    "bytes": 133160,
+    "sha256": "df6a465eaacc656db4e675e44ea753ec9b9d825eeca8e233c18fc90ec94c0d7f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl04_01.nwlyt",
+    "bytes": 133160,
+    "sha256": "7f0a8de924a757efaa7cac6029f4e1f71a8aa0473722c255a78dedd72411deaf"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl05_00.nwlyt",
+    "bytes": 133160,
+    "sha256": "ec70a1829d93ef59192ec5c12ebf4f82b1a6446d86909c905fc3bdf57cf28f75"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl05_01.nwlyt",
+    "bytes": 133160,
+    "sha256": "99ca556254cdd3ce697f25117de6d39a8a7b3e637a8f7cb9ca4823fe1a3423d6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl06_00.nwlyt",
+    "bytes": 133160,
+    "sha256": "984475047715c42229bc740be70f1d62fe073ccada7ac27444529c344a8f032f"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Player/pl06_01.nwlyt",
+    "bytes": 133160,
+    "sha256": "eb33f77fae50cb4cd5e973fbb88c080f07da2a6775bb8660c4a4929ca815e0eb"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/RuleButton_00.nwlyt",
+    "bytes": 90408,
+    "sha256": "a8b92fa0a18f7d6a05ddb2cffe43bde44778d3255e863a4cb6fab6eec4cad35b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/RuleMakeGroup2_00.nwlyt",
+    "bytes": 485416,
+    "sha256": "fbcfdd00e859dbb69b633d27421a9bb9df251c1ca4d9a5e5b486c682306b8d1b"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/RuleMakeGroup_00.nwlyt",
+    "bytes": 387240,
+    "sha256": "3cc6dda0234835cdff6a3a8609e34cbadf01df3086327b90306ffa6f881a3c6e"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/RuleReqMember_00.nwlyt",
+    "bytes": 719784,
+    "sha256": "9013dc15f46f3d6963a7a8fe9e8cd7d13a5cec32289961998981e01a1b75b747"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/RuleVerify_00.nwlyt",
+    "bytes": 1485352,
+    "sha256": "4a6eae0465a0568f2e316cb6a01f31fecc12eaf67493e4c7fb73eb8d4fc3dc9a"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Save_00.nwlyt",
+    "bytes": 35368,
+    "sha256": "c31d9b7ca85a8b639f3108ec4d2da2149a810f24d50c0ef4393ed6256a68170d"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Status_00.nwlyt",
+    "bytes": 247976,
+    "sha256": "a401ab57671fbea3859141edbd350d807a86d0502752d2fdb8333535ab3827f6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/TeamSelect_00.nwlyt",
+    "bytes": 377256,
+    "sha256": "81ae24bc42f3b03eea5189ddacded1d7bd3122443e8178678c42307c93f04cd6"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/TitleUp_00.nwlyt",
+    "bytes": 1802280,
+    "sha256": "8301fd51fc441ec523bd43c8381b1649453e5b3c4485c50feae822d93dd27f50"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/Transmitting_00.nwlyt",
+    "bytes": 26664,
+    "sha256": "afe340c47f531dee7bb8930f86c982e02d6403bbb9635aedf65fb7087f5aa329"
+  },
+  {
+    "path": "luma/titles/0004000000144700/romfs/data/UI/TurnSelect_00.nwlyt",
+    "bytes": 197032,
+    "sha256": "ef5a78d18f911f8263fd31ded3c9db92544a9cc0d2b1dad37a3d918b3467b58b"
+  }
+]

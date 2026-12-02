@@ -1,0 +1,42 @@
+{
+  "checkpoint": "CP026",
+  "main_inserted_readback": 2358,
+  "game_fonts_embedded": 3,
+  "approved_image_translations_in_final_native_files": 597,
+  "context_resolved_images": [
+    "FFF-IMG-0803"
+  ],
+  "approved_image_translations_remaining": [
+    "FFF-MANUAL-IMG-001",
+    "FFF-MANUAL-IMG-004",
+    "FFF-MANUAL-IMG-005",
+    "FFF-MANUAL-IMG-006",
+    "FFF-MANUAL-IMG-007",
+    "FFF-MANUAL-IMG-009",
+    "FFF-MANUAL-IMG-011",
+    "FFF-MANUAL-IMG-019",
+    "FFF-MANUAL-IMG-020",
+    "FFF-MANUAL-IMG-035",
+    "FFF-MANUAL-IMG-038",
+    "FFF-MANUAL-IMG-041",
+    "FFF-MANUAL-IMG-042",
+    "FFF-MANUAL-IMG-044",
+    "FFF-MANUAL-IMG-045",
+    "FFF-MANUAL-IMG-046",
+    "FFF-MANUAL-IMG-047",
+    "FFF-MANUAL-IMG-048",
+    "FFF-MANUAL-IMG-049",
+    "FFF-MANUAL-IMG-051"
+  ],
+  "conditional_images_original_count": 123,
+  "conditional_images_replaced_by_approved_logo": 3,
+  "conditional_images_remaining": 119,
+  "manual_layouts_private_only": 62,
+  "manual_font_and_install_path_unresolved": true,
+  "runtime_verified": false,
+  "hardware_verified": false,
+  "share_ready": false,
+  "romfs_files": 766,
+  "romfs_bytes": 81302870,
+  "approved_title_preserved": true
+}
