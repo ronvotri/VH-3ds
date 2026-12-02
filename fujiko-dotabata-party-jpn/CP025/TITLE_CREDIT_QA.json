@@ -1,0 +1,25 @@
+{
+  "text": [
+    "Fujiko F. Fujio:",
+    "Tinh Hoa Hội Tụ!",
+    "Việt hóa bởi Votri Valley"
+  ],
+  "source_image_sha256": "5020c12bb0261d72aa6d640c050162285f8b0ba992be602bc123a3c31ef7a32f",
+  "generated_asset": "TinhHoaHoiTu-title-v1.png",
+  "native_size": [
+    296,
+    144
+  ],
+  "transparent_old_logo_fragments": [
+    "logo_dota",
+    "logo_rubi"
+  ],
+  "unchanged_layout": true,
+  "unchanged_animation": true,
+  "unchanged_characters_background_copyright": true,
+  "source_sha256": "c972e15d9e728b3dfd23611420022564f6d252daad31bc328b4285fa327162c0",
+  "result_sha256": "ded1172531ae7e140cd62916daf0bba8af8e018c655243cb503cdb4cc3c984dd",
+  "readback_exact": true,
+  "runtime_verified": false,
+  "note": "Static logo proof is not an emulator screenshot."
+}

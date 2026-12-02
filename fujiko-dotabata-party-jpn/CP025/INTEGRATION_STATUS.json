@@ -1,0 +1,17 @@
+{
+  "checkpoint": "CP025",
+  "main_inserted_readback": 2358,
+  "game_fonts_embedded": 3,
+  "image_translations_integrated_unverified": 78,
+  "image_translations_not_integrated": 539,
+  "conditional_images_original_count": 123,
+  "conditional_images_replaced_by_user_title_design": 3,
+  "conditional_images_remaining": 120,
+  "manual_layouts_private_only": 62,
+  "runtime_verified": false,
+  "hardware_verified": false,
+  "share_ready": false,
+  "romfs_files": 525,
+  "romfs_bytes": 11198006,
+  "reproducible_romfs_build": true
+}

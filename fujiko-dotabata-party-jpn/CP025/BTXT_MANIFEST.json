@@ -1,0 +1,3882 @@
+[
+  {
+    "file": "/data/talk/text/BGECheckPointGrid.btxt",
+    "before_sha256": "089d9455b3eaa30ad89e9cb149dbfc985ae5fb4322af9521608eaabfef05d7e1",
+    "after_sha256": "91be8a63a22993776194ddbc62c743ea25739645e053ed8a973420c2e5216db1",
+    "before_bytes": 128,
+    "after_bytes": 268,
+    "translated": 1
+  },
+  {
+    "file": "/data/talk/text/BGEMap03SmokersEnterGrid.btxt",
+    "before_sha256": "866e0117d26aa4e8e97ac79b0b291035fc41e150860f724bb0f4674c59ba6174",
+    "after_sha256": "585c01e2dd0cf977b1d1b572e5a5f0d89125ef3b0645fe4d58e4a478ca2d1410",
+    "before_bytes": 244,
+    "after_bytes": 476,
+    "translated": 2
+  },
+  {
+    "file": "/data/talk/text/BGEMap03SmokersExitGrid.btxt",
+    "before_sha256": "b769a6dd98002f3b1c6f57b12c9d9baf49ae6a417387914fc86b1b0bed085f0f",
+    "after_sha256": "870990ecc8ce19dec47187e7d8e789f0991a7f9e642f9161ebdd10b53742706b",
+    "before_bytes": 172,
+    "after_bytes": 334,
+    "translated": 1
+  },
+  {
+    "file": "/data/talk/text/BGEMap03SmokersGoalGrid.btxt",
+    "before_sha256": "501665c99ddad0bea5fbaf1c29449caadecc9edd57fa80624a8d88b1b77d717d",
+    "after_sha256": "99ec9f61e2ecb9f46e5073b7e55a92c89960b94b4b22e96f6a1fdeaf27077171",
+    "before_bytes": 224,
+    "after_bytes": 398,
+    "translated": 2
+  },
+  {
+    "file": "/data/talk/text/BGEVehicleCustomBefor.btxt",
+    "before_sha256": "0553e427352f978c766e7b6d935001a484b783b3606f467c5189610561f937bd",
+    "after_sha256": "539b27d3630e716d5a9627395335cbb3d4f8c1b7b9dd08a2a9a1efb931594dbc",
+    "before_bytes": 224,
+    "after_bytes": 468,
+    "translated": 2
+  },
+  {
+    "file": "/data/talk/text/FinalResult.btxt",
+    "before_sha256": "fd752a5afc254bebf2cbbd812ec5fee5ac7e4492e9f3da65db0b8d435ffc542d",
+    "after_sha256": "55327410b3af1554e277f18f8d09a3cff5607dc2ca3832beca5f8cb990852736",
+    "before_bytes": 1124,
+    "after_bytes": 2098,
+    "translated": 9
+  },
+  {
+    "file": "/data/talk/text/OpeningCommon01.btxt",
+    "before_sha256": "c1a1bcd3897b275fc71a989492fac15ab636418353476afce7beac8bbdee3874",
+    "after_sha256": "a51ca30a7e99dff3a451af8415e4c931bec2168f6827f61c77ccd5d4831139fb",
+    "before_bytes": 180,
+    "after_bytes": 342,
+    "translated": 1
+  },
+  {
+    "file": "/data/talk/text/OpeningCommon02.btxt",
+    "before_sha256": "e49d235c1ef12f62528a7202a976f714fe8958168b83c32672d984d5846f58eb",
+    "after_sha256": "c1599c578c7d540d3a76f24f92c5fb6ddfdb1d499b47996ecbe3b53c7bb55641",
+    "before_bytes": 340,
+    "after_bytes": 658,
+    "translated": 3
+  },
+  {
+    "file": "/data/talk/text/OpeningCommon03.btxt",
+    "before_sha256": "7cdc04e84c44ea0abd9621241af7d0ad2cdf97129c17be91fdb5d575223aeb0c",
+    "after_sha256": "2afbf1699aa1b2d6bd93518372b7445082867747f6073820208412595d6f5878",
+    "before_bytes": 200,
+    "after_bytes": 412,
+    "translated": 2
+  },
+  {
+    "file": "/data/talk/text/OpeningStage01.btxt",
+    "before_sha256": "370dfbc626cf7ca649d6f02338b972ca33f0e6e0b9f22a53002c71ae51bc0062",
+    "after_sha256": "0e9d4e8e3cd8848c0a848fff71d6ce0715d3c226b69e78ad4b7c94cc63ca42ea",
+    "before_bytes": 5012,
+    "after_bytes": 10440,
+    "translated": 43
+  },
+  {
+    "file": "/data/talk/text/OpeningStage02.btxt",
+    "before_sha256": "2a163a02c9a732dfa0175645f285541d113bb03e0d0852feb6d2f0aa97a78632",
+    "after_sha256": "caa9f8cb233bd3e76e06aa500d1ef7db7051c370b79f1e0f945c1c9eaf67a45e",
+    "before_bytes": 4076,
+    "after_bytes": 8184,
+    "translated": 33
+  },
+  {
+    "file": "/data/talk/text/OpeningStage03.btxt",
+    "before_sha256": "08ec52f5b46a499519e9ea5f36d8f085cfd13e79b795fa6b5260a20bbcf73aff",
+    "after_sha256": "2f209cb66565230eda97cfb2c15f815af6c4202d5002fcd52cb1fb606e15de6c",
+    "before_bytes": 4820,
+    "after_bytes": 9614,
+    "translated": 40
+  },
+  {
+    "file": "/data/talk/text/OpeningStage04.btxt",
+    "before_sha256": "12bc7638876101530eaffe864351482edd617dd84691a16b3fc67f54da626fdc",
+    "after_sha256": "3fc10d6b9e342b8343651001bba6c20405cbafbf581d116cb04bafa8a84fc931",
+    "before_bytes": 4928,
+    "after_bytes": 9844,
+    "translated": 41
+  },
+  {
+    "file": "/data/talk/text/OpeningStage05.btxt",
+    "before_sha256": "40e7f9c6dfed6dc387f61e06ba0fe8b4f1236e900aa23d4e14fceed649979126",
+    "after_sha256": "0df3ce09d64b08ddbff3d3a1cc864832fd35c24381fe0e4a5b833edffe6a99f3",
+    "before_bytes": 3204,
+    "after_bytes": 6368,
+    "translated": 27
+  },
+  {
+    "file": "/data/talk/text/OpeningStage06.btxt",
+    "before_sha256": "4cb62c7e5ed987e40dcb66e799d47542c0286f2f7ae58ae0e636f1162d288004",
+    "after_sha256": "ee0388d648922eff5ee399ee5a5fab08971ad0cb37c0ae345122e6450a278e23",
+    "before_bytes": 3944,
+    "after_bytes": 7836,
+    "translated": 34
+  },
+  {
+    "file": "/data/talk/text/RoundStart.btxt",
+    "before_sha256": "a721724fb118409ccadf990777be0e282b0ecbf0d7b247800e2e00689b7b11d1",
+    "after_sha256": "edbac420b363a9f3eac8941d5bcf27de96aa0b1c688c0b59776fb5077d0a6955",
+    "before_bytes": 5580,
+    "after_bytes": 11854,
+    "translated": 52
+  },
+  {
+    "file": "/data/talk/text/Route01Demo01.btxt",
+    "before_sha256": "5d088b1ca63ac1057387a537a3f70d9f9b42030e3271cb66f53ab4f585868e7a",
+    "after_sha256": "4c06cd3eb5096ec475c1b3c7a05394a9b260185ef59d8944f55f17f712c5ccba",
+    "before_bytes": 1728,
+    "after_bytes": 3434,
+    "translated": 19
+  },
+  {
+    "file": "/data/talk/text/Route01Demo02.btxt",
+    "before_sha256": "985406a57b39a3676d0b529764bbe88bcfe4e9478ea64ce0afef93fa46cf8d3f",
+    "after_sha256": "2ec3bc03fc579e87d9102151b40d1c1e92bd4e35867290149be505024104c44f",
+    "before_bytes": 1644,
+    "after_bytes": 3056,
+    "translated": 22
+  },
+  {
+    "file": "/data/talk/text/Route01Demo03.btxt",
+    "before_sha256": "28b9480937153a92ef40805601e5d94069b71dffb505eb394181ba60897faa5b",
+    "after_sha256": "2a3689de56f628985045dd4571df95067e1cb5f37ee454472a185e15d8618cff",
+    "before_bytes": 2692,
+    "after_bytes": 5136,
+    "translated": 32
+  },
+  {
+    "file": "/data/talk/text/Route01Demo04.btxt",
+    "before_sha256": "e8e65951113cfa5b11ad64e3ce4513f1cb8fa8e225b51ecaef79b0a3bbc79047",
+    "after_sha256": "fd6d7afc49cc60d0a9102b600287edefc97cc5134304b7b4b16136f090d30234",
+    "before_bytes": 2732,
+    "after_bytes": 5194,
+    "translated": 38
+  },
+  {
+    "file": "/data/talk/text/Route01GameOver.btxt",
+    "before_sha256": "0593ea2c3a6a278c08a9ae54b588ddfad85e1d921c1c876c7391102bee58386f",
+    "after_sha256": "d9b943365219f966af3ced54a2fce23e2ea3c09982b9cc61c36693591f86db5a",
+    "before_bytes": 72,
+    "after_bytes": 110,
+    "translated": 1
+  },
+  {
+    "file": "/data/talk/text/Route02Demo01.btxt",
+    "before_sha256": "cd0bc56f186bc28fab05a76459610a2a0755db50a944285c4c0bb940508960b5",
+    "after_sha256": "d5412b7cb0571e3d11c1a482559554098cd2d608e520c9a28c2e6f5cf338daa3",
+    "before_bytes": 2116,
+    "after_bytes": 4236,
+    "translated": 23
+  },
+  {
+    "file": "/data/talk/text/Route02Demo02.btxt",
+    "before_sha256": "80c3039a50d1271f4589461e132cea1af8bdbefc30957d7f9f8ee95da2a1be36",
+    "after_sha256": "1f5ceb1fe6b116432a1450f42d96f47ad5c5e73a3c761a7a761ccf86ba9aa0fa",
+    "before_bytes": 3084,
+    "after_bytes": 5936,
+    "translated": 34
+  },
+  {
+    "file": "/data/talk/text/Route02Demo03.btxt",
+    "before_sha256": "6549df36ea7b6a63a95359c2e66ceb428c138d55504cab3b43b4a57efd24cd59",
+    "after_sha256": "028d4a00eebfab94ab9234802bc635aa46147ec5966947e5d2f4b4bb474e69d3",
+    "before_bytes": 3320,
+    "after_bytes": 6532,
+    "translated": 38
+  },
+  {
+    "file": "/data/talk/text/Route02Demo04.btxt",
+    "before_sha256": "357bb12fc437a276bc1bd5ae1d34d84abf22e94edf0077914814c4bd2e4c7d1e",
+    "after_sha256": "1fbf0f993dc9be09a554635055d52169a4a1d24141bb1529e7e71747a9a9365b",
+    "before_bytes": 4320,
+    "after_bytes": 7834,
+    "translated": 54
+  },
+  {
+    "file": "/data/talk/text/Route02GameOver.btxt",
+    "before_sha256": "4f5f03f28e3dec9f3a6308cf09131ffd0968b05ff480831ea3755e2c03fbb608",
+    "after_sha256": "f7716c13e821886ef15a2e56d0405b5a2418f488c715013057f42338ea275d21",
+    "before_bytes": 140,
+    "after_bytes": 188,
+    "translated": 2
+  },
+  {
+    "file": "/data/talk/text/Route03Demo01.btxt",
+    "before_sha256": "130b64393c9720609b5be20791be74db596da7a914199e76f46087b964547d71",
+    "after_sha256": "aeea46436e1bd366fa31b9a4c714ac357b3ead3107173c3bf4d2a7e914a3b327",
+    "before_bytes": 1504,
+    "after_bytes": 2916,
+    "translated": 17
+  },
+  {
+    "file": "/data/talk/text/Route03Demo02.btxt",
+    "before_sha256": "e5faef1d44355d7fc509fb67cc3e289c5a5c6280c0700b3fa075a69ddd927e8b",
+    "after_sha256": "6925ff9a5378c5d711f13fbe627761b49ebdd59c2cf430d35caacf3e53e5de10",
+    "before_bytes": 2368,
+    "after_bytes": 4618,
+    "translated": 24
+  },
+  {
+    "file": "/data/talk/text/Route03Demo03.btxt",
+    "before_sha256": "1377e9cc17d90373cc8a3cef6498c51cc785d650a9a0f5657bd756deacbec600",
+    "after_sha256": "6e1d4c73708553d3519749eb8a5d4b804606b16acda2b4442e7927f928ef177e",
+    "before_bytes": 2968,
+    "after_bytes": 5638,
+    "translated": 31
+  },
+  {
+    "file": "/data/talk/text/Route03Demo04.btxt",
+    "before_sha256": "37391c4d1352de6fdc6722689e77cd16b22eb46af9fc310f8083ce72fff63777",
+    "after_sha256": "78af0dbbd0ca908e5e61439059e3a4870f5ad84921376d63869d65ee778db897",
+    "before_bytes": 4364,
+    "after_bytes": 8292,
+    "translated": 48
+  },
+  {
+    "file": "/data/talk/text/Route03GameOver.btxt",
+    "before_sha256": "64a9f1fb2c55093d4ea9e7b5cbc4662138c9c717f400cde9e19f1d0f13c16507",
+    "after_sha256": "f52c2b006f1c7d1bf1fdf48d35adab3d7cfe1027d439e3152c5acfa8a5023650",
+    "before_bytes": 140,
+    "after_bytes": 194,
+    "translated": 2
+  },
+  {
+    "file": "/data/talk/text/Route04Demo01.btxt",
+    "before_sha256": "9fac65361b7ffa739b81dbcbca5f9876b39106eaca304235a8691803a4d5da50",
+    "after_sha256": "5afc323fb7571b0705bd9f901ef8a3ee846d5e6387f02c209146962c0cfba5d0",
+    "before_bytes": 2316,
+    "after_bytes": 4438,
+    "translated": 27
+  },
+  {
+    "file": "/data/talk/text/Route04Demo02.btxt",
+    "before_sha256": "9e79e715624fd1d8b73aa152f19cfce5881fffa5c5721152aeaabb8626f0bfee",
+    "after_sha256": "8d4e6a3a8db89ba715cdba1c56b35809a743844982f6efb8717760ecbcd2241f",
+    "before_bytes": 2260,
+    "after_bytes": 4396,
+    "translated": 28
+  },
+  {
+    "file": "/data/talk/text/Route04Demo03.btxt",
+    "before_sha256": "87bb20d34495505cd5d14241395050b0592c5ab56a365aaa318d37dd032e9480",
+    "after_sha256": "0d9ad292a013089195ad4190284943b7e29737a782baaf481b7246f19b3f24b3",
+    "before_bytes": 2760,
+    "after_bytes": 5266,
+    "translated": 31
+  },
+  {
+    "file": "/data/talk/text/Route04Demo04.btxt",
+    "before_sha256": "97428b47eda105d7e3ec05a2ed7f7b350180511dc01f5b6ff8bf459b33cf98fc",
+    "after_sha256": "d445306c2ff8b034aabecaa495e1eefa9b396de212d0afbe26c1abe7a46f1a4a",
+    "before_bytes": 3712,
+    "after_bytes": 6858,
+    "translated": 41
+  },
+  {
+    "file": "/data/talk/text/Route04GameOver.btxt",
+    "before_sha256": "b2327af4e5503e3a99abba3dccf814ddc358056507fbe958cf80ec56039865c7",
+    "after_sha256": "69bd6dba6324bdcc400bd80b97fff6537b73bfc6875d39d739978591b7a5f18d",
+    "before_bytes": 172,
+    "after_bytes": 260,
+    "translated": 2
+  },
+  {
+    "file": "/data/talk/text/Route05Demo01.btxt",
+    "before_sha256": "6b7c9295f7ac9057fc472c7b28f7888cd735753d6902942c1c31d7e8d7fefb67",
+    "after_sha256": "77898c1f35ab56b780ca1059a2689a54416c9b34f15202e2b4066c006abc94f0",
+    "before_bytes": 2336,
+    "after_bytes": 4326,
+    "translated": 27
+  },
+  {
+    "file": "/data/talk/text/Route05Demo02.btxt",
+    "before_sha256": "8d8aeb9a031613190370c2410fef940cf56f1f25fb70eba65d2a821b95c846bb",
+    "after_sha256": "b6b38de40aac00bd598e742c296fea47742c29770981da2834f6345c3e2a07d2",
+    "before_bytes": 2244,
+    "after_bytes": 4272,
+    "translated": 26
+  },
+  {
+    "file": "/data/talk/text/Route05Demo03.btxt",
+    "before_sha256": "b139fce6e5db28af103bea0bf8b9d8806ef0e64a5154a627bd4484a2434b0094",
+    "after_sha256": "8decca73d3f164617fdf6d34c7a014c755ee8ded573270d7e25cf3046c09c062",
+    "before_bytes": 2184,
+    "after_bytes": 4168,
+    "translated": 23
+  },
+  {
+    "file": "/data/talk/text/Route05Demo04.btxt",
+    "before_sha256": "97f66c0498ffb3d9ae78bf4c23cff681741de255931723cd4217424432be1804",
+    "after_sha256": "9477c3eff63f188748765a50cc2d8b84abf9a59d87ae12b3ece32a6770b65357",
+    "before_bytes": 5404,
+    "after_bytes": 9922,
+    "translated": 60
+  },
+  {
+    "file": "/data/talk/text/Route05GameOver.btxt",
+    "before_sha256": "35143e29329039cc0e83b0e35ab6b518de1278348823cf1b37667af04a3cd8ca",
+    "after_sha256": "ea2cb99dc8d53463511ce6afc5b9aac174f69b3ea920d816b02002e2be3a6367",
+    "before_bytes": 156,
+    "after_bytes": 236,
+    "translated": 2
+  },
+  {
+    "file": "/data/talk/text/Route06Demo01.btxt",
+    "before_sha256": "334b8b06df2b08335b3b0c030c0e51d5b48fa1d69c050e7e2d02a9309864954f",
+    "after_sha256": "63bbfda69172941be03048e3f73c77612be0c2d7b8ab9ee797e253f712d4a26c",
+    "before_bytes": 1964,
+    "after_bytes": 3718,
+    "translated": 21
+  },
+  {
+    "file": "/data/talk/text/Route06Demo02.btxt",
+    "before_sha256": "7386f8c0ab96123b5655d242031bb7ea2ccbf04e7916a0510a8f5ece0f0ae99b",
+    "after_sha256": "d1428523b25e3a4628679a52bb495e6d744ee41653003856e5f74ec0b2afd976",
+    "before_bytes": 2512,
+    "after_bytes": 4732,
+    "translated": 25
+  },
+  {
+    "file": "/data/talk/text/Route06Demo03.btxt",
+    "before_sha256": "bf950a0b450e72f4890abd1aaa5d8e3af9dbbecb7683f5fffee4a87e7578162f",
+    "after_sha256": "49a6408616224c0b8ccc67f85ba053b5c10f29e744481a030852348655035ae3",
+    "before_bytes": 2432,
+    "after_bytes": 4538,
+    "translated": 28
+  },
+  {
+    "file": "/data/talk/text/Route06Demo04.btxt",
+    "before_sha256": "582f3f4bb9ff2250364d6c2b565a162cd4bbdceab804e0388e4cf641e4ba5f12",
+    "after_sha256": "1497c3f791891e19a2b790f0886c23ba657757c16c52c33ae71fe262ad8c1088",
+    "before_bytes": 3540,
+    "after_bytes": 6756,
+    "translated": 38
+  },
+  {
+    "file": "/data/talk/text/Route06GameOver.btxt",
+    "before_sha256": "ff8d8a4d1d6d3cedd53459f4804a6cde988b6b9e6c8ea830712023d31d0d0ed0",
+    "after_sha256": "aec39b3ec6e78b5e0d586f2f7eecfce36a039a8e11e552ccc093091d185fd696",
+    "before_bytes": 148,
+    "after_bytes": 222,
+    "translated": 2
+  },
+  {
+    "file": "/data/talk/text/StoryFirstPlay.btxt",
+    "before_sha256": "8b1531834148829ab19314968f13e89e899dab7a679da0302a1cd8c5dc3d2c79",
+    "after_sha256": "8e143994f2339db767db175f818b20dbd8a1473bbb67f8539eade261a2accf42",
+    "before_bytes": 1180,
+    "after_bytes": 2338,
+    "translated": 10
+  },
+  {
+    "file": "/data/talk/text/TalkCharaName.btxt",
+    "before_sha256": "d8ff356737fe8503cba9a745294aa010330465e316b921f5ae3eb1ce8ea356df",
+    "after_sha256": "498a538c42505f2d6e8a0039eacedae8e5e92f021637f0ff456becc6327447f7",
+    "before_bytes": 1144,
+    "after_bytes": 1574,
+    "translated": 25
+  },
+  {
+    "file": "/data/talk/text/TurnFinal.btxt",
+    "before_sha256": "4b14f99afa76c2484e1f39784150d455cd00e2d1569b9e8c35938cca22f93cad",
+    "after_sha256": "b4304419a5fbb87742290b02f7669c36c70c48a6ddb81aaecddaaeeda6afa379",
+    "before_bytes": 612,
+    "after_bytes": 1200,
+    "translated": 6
+  },
+  {
+    "file": "/data/talk/text/TurnHalf.btxt",
+    "before_sha256": "69a33fd6542789bc831262d0058d0301d75b5655c191abc09fcb470b518745f6",
+    "after_sha256": "ddf33eb6a16d7fe16d80b2cd7647898adcba19f476b4c231f925c3eba74cf1f5",
+    "before_bytes": 648,
+    "after_bytes": 1290,
+    "translated": 6
+  },
+  {
+    "file": "/data/Text/BackupCheckText.btxt",
+    "before_sha256": "864f84ef5bc8be6b391effac16f1645cb6e5d85810ac9b6fa57bf872a0e06815",
+    "after_sha256": "b4f6a18b3dd0c496c9e5d01337ae88c8609bbaa8186b49e3e6f2c4b5b31d05de",
+    "before_bytes": 704,
+    "after_bytes": 1272,
+    "translated": 7
+  },
+  {
+    "file": "/data/Text/BoardGame/BGDiceCtrl.btxt",
+    "before_sha256": "c9eb3b3e03344ce3ef88e628c79e473337910415bcf21637b23db8509cae6907",
+    "after_sha256": "1d568f0029a21facbf84758b72c36d7cf69ee59a6151b2594c9b9f4ab646c426",
+    "before_bytes": 80,
+    "after_bytes": 146,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEAsteroidGoalText.btxt",
+    "before_sha256": "c7bdc3f9acdac4ec1b9e104283beef6357c0a101d012636b3ed55479d37a5a4d",
+    "after_sha256": "5533e51a21d2af693b474c363b3bdc5d59b5ceae41b17e87fee5b43ba9ed2d08",
+    "before_bytes": 268,
+    "after_bytes": 560,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEAsteroidGridText.btxt",
+    "before_sha256": "c00f9b17258e3ba71a7890ee86c64083f3885ec77cb7c059df92ad0d53d5323e",
+    "after_sha256": "d83a2a8d413b51b3c77f80dcc6d44e803626a538e14d7f12d0c13017b38a9984",
+    "before_bytes": 272,
+    "after_bytes": 500,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEBattleGridText.btxt",
+    "before_sha256": "c74db32909b29ce2418e8a7879e941a4300452ed8f4d2084f6a65a640b10540f",
+    "after_sha256": "df8e25f8fd005128138022e3693877c974d00016ceb66e59ccdf057dd683f707",
+    "before_bytes": 212,
+    "after_bytes": 452,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEBossGridText.btxt",
+    "before_sha256": "9dea91dbbbcf7544f3a9d9c89ce17be0f4ff95e5f84cccf6140691ddb3b809ac",
+    "after_sha256": "cef97992f90cbc47e76933ef1d08c63a62b3331c100aa7a525c930b2b23c7681",
+    "before_bytes": 468,
+    "after_bytes": 874,
+    "translated": 4
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEDeliverGridText.btxt",
+    "before_sha256": "8892fb74c1054f9e4853e8773c7e3dbdb6de2d0c8630e3ba68b9f62756a82b36",
+    "after_sha256": "535ce6488beabf06df785177965fb03f4e40dbaf7a7d529d8cf6121f6df427e6",
+    "before_bytes": 564,
+    "after_bytes": 1016,
+    "translated": 6
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEnemyGridText.btxt",
+    "before_sha256": "1d9cb31ca9815aa242a2cc63aa67c0c029d51c431ad0f6b978d785e762487171",
+    "after_sha256": "e562e574f6f98fa7afb063e88681cc80b44a4c2b8a39c467598f5b61aebb10dc",
+    "before_bytes": 292,
+    "after_bytes": 510,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent001Text.btxt",
+    "before_sha256": "94bb7d846df933caa7ae833da8c7462324bcd3c32df7f5111ed44795bc70a570",
+    "after_sha256": "8b55e00bbdc07ce6d3bb132a2a3eb432d4fac108d0d7970c4c808b6a1b8edddd",
+    "before_bytes": 216,
+    "after_bytes": 364,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent002Text.btxt",
+    "before_sha256": "6f122a853c5fb27371b50e6c560244e9b5e7ba5ccca47557cd0b85750486e24c",
+    "after_sha256": "f38d9e03ba69224bdcb645acfc06ba7e48e23c97feaafac7ed251a86e31e6083",
+    "before_bytes": 204,
+    "after_bytes": 334,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent003Text.btxt",
+    "before_sha256": "088ed664412dad260a0374c4042e13140d0a55aac702117b45767eb4d7195208",
+    "after_sha256": "9c31bb29bb4f07d6abfa74bcc7e1c4fb949874e161b9b820534220419f78a793",
+    "before_bytes": 224,
+    "after_bytes": 358,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent004Text.btxt",
+    "before_sha256": "2adca606126305d344d3db828d467eb36e22b7d3629b3c318b3a2c4f945dc094",
+    "after_sha256": "af09b622496e458aa0265bbe79c38720959cf5c650fe7b257527beccc364feab",
+    "before_bytes": 224,
+    "after_bytes": 368,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent005Text.btxt",
+    "before_sha256": "99bc70c460e61b6e372cb74eafa0f1880750038d6b4a7e2ee7b80a7e8e75eb89",
+    "after_sha256": "4429be836dbe61ae730b9d12539b826affaf8df77830426b55335ff315029486",
+    "before_bytes": 172,
+    "after_bytes": 294,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent006Text.btxt",
+    "before_sha256": "d2f5212a75ebcbb46774435ae217800c2e81b3612fb254b5998c3d207c635393",
+    "after_sha256": "deb53772007e7d95cd68172f2c04134b54c13b97d495ef54734b4d2a7ef5c5f0",
+    "before_bytes": 216,
+    "after_bytes": 358,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent007Text.btxt",
+    "before_sha256": "7a82d01a08ce8354c6aa5a179056864e55b00ad34643c77a264c2dd78f379c6e",
+    "after_sha256": "98b1f7271aab2d8158d1e5dc459304182792116ed19dd9144ab400f5c618fb07",
+    "before_bytes": 192,
+    "after_bytes": 326,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent008Text.btxt",
+    "before_sha256": "2970e1c78aa0f9661f187b593bf1b257c14cb2232ee5de6cad30ae667107e419",
+    "after_sha256": "01f234a65ddda3a43040e5d5315b422f66c6f685992eb561bcec30d692946a2f",
+    "before_bytes": 192,
+    "after_bytes": 322,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent009Text.btxt",
+    "before_sha256": "05482b3f684398755f7ba607f7c01cc31f9199a28246de740de46f6e46fa20e2",
+    "after_sha256": "31cbac2adef6cbc87f97528e83426ec7d3b84d70c7e21766451b2e49c49be53d",
+    "before_bytes": 200,
+    "after_bytes": 332,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent010Text.btxt",
+    "before_sha256": "e1c829cea6ad76993872a635f72607eb8c804f78ce4fbed842a8305823ccabf9",
+    "after_sha256": "6ae1838a5dd668d5b3537c5e214db9931cbb907b3331e6dcc81b47ffae6925a1",
+    "before_bytes": 180,
+    "after_bytes": 318,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent011Text.btxt",
+    "before_sha256": "0d591bff94dbf9543e5fd3744eb5ab9133627be82449a155bdf017e0aa38035f",
+    "after_sha256": "402fea165d51e760b8c3d126426c8fbe27fbd54141e70abe407a654cc118c151",
+    "before_bytes": 224,
+    "after_bytes": 378,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent012Text.btxt",
+    "before_sha256": "78f7ace54919a989f9fbf1522c58d8eef2aa5d464d83fd1f158d60a4e8e1b001",
+    "after_sha256": "442cae255775c26bcf877f38081b54c39244e020a5d975178aefd9c63156b944",
+    "before_bytes": 208,
+    "after_bytes": 368,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent013Text.btxt",
+    "before_sha256": "93fe8b450451b14ce2c4078f72cc46ba00a0fb4c6666898f2080582bd04b9113",
+    "after_sha256": "d13a9efec65b3a1968851bc3892f8b8d1bb285bc5c4dee0071fceab138424c6a",
+    "before_bytes": 192,
+    "after_bytes": 340,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent014Text.btxt",
+    "before_sha256": "669910a61be071660e6fc0dcb3bc58a2b6b21715e23e29f74d4e643e5ae37dab",
+    "after_sha256": "be6c9d8fd9ac10aba78cb632221e387a9e1281adf7af503fc6a75313ca5bdfcc",
+    "before_bytes": 224,
+    "after_bytes": 394,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent015Text.btxt",
+    "before_sha256": "f3d1c30f91bba1ed9b8bfae079b119f1dd1e4745b2733de06386bfef46f0abcb",
+    "after_sha256": "2e1e830356b5a329a3994033617460470f940bcb2e6aa3abda6ae3972d8af1a7",
+    "before_bytes": 216,
+    "after_bytes": 358,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent016Text.btxt",
+    "before_sha256": "16f8901af52e5c2f2dbe32b414adf56608199f2b229ee8063cfeac77216294d0",
+    "after_sha256": "6f13d854528fe3080461352180dcbbd3452dfe4bcf342bbb9cf8eaadb2d930a3",
+    "before_bytes": 240,
+    "after_bytes": 428,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent017Text.btxt",
+    "before_sha256": "628869fcb4b396ec9c79a3db82fbcb533f4580313671c8cb20ad74186b34da63",
+    "after_sha256": "afff91cc576b9849fdb0edac07450d2cf47dd130191f7fa8b417a8960cb7deed",
+    "before_bytes": 220,
+    "after_bytes": 392,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent018Text.btxt",
+    "before_sha256": "bbf73193f62a5af674493f3f634fe95de6703dbeac7e6d0da53d6f0699271636",
+    "after_sha256": "7f0802725b12d5edeb8b87f61a953e3d8954b41323161ee8ed91c70a9b29408c",
+    "before_bytes": 248,
+    "after_bytes": 436,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent019Text.btxt",
+    "before_sha256": "84d909bee1538c403a4ccc775f5a615931cc38b13f4c78cc89b6e27688a0da12",
+    "after_sha256": "f3e01662070daf47a586bd71f208a132a7460a488151de59ccdb4bae62a92451",
+    "before_bytes": 216,
+    "after_bytes": 382,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent020Text.btxt",
+    "before_sha256": "3880055595bf26694b7b4bbf1e47d414446bbddd5606d236d86c4a27ef4c96d7",
+    "after_sha256": "63f595ae9aed37a9b1bd0a8e989200908c47ecdfdd8093935a2b5cea344483a2",
+    "before_bytes": 208,
+    "after_bytes": 374,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent021Text.btxt",
+    "before_sha256": "9c99bfbcf45e186c1730d5f32447055448ffc8232b9067bbc5058b7ce526426d",
+    "after_sha256": "9c60aacccd7ec96832e9d3d2298a050cd3e2c64acf49745c73feb44539bd6e46",
+    "before_bytes": 224,
+    "after_bytes": 420,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent022Text.btxt",
+    "before_sha256": "6116220844f5931bba5879ad4f72d71c56400f475c2712a698782dbd6141e46e",
+    "after_sha256": "cdf49324caa1b9df953d681181d623d1f43d2c67f7a793546ef86b1e215634a8",
+    "before_bytes": 208,
+    "after_bytes": 374,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent023Text.btxt",
+    "before_sha256": "5493c8ddcb293c38d7fd3912104c236ea39ece897421e651d119e3f4107e5068",
+    "after_sha256": "ab9c10dcd4378a73a476d0ffbc74034da2540acfa228eb2ecb59267e05a7b09c",
+    "before_bytes": 272,
+    "after_bytes": 462,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent024Text.btxt",
+    "before_sha256": "3d3dded514f16b65977e8cd56fe02b71c3a0eae60367c1aa04d38cc953f9f597",
+    "after_sha256": "cd6b293af27790e64355fd3041a01d4e463b3a22e4ea3940794238633fcdcdf3",
+    "before_bytes": 224,
+    "after_bytes": 408,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent025Text.btxt",
+    "before_sha256": "0152020f0cb90bfada2fc0ca863af20b2fa2d4bdd6fddc797fb2cdbfe5304066",
+    "after_sha256": "208fcfcba400e43dae8333d27cf9b55ef17844add8c384a1384a36558487a4a7",
+    "before_bytes": 216,
+    "after_bytes": 336,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent026Text.btxt",
+    "before_sha256": "6bff4438fd7b0f81fd150a72d546659be122a03afc5b720da870958f4c5ec5ef",
+    "after_sha256": "31e46d446ea0fc19823aa1a1ceb2a40b336ce9ad2387d5f7b697bcc8f6b678b9",
+    "before_bytes": 188,
+    "after_bytes": 324,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent027Text.btxt",
+    "before_sha256": "5bbb3568767bcbd0e3d116930f0b9df782c893c32e89cecdbb8f419b3528d5c6",
+    "after_sha256": "6fe3d4496761b5925de4949662a8def224bb61d45f93bf1f35a005281a902f96",
+    "before_bytes": 192,
+    "after_bytes": 336,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent028Text.btxt",
+    "before_sha256": "ea4498909aa0c6d662af8c1bc2db0457be658052012beed4b5c2f79f43cf3e66",
+    "after_sha256": "15bc9b17c3d56427a80e641a0d5ea549e19dc095da9384ecf5212fd363ea62ea",
+    "before_bytes": 228,
+    "after_bytes": 378,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent029Text.btxt",
+    "before_sha256": "a278450bb6a4bfec52ee890460570e3f5e0c4c02964b055e4079d17ac07a9fcc",
+    "after_sha256": "91e92588ba6ea1b55249c23d55a93b08f08951b61a37110f84766510ad69fcfb",
+    "before_bytes": 232,
+    "after_bytes": 392,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent030Text.btxt",
+    "before_sha256": "b9653e7da04d74414950b2397c378514cf9b6dc9a223186490725c3e3f03cb8b",
+    "after_sha256": "8ae7b8e242e2bab4b079b559b055afbc90f4ca6e45c322bc7efe5e7667e71480",
+    "before_bytes": 228,
+    "after_bytes": 386,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent031Text.btxt",
+    "before_sha256": "22ba71a41171d2d787f6be1ecb2f26631bd18ebe70619de07ffe08cfc779977a",
+    "after_sha256": "d3397f76ce490fcb17e875ec427a048754cb77e11611e0adcff76e25897f0f83",
+    "before_bytes": 188,
+    "after_bytes": 322,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent032Text.btxt",
+    "before_sha256": "8dcf85323a13c3440c6923f3a735a5fe7a0e4228782b8be033717b0d5213a2a2",
+    "after_sha256": "8d0172c4eb679ed88382ae6fca95376493751582545776b3c7150788ced751b1",
+    "before_bytes": 180,
+    "after_bytes": 300,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent033Text.btxt",
+    "before_sha256": "ba59bb19c57b8b63763a9be8ec88da395678daa9ae6479e20398d50ce0e2cefe",
+    "after_sha256": "2ded3ef16bff04319c98102f66a06c881291a225055ee8bd2eaefcff4e6e13ef",
+    "before_bytes": 228,
+    "after_bytes": 400,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent034Text.btxt",
+    "before_sha256": "00a481ab89a4f53867a8d743374ca70a93484bdd7c56b259b9a764a9c4223500",
+    "after_sha256": "55aabeaedb1f55c1047b4777569d5ce13b8b2883f90976bf6f8ae172007a4b5c",
+    "before_bytes": 184,
+    "after_bytes": 330,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent035Text.btxt",
+    "before_sha256": "f4dc2cf063e7ef0cf9c4e3ffd3d5e81fb7404723784db2314902fcafa8680093",
+    "after_sha256": "c20d7aa7be5534150c76af63a67d8c9ef2f11ef2d9f2d5c1a8a4c30b278f96ef",
+    "before_bytes": 228,
+    "after_bytes": 396,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent036Text.btxt",
+    "before_sha256": "6c085ee1e345445c9e72aeefce71a0368b640fbc29e6f5afcf78e2b197882336",
+    "after_sha256": "29eb2c3b500f6469af63643d437f96070d42f74acf0a2c7adb41abd0cd7a7250",
+    "before_bytes": 192,
+    "after_bytes": 316,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent037Text.btxt",
+    "before_sha256": "2a250ce375736f3fdbf41f999505ce5a48da31eec95eba8d9424399e2312a548",
+    "after_sha256": "08fd473e5867aa0d8389bd2bd33a2c6e6ce7854e2dbfb34acf2e57f721dc43c5",
+    "before_bytes": 188,
+    "after_bytes": 356,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent038Text.btxt",
+    "before_sha256": "0cb8e5682658eb7b3545af1917b3a45ac9a70e389227634826901904e7a234d6",
+    "after_sha256": "11827a6b0b6c89e48046e3703f1b87dcdedce0655d4c2531d84f32a71e363571",
+    "before_bytes": 208,
+    "after_bytes": 360,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent039Text.btxt",
+    "before_sha256": "608b7e3fe011ec5cc042708cef6dd55fd7f857431ef53e2dff77c910fabdf644",
+    "after_sha256": "21635ffb145c88d8626ce696c35cecdea4da3b3acf6de85e017ef6132f564910",
+    "before_bytes": 232,
+    "after_bytes": 402,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent040Text.btxt",
+    "before_sha256": "f7c56cecb97f7aaff254f221657b194faef0ab47459663f3d2db35f599c983ad",
+    "after_sha256": "b44c620ac2bc28001b47bd51b0fb9f04a913d13bfebe238426966a0d1753366b",
+    "before_bytes": 208,
+    "after_bytes": 364,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent041Text.btxt",
+    "before_sha256": "2ae6e4cdf52a6cb4978fc231104c5f9dad3b1e0055f8c0ca8d7e2b6d94261eae",
+    "after_sha256": "1c5b533f55caa681078ae29c721631fd301e04e0cdac3074a1a33b73b17b29b8",
+    "before_bytes": 200,
+    "after_bytes": 384,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent042Text.btxt",
+    "before_sha256": "dbf24cb80950ebd0ab54cec5c0e2360358da3bad31d59d99a9eadc43ad9fa3e7",
+    "after_sha256": "23c2620f839c29fef9b9bb34fb64503b694f3d51b452128cf7089c1abf7b1bb5",
+    "before_bytes": 228,
+    "after_bytes": 398,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent043Text.btxt",
+    "before_sha256": "4a8f0aeb9c59970bcf8b38abc5f373c2862552a05571434fa36c340293748843",
+    "after_sha256": "ed6c8e055308f812428d50b1ede9e8f1015e92836a3ea68101aeb97aeb499fce",
+    "before_bytes": 228,
+    "after_bytes": 396,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent044Text.btxt",
+    "before_sha256": "4718d3ea0145fbbfccc69856c57edcc6cf41d9ac1bf4ee5b7eb2fdf23fdb3ced",
+    "after_sha256": "a1028be1a99ed2b388e804fca5db450f695b7a35a168500690adfd79f98b8e03",
+    "before_bytes": 228,
+    "after_bytes": 408,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent045Text.btxt",
+    "before_sha256": "c01af2fd2f3bd0c3222f9d7d7a48362a67241b478986d2c4e875d59352f82b87",
+    "after_sha256": "5867e44a612625fe360ff3abd0e668138de816a8070b1e4863bd79abf731492a",
+    "before_bytes": 204,
+    "after_bytes": 346,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent046Text.btxt",
+    "before_sha256": "f62aa7759ce44b769b3d0839990b3ea665fdaee636d00db4bfe1382610cdb134",
+    "after_sha256": "42e69d539bacc2263036e0f39582eb77ea45844bea1804b24db8759bfb1b2aea",
+    "before_bytes": 220,
+    "after_bytes": 396,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent047Text.btxt",
+    "before_sha256": "773de81b3aa3106be2e41e875ccfb09a345e3083ba16de9e85db746b390fb709",
+    "after_sha256": "81d09be503b0e69a320d67706c0e6603b6bbfa385f0181d1fc90813c325a90a7",
+    "before_bytes": 200,
+    "after_bytes": 356,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent048Text.btxt",
+    "before_sha256": "0706127b252cd27c3d570c6e51c7955bf1429c2352854e11f5714f1d1d1cb738",
+    "after_sha256": "de5a5e68fd6a275c18eb008bf0bdd63058b929ff7d69a1162e64cc0ae789f103",
+    "before_bytes": 200,
+    "after_bytes": 364,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent049Text.btxt",
+    "before_sha256": "0dbc38e010a4737f06cdc3328bf7b211f1b19f09514d9693c507ce624410bf8e",
+    "after_sha256": "c2e7c7b6c5c1b98131a6e8067df2ae173241bd69ba97febf0536b73dc49ec556",
+    "before_bytes": 236,
+    "after_bytes": 434,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEEvent/BGEEvent050Text.btxt",
+    "before_sha256": "2a79bad857f841deb55c7e94344ece148fa9e3cb95034914fa9f52a6da7daec5",
+    "after_sha256": "6e6fa3c208b0766d4420b2703e9bb57eca79a9a2f0975a2dbe11f765072aa9ae",
+    "before_bytes": 248,
+    "after_bytes": 456,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEItemAmuletText.btxt",
+    "before_sha256": "34e064c4a71724f0b221aaa7dfb27e23c9f4a1023a5701a5e37b3b00bdc170af",
+    "after_sha256": "bc53acbaf6042f73932dcef31791c441f22d1babf67a8e184ce95d8deecfe265",
+    "before_bytes": 148,
+    "after_bytes": 264,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEItemCapsuleText.btxt",
+    "before_sha256": "ac6324fec2cf5d3cc3b620698282a79262da8a5b2089b74856a5e10683853ed5",
+    "after_sha256": "ceeb6ef5b85bd4465e06f91809ea8659ca3d92c657afc84b5f7204c1c8616fb1",
+    "before_bytes": 84,
+    "after_bytes": 146,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEItemCCCSText.btxt",
+    "before_sha256": "ac6324fec2cf5d3cc3b620698282a79262da8a5b2089b74856a5e10683853ed5",
+    "after_sha256": "ceeb6ef5b85bd4465e06f91809ea8659ca3d92c657afc84b5f7204c1c8616fb1",
+    "before_bytes": 84,
+    "after_bytes": 146,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEItemDumpText.btxt",
+    "before_sha256": "89d1bd0d89ad331c49f9b75b533b894d327a73060bb927e150baf314d16580a4",
+    "after_sha256": "76aa3b95e867cb29e8f8300ccc861eb9a2c1e5614b33e5f19ac5305eec4b1241",
+    "before_bytes": 140,
+    "after_bytes": 248,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEItemGet.btxt",
+    "before_sha256": "74c62a5ce435e8df4709311386abe0e766381756376a70bb15fa01171ed041fc",
+    "after_sha256": "d7aeb032dd6906c072e57fb86f3eaa48decbe33be997036dfb5585f749e54667",
+    "before_bytes": 84,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEItemSelect.btxt",
+    "before_sha256": "e733235eaaf6193b90a6b7ca178454978e28ce043e9e4609078793f037d730f2",
+    "after_sha256": "51b2dd08dd384d5616ad452f9f616d2788cd27a4e685a8787e94e710b88d2b26",
+    "before_bytes": 100,
+    "after_bytes": 190,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEItemShuffleText.btxt",
+    "before_sha256": "c3b09a6ccdf2536d037e7326a26f69029a8ad1f663c6a031cd9c1b7e60528cc8",
+    "after_sha256": "20dd3d3819d0618e0d8a95122239a2a11f24cb926fcf22aa16784d91a6a74e5b",
+    "before_bytes": 96,
+    "after_bytes": 178,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEItemSnatch.btxt",
+    "before_sha256": "dd93c6732efe929ff1157363ec476aed55de7079dd179aa90cf0e8f342e9a085",
+    "after_sha256": "937d1c7fce45aa469b06b11a79232c12ff02bb1bd88fe9ccdc6d0257b4cd6572",
+    "before_bytes": 160,
+    "after_bytes": 312,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEItemWappenText.btxt",
+    "before_sha256": "d2a936914aefc6623fe8c524e56c4837e697eec33012846158c522d2c8e2b080",
+    "after_sha256": "0859012830f6d238dd73aa85f7b28cb2adee2e8e81a655949425f10e8aae6937",
+    "before_bytes": 84,
+    "after_bytes": 154,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEPointAverageText.btxt",
+    "before_sha256": "1151811d1eb85ae015bc235416d086f89eab645b01ecb3beb5a5aa4b3986604f",
+    "after_sha256": "55b0ef4e4f003d6cb678c716f7ea43ac71f59fdfc7b21f56e05f822dd52f8d61",
+    "before_bytes": 112,
+    "after_bytes": 190,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEPointSnatch.btxt",
+    "before_sha256": "ed1f92b91c46b276f6ec5966385eac9ee1633151d2dfb91162388842486bb4b3",
+    "after_sha256": "22d59b62593963652df9d602a48f8a61453fe91d9f5d407ca25b3cde78c2e79c",
+    "before_bytes": 100,
+    "after_bytes": 174,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGERailwayCrossingGridText.btxt",
+    "before_sha256": "b4f33582c5ef5e268845bffa8d9c6de39be110b5f4190c5bb57c7e732f9215a2",
+    "after_sha256": "75ac211d8edbc57a69b11e770f33140b34c7eb33c042fe6061d0fbf2bdcccb09",
+    "before_bytes": 100,
+    "after_bytes": 184,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGERecoverText.btxt",
+    "before_sha256": "a0b4c645f2e068487b148fcd989804bac5c1fa9767a6bd7e5b2175b08c1ded97",
+    "after_sha256": "ed9ffa369156025e32e7be0d2addd0cef4d40ec4921647702548e2f42f6e84c8",
+    "before_bytes": 112,
+    "after_bytes": 190,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGERomeGridText.btxt",
+    "before_sha256": "df30c26e79e0b621ffa6feee527d5be3bdb1687f7714898e81d8436ea740ebf4",
+    "after_sha256": "4fec01ddf99495938ca3a3de5e1f29cb8212ebacee6e1e208cf4ede2cb25cac0",
+    "before_bytes": 120,
+    "after_bytes": 198,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEScoutGridText.btxt",
+    "before_sha256": "1c18d0236146e8a6d4d50df8b89caa6ff931ebda8b36a02dc64e85383e2893dc",
+    "after_sha256": "6f4874ba4758d405a97372050361b4f1c4297193081b53afb4e643132207c117",
+    "before_bytes": 920,
+    "after_bytes": 1748,
+    "translated": 9
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEShopBonus.btxt",
+    "before_sha256": "1cac70ff76b5123cd57e8027ac805bbea816d0e336e07386d67d8c72ee106bfa",
+    "after_sha256": "1faef9e8b978927afc9f6d7055a03e0d51ef7a293d59fbb601913644c48a7b92",
+    "before_bytes": 132,
+    "after_bytes": 256,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEShopText.btxt",
+    "before_sha256": "c7a22e7c4e7aad6d4f84a9046ea1a878badc055540d5e3c33653120c8b057627",
+    "after_sha256": "35ba557aa8c5575f003481549dfdb6b8c882db96282ae0b797e49af0e4c2028b",
+    "before_bytes": 600,
+    "after_bytes": 1112,
+    "translated": 6
+  },
+  {
+    "file": "/data/Text/BoardGame/BGESnatchText.btxt",
+    "before_sha256": "8a9881a83f06ac2c6e7e15d10be3229bb336965130d62e5892fb55a34e0f1e6a",
+    "after_sha256": "fbe7af8432503d8ca02a8936e49406f1c61f4e37ed2cc821a52d64e722c6d3d9",
+    "before_bytes": 76,
+    "after_bytes": 138,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGESubCharaCopy.btxt",
+    "before_sha256": "272e07ea27e75d9184c844cd4119ceedc0f0ef06c197a5e766cea18805da6444",
+    "after_sha256": "243a531075328d035b119498cf32f267523838595c370aefd3cd87ebf0ac87df",
+    "before_bytes": 92,
+    "after_bytes": 190,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGESubCharaDump.btxt",
+    "before_sha256": "6ba75e5180b20db09c1f1d908fc3403282bfc4f47c53a55b44777090dd9ff841",
+    "after_sha256": "8611f79c1f2a4e446c8f87224bb91afe5e26470f602bd343facc5a3f2c37ea98",
+    "before_bytes": 96,
+    "after_bytes": 194,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGESubCharaGetShareText.btxt",
+    "before_sha256": "22d2beb8983f536a7d663303352bedcad4c4cba3f61f85332fa84e4b923bdb81",
+    "after_sha256": "4aa2f79367c981ca52f85c46140b8ed58e0592bae40e260c4607f3e0e744694a",
+    "before_bytes": 120,
+    "after_bytes": 206,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGESubCharaGetText.btxt",
+    "before_sha256": "0aedacefa6ada7ade404e601dbe8790e8c013fb8b4bce936e59cfbc271ebdf38",
+    "after_sha256": "7ebf45637b9d0adc11a760fddd0d8b3a01bc3ad7f1cfdf758bae56c5648e59a1",
+    "before_bytes": 68,
+    "after_bytes": 110,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGESubCharaLost.btxt",
+    "before_sha256": "06253ad861f3ecf4b41e3101afaccb9fb4e707b808cefa2febdf0d7256e3be24",
+    "after_sha256": "64a7d0fc66a399e71278d454749c360aa0a26d36102485f0a33ae068614875cb",
+    "before_bytes": 60,
+    "after_bytes": 94,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGESubCharaLostOther.btxt",
+    "before_sha256": "ca475aaf8bb3399b2aead7d3e89dfd26b85cae02988af5850f9639b6f31774f7",
+    "after_sha256": "ad49aa56272532649cd185431de607c6ac0ee4ec1379489183b2bd923d7bf413",
+    "before_bytes": 112,
+    "after_bytes": 192,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGESubCharaSelect.btxt",
+    "before_sha256": "d3458b90b7ccf6b16bd45a2c3be172b90c56fef0940089a19e321ce99622d078",
+    "after_sha256": "5459532cb6c8068beb82b996f5fce86e92008106bda421350d655e673246be06",
+    "before_bytes": 104,
+    "after_bytes": 212,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGESubCharaSnatch.btxt",
+    "before_sha256": "b22bd04b3eb55ada9d186e921d868f0049b818576585814927339e812867eda1",
+    "after_sha256": "f3e185e0be7e259f1f291cd1d58c3785bb96a51e643bac99c02b031f875dbcdf",
+    "before_bytes": 96,
+    "after_bytes": 186,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGESubCharaTrade.btxt",
+    "before_sha256": "2d6b634d4a9ddd05e5958a50ffe493c073d443a042962865a436f80e06bbac3c",
+    "after_sha256": "65db8512ccde651dcb65cc1eabab8ee4d426843522d969101e2ce4d1fdd6ab9f",
+    "before_bytes": 216,
+    "after_bytes": 406,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/BGEtcCtrl.btxt",
+    "before_sha256": "07506e107bd3fdc9404f5aff70ba2a37adf823e5298cc063cae4ebb5cc32a0a3",
+    "after_sha256": "66404fa4d3b1baa6497849413e795e51e7fa776086b7c1eaf7c3a438799e468f",
+    "before_bytes": 64,
+    "after_bytes": 90,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/BGETradeAbilityText.btxt",
+    "before_sha256": "c2600528f8a07166cd27035c5c9c636a0e729a106d415214385430be41ec7322",
+    "after_sha256": "26141d74081eed43157ff660049fffa06f58d528746939df242ffd0bae0df137",
+    "before_bytes": 120,
+    "after_bytes": 208,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo01Text.btxt",
+    "before_sha256": "13a7365f31a1da710b5f4474bf33d33db4e6f60f5b960377f864b1f7147ac984",
+    "after_sha256": "6a477d5f6d73125d9d9ef9ba5eae206fed52b0c956996f553b96eb720f33ec68",
+    "before_bytes": 292,
+    "after_bytes": 602,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo02Text.btxt",
+    "before_sha256": "b8c2939572aab0b78f0b2cd07ad440f5c3c1ffab852db4ee855448ee693e0e07",
+    "after_sha256": "13ba4ab8d18b7b65dee88545bb21e737e14b2d158399ccef120f6d101517c51b",
+    "before_bytes": 308,
+    "after_bytes": 624,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo03Text.btxt",
+    "before_sha256": "d702ca7e8413212dabde3a0ed60254be04b1a9c0c28b98a48b771e369ebcc79c",
+    "after_sha256": "e22d00f2ca74153753a645ccbfeca74e1dfabed6cf63df9b0acac9a84e69e05d",
+    "before_bytes": 300,
+    "after_bytes": 606,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo04Text.btxt",
+    "before_sha256": "14521d7baf5471992335b30daea329c37c8674d5c8f2af0aa8ed526630fcff08",
+    "after_sha256": "4a2082fcecc1ede37133da166e7274729938a30427785d400c3efa52b8a86315",
+    "before_bytes": 260,
+    "after_bytes": 476,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo05Text.btxt",
+    "before_sha256": "bf5a066552886fb5b43edcc2af2e4b2502fb224a754d3ef35a92e18a63bfea1e",
+    "after_sha256": "0e3b9e2586ae87d6299e9aef5600f1193565a2cd87efefcf9539efb7d0e7269a",
+    "before_bytes": 280,
+    "after_bytes": 596,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo06Text.btxt",
+    "before_sha256": "41830b9a1f066a6734a666708dd7b957644139aec4f046694eeb79686e512478",
+    "after_sha256": "3b3403dcd1d700b7f71dc0d1b56a12190eca2c12b6603158ef87c7dc2910929d",
+    "before_bytes": 256,
+    "after_bytes": 462,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo07Text.btxt",
+    "before_sha256": "ac7462914b8dba90727993afc21ff871c9d199a33978c3a06bae12c5e8f6d606",
+    "after_sha256": "f0d921ca45d4b6780a282c8448847012297086db7d203171bdc81b6057894e24",
+    "before_bytes": 280,
+    "after_bytes": 526,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo08Text.btxt",
+    "before_sha256": "efb3971f0315add62b029f0e67169f45917cd605fc572d70f9e5d347f83e7a1b",
+    "after_sha256": "6b0c4aa2390e9750ee14ae59c9af935f6628efe1ed9bfbb7d1199648fc6490a8",
+    "before_bytes": 272,
+    "after_bytes": 504,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo09Text.btxt",
+    "before_sha256": "5d35fa724a0fa2c89237e43c40a6f98a3ef214e11820334c8c2837bd342341f7",
+    "after_sha256": "0c480844c4d885ec668437bc2cd4e303971ed61aabcd4562778d78b4857fe235",
+    "before_bytes": 332,
+    "after_bytes": 648,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo10Text.btxt",
+    "before_sha256": "56292ea3c1cf8be1e4a5025c2e3f2fd3e8346390ce0d54da507fdcac85e6b807",
+    "after_sha256": "70ba5d95b59f9c78e074e978a4c83eebbb41ca05806fecf0272277886b87cf0c",
+    "before_bytes": 244,
+    "after_bytes": 498,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo11Text.btxt",
+    "before_sha256": "9dbf53c9c0ce299e33be86f34e7e0f2e9d5a0ee6f7f0c7ac07d12dd0bae2974b",
+    "after_sha256": "89059578cf779cfb372d18856df361165296de9512040ff4190f35afa68b5790",
+    "before_bytes": 240,
+    "after_bytes": 504,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo12Text.btxt",
+    "before_sha256": "fb84620a31a72c74ef1468b4dd9b99458c6ee122c272c79442f4a9a95d342193",
+    "after_sha256": "fe6610c680a4c80670631016e899acf713c83466bc03edea4fda15e943dd154f",
+    "before_bytes": 332,
+    "after_bytes": 630,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo13Text.btxt",
+    "before_sha256": "656b7964536ce5f2d6570f0be23adc158a34417d6d24cda2a17623e88c849357",
+    "after_sha256": "12c33628f96ef465aeebddc13088d38c26349186bf5909d00d9796f2423d2631",
+    "before_bytes": 256,
+    "after_bytes": 496,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo14Text.btxt",
+    "before_sha256": "957dd0f835eed0eb13eee116af69666781a90cc3c63645d7a6dab864d04aa4ee",
+    "after_sha256": "73a8e88178a8d32829b40a7b29a4732ec81e3cc2b6b49a90698919b42b190f1b",
+    "before_bytes": 260,
+    "after_bytes": 474,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpInfo15Text.btxt",
+    "before_sha256": "b19d114dec80528b865ce315cd0388f39636daccc09c7cef54ab2406a668bfe2",
+    "after_sha256": "7e4786da559c2feafb1e322704b441c94adb280f03537272e77a19db0ca01da0",
+    "before_bytes": 252,
+    "after_bytes": 446,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle01Text.btxt",
+    "before_sha256": "3b03235f9c93ac60c9df4edea393bd7e8b2fb0b291c55e75fd3da78982437c2c",
+    "after_sha256": "602f8313d2d20b86b0c777843ab8d45900008a4d5877e41073f3d6db92f9bc83",
+    "before_bytes": 68,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle02Text.btxt",
+    "before_sha256": "ed59c8c2565f44f41e3e441e3c35029740f5472a9bfb6283c7f70c6ba2dd71ff",
+    "after_sha256": "e88eb37d041dab73249386b3683486b09fc0abd09d349c3c5d5bb820e35e73ec",
+    "before_bytes": 68,
+    "after_bytes": 104,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle03Text.btxt",
+    "before_sha256": "e9b55db208728ec6ea4c653958e71b750697694eaa549ceabbfb1e1ba09b6363",
+    "after_sha256": "0b8d9ad4da9dc42617a425a2a3cc720ce302c100568448554e769410983642a7",
+    "before_bytes": 80,
+    "after_bytes": 140,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle04Text.btxt",
+    "before_sha256": "3dff058078946e073481f7c96ebf6e762acdd0013edce990d8c1252a58cb059f",
+    "after_sha256": "630ee7a2f2e3b61047fa0820e62c34574482215e819b9e0b4770b25c3aeb7f61",
+    "before_bytes": 64,
+    "after_bytes": 98,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle05Text.btxt",
+    "before_sha256": "1990ac07d5b812af2a5a6db565c3694cb077e0eb605762fd92cc2aa1f492c77c",
+    "after_sha256": "0cb10a648c1364960ae0d22a90168b2e3460b3cb9a1c819d72558455c66d50fa",
+    "before_bytes": 60,
+    "after_bytes": 98,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle06Text.btxt",
+    "before_sha256": "ef6e1362331a14093d2dbcc7b95390093bffb6a24b0125be6bed96f1dae03ff4",
+    "after_sha256": "f27c9abe1e0bffac91689bed24fbbd3383796134200156b3bbdecabbc20224ae",
+    "before_bytes": 52,
+    "after_bytes": 72,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle07Text.btxt",
+    "before_sha256": "b5f6f913d1734bef04fdd45cb96355f554c70f45db9ec1f69992015d48578e20",
+    "after_sha256": "73667ffa29b9c1de99afe4b8cd183bb22fe29d2121335b43f05cedd99ea13c0b",
+    "before_bytes": 56,
+    "after_bytes": 94,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle08Text.btxt",
+    "before_sha256": "16ce8b25edb8122ea434d450ac569858152f6e598070a9b5713cffafdbe003c5",
+    "after_sha256": "c3069a403ca90c7717c6d064f65eede486a89cf8505545290e6ddf3b0dffc882",
+    "before_bytes": 52,
+    "after_bytes": 74,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle09Text.btxt",
+    "before_sha256": "47afc7b61db59df63db6f83612a7ec2e2b77976d4782c8d53dae227668544cfe",
+    "after_sha256": "6ac9b0e8db87cb673067d4492cc7e26eca578cdf64379d18474751595056ccd7",
+    "before_bytes": 60,
+    "after_bytes": 80,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle10Text.btxt",
+    "before_sha256": "d41c185ddf0b566b6bc3609b22f74d83992f8baf5e03186116b5b043f6847b4a",
+    "after_sha256": "476775fa2716dc876a68910602f4e2beccbab5229b5f2701178cbc04859e188d",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle11Text.btxt",
+    "before_sha256": "5d07900f4a52b2ad2445a20c57d9dcb4b3738192ddbf038f79cbc0e255b3d117",
+    "after_sha256": "a3b4bdb66500bd6ac6488690f14839b1cce02a9a617644396389ce82747a6b24",
+    "before_bytes": 52,
+    "after_bytes": 70,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle12Text.btxt",
+    "before_sha256": "4808b513f61175dac46ca72719665ed835ed58e6a2f64bc538ef1209c38140e5",
+    "after_sha256": "2fd103ae05c710bbd6b03bd6d976e29f28e29fd18f375995e5f9d64495ea734f",
+    "before_bytes": 104,
+    "after_bytes": 170,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle13Text.btxt",
+    "before_sha256": "4a2193c99b5bb9f9789243cc4411fc402723f78e38827b58a2e8c08e385aa9d6",
+    "after_sha256": "8be75941a98c5a7d97ebc991a8354ba245d8709cbb382fc838f1e7bb50aeaad5",
+    "before_bytes": 72,
+    "after_bytes": 104,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle14Text.btxt",
+    "before_sha256": "23fadd37800247e52cde547549b8881d2fe1853454ab035b0f869e7b94cf1a82",
+    "after_sha256": "deca53919a3a7e16940136861cf67084db4cdfff32ffb410969611f4b2d24dea",
+    "before_bytes": 76,
+    "after_bytes": 96,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitle15Text.btxt",
+    "before_sha256": "1b81a1d830b943042b2f24288dc618788b5862a9f15197970131b0d382b359ad",
+    "after_sha256": "7557da10eea08d503fca20216ea0c78b41ab89bd731bea581c62991d7cd45266",
+    "before_bytes": 68,
+    "after_bytes": 84,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Help/BGHelpTitleMainText.btxt",
+    "before_sha256": "144c6b2a0e12be11cb33f53f945f11dc1453b35ea15021102efb1874b548ff33",
+    "after_sha256": "50471ec40499249a913cfcb2777179e8c38f8f3ef7b0227a06345450ffce9f8a",
+    "before_bytes": 108,
+    "after_bytes": 152,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/Item/Item01.btxt",
+    "before_sha256": "317cf7299a95d6e8a75a128d617320a4d34f030ef1479f353567cfda08ebb2d3",
+    "after_sha256": "65562ffde80f2f1092ed2fd42c0e6306ce47c3cc668c46cf094dfb76f1dd2738",
+    "before_bytes": 180,
+    "after_bytes": 308,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/Item/Item02.btxt",
+    "before_sha256": "9175162e02783586431229af6a5703a590d1486e6e3d52671498e1ffd4d4e115",
+    "after_sha256": "9c0c2cc0d92b0aa5810fa01fbe62abeea7a9d8ef74df8aed8f05870ae4e94553",
+    "before_bytes": 224,
+    "after_bytes": 360,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/Item/Item03.btxt",
+    "before_sha256": "0d3ae25d4fc7f1b18ad02b7cae8253f1addc56d528d5b14cd177a766d588a91a",
+    "after_sha256": "fb760f4982984f37421fc0bbca81197f04546024b17e9261b5e3c4ed7e87fd1f",
+    "before_bytes": 208,
+    "after_bytes": 322,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/Item/Item04.btxt",
+    "before_sha256": "580fa5450202a0092c7560d72897a2ddcb0603da619b5c3f3ee4e6dc9bdec1aa",
+    "after_sha256": "8490a217029c7707095666074f7eeaee9225a11d2442a1927e314b64b2ef467f",
+    "before_bytes": 232,
+    "after_bytes": 372,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/Item/Item05.btxt",
+    "before_sha256": "415a9c68e290ac9585c2581a4338410dec42239fe980f8747a4ef12f27d24ab3",
+    "after_sha256": "d41f005dc6320c34aa82a70d7bcd03f38835816d78ed2206d68451adb947faa9",
+    "before_bytes": 128,
+    "after_bytes": 200,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/Item/Item06.btxt",
+    "before_sha256": "9a802df7ff07efa686e65ce25e49c5d73cc602f66d2e8864c595a91b77996bbb",
+    "after_sha256": "936899abcae0e80f733d7d3b2a13d32c76d931c81eeeef64cf213dac347568ef",
+    "before_bytes": 176,
+    "after_bytes": 322,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/Item/Item07.btxt",
+    "before_sha256": "b2017bd399ed786362cfd9ab2bbadba096f59a10727f57522297aa650e023fb6",
+    "after_sha256": "5a4389f5313c5b3ffee448b7981d8fe66051ff8fbfde256eedb9b85c9b162e99",
+    "before_bytes": 200,
+    "after_bytes": 306,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/Item/Item08.btxt",
+    "before_sha256": "b626aba9e715a0bc8e58957da409b942bb5d46c1a96eb0f3d621c5236635f22e",
+    "after_sha256": "695137e7c99c99a21d6b7fd18d238492e9bedd0949a297f888ab599d9709266f",
+    "before_bytes": 272,
+    "after_bytes": 426,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/Item/Item09.btxt",
+    "before_sha256": "71acd7b8de15dc6c88e523d2de3d78d2191b3184cebc50333609e4087cced314",
+    "after_sha256": "401d8aebf6d717a1bc904e3a8d1158066569772d20c6be3c7867789ffab579e9",
+    "before_bytes": 248,
+    "after_bytes": 450,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/Item/Item10.btxt",
+    "before_sha256": "e68b4b8a2a28f4b7ec46280c3de2f2836414083b32b8a104bfff8b5c6508746b",
+    "after_sha256": "e91ac1658611c3df3f46b625bcf60d8a5127cb0d4d70d690bb814790325479b4",
+    "before_bytes": 196,
+    "after_bytes": 328,
+    "translated": 2
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub01Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub01Caption.btxt",
+    "before_sha256": "202d27eac7f0e809dd0da649c88dbc038f49ef1c727cb79d2f7deeaa5a12a436",
+    "after_sha256": "0aae8c8cb1d8ba78429fb3200173dd81067a967f944d3b166086eb2cd39c5757",
+    "before_bytes": 72,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub01Cutin.btxt",
+    "before_sha256": "afc54cc7764445122f764b90f7e970ddad375b6ac8cbbe6631cb633365f233a6",
+    "after_sha256": "4ddb676efa430cb85d004cc7179c1049d1c728e7b74eb1532881bce671b2f662",
+    "before_bytes": 72,
+    "after_bytes": 104,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub01Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub02Ability.btxt",
+    "before_sha256": "51092bfbecc5a5a99921d03ddc0ab2d7a35152d69e4cf337d970eee9eac967c1",
+    "after_sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d",
+    "before_bytes": 88,
+    "after_bytes": 164,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub02Caption.btxt",
+    "before_sha256": "4f83863643e15bd33dcd4cca5320dc5789265a1272c688c3c72324bac42826ac",
+    "after_sha256": "2fb1574f4000e411f43ff12ecc8d104a0b13ae16fe45c5087a94c3f21a51ac23",
+    "before_bytes": 64,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub02Cutin.btxt",
+    "before_sha256": "b38f99f36fa2ce1f4291eb3c0c0f6f5c0b04e5c55e876cf095c2b55c6d1ce9a4",
+    "after_sha256": "ec18ad3a52fd429581d1ee65d78e53c9311c45ea34703a74c969e9354d96d071",
+    "before_bytes": 92,
+    "after_bytes": 152,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub02Scout.btxt",
+    "before_sha256": "743272745b34537774b6fef6c3a99124d3a8f8fed414d996f708c0265fcd57d0",
+    "after_sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955",
+    "before_bytes": 100,
+    "after_bytes": 176,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub03Ability.btxt",
+    "before_sha256": "95909744976a09f991b5b8243759f6df6a33225ae57b981c111bcf11899b7eb4",
+    "after_sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad",
+    "before_bytes": 64,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub03Caption.btxt",
+    "before_sha256": "78050ed2c962570d0f1c06bfba11d9aebc440772815378e589d52bc6b76a498c",
+    "after_sha256": "799186f0b18e5bd4d22fe6656309951e4b29bd5f198f641fcaa725a9036f19fe",
+    "before_bytes": 72,
+    "after_bytes": 110,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub03Cutin.btxt",
+    "before_sha256": "7a62a466c832415a8737821356db6d1cd1cbae835f327e363050d9b6b1518dd0",
+    "after_sha256": "0d46fc7ffb97566c0b000dee51742af511d1d5fcca80a5d9b88c10b0183fd551",
+    "before_bytes": 60,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub03Scout.btxt",
+    "before_sha256": "d3e8e6c8dcd0b41dffcb2b2d2f7d0a5c7a27271a33601cf0b9868e318e64023d",
+    "after_sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35",
+    "before_bytes": 76,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub04Ability.btxt",
+    "before_sha256": "eb9928d5b15ff24d02840b7e746624f41b11929ca973459780227681e6c882a1",
+    "after_sha256": "21927973a3f662dc274d3b4636455bff5a9507f90cee043211be45707f1f84fe",
+    "before_bytes": 148,
+    "after_bytes": 248,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub04Caption.btxt",
+    "before_sha256": "e85a5bd72ba4fe77d619ed9dda150dcb3df0ceaa972224b45d23850e562d5281",
+    "after_sha256": "29a585d3958d053d9622011e9bfab437ed6db9588dafdb408c91ef0dbddbb292",
+    "before_bytes": 68,
+    "after_bytes": 110,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub04Cutin.btxt",
+    "before_sha256": "9c189f78e0e0c73eda808b1cbfb39e23f51fb84c4b2add7c4991c1199ac4820f",
+    "after_sha256": "5a0f491531d341b91e9576bba217e28f6833d13791ecfd6c3b844d656d34cf7d",
+    "before_bytes": 80,
+    "after_bytes": 136,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub04Scout.btxt",
+    "before_sha256": "412fd025fbe19f58b94f0c78544ebde721bee899fd660b65d1e3bd021b9f6bed",
+    "after_sha256": "6b457c8b455dea3a2e80297ff639ef9a21d6bfb9021cb6db5cb2b62ff7aa14c5",
+    "before_bytes": 156,
+    "after_bytes": 256,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub05Ability.btxt",
+    "before_sha256": "be01f435b2efbbb1aa8430b6e1b72523eea831516147d4ee237a86677a28160d",
+    "after_sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad",
+    "before_bytes": 112,
+    "after_bytes": 206,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub05Caption.btxt",
+    "before_sha256": "31dc9e8d9c3112634d4dd849b51bebdbe8d831aad8ec1ec4cf69dcf918a3f222",
+    "after_sha256": "e2b073ab41693140e877355c5093fc8b3f68864be480612203be5c591d35807e",
+    "before_bytes": 76,
+    "after_bytes": 124,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub05Cutin.btxt",
+    "before_sha256": "e0776578c8254edbfcb466139ea66f9201b2f593ca4ffe257c9986fd99544372",
+    "after_sha256": "17abb74af190b3b3a762cf1b372208ec944580a3835d046b29de895bc8628851",
+    "before_bytes": 84,
+    "after_bytes": 142,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub05Scout.btxt",
+    "before_sha256": "46e707cd6342823ec427445165c4af00e8c96b5e9ca25bed1d4be5a0d0987fd7",
+    "after_sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11",
+    "before_bytes": 124,
+    "after_bytes": 218,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub06Ability.btxt",
+    "before_sha256": "6d659f41478860de424d74169fe3475c6ece600356c5c17cce56f8f56d2d29ca",
+    "after_sha256": "19fa00023b514e737816b9d2b4f461af42f9fda4453c3f458122d40da8c7f317",
+    "before_bytes": 148,
+    "after_bytes": 240,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub06Caption.btxt",
+    "before_sha256": "0f007271d36b9accf4c89149174c5eadc9ff2d26b7ad07ab2ddc61d5e515827b",
+    "after_sha256": "8bf4cfd4cd5ff5bbd50f4391af42caa7161c43d6fff2f0ecc7945e4792cba3ec",
+    "before_bytes": 76,
+    "after_bytes": 124,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub06Cutin.btxt",
+    "before_sha256": "0695808457942ac22590e64f23d02d19c3ece1dec0c3cc9ed0e8ab1f8227c4ab",
+    "after_sha256": "cbf1e482e9e18cf5614376f663d564227108f02412812655446008b0786c5aeb",
+    "before_bytes": 76,
+    "after_bytes": 146,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub06Scout.btxt",
+    "before_sha256": "be1c0402040630ccb8ccc7285c6a05cc742176877b00a9bf0b9c9ddd5794837b",
+    "after_sha256": "ff0842745d5ad53509d63b040de457dac45760641fbe3815166eb3db4e527528",
+    "before_bytes": 156,
+    "after_bytes": 248,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub07Ability.btxt",
+    "before_sha256": "95909744976a09f991b5b8243759f6df6a33225ae57b981c111bcf11899b7eb4",
+    "after_sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad",
+    "before_bytes": 64,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub07Caption.btxt",
+    "before_sha256": "380667a65ad8e4518d5a9ccb4bd77d96b06538faee4dd64e465c6bc5e508c112",
+    "after_sha256": "0048073e718294c0578d734d1335558ba99de96fd282dd69d6569f4aab061635",
+    "before_bytes": 64,
+    "after_bytes": 106,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub07Cutin.btxt",
+    "before_sha256": "02f2786ad1a70e26d8cf95d25bb5dd845ac8c5113982a61ea6b2bd9f1fbf42d3",
+    "after_sha256": "ad6f82430f66671626f4eee302671a5204740920e241ff3602a8437630d8a6b4",
+    "before_bytes": 88,
+    "after_bytes": 152,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub07Scout.btxt",
+    "before_sha256": "d3e8e6c8dcd0b41dffcb2b2d2f7d0a5c7a27271a33601cf0b9868e318e64023d",
+    "after_sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35",
+    "before_bytes": 76,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub08Ability.btxt",
+    "before_sha256": "324e25bf7ab2cbefe3b340b78b1f6bd1ac55286ebc400c9b7e5c49aaa5e17dc6",
+    "after_sha256": "05b085f5962d91103b3e2855c956e19761ff9efc5270bead9a98d2d48e2fa7d8",
+    "before_bytes": 68,
+    "after_bytes": 88,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub08Caption.btxt",
+    "before_sha256": "326028d6ce93c5302fa807ad7daf9a730bba59a06f918571b4b184c27d91bfd5",
+    "after_sha256": "e56934d3f1c3dc2f918159f6ae4125c0f98c8db3f571dbb36e2cc32d4d3feddf",
+    "before_bytes": 64,
+    "after_bytes": 108,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub08Cutin.btxt",
+    "before_sha256": "0acde378716891a9f25eaeaed78fab9b84440ab20261cd9c36ec1783a03a24ef",
+    "after_sha256": "f6e38362cdd2a0244a3e535b5689a5c614b936e06e77f22d15a0d7aa06392a34",
+    "before_bytes": 112,
+    "after_bytes": 218,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub08Scout.btxt",
+    "before_sha256": "72f506430a09bc753e99f4793bf1ac37756c8b652ba3404c1e6a3b2ed24c06f0",
+    "after_sha256": "9b6ec5268358fbd0f96873e69f53e6f7cfdae7c6c8892c69e54e5056a7f850b6",
+    "before_bytes": 80,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub09Ability.btxt",
+    "before_sha256": "f501c0305645e0db222832254c3820b0b3e0bc732b1beb918fd0c6072dfc93d8",
+    "after_sha256": "0187d9a485ce7b58752128af2db7d9460fe83b59b1caeb06bc4dc23af5f15a13",
+    "before_bytes": 72,
+    "after_bytes": 94,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub09Caption.btxt",
+    "before_sha256": "5ae32991429421c78e27b7b097cf2f556ee17fff030c8b26048fb3740ec7e068",
+    "after_sha256": "448a6902313a538dda4176f6d0d4343373059fca2d4d14031fa466b22975baef",
+    "before_bytes": 80,
+    "after_bytes": 120,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub09Cutin.btxt",
+    "before_sha256": "6fe57d316d292884fca416d39b08afecb8e0a98e0c150be8770934db8569893f",
+    "after_sha256": "37411918d8cf7d4a892740021bc086b1ea34256656bfa54ccc9dd18a931ab66d",
+    "before_bytes": 80,
+    "after_bytes": 130,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub09Scout.btxt",
+    "before_sha256": "a117b202af13960132782f9b8f228e0af4fd868809f026185ed56b16e1ea0737",
+    "after_sha256": "84e1a3d7709893ead9a2ffbd13e7d90156fe9f94138bc5690b9980db0cc96b7f",
+    "before_bytes": 80,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub10Ability.btxt",
+    "before_sha256": "be01f435b2efbbb1aa8430b6e1b72523eea831516147d4ee237a86677a28160d",
+    "after_sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad",
+    "before_bytes": 112,
+    "after_bytes": 206,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub10Caption.btxt",
+    "before_sha256": "87872d639feb87f721f5827c5eb98deea38ab1ee3abf03635d2765c3e69cdcde",
+    "after_sha256": "a66f27e49c1467e402e49c52ec15a7401fc70bce8bce9920c2548b69abb25300",
+    "before_bytes": 76,
+    "after_bytes": 124,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub10Cutin.btxt",
+    "before_sha256": "0a19496795f693d430498ef9b9420c3b06005f059d84ad3f0cd64a6208bb2d02",
+    "after_sha256": "5c04581c43f97fe3739125ed7947a04398822260f01e4e977081bddb9acf0c5d",
+    "before_bytes": 92,
+    "after_bytes": 144,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub10Scout.btxt",
+    "before_sha256": "46e707cd6342823ec427445165c4af00e8c96b5e9ca25bed1d4be5a0d0987fd7",
+    "after_sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11",
+    "before_bytes": 124,
+    "after_bytes": 218,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub11Ability.btxt",
+    "before_sha256": "be01f435b2efbbb1aa8430b6e1b72523eea831516147d4ee237a86677a28160d",
+    "after_sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad",
+    "before_bytes": 112,
+    "after_bytes": 206,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub11Caption.btxt",
+    "before_sha256": "4c26fa4708d19ab295605df0eafd3f9452686f9a12452284d389bd66fbda9ce5",
+    "after_sha256": "6a8b694fad3ab3eb93d96c0213f3d4125be93e2e88286372484b597561cfc55d",
+    "before_bytes": 80,
+    "after_bytes": 134,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub11Cutin.btxt",
+    "before_sha256": "b83e8f7ed1700263feb4cd9a646f5c67dc1297d08007236fdb9a394fc67f2d7e",
+    "after_sha256": "b8bd6d40ce514dfe67af993d4f30c166eb098b462b30dc7e2bad04b0f13f67f1",
+    "before_bytes": 52,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub11Scout.btxt",
+    "before_sha256": "46e707cd6342823ec427445165c4af00e8c96b5e9ca25bed1d4be5a0d0987fd7",
+    "after_sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11",
+    "before_bytes": 124,
+    "after_bytes": 218,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub12Ability.btxt",
+    "before_sha256": "11865b048194e673fd934018907773c3585bf46873a1d03be3d698fc07e10c1a",
+    "after_sha256": "15c33b1b3cca7be086c63535482e36bcf005e45c54765bc0153375ed0bc296e9",
+    "before_bytes": 68,
+    "after_bytes": 88,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub12Caption.btxt",
+    "before_sha256": "3ae6edde3b5d0c4240d6644f4bd1614ce329a6c080da6fcf95adb2f037d1fafb",
+    "after_sha256": "2948b3f0a7bcfc2b8b574a6181287e7233256b8ed7ae0f3501d4aad35332ec3e",
+    "before_bytes": 72,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub12Cutin.btxt",
+    "before_sha256": "280557532bf4a541f24cb1a55544f60981da0efe64f41ba0d5bfbedd779db1eb",
+    "after_sha256": "5574ebe6500603b6510135561874bbd1f66929e731c3db74d042555bb8e5e2fe",
+    "before_bytes": 92,
+    "after_bytes": 160,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub12Scout.btxt",
+    "before_sha256": "ae7087ba302c0e45be018c20d2279fbbf1c0aad46e0a32f961a200d7bfcc5753",
+    "after_sha256": "bda1b046dd0653d2485bc2b6a52104668c02fd701ef16895eccd2746cc34fa54",
+    "before_bytes": 80,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub13Ability.btxt",
+    "before_sha256": "6d659f41478860de424d74169fe3475c6ece600356c5c17cce56f8f56d2d29ca",
+    "after_sha256": "19fa00023b514e737816b9d2b4f461af42f9fda4453c3f458122d40da8c7f317",
+    "before_bytes": 148,
+    "after_bytes": 240,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub13Caption.btxt",
+    "before_sha256": "c90ad900c6ae3f767694f904d142ba58323e3bcbddeaba3f1b1ef5906498a280",
+    "after_sha256": "3ef9ca78c0947b06da70f68c012ab9393cb5af548eec3518fc376612f7790494",
+    "before_bytes": 68,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub13Cutin.btxt",
+    "before_sha256": "a605549d8b9f046d39ddadc1484735b2fd9177460e1822b02f19cd1b13548ec7",
+    "after_sha256": "c926b13f21d12ddc3ea437d862aa3af79b20634ad8132098df395d212867a394",
+    "before_bytes": 72,
+    "after_bytes": 132,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub13Scout.btxt",
+    "before_sha256": "be1c0402040630ccb8ccc7285c6a05cc742176877b00a9bf0b9c9ddd5794837b",
+    "after_sha256": "ff0842745d5ad53509d63b040de457dac45760641fbe3815166eb3db4e527528",
+    "before_bytes": 156,
+    "after_bytes": 248,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub14Ability.btxt",
+    "before_sha256": "0af85346b3fbdeab6a24e6b73ab639d2fb93762a1dde00daeebfab0f5f1b3980",
+    "after_sha256": "44e90b553f8b1aa63cb4082272608842a828abac4d196b3f7b786941f711ec3f",
+    "before_bytes": 156,
+    "after_bytes": 288,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub14Caption.btxt",
+    "before_sha256": "a2ff6d39ed3462d7bdb64a700a3a317f74c0b7604c995d5641531372bc188edf",
+    "after_sha256": "a2fa841baf537ccc1d6d30a206208c1e1f44783bd86daf736d5d47b412f8c140",
+    "before_bytes": 76,
+    "after_bytes": 120,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub14Cutin.btxt",
+    "before_sha256": "968b0a37ca19642fe83b8dba7be34a8e31271d76a9724186a008bb61a3f6ce95",
+    "after_sha256": "5bdc4f43f78bbb541627fa2643aa2fcd3b1efb0fb8bf874e84a3d6db859cb26d",
+    "before_bytes": 76,
+    "after_bytes": 118,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub14Scout.btxt",
+    "before_sha256": "57fc9591b85fab77d9baa5d51ecaf59f61b8af1f0d4af586fc422e8b2580d27b",
+    "after_sha256": "36e938fe19898cb479466f21b52d51d7de54c04fedcae848238faae1a69ebee7",
+    "before_bytes": 164,
+    "after_bytes": 296,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub15Ability.btxt",
+    "before_sha256": "6d659f41478860de424d74169fe3475c6ece600356c5c17cce56f8f56d2d29ca",
+    "after_sha256": "19fa00023b514e737816b9d2b4f461af42f9fda4453c3f458122d40da8c7f317",
+    "before_bytes": 148,
+    "after_bytes": 240,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub15Caption.btxt",
+    "before_sha256": "d10ced835fb99d177beaebf2451c4995a16856f1abb34ebd3431de9c26ebfdb8",
+    "after_sha256": "d7e0ff348e3d1fac4e804444c144c74cda10fdb1091950efede8588a50e8f6e6",
+    "before_bytes": 92,
+    "after_bytes": 140,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub15Cutin.btxt",
+    "before_sha256": "4fa247c9429d9ab536b2ac7c7c05daf987d708503766d436741a33c45febf38e",
+    "after_sha256": "610fa228405346f9f48a4416f5155117c5d8db60c9fb8a3cbd8987cf6f8e8e61",
+    "before_bytes": 120,
+    "after_bytes": 198,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub15Scout.btxt",
+    "before_sha256": "be1c0402040630ccb8ccc7285c6a05cc742176877b00a9bf0b9c9ddd5794837b",
+    "after_sha256": "ff0842745d5ad53509d63b040de457dac45760641fbe3815166eb3db4e527528",
+    "before_bytes": 156,
+    "after_bytes": 248,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub16Ability.btxt",
+    "before_sha256": "d07dbff1b75b5a9ff9d629d3d18d083e416133aedaa6ac1ff066332336e0ecfd",
+    "after_sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe",
+    "before_bytes": 92,
+    "after_bytes": 166,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub16Caption.btxt",
+    "before_sha256": "ef5b7b4e78390fc28525fe6271eb2314c1d080ccaa123c4a368e7ef73af23487",
+    "after_sha256": "71c984f211312345df7093810683595e71be0efeae3661a0e4523b55ae5fd47e",
+    "before_bytes": 100,
+    "after_bytes": 160,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub16Cutin.btxt",
+    "before_sha256": "b01fb76ca661309b995b7f6fc9e209d697738bb5cf1ba3a505ba84f9c1cbee32",
+    "after_sha256": "68f586db8edc6e8a7adac0b0ff52ee8c962a8778c7fea275ae95ac4c7f58c988",
+    "before_bytes": 52,
+    "after_bytes": 68,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub16Scout.btxt",
+    "before_sha256": "8f714cc0042a135296506a33d77e0019c34cb2c5788519480c10eb7029393800",
+    "after_sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122",
+    "before_bytes": 100,
+    "after_bytes": 174,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub17Ability.btxt",
+    "before_sha256": "d07dbff1b75b5a9ff9d629d3d18d083e416133aedaa6ac1ff066332336e0ecfd",
+    "after_sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe",
+    "before_bytes": 92,
+    "after_bytes": 166,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub17Caption.btxt",
+    "before_sha256": "96274b7d30cda8707db567c333dc2b07e99fdaa68e0298e8accfe76cd54f7d6c",
+    "after_sha256": "c0b1c37d4144ed9e290988c037a821050f31f609fcef8baa15565f16696a2a3c",
+    "before_bytes": 88,
+    "after_bytes": 148,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub17Cutin.btxt",
+    "before_sha256": "1dc8cf083d5385a19deb42f7ffb2c0763946ec447e0de581bce9f15ceb4d978f",
+    "after_sha256": "a4f35f930d5f8eb59a3475517028420133876466f3f672996e8a6db2c42e6be8",
+    "before_bytes": 88,
+    "after_bytes": 148,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub17Scout.btxt",
+    "before_sha256": "8f714cc0042a135296506a33d77e0019c34cb2c5788519480c10eb7029393800",
+    "after_sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122",
+    "before_bytes": 100,
+    "after_bytes": 174,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub18Ability.btxt",
+    "before_sha256": "d07dbff1b75b5a9ff9d629d3d18d083e416133aedaa6ac1ff066332336e0ecfd",
+    "after_sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe",
+    "before_bytes": 92,
+    "after_bytes": 166,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub18Caption.btxt",
+    "before_sha256": "93a7ebb90e2c02013613a0e1047f45da0d48abd79a7cea14a93013fa4ffee2e4",
+    "after_sha256": "729049ceb1b4fb3e1b901d1a04543a48b68530f1bf8e295fb229af895d8ae0fc",
+    "before_bytes": 100,
+    "after_bytes": 164,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub18Cutin.btxt",
+    "before_sha256": "647d8faa095711df1887ec4098a23b5e03946c87200876ff7df99eac59bd697a",
+    "after_sha256": "02fa3f26c5ddd182b3e31a2fbf86ded8411af0fad2c9a834d42d64e64b60fddf",
+    "before_bytes": 72,
+    "after_bytes": 128,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub18Scout.btxt",
+    "before_sha256": "8f714cc0042a135296506a33d77e0019c34cb2c5788519480c10eb7029393800",
+    "after_sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122",
+    "before_bytes": 100,
+    "after_bytes": 174,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub19Ability.btxt",
+    "before_sha256": "51092bfbecc5a5a99921d03ddc0ab2d7a35152d69e4cf337d970eee9eac967c1",
+    "after_sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d",
+    "before_bytes": 88,
+    "after_bytes": 164,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub19Caption.btxt",
+    "before_sha256": "54e996c8781d522132a946978f21d87ab8f205d9a14f5527111c159fd98a4b4c",
+    "after_sha256": "4478557447061cd66ccb6e1e62c6e5c66ed42d189c95ded1b0a0d5b9b9fa748e",
+    "before_bytes": 88,
+    "after_bytes": 152,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub19Cutin.btxt",
+    "before_sha256": "d37e645f67429c19aedf98f866b1a329f695abd07a88b89c316bfafe6e0f3f93",
+    "after_sha256": "29e9a7bac089b4f9235b582c0fbe3903d8c58dd0a183076ba6193a68a66e5118",
+    "before_bytes": 72,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub19Scout.btxt",
+    "before_sha256": "743272745b34537774b6fef6c3a99124d3a8f8fed414d996f708c0265fcd57d0",
+    "after_sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955",
+    "before_bytes": 100,
+    "after_bytes": 176,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub20Ability.btxt",
+    "before_sha256": "c5f7fdaf8b89af7ebd4356fb45f8ee37ddb638771a526be940eaefb3abfd5104",
+    "after_sha256": "cfbf5f7eada3f935d19a32835c223efb5a74a95e0b918a26de50489812805825",
+    "before_bytes": 68,
+    "after_bytes": 88,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub20Caption.btxt",
+    "before_sha256": "790076beb5be3e79b54209b3a3eedfe56a4836bdf0263c53e9d9e3ce3990cf66",
+    "after_sha256": "bb287810a4888c162ef518658d085adf13c3f983ccca9d8bf6b6ef8da8655aaa",
+    "before_bytes": 92,
+    "after_bytes": 156,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub20Cutin.btxt",
+    "before_sha256": "fb781da43aab972fd9bf128ed34c06baef409561b46f07447b25187dbdc7e722",
+    "after_sha256": "cebaed75201976d937daa2a99d29e9c39961ab7b1ca89f130059d5a52188d5ed",
+    "before_bytes": 60,
+    "after_bytes": 88,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub20Scout.btxt",
+    "before_sha256": "a4b01e05a3f2eb182cc371b31104e189bb9d4bde1888a19c44a929cd1843e853",
+    "after_sha256": "1235598437a1633947adbfd0a0169551032aca9880b8e00628bd496dea0c1883",
+    "before_bytes": 80,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub21Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub21Caption.btxt",
+    "before_sha256": "b28fb1407223904cc20c95bad0e129b1e89aa4dde087f3318320e960bc325ce0",
+    "after_sha256": "dab6b1670e1d480acae99ef23553cb62a14cc2cf7584115398e22b337ffc59b6",
+    "before_bytes": 64,
+    "after_bytes": 122,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub21Cutin.btxt",
+    "before_sha256": "7da456f4617069cb28becbcaae164c853d00b0ad892c418c811f0e38b511dc49",
+    "after_sha256": "d3f5c043a8d5631291dbd2192bc3279543179c77fd695ecc9a10a1e976b51b56",
+    "before_bytes": 68,
+    "after_bytes": 120,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub21Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub22Ability.btxt",
+    "before_sha256": "51092bfbecc5a5a99921d03ddc0ab2d7a35152d69e4cf337d970eee9eac967c1",
+    "after_sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d",
+    "before_bytes": 88,
+    "after_bytes": 164,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub22Caption.btxt",
+    "before_sha256": "8a8da9b37f8654b5d913eb04dfec750b333be639788c11b57750954bfda7e49b",
+    "after_sha256": "f4698b9c7922f9970eed40612e2071e969a241c43c1960bb4387ec56f3f2cdc0",
+    "before_bytes": 68,
+    "after_bytes": 126,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub22Cutin.btxt",
+    "before_sha256": "d0ddceb7862b0309dc8fe2196a7342a5428bd1d326b09d2c94b55c97e4b7efbf",
+    "after_sha256": "c4fb2f53979e0006d7070e98ecf936ea16f94abc45ef8aac7c414da77515f896",
+    "before_bytes": 80,
+    "after_bytes": 124,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub22Scout.btxt",
+    "before_sha256": "743272745b34537774b6fef6c3a99124d3a8f8fed414d996f708c0265fcd57d0",
+    "after_sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955",
+    "before_bytes": 100,
+    "after_bytes": 176,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub23Ability.btxt",
+    "before_sha256": "0af85346b3fbdeab6a24e6b73ab639d2fb93762a1dde00daeebfab0f5f1b3980",
+    "after_sha256": "44e90b553f8b1aa63cb4082272608842a828abac4d196b3f7b786941f711ec3f",
+    "before_bytes": 156,
+    "after_bytes": 288,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub23Caption.btxt",
+    "before_sha256": "65e210bcb1971f18fe6bf1911ec05045339539e03db81251b7fbb7a8438ae81a",
+    "after_sha256": "5fe6dbf97e9288ef6b7e2bca18b90c9e98158d1bb42ed579e88d13d8532df077",
+    "before_bytes": 64,
+    "after_bytes": 124,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub23Cutin.btxt",
+    "before_sha256": "eff11b51342e63d1e91f2396291ce087f6e4582da135a4a53785a4a6681b0353",
+    "after_sha256": "2ee309645bb7825a5af22d0182a0dd7b7c8508d175e67aebc66cc0bdc470f074",
+    "before_bytes": 96,
+    "after_bytes": 162,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub23Scout.btxt",
+    "before_sha256": "57fc9591b85fab77d9baa5d51ecaf59f61b8af1f0d4af586fc422e8b2580d27b",
+    "after_sha256": "36e938fe19898cb479466f21b52d51d7de54c04fedcae848238faae1a69ebee7",
+    "before_bytes": 164,
+    "after_bytes": 296,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub24Ability.btxt",
+    "before_sha256": "95909744976a09f991b5b8243759f6df6a33225ae57b981c111bcf11899b7eb4",
+    "after_sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad",
+    "before_bytes": 64,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub24Caption.btxt",
+    "before_sha256": "001da0c6c64b157119759ae871744e2e797b0556b0aff445abd3b3b862a285c1",
+    "after_sha256": "7445b89acba8730557088a8d393ae941977e24279bb26c5dfa573034da0e986c",
+    "before_bytes": 64,
+    "after_bytes": 126,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub24Cutin.btxt",
+    "before_sha256": "a2e4858083058325bf6fba1a28ee775c6dac26a5fdca3a1df91b26328731136d",
+    "after_sha256": "0510a7120d9221065eeffac46745f6e2d41573ea592d6250dbe73d3de94cf963",
+    "before_bytes": 88,
+    "after_bytes": 164,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub24Scout.btxt",
+    "before_sha256": "d3e8e6c8dcd0b41dffcb2b2d2f7d0a5c7a27271a33601cf0b9868e318e64023d",
+    "after_sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35",
+    "before_bytes": 76,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub25Ability.btxt",
+    "before_sha256": "d031cbb85ce5268274892dff02b3984ffa3c1330dfcc180bef66dad3a9be9984",
+    "after_sha256": "3642593a9ac9b0c7e0290828188663a76c97f490734e79bdd12ffb42ded16d64",
+    "before_bytes": 68,
+    "after_bytes": 88,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub25Caption.btxt",
+    "before_sha256": "e0c051a15f81ac8f167e50e525f23ade711d1196c392812070b06ebe7da899ae",
+    "after_sha256": "61d570a25a4804f35452c29c957aafb0146b3e0a70f06370ecd4c23bb425f169",
+    "before_bytes": 68,
+    "after_bytes": 128,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub25Cutin.btxt",
+    "before_sha256": "05f0b0e3ba484801d2325658391bb01c506f61f180bcc58c3e9683a0570f27f5",
+    "after_sha256": "8e87e913af10969d449955d269b2112a9e9ce1c7f50e830ce3cdfa16cf4715db",
+    "before_bytes": 84,
+    "after_bytes": 136,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub25Scout.btxt",
+    "before_sha256": "dfdca6d75e74a2c6403d9b141705ab92c83928f7eae6f61cad4648d0c0220356",
+    "after_sha256": "fca6cea5a4922095beae231077f72c7c02f8d2f0e757551bd56706c4e87e9c2c",
+    "before_bytes": 80,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub26Ability.btxt",
+    "before_sha256": "8fe901b0838f4a22ccb4adf80b8ab9034b2d3af7a119434b6430ea00307357bb",
+    "after_sha256": "fe255cfb6619bdf3bfbdaa09fedeb454ffce65d71b90b5e33a107e49b3b1c3ec",
+    "before_bytes": 112,
+    "after_bytes": 194,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub26Caption.btxt",
+    "before_sha256": "0905e5979880ad3a8b79d224e15d231bbda80809c1794f7ef5361a7952e46151",
+    "after_sha256": "8b8a95887d1716e22d4fdbc3d8e50efe15f8583860fc3200295128f109512c6e",
+    "before_bytes": 68,
+    "after_bytes": 126,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub26Cutin.btxt",
+    "before_sha256": "e64520360412b0eb8895cd471a09d4aba1bc73b715ced632a8403df60bf0be2b",
+    "after_sha256": "350ab26a5f4a1d76dad80213074a35725de18d5dc08e01399c2a9fcddd6024c3",
+    "before_bytes": 96,
+    "after_bytes": 184,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub26Scout.btxt",
+    "before_sha256": "a0ef8f09e2c91a6335886f2bbd0fd9d42a9ddc6d3bb1e11fb558e423538becdf",
+    "after_sha256": "72cbb45be6642b2ad891baed61b01d12610b3cc82576b9685c8d0f28fa222370",
+    "before_bytes": 120,
+    "after_bytes": 202,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub27Ability.btxt",
+    "before_sha256": "eb9928d5b15ff24d02840b7e746624f41b11929ca973459780227681e6c882a1",
+    "after_sha256": "21927973a3f662dc274d3b4636455bff5a9507f90cee043211be45707f1f84fe",
+    "before_bytes": 148,
+    "after_bytes": 248,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub27Caption.btxt",
+    "before_sha256": "74566a3323477a66bc41466a7682df8ac8e25464a926e19821037e38d1751912",
+    "after_sha256": "d0b395b5f4e0ea71be580a7e270a79cf64c33f8b4851d6efffe0ca7a73651c4d",
+    "before_bytes": 60,
+    "after_bytes": 118,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub27Cutin.btxt",
+    "before_sha256": "b759e1e697fca7534e065cfd87f79570dc4be3c4ea8a957012d2edb6112a7c14",
+    "after_sha256": "e4233b2dc8a3f222f0f93f0cf77833c6b161a3d8f9d697cc1123b483220e2e2c",
+    "before_bytes": 128,
+    "after_bytes": 222,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub27Scout.btxt",
+    "before_sha256": "412fd025fbe19f58b94f0c78544ebde721bee899fd660b65d1e3bd021b9f6bed",
+    "after_sha256": "6b457c8b455dea3a2e80297ff639ef9a21d6bfb9021cb6db5cb2b62ff7aa14c5",
+    "before_bytes": 156,
+    "after_bytes": 256,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub28Ability.btxt",
+    "before_sha256": "8fe901b0838f4a22ccb4adf80b8ab9034b2d3af7a119434b6430ea00307357bb",
+    "after_sha256": "fe255cfb6619bdf3bfbdaa09fedeb454ffce65d71b90b5e33a107e49b3b1c3ec",
+    "before_bytes": 112,
+    "after_bytes": 194,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub28Caption.btxt",
+    "before_sha256": "1740ced1e71fe10645b7e7ccfd12fb36ead4096ecfd69702122c619d7ba159f6",
+    "after_sha256": "051edb52e64d9f21eb78503cf623a1ecbe7cfcec3144ecfdb060d7a56fdd38b0",
+    "before_bytes": 60,
+    "after_bytes": 116,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub28Cutin.btxt",
+    "before_sha256": "79ae6001bae8fd3c1ff17d7b398a13d09b7477d6c808c0c5d282e28ec5afbf1f",
+    "after_sha256": "0d99a1355c893d65144f996149754d012b5ef1c56f1ac3ace6e7bac095ec34d6",
+    "before_bytes": 68,
+    "after_bytes": 124,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub28Scout.btxt",
+    "before_sha256": "6bc6729c1461420aa6de3a1d22ee6ac002511ad7ebf267b12b2d9bbc5a0f79cf",
+    "after_sha256": "924507e0de69cd363e32e1da2bc57b65ab09a495336acbeb4fe7853338629792",
+    "before_bytes": 124,
+    "after_bytes": 206,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub29Ability.btxt",
+    "before_sha256": "9d78ab58c9000e518a9f8496eb10b2cd3ae48dce7f03ce39bf5138e10f2489fb",
+    "after_sha256": "369a35eaef96966ee905ea4055052b2c23bc4cfe9f69976d8569d29e487c347c",
+    "before_bytes": 156,
+    "after_bytes": 294,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub29Caption.btxt",
+    "before_sha256": "4ca85c8a2eb6c13b348bcfb2b12204c7d1b727873184447933f879c3dbbd5588",
+    "after_sha256": "1a31f158e595f40cb4515827d362a7c0eb2ad540e6ec6aaa38915fe2f856f0f1",
+    "before_bytes": 80,
+    "after_bytes": 148,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub29Cutin.btxt",
+    "before_sha256": "a0d7d086b3eb9b662ccac5f073bec9679f8dcabc0173c64ca5470dc074e9b596",
+    "after_sha256": "5fa9af407116308c6b065900a8c6367c791c985dab3b382f34e57d36019f9e5c",
+    "before_bytes": 92,
+    "after_bytes": 186,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub29Scout.btxt",
+    "before_sha256": "cff691c20eb7a974aed83b986aa2684eced7b735cd6faa81b814915ca2a2ff7a",
+    "after_sha256": "20692dc5a95fb8d2735b22fa11a65db019fd211639fe4ed7daffaa602079b1b9",
+    "before_bytes": 164,
+    "after_bytes": 302,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub30Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub30Caption.btxt",
+    "before_sha256": "fd337c3463a0fa2aee1f4955e3016bd749f009d8ba2b2c6999c6f550e086349e",
+    "after_sha256": "fbb99fc86e32564e58530edf8e94d117eff335b293f4e1569b97cdbef3215c63",
+    "before_bytes": 88,
+    "after_bytes": 158,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub30Cutin.btxt",
+    "before_sha256": "6db5aad147040e0618e47f6beb7e64ca98d0250312507413b4a356ab2bddfa3d",
+    "after_sha256": "eaf482bc059173021227ccfb8a3c593a57c57964a2a02df3593243b2e3380497",
+    "before_bytes": 104,
+    "after_bytes": 204,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub30Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub31Ability.btxt",
+    "before_sha256": "51092bfbecc5a5a99921d03ddc0ab2d7a35152d69e4cf337d970eee9eac967c1",
+    "after_sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d",
+    "before_bytes": 88,
+    "after_bytes": 164,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub31Caption.btxt",
+    "before_sha256": "606fce67f42aada2126aaf2748f9055f116e61ab8cd546720fc3466ee323058e",
+    "after_sha256": "d1b169610161e406a28651e57d7c4173a86543af70dc72ae9136ea6c0c5d98a4",
+    "before_bytes": 88,
+    "after_bytes": 148,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub31Cutin.btxt",
+    "before_sha256": "7593d183198dbca82a316fff6614e5daf2d9c490083962c15222f53ca926c54c",
+    "after_sha256": "b7d4bdf5c42a380fbe5be3231d4370574d73bf008184f17c8e72f13f0ddd827f",
+    "before_bytes": 72,
+    "after_bytes": 108,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub31Scout.btxt",
+    "before_sha256": "743272745b34537774b6fef6c3a99124d3a8f8fed414d996f708c0265fcd57d0",
+    "after_sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955",
+    "before_bytes": 100,
+    "after_bytes": 176,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub32Ability.btxt",
+    "before_sha256": "9e64364fcd9e40ea372f5758abcdc1d0e8adef97aa425e7f01ecb99bd1919f70",
+    "after_sha256": "c9977f78f9a5af95d3e9315f3f513bd1f918a3db8afa712133f53512e650d953",
+    "before_bytes": 68,
+    "after_bytes": 88,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub32Caption.btxt",
+    "before_sha256": "2686bb6384132efefe34f86c8e1ead6a146c67b51d32ebc74d9f91757600ddc5",
+    "after_sha256": "f6f61346f5297ae44fed64fa7a1cf63444f3869b1ec752bedea0d61d337a02bf",
+    "before_bytes": 88,
+    "after_bytes": 154,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub32Cutin.btxt",
+    "before_sha256": "2101e1fe1e53fe15cbaed27326d598e364c37f57fad3ad5e0057d20dca144a2a",
+    "after_sha256": "5282e374ef1e4d3adfed5adb31c75e58bc862e890992897f64268419457d534f",
+    "before_bytes": 68,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub32Scout.btxt",
+    "before_sha256": "cca8d82109c3ec0ae4310c8abb54cd1b3e1a0a97bc5e5fc655b7a63a03837144",
+    "after_sha256": "3ba7fcff0022b24965896a38d0284662a1e5525204a314cafcdf5fd427321b05",
+    "before_bytes": 80,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub33Ability.btxt",
+    "before_sha256": "eb9928d5b15ff24d02840b7e746624f41b11929ca973459780227681e6c882a1",
+    "after_sha256": "21927973a3f662dc274d3b4636455bff5a9507f90cee043211be45707f1f84fe",
+    "before_bytes": 148,
+    "after_bytes": 248,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub33Caption.btxt",
+    "before_sha256": "05a1c5ecd730ade8b80cf15f03367ae290f11bd5b036b04e2ea802d6ed49c868",
+    "after_sha256": "87304f72a6c2e44284431102913a77f810c2dc033cac6cc05bf239f98050bc02",
+    "before_bytes": 88,
+    "after_bytes": 162,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub33Cutin.btxt",
+    "before_sha256": "ec39e79794685804b0172adef869eafc9f082444978c9bea5a1115875138467f",
+    "after_sha256": "587d86ad9ae75920adc3d4db87377e3f89cc7380ed5d70d205e9b57865508447",
+    "before_bytes": 80,
+    "after_bytes": 124,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub33Scout.btxt",
+    "before_sha256": "412fd025fbe19f58b94f0c78544ebde721bee899fd660b65d1e3bd021b9f6bed",
+    "after_sha256": "6b457c8b455dea3a2e80297ff639ef9a21d6bfb9021cb6db5cb2b62ff7aa14c5",
+    "before_bytes": 156,
+    "after_bytes": 256,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub34Ability.btxt",
+    "before_sha256": "01eb8045950f3904a2c945bf204baa589a403076b63e40c174c0b5e3d7086aeb",
+    "after_sha256": "916fa3e4214099284e8e4d9b32b332bcb832a7ce80bb8436286fa100f3e09313",
+    "before_bytes": 68,
+    "after_bytes": 88,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub34Caption.btxt",
+    "before_sha256": "69ffa58e4f4fc68048217ecd644100e9b386b5e5cdd1733d13d9b7f645bc20fb",
+    "after_sha256": "45ecef59860f3bf44b31863b38453942b3156ffadb1d524b03d414b55dc6e6ff",
+    "before_bytes": 100,
+    "after_bytes": 170,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub34Cutin.btxt",
+    "before_sha256": "42e0320762fff0241c31a5b1eab5ac187914c4f7dfeaca46f6045d2558c6fc0f",
+    "after_sha256": "8e9f9ed8addd41b94aa1dfc0c73829f2fbd0a4310ef72148236e5764f4b14a0f",
+    "before_bytes": 96,
+    "after_bytes": 186,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub34Scout.btxt",
+    "before_sha256": "5a1d2f09bca17ed1dae038d9da89c6d0b1b92f64157ab7a1ad04cb227dc60c4c",
+    "after_sha256": "9ae371389ed1782e5be2662afa16f004708a780ba687516057c20119d708960a",
+    "before_bytes": 80,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub35Ability.btxt",
+    "before_sha256": "95909744976a09f991b5b8243759f6df6a33225ae57b981c111bcf11899b7eb4",
+    "after_sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad",
+    "before_bytes": 64,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub35Caption.btxt",
+    "before_sha256": "25cea16e60e13db924eef073e58c3e0966703a0af740a07160bae82e2441dd27",
+    "after_sha256": "b43e129cb57fefa15e21239283072a8f53f9d422063117833975eaf4380c1946",
+    "before_bytes": 100,
+    "after_bytes": 176,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub35Cutin.btxt",
+    "before_sha256": "07878eedf0cd545c6a3484c82dacae32f51b2b26d4f1be3349f63d220aa5ae7e",
+    "after_sha256": "f6c7bee581a97914acd92ee7fd12daf8444c6583cd3caeead4bc83dc4f97b794",
+    "before_bytes": 100,
+    "after_bytes": 172,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub35Scout.btxt",
+    "before_sha256": "d3e8e6c8dcd0b41dffcb2b2d2f7d0a5c7a27271a33601cf0b9868e318e64023d",
+    "after_sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35",
+    "before_bytes": 76,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub36Ability.btxt",
+    "before_sha256": "95909744976a09f991b5b8243759f6df6a33225ae57b981c111bcf11899b7eb4",
+    "after_sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad",
+    "before_bytes": 64,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub36Caption.btxt",
+    "before_sha256": "a09ae9f4f256f2e0ff2cedc2d854943c6cad0b08e750596ec8c21f7b93613cd5",
+    "after_sha256": "758a31f81fa208da10f50af5bf4e91805630467eda5aac824fe422570ac6efe3",
+    "before_bytes": 92,
+    "after_bytes": 152,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub36Cutin.btxt",
+    "before_sha256": "bfc0c4bdde8a86f92069009b45987176bc5995f6292aa17099f331c8c208fdc0",
+    "after_sha256": "8115f4c161f9a283dd54470c1eebca9827877afd494b1e59f5c2ee61b9907187",
+    "before_bytes": 88,
+    "after_bytes": 154,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub36Scout.btxt",
+    "before_sha256": "d3e8e6c8dcd0b41dffcb2b2d2f7d0a5c7a27271a33601cf0b9868e318e64023d",
+    "after_sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35",
+    "before_bytes": 76,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub37Ability.btxt",
+    "before_sha256": "0559b2dd49233f61cff80068f722031446ea2ae52c564109bdf6a77ef3da34af",
+    "after_sha256": "581ffe0dfb25fb7479f90956e06c10eaabccc536b20b106844bbbfd36dae05ec",
+    "before_bytes": 68,
+    "after_bytes": 88,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub37Caption.btxt",
+    "before_sha256": "8b65923438b3c71dcac0c48f30d7d7a9f08aab98f26174bf822d965d55a5cad7",
+    "after_sha256": "37d4c1726d59dd277ae0a848f281b1d0be6327709220493d6a962464a214c561",
+    "before_bytes": 76,
+    "after_bytes": 134,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub37Cutin.btxt",
+    "before_sha256": "ce8fd473f811a93dd1dbd9e12b1db52db2031ab464d2e211c366cc6e102689fc",
+    "after_sha256": "1028b18f74c33fc7a573bc03ac13c44037eabd568b3320afa7a87ed97ea777d6",
+    "before_bytes": 56,
+    "after_bytes": 84,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub37Scout.btxt",
+    "before_sha256": "f63898d438f2908fb1ae69d2c98be80bf0f61d7e2bb83e07e7ee663bf9977f8f",
+    "after_sha256": "c62066a7b57dbc9f6997e8c655f7484f5c368899e72a47a049d3eac33ce70909",
+    "before_bytes": 80,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub38Ability.btxt",
+    "before_sha256": "be01f435b2efbbb1aa8430b6e1b72523eea831516147d4ee237a86677a28160d",
+    "after_sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad",
+    "before_bytes": 112,
+    "after_bytes": 206,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub38Caption.btxt",
+    "before_sha256": "395442650b72cd4e37efcebd8b30c9793074c7a8f23a5a24b0d41313a1c975ba",
+    "after_sha256": "f754a86ceb91884d2ade57e149946c84a69d9b2ef79c1ebeca6af1aefd715b5f",
+    "before_bytes": 88,
+    "after_bytes": 146,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub38Cutin.btxt",
+    "before_sha256": "d2b6b16ef07232edb71c9a01dd2ccebd1ac558d6f2da16675b69ad60d3e3f65f",
+    "after_sha256": "211cd1be1a64aedc08e9ad1a88e136745bdf144913159268b86c7f7c7fc61ae9",
+    "before_bytes": 144,
+    "after_bytes": 242,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub38Scout.btxt",
+    "before_sha256": "46e707cd6342823ec427445165c4af00e8c96b5e9ca25bed1d4be5a0d0987fd7",
+    "after_sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11",
+    "before_bytes": 124,
+    "after_bytes": 218,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub39Ability.btxt",
+    "before_sha256": "6d659f41478860de424d74169fe3475c6ece600356c5c17cce56f8f56d2d29ca",
+    "after_sha256": "19fa00023b514e737816b9d2b4f461af42f9fda4453c3f458122d40da8c7f317",
+    "before_bytes": 148,
+    "after_bytes": 240,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub39Caption.btxt",
+    "before_sha256": "5974fffea864801816a197ca1ba81937db836ab5151948966e464c50be507a05",
+    "after_sha256": "31b015b1e332b97e8c248f4152548dd0ce9b250ddd4b0d0ed045c2420057d6c5",
+    "before_bytes": 88,
+    "after_bytes": 146,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub39Cutin.btxt",
+    "before_sha256": "8395c25d8961999b9b5fac914ac87288860a13940f6d73a8bc89eb7a2bdfa4b5",
+    "after_sha256": "bce48524b4df2a62320e88055db3b33fc9db6edb8bc4da687396d0afce6f44ff",
+    "before_bytes": 64,
+    "after_bytes": 126,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub39Scout.btxt",
+    "before_sha256": "be1c0402040630ccb8ccc7285c6a05cc742176877b00a9bf0b9c9ddd5794837b",
+    "after_sha256": "ff0842745d5ad53509d63b040de457dac45760641fbe3815166eb3db4e527528",
+    "before_bytes": 156,
+    "after_bytes": 248,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub40Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub40Caption.btxt",
+    "before_sha256": "5ef344807c49f9f4e346281b759c9e2cf15f39282feb94468d96ea5ab1540db5",
+    "after_sha256": "3a022e6ae56e597ac23e422b528740f82fad2a54f95d260988ea2c23727c38a9",
+    "before_bytes": 64,
+    "after_bytes": 110,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub40Cutin.btxt",
+    "before_sha256": "5f83f93e912a12c9bb6976e348ac27021718ad88b116c7bb7aee0ef2c0d524d3",
+    "after_sha256": "f66b0d062df504039bf2e93797072e7bc304a23b8ca435056acc492ac6dc77c3",
+    "before_bytes": 72,
+    "after_bytes": 108,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub40Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub41Ability.btxt",
+    "before_sha256": "95909744976a09f991b5b8243759f6df6a33225ae57b981c111bcf11899b7eb4",
+    "after_sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad",
+    "before_bytes": 64,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub41Caption.btxt",
+    "before_sha256": "a53a8d3749414a6aec69f7be626034432f965f957347a0ff71437da3448a94dd",
+    "after_sha256": "0bc513173ab799e3f7dceba95c42e6236853370a7703f59f93b50fd5b3062766",
+    "before_bytes": 64,
+    "after_bytes": 118,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub41Cutin.btxt",
+    "before_sha256": "d55f8c4b730ed19aff2e7d4e7ea0dd00812ed86d8babd9dfbabb6471b66deaa0",
+    "after_sha256": "68eec617b04a476cd0cfc479bcbaa05350b11c5bedcaee71c27d3d5e91c759b5",
+    "before_bytes": 88,
+    "after_bytes": 144,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub41Scout.btxt",
+    "before_sha256": "d3e8e6c8dcd0b41dffcb2b2d2f7d0a5c7a27271a33601cf0b9868e318e64023d",
+    "after_sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35",
+    "before_bytes": 76,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub42Ability.btxt",
+    "before_sha256": "6d6f40ec5518d38f721fa315f1076cf4632dfa4ee77cb4b5279a876804d27d13",
+    "after_sha256": "c810a7530c13db3684610d1ecfb3d2ae9f9270da921fcfb635696e0aa0e03514",
+    "before_bytes": 68,
+    "after_bytes": 88,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub42Caption.btxt",
+    "before_sha256": "96a7614af222e1dc9fa347dc5c90f8189a14a68af26b677f6fc542e5772bf8bc",
+    "after_sha256": "d14e5ba7edbb7b137b892bdb6a3ad62a2c8a0878c89c057b4f58b0f242cf39a8",
+    "before_bytes": 76,
+    "after_bytes": 128,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub42Cutin.btxt",
+    "before_sha256": "cc19a9610793a8a24b800a7200c34a80fc51393797d5673862d1c8b1aa4beab1",
+    "after_sha256": "e059b437cfd5427489b5cb9bf5f3909a28e68b862f35f81b5c85bac9de4fc548",
+    "before_bytes": 84,
+    "after_bytes": 164,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub42Scout.btxt",
+    "before_sha256": "766fd15bec0fdb9a525307d17c6dc50f1b7aa68efeb8dd64e826324ce8d56856",
+    "after_sha256": "6a0fbf8a7e34140642c9e8bdd6dee77aed1b7009996dc742df72cdf5532e1059",
+    "before_bytes": 80,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub43Ability.btxt",
+    "before_sha256": "eb9928d5b15ff24d02840b7e746624f41b11929ca973459780227681e6c882a1",
+    "after_sha256": "21927973a3f662dc274d3b4636455bff5a9507f90cee043211be45707f1f84fe",
+    "before_bytes": 148,
+    "after_bytes": 248,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub43Caption.btxt",
+    "before_sha256": "182de01c41774bc3461ec31aff01356f6a3719b9bc026c6b763476198c386704",
+    "after_sha256": "f3961ae33d48b1c75d41cc85a4fd2d07fa6b3f99071e7e37b47222df5cd1380e",
+    "before_bytes": 64,
+    "after_bytes": 116,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub43Cutin.btxt",
+    "before_sha256": "a3c22933899d9b556d813c6c422124214bf79c3e1ae9791afa2a9f68c54219e6",
+    "after_sha256": "65bae452d759481e3f75daf525692df85673069ea1d97fee04e589ddd0eb9010",
+    "before_bytes": 104,
+    "after_bytes": 164,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub43Scout.btxt",
+    "before_sha256": "412fd025fbe19f58b94f0c78544ebde721bee899fd660b65d1e3bd021b9f6bed",
+    "after_sha256": "6b457c8b455dea3a2e80297ff639ef9a21d6bfb9021cb6db5cb2b62ff7aa14c5",
+    "before_bytes": 156,
+    "after_bytes": 256,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub44Ability.btxt",
+    "before_sha256": "d07dbff1b75b5a9ff9d629d3d18d083e416133aedaa6ac1ff066332336e0ecfd",
+    "after_sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe",
+    "before_bytes": 92,
+    "after_bytes": 166,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub44Caption.btxt",
+    "before_sha256": "561cd4028518cbd9d81b8fd1d0377b71e1c4173b3229ca7ebaf73d3079578415",
+    "after_sha256": "3cd9004c637650f027a5aac09da7a5de608df5d3ee626819ae7ae41fa28acc6b",
+    "before_bytes": 64,
+    "after_bytes": 104,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub44Cutin.btxt",
+    "before_sha256": "2536896ee703328d7656d306fa410baef43647d97e12bd6b25451fd4d9431ffe",
+    "after_sha256": "915d8ebe9c68855a17efd7bb7651196475f1c362237278d6797ecb218118a4a5",
+    "before_bytes": 60,
+    "after_bytes": 80,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub44Scout.btxt",
+    "before_sha256": "8f714cc0042a135296506a33d77e0019c34cb2c5788519480c10eb7029393800",
+    "after_sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122",
+    "before_bytes": 100,
+    "after_bytes": 174,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub45Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub45Caption.btxt",
+    "before_sha256": "f4269977a6157acd140983b2f9a2479d020b118b33279542b5b4ced316531300",
+    "after_sha256": "8911dc406a31635c903ce5e58daed814bbd645cb0fc273217088d9fddebfcd0b",
+    "before_bytes": 64,
+    "after_bytes": 106,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub45Cutin.btxt",
+    "before_sha256": "d49b1bd3157b6b8b25855141d1bbd8fd61c4441c0059b942880a5a6e8ceef854",
+    "after_sha256": "53b8b9e0391678f131bd9699d1ad288cb189dbbfd41a8382a2bf1be379c2c13f",
+    "before_bytes": 60,
+    "after_bytes": 88,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub45Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub46Ability.btxt",
+    "before_sha256": "be01f435b2efbbb1aa8430b6e1b72523eea831516147d4ee237a86677a28160d",
+    "after_sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad",
+    "before_bytes": 112,
+    "after_bytes": 206,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub46Caption.btxt",
+    "before_sha256": "2e6decba66916b673b8251edb080c6efd9dbbfafc2f23ae2c13a6d577104fa7c",
+    "after_sha256": "fc70b06812731320af7fe4d503e43654dfe0a1e786392f330dab9e86378605e1",
+    "before_bytes": 64,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub46Cutin.btxt",
+    "before_sha256": "e4473e497d558e86ec72277769790a4e673f4233f20e0a24024e120db5e7e840",
+    "after_sha256": "e028bc22c98205105ff64415c0506684f84139e4c58947fc604b81a0b9102907",
+    "before_bytes": 84,
+    "after_bytes": 162,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub46Scout.btxt",
+    "before_sha256": "46e707cd6342823ec427445165c4af00e8c96b5e9ca25bed1d4be5a0d0987fd7",
+    "after_sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11",
+    "before_bytes": 124,
+    "after_bytes": 218,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub47Ability.btxt",
+    "before_sha256": "0af85346b3fbdeab6a24e6b73ab639d2fb93762a1dde00daeebfab0f5f1b3980",
+    "after_sha256": "44e90b553f8b1aa63cb4082272608842a828abac4d196b3f7b786941f711ec3f",
+    "before_bytes": 156,
+    "after_bytes": 288,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub47Caption.btxt",
+    "before_sha256": "fd1611e3960458f79aa34958b2c8537b9bfe56038e85bec5b17a89be3e1727f0",
+    "after_sha256": "7d872383082f9d0694f8d96ad8c82e184d4daf1d384e12038c2d1093843bcf66",
+    "before_bytes": 60,
+    "after_bytes": 96,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub47Cutin.btxt",
+    "before_sha256": "8bd3f103442f4e9a20470b6c6ba344c70e01552ba3c9c3e65824ced498a31d50",
+    "after_sha256": "4a137307e7d5a6b96c22ca0197f058e2eca49c14f62914f43a52891dbcb6838d",
+    "before_bytes": 76,
+    "after_bytes": 144,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub47Scout.btxt",
+    "before_sha256": "57fc9591b85fab77d9baa5d51ecaf59f61b8af1f0d4af586fc422e8b2580d27b",
+    "after_sha256": "36e938fe19898cb479466f21b52d51d7de54c04fedcae848238faae1a69ebee7",
+    "before_bytes": 164,
+    "after_bytes": 296,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub48Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub48Caption.btxt",
+    "before_sha256": "f7718490fe060fc929a98e5c6067baa378ef6e85f4c1d0c3bc68afffc4809adb",
+    "after_sha256": "be81196acdc285e7a2a14abda9af16221384f1ecff82550e2be83968c3fd6917",
+    "before_bytes": 84,
+    "after_bytes": 124,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub48Cutin.btxt",
+    "before_sha256": "6bc8a89a4503b5042421a319be7f111b13032f00f6a68a55c137e7ac72c06d61",
+    "after_sha256": "7e6eae8f68f292c666394f05cdae5bc773ba2e33c67b930bb9c2d858f25148ec",
+    "before_bytes": 76,
+    "after_bytes": 150,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub48Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub49Ability.btxt",
+    "before_sha256": "d07dbff1b75b5a9ff9d629d3d18d083e416133aedaa6ac1ff066332336e0ecfd",
+    "after_sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe",
+    "before_bytes": 92,
+    "after_bytes": 166,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub49Caption.btxt",
+    "before_sha256": "88b70239e21a3e5a993311cc4e22f3b2a7663abe98d6cc75119b75cd5e6ad2de",
+    "after_sha256": "81009ec0d607b196c088622c3bb10db2cc5fae79b313605fda86aa7592a921b3",
+    "before_bytes": 72,
+    "after_bytes": 110,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub49Cutin.btxt",
+    "before_sha256": "3604a6fb2164d24d322680d974c6599e0f294e619c8c7852f873a8c1e1aa4211",
+    "after_sha256": "1623ee5f8cc36016b10fe16acdd27b7b9c22bf93f80db91b81cac5c95be083bb",
+    "before_bytes": 60,
+    "after_bytes": 92,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub49Scout.btxt",
+    "before_sha256": "8f714cc0042a135296506a33d77e0019c34cb2c5788519480c10eb7029393800",
+    "after_sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122",
+    "before_bytes": 100,
+    "after_bytes": 174,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub50Ability.btxt",
+    "before_sha256": "d07dbff1b75b5a9ff9d629d3d18d083e416133aedaa6ac1ff066332336e0ecfd",
+    "after_sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe",
+    "before_bytes": 92,
+    "after_bytes": 166,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub50Caption.btxt",
+    "before_sha256": "1dbd0cb3d9bad65b028577f63cd589e30c97ee262dbbb8060839c21e4f79ffe1",
+    "after_sha256": "74db455bb85d2faab22efbb242f95705db187608cb6e3ce3f50ef14e20378b47",
+    "before_bytes": 80,
+    "after_bytes": 118,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub50Cutin.btxt",
+    "before_sha256": "b15c6583988b6d6a160c1dfeb912f7e526134cd8cb94de82b2840e961d2c6a30",
+    "after_sha256": "4d7cd6e7db0bfd52e726c87466b1c35274e408902dcdec2699396548b7831765",
+    "before_bytes": 92,
+    "after_bytes": 144,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub50Scout.btxt",
+    "before_sha256": "8f714cc0042a135296506a33d77e0019c34cb2c5788519480c10eb7029393800",
+    "after_sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122",
+    "before_bytes": 100,
+    "after_bytes": 174,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub51Ability.btxt",
+    "before_sha256": "9d78ab58c9000e518a9f8496eb10b2cd3ae48dce7f03ce39bf5138e10f2489fb",
+    "after_sha256": "369a35eaef96966ee905ea4055052b2c23bc4cfe9f69976d8569d29e487c347c",
+    "before_bytes": 156,
+    "after_bytes": 294,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub51Caption.btxt",
+    "before_sha256": "96373a84e2a786fc905f542d27a9d17eaa57ab50176d535b291deb87240e64b9",
+    "after_sha256": "5ec91912cbbdc74e3fc1b81eb6b2f6beac4b385a11bf17e0bd5f83cfde7649b4",
+    "before_bytes": 72,
+    "after_bytes": 108,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub51Cutin.btxt",
+    "before_sha256": "f3e18784609fad8248f0fec96256039c1221f1eb3e0d2bd8b4025bfdcab2cd7e",
+    "after_sha256": "30099662a3f46a9ca28e155755924dd78ec6539a79ef2dc957b160b5d4812ae2",
+    "before_bytes": 112,
+    "after_bytes": 212,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub51Scout.btxt",
+    "before_sha256": "cff691c20eb7a974aed83b986aa2684eced7b735cd6faa81b814915ca2a2ff7a",
+    "after_sha256": "20692dc5a95fb8d2735b22fa11a65db019fd211639fe4ed7daffaa602079b1b9",
+    "before_bytes": 164,
+    "after_bytes": 302,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub52Ability.btxt",
+    "before_sha256": "d07dbff1b75b5a9ff9d629d3d18d083e416133aedaa6ac1ff066332336e0ecfd",
+    "after_sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe",
+    "before_bytes": 92,
+    "after_bytes": 166,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub52Caption.btxt",
+    "before_sha256": "72f9fc52dad03429d8695edd64ef72c936bd55c9c5508ea5e8ce128465c0240d",
+    "after_sha256": "0edff1a349adb565025a7659827bd25d8f9405e81b2524114c5cf59da31ccf52",
+    "before_bytes": 76,
+    "after_bytes": 122,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub52Cutin.btxt",
+    "before_sha256": "d65b66d975cdd473bb41e4a9651e8a29a6d97be77b387d2efb766db0c2d7422f",
+    "after_sha256": "713264510f56970285c91320c59cf8507ff731f7c842f0343d2087c8c626f88e",
+    "before_bytes": 68,
+    "after_bytes": 126,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub52Scout.btxt",
+    "before_sha256": "8f714cc0042a135296506a33d77e0019c34cb2c5788519480c10eb7029393800",
+    "after_sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122",
+    "before_bytes": 100,
+    "after_bytes": 174,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub53Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub53Caption.btxt",
+    "before_sha256": "e1e15f4cb6bc93f2ba55bd329bc57f905634a199ae3b49074f596d6b42e1d4d4",
+    "after_sha256": "793e423b2d07064f48a4ec86192a4ea6f81c9ef3d2f88efe34c32952fd3bbabf",
+    "before_bytes": 68,
+    "after_bytes": 116,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub53Cutin.btxt",
+    "before_sha256": "e2ef35ac964e2e1050621bae96123c1e95f2ea0ac3892845e4e96382990dd912",
+    "after_sha256": "be66f87280c852d1703b9aa040f7aafc087f4003bcee2a39477fe8a2a311cff3",
+    "before_bytes": 52,
+    "after_bytes": 64,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub53Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub54Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub54Caption.btxt",
+    "before_sha256": "d3bed01f464c8c842b9608d5b628920436e8cb34d8b6249d431d35d226757073",
+    "after_sha256": "15ebd33fa721f967d247920da430205f0143e98e48ae6c9f03899e464c2f07ff",
+    "before_bytes": 104,
+    "after_bytes": 184,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub54Cutin.btxt",
+    "before_sha256": "b8da2ce38a68db7d5cccd976be5976d4fb2e1d098801246fdfeab483f8ce4206",
+    "after_sha256": "d43ee2df05ecf1c47340ced386180990b0da3ddeef7a7633353f991242290f2a",
+    "before_bytes": 72,
+    "after_bytes": 132,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub54Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub55Ability.btxt",
+    "before_sha256": "95909744976a09f991b5b8243759f6df6a33225ae57b981c111bcf11899b7eb4",
+    "after_sha256": "a4de49b63a2f6f3c0928053e80285bf882287e82bfb42e40a978cb7504d3ebad",
+    "before_bytes": 64,
+    "after_bytes": 102,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub55Caption.btxt",
+    "before_sha256": "28c09842e49d4dba0f410011d0a9393d032433d836fae7a70d3c25c89725e6d4",
+    "after_sha256": "9ed1962f95b9d1c2dc9846a60226301009412d117d900d5447b971d7fa79b7d6",
+    "before_bytes": 84,
+    "after_bytes": 148,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub55Cutin.btxt",
+    "before_sha256": "c44726aa161f03cd4e074d99dcf270371bb26fc8dc5183e8036d87c05f2e21ca",
+    "after_sha256": "64f288ef338b30cb93040f52bacfe961480ff12eb6d1d3d4b26c9c21eb624891",
+    "before_bytes": 100,
+    "after_bytes": 176,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub55Scout.btxt",
+    "before_sha256": "d3e8e6c8dcd0b41dffcb2b2d2f7d0a5c7a27271a33601cf0b9868e318e64023d",
+    "after_sha256": "9b18fe8fb2a4f1db3cce088393289417817bfe7d607d044069b3e8fbcbd19d35",
+    "before_bytes": 76,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub56Ability.btxt",
+    "before_sha256": "51092bfbecc5a5a99921d03ddc0ab2d7a35152d69e4cf337d970eee9eac967c1",
+    "after_sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d",
+    "before_bytes": 88,
+    "after_bytes": 164,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub56Caption.btxt",
+    "before_sha256": "927d2e6367998541bc1a15c82ba9054c7db9f4784f566406914a960e522e11af",
+    "after_sha256": "bd5a0714d236de3f02227b5395ac8f71f178d963bfab0bfcc37f2a67f27504b9",
+    "before_bytes": 92,
+    "after_bytes": 160,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub56Cutin.btxt",
+    "before_sha256": "98b7b34ed8136a7d2bde131d8a79befa44e0f91582cd29191d984cb4a47f0d93",
+    "after_sha256": "f26071b12580279abef5dd0ad9a094bc86bd78ed24fa8724c87a72346b162c78",
+    "before_bytes": 60,
+    "after_bytes": 86,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub56Scout.btxt",
+    "before_sha256": "743272745b34537774b6fef6c3a99124d3a8f8fed414d996f708c0265fcd57d0",
+    "after_sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955",
+    "before_bytes": 100,
+    "after_bytes": 176,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub57Ability.btxt",
+    "before_sha256": "d07dbff1b75b5a9ff9d629d3d18d083e416133aedaa6ac1ff066332336e0ecfd",
+    "after_sha256": "b3c759f4bc37e8184cd0960bd19151908b56bc5036e6d6e63673f2964a9fd5fe",
+    "before_bytes": 92,
+    "after_bytes": 166,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub57Caption.btxt",
+    "before_sha256": "07d4642b7376fd8b056a2992630fb4dae0d3de4c4b939873ff60d3ee3dd76ee6",
+    "after_sha256": "6bffb3dda4b2b71f1e16c2b31aba6616934fe201b88dc44253fad76ef916d9c6",
+    "before_bytes": 88,
+    "after_bytes": 158,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub57Cutin.btxt",
+    "before_sha256": "326934227cd08d98d3b14bdb019d2c37e75ab7d4bd228ee30657f0610ac7e79b",
+    "after_sha256": "684510b9ca6770dff775d0d27b213b375c27610f9e18fa543c9ffe28980aaf3e",
+    "before_bytes": 76,
+    "after_bytes": 152,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub57Scout.btxt",
+    "before_sha256": "8f714cc0042a135296506a33d77e0019c34cb2c5788519480c10eb7029393800",
+    "after_sha256": "2e2e007fc517a2c3e8611694d3c7a318479c844cbb742d1c3389884f3dad3122",
+    "before_bytes": 100,
+    "after_bytes": 174,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub58Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub58Caption.btxt",
+    "before_sha256": "7d3d4cfc532f8209039ffaf9396653ac07f80e5fcce1283b82f7f11298ee6c5b",
+    "after_sha256": "aa360b665eda89b57dacb371ce8b675511f8db1ff73bc106f9a452d35193338f",
+    "before_bytes": 76,
+    "after_bytes": 138,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub58Cutin.btxt",
+    "before_sha256": "da32397da58a7de1c4935eb10322405ddeed9d832794b62d8a47f215a35b6a82",
+    "after_sha256": "ed7374dde318ab6bcfb0b1c3048cf42698d7afcdc56ab2aa231ebdb7dc924b59",
+    "before_bytes": 80,
+    "after_bytes": 136,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub58Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub59Ability.btxt",
+    "before_sha256": "be01f435b2efbbb1aa8430b6e1b72523eea831516147d4ee237a86677a28160d",
+    "after_sha256": "a8f24f2116bb64164bc5cdaf6eb82a1d345cdd7d94697999cb27f03eec3e63ad",
+    "before_bytes": 112,
+    "after_bytes": 206,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub59Caption.btxt",
+    "before_sha256": "65f874a54f486e58266204cd5a1f80d2d855cb625400ec74dc62b613d8b72443",
+    "after_sha256": "3430506db0b44e5a04ef79ce44d16b99d90d3305f11831b9c99d6c167c75f843",
+    "before_bytes": 84,
+    "after_bytes": 146,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub59Cutin.btxt",
+    "before_sha256": "d1a94f80990ce20908d61300acc2ab4ee065e87267163b31e5a69dd2bfc1ab55",
+    "after_sha256": "e859e672fe5ef8d7db3e31b26a824770f6e9c78de150962c386fb91e0133e111",
+    "before_bytes": 88,
+    "after_bytes": 160,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub59Scout.btxt",
+    "before_sha256": "46e707cd6342823ec427445165c4af00e8c96b5e9ca25bed1d4be5a0d0987fd7",
+    "after_sha256": "c61851c1611924897aabfa6ff79d445d5faff5f377b557886a2f3d7ff7abcc11",
+    "before_bytes": 124,
+    "after_bytes": 218,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub60Ability.btxt",
+    "before_sha256": "6d659f41478860de424d74169fe3475c6ece600356c5c17cce56f8f56d2d29ca",
+    "after_sha256": "19fa00023b514e737816b9d2b4f461af42f9fda4453c3f458122d40da8c7f317",
+    "before_bytes": 148,
+    "after_bytes": 240,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub60Caption.btxt",
+    "before_sha256": "afe7b94b9ae575343750633b82a4bbab90ed0f3df83659241a86726648cf3b56",
+    "after_sha256": "1b59c0f9b45677e1e0cd1ef0b11b3aa92d8188631c37e938f8e96f823475eb4b",
+    "before_bytes": 80,
+    "after_bytes": 146,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub60Cutin.btxt",
+    "before_sha256": "7d4dcbe708a7677d8e14b73f9f7d89b3e58982968765dfdf6b3e8287131fff5e",
+    "after_sha256": "7fec234f7501e722294822c9c3d31c0a273b0ffeb46a54e41375986f2db8eed4",
+    "before_bytes": 80,
+    "after_bytes": 134,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub60Scout.btxt",
+    "before_sha256": "be1c0402040630ccb8ccc7285c6a05cc742176877b00a9bf0b9c9ddd5794837b",
+    "after_sha256": "ff0842745d5ad53509d63b040de457dac45760641fbe3815166eb3db4e527528",
+    "before_bytes": 156,
+    "after_bytes": 248,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub61Ability.btxt",
+    "before_sha256": "eb9928d5b15ff24d02840b7e746624f41b11929ca973459780227681e6c882a1",
+    "after_sha256": "21927973a3f662dc274d3b4636455bff5a9507f90cee043211be45707f1f84fe",
+    "before_bytes": 148,
+    "after_bytes": 248,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub61Caption.btxt",
+    "before_sha256": "c910c0b953ee93b7d0346d9157e00157dff75cc573cd9e4eb03ce68696331b1c",
+    "after_sha256": "4b08b37107966d6dd61da865c8dd60d755776afd9b0ef7ae428336a6dddeecc3",
+    "before_bytes": 80,
+    "after_bytes": 146,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub61Cutin.btxt",
+    "before_sha256": "17caae3f92310ead87784075c8ef5b717a3d97c24a2f102bdd46250c2ced876b",
+    "after_sha256": "e5ebad0231c1026891d1a536fa63d647359d4f0be1dabe76a3ccf5453555ab84",
+    "before_bytes": 112,
+    "after_bytes": 180,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub61Scout.btxt",
+    "before_sha256": "412fd025fbe19f58b94f0c78544ebde721bee899fd660b65d1e3bd021b9f6bed",
+    "after_sha256": "6b457c8b455dea3a2e80297ff639ef9a21d6bfb9021cb6db5cb2b62ff7aa14c5",
+    "before_bytes": 156,
+    "after_bytes": 256,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub62Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub62Caption.btxt",
+    "before_sha256": "723aeef2ccd4ce809aaf38e5c8e18331434a8c258a82a19f22a05a9e2b1a0009",
+    "after_sha256": "c283cba15e6ca12d4319aaa47e2e47489e28a47d0b9a2746172c17ead1157f33",
+    "before_bytes": 68,
+    "after_bytes": 126,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub62Cutin.btxt",
+    "before_sha256": "b5d1e87962b22a8c2a8240b4384044b78b85eedbdfba8bbf4e823ae75cf69208",
+    "after_sha256": "0ae550e1acb8da29071e7ebf61a2b69f2ecf895fe100aa25ffa9ecafadbcd008",
+    "before_bytes": 100,
+    "after_bytes": 172,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub62Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub63Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub63Caption.btxt",
+    "before_sha256": "8764c2dcdad0045e17d291106bd2d592c58e9a7429076f1bf40b4ed88503257a",
+    "after_sha256": "3c73b5b78c21c94def1fd5f406053ca0b9e58f12dedcc54f34f76786dc0aa47b",
+    "before_bytes": 64,
+    "after_bytes": 114,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub63Cutin.btxt",
+    "before_sha256": "ade02d1b593f09d50b0582fc34738884951c957629d2ba47118b9ee2db2d66ed",
+    "after_sha256": "e2675689359dd04cf036f48b6e57b7c55dce3933aeee91ebae65a42cb55fa2d9",
+    "before_bytes": 60,
+    "after_bytes": 94,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub63Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub64Ability.btxt",
+    "before_sha256": "51092bfbecc5a5a99921d03ddc0ab2d7a35152d69e4cf337d970eee9eac967c1",
+    "after_sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d",
+    "before_bytes": 88,
+    "after_bytes": 164,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub64Caption.btxt",
+    "before_sha256": "42e638884a5fecc6a0822ee1eafeac04d041d30da3e2f53b13f5534f9834d744",
+    "after_sha256": "2ac4b6ff2902a2e4589bce69ee164a8a7e8ce17049f6840c179be9b8f23afd4b",
+    "before_bytes": 72,
+    "after_bytes": 122,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub64Cutin.btxt",
+    "before_sha256": "59915234cf15a61eca18ca01ecf5b772d2a22088363861dd3c1b41bc55771a17",
+    "after_sha256": "33fba80f93361ba91a0236c42b2796f83cdb1c1e85b1781434cd498c9f6e79b8",
+    "before_bytes": 72,
+    "after_bytes": 108,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub64Scout.btxt",
+    "before_sha256": "743272745b34537774b6fef6c3a99124d3a8f8fed414d996f708c0265fcd57d0",
+    "after_sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955",
+    "before_bytes": 100,
+    "after_bytes": 176,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub65Ability.btxt",
+    "before_sha256": "9c60e234e60d017b68591e02364159c67352b05c67fa5daef754be21073b85fc",
+    "after_sha256": "20cd1d0a805ffb5fbdcc2c92e44539b8c57d81fc76a467624a07528cf5f77f31",
+    "before_bytes": 68,
+    "after_bytes": 88,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub65Caption.btxt",
+    "before_sha256": "eea7737e950d8c7ab18a5389d2fad89978b42319d2a1032a3a087903d7bdc2dd",
+    "after_sha256": "4a73c9701aff2ebfedd4908b6e0122957add72706f6b40dff3505093c7d72a45",
+    "before_bytes": 64,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub65Cutin.btxt",
+    "before_sha256": "f36423a11f1fd416c171bf96cf07da03b148675cefb13aa055fcb081b407af7c",
+    "after_sha256": "24d2e4de6aee5fd42028be5367d6147598eab70c81287c3a204cf566a090e898",
+    "before_bytes": 92,
+    "after_bytes": 174,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub65Scout.btxt",
+    "before_sha256": "dbe6ed8518c67a245b280339a50ac2672863daf975b751c00a1d2e84b4cfe326",
+    "after_sha256": "14a92668cfb72da4a074a5128084670e535a83b06bc716ed4c6381e44c6ff948",
+    "before_bytes": 80,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub66Ability.btxt",
+    "before_sha256": "9dba81eeedab3d523c6cd328e2e62ffc1b53f5ff5baad17d64257bb4de5b22fd",
+    "after_sha256": "f2c413480f2b6d04832c286ee46354f755bd8edd6da8000cfc06bff6929dd64c",
+    "before_bytes": 68,
+    "after_bytes": 100,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub66Caption.btxt",
+    "before_sha256": "cb5d345f023b0bfe08ab466246dd1237c513890b0cbd35d394fcb24d3c8d3d6c",
+    "after_sha256": "21a4bc3a87d042fd4812446f827ad79823db5ca14aff63f5353c16c9edd854d0",
+    "before_bytes": 80,
+    "after_bytes": 138,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub66Cutin.btxt",
+    "before_sha256": "3154d27afb428953b2666d13e2b9d57c93dbcf1c697c40da8efbdd4ba5064d74",
+    "after_sha256": "96d6a2501c7862b96067299196468724d1851c22f35e788b2123dc163354b4b8",
+    "before_bytes": 100,
+    "after_bytes": 174,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub66Scout.btxt",
+    "before_sha256": "b2dd7c020fa641d4d7191a9243bf4223cdf472a28682a72268ac7140dfb5fed2",
+    "after_sha256": "a7d0b5895daadacaa7903c5820b49c4d7c2283c3d5dbb6247bf480019d37e149",
+    "before_bytes": 80,
+    "after_bytes": 112,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub67Ability.btxt",
+    "before_sha256": "51092bfbecc5a5a99921d03ddc0ab2d7a35152d69e4cf337d970eee9eac967c1",
+    "after_sha256": "5e27a4af6502d2b0bb987f28c72935a4028dde8d767633f2e98c447a86ca657d",
+    "before_bytes": 88,
+    "after_bytes": 164,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub67Caption.btxt",
+    "before_sha256": "9fd872cb128cd7153c7846fe2a07d584a88b5ceb31f131680abd445107f57a7f",
+    "after_sha256": "2679f6209e556df1c240e8b7b746d0f9a615aaf3c0b1b82f4087e7418557702b",
+    "before_bytes": 80,
+    "after_bytes": 138,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub67Cutin.btxt",
+    "before_sha256": "bbfe577c564d2ebeab0a73d55a88dd94ba9e0b62f91c0756084a4fca6313a7e8",
+    "after_sha256": "9b63ff553fbe525e150fa531d51d68f0c6b4ffd2b26e3c7bc0d8f0933220df30",
+    "before_bytes": 84,
+    "after_bytes": 144,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubChara/Sub67Scout.btxt",
+    "before_sha256": "743272745b34537774b6fef6c3a99124d3a8f8fed414d996f708c0265fcd57d0",
+    "after_sha256": "b59e8847965890dc9e782e732a60462bec9f4ed80ab5af30ee5a0c14c4475955",
+    "before_bytes": 100,
+    "after_bytes": 176,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubCharaCtrl/SubCharaCopyCtrl.btxt",
+    "before_sha256": "3031021416ba1daedb75d96b3e09ab239fb631731971098392901e9193e15185",
+    "after_sha256": "e2efa6d20701066e8ba5b64ab3da6b181682b44413aac6922142c4d14c9892a4",
+    "before_bytes": 92,
+    "after_bytes": 154,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubCharaCtrl/SubCharaDownCtrl.btxt",
+    "before_sha256": "d8ab6c7d49ff363551741d6531c9fccb663af5b2893dff8f0168dd8110a15882",
+    "after_sha256": "b9b6adf0fb84ea75e722d7b7eebc27dbb739ce4b857e423f19bf26ab227d070f",
+    "before_bytes": 108,
+    "after_bytes": 182,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubCharaCtrl/SubCharaDumpCtrl.btxt",
+    "before_sha256": "c43b87537586640036996b08e55643ce573acc1e47f8f7464d29a6aac5c18404",
+    "after_sha256": "a2e7da37b81242d7f382b88f77d835ce7e8bbdfc1e6d0a3d8abcc69e5bf1ae4c",
+    "before_bytes": 108,
+    "after_bytes": 180,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubCharaCtrl/SubCharaSelectCtrl.btxt",
+    "before_sha256": "38cf70a0135cbf95a715b7deb81dce127e6c5f28e169c641a9700591af18f6c0",
+    "after_sha256": "665d67c23e93b8a838390604b8b240548ab2cc417521be0d40d7be0775731d59",
+    "before_bytes": 108,
+    "after_bytes": 180,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubCharaCtrl/SubCharaSnatchCtrl.btxt",
+    "before_sha256": "ee3154961e3ea87d21a1c1622b54b9bf28ba0243cfaf5187cf40dfa67b8fdce0",
+    "after_sha256": "47783380a76294a0b5b4ef0ed18fe3bd1f51b60fbf4d138df2b04c0446502795",
+    "before_bytes": 108,
+    "after_bytes": 176,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubCharaCtrl/SubCharaStatusCtrl.btxt",
+    "before_sha256": "97c9c2e82d0ab5bdf01331ad154c95ca507122c5adce4d3b0fde62208be86722",
+    "after_sha256": "31876041712430c904f4fc6722ed22a821589863feb72f6ef28c33682d951907",
+    "before_bytes": 56,
+    "after_bytes": 84,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/BoardGame/SubCharaName.btxt",
+    "before_sha256": "55d5dbb7d9c8e651e796300277f196ccd3bf2c3f045f2b569611827f70276f09",
+    "after_sha256": "2341e868445cc8d87ab7afd33d8301252ee798c5ba38ed38648f0bc643caac4a",
+    "before_bytes": 3060,
+    "after_bytes": 4074,
+    "translated": 67
+  },
+  {
+    "file": "/data/Text/CollectionText.btxt",
+    "before_sha256": "9aa03f445b575e9fc7e26657ec0525826706be21dcb3377530e3214b5df93d82",
+    "after_sha256": "27208cb6ebd2cd6e904b12b4e745bc7e06dcf2196ae43543afcf15103ccfc14a",
+    "before_bytes": 61388,
+    "after_bytes": 112958,
+    "translated": 421
+  },
+  {
+    "file": "/data/Text/CommonText.btxt",
+    "before_sha256": "58e99e9c3ee02820a084d8d00a2b85c5dd8f10a24224ee559fbdd5484f2703bf",
+    "after_sha256": "8f3e174b143d1c6c63fd93b1fcacff08f7ad4dc18b42f7d2117d74994f41f475",
+    "before_bytes": 292,
+    "after_bytes": 392,
+    "translated": 6
+  },
+  {
+    "file": "/data/Text/CommuText.btxt",
+    "before_sha256": "df975456e18d5dcc27fe9932fca02900e1a5754a06ceb481a1897685212eb66b",
+    "after_sha256": "8940b1b5ede67d6c9e1fd26b17c8071f4cb1798b23d4ee9209f3027b677ab765",
+    "before_bytes": 344,
+    "after_bytes": 558,
+    "translated": 4
+  },
+  {
+    "file": "/data/Text/FinalResultText.btxt",
+    "before_sha256": "5e204745ea88c04840a4b5b728bac05263496f09009dae3d1a9bc54643b564d1",
+    "after_sha256": "013a4155e4f761151ef23284b3d941418641e96c01529a6f2e2bbead4bfe9f3e",
+    "before_bytes": 1704,
+    "after_bytes": 2754,
+    "translated": 19
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx01.btxt",
+    "before_sha256": "afa7edeffc570e0b754c457fb5124532f0314dfb1f3c38a770de285a06482328",
+    "after_sha256": "0e83bdffcedfcfd2d17b06a9224a0f28770f04719858ceebefe48654a22a7c37",
+    "before_bytes": 848,
+    "after_bytes": 1564,
+    "translated": 6
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx02.btxt",
+    "before_sha256": "c1baf6edd1615cf769bf2fe55da5fdf208f1cee071a796abe1634e68064224f3",
+    "after_sha256": "965fef55bb6ab7b4aed5b210197bdec5b5b28b613c5f703c4d35d9b6fd0c42eb",
+    "before_bytes": 824,
+    "after_bytes": 1402,
+    "translated": 7
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx03.btxt",
+    "before_sha256": "5462b2fb06b5bc6e9714e5af18b6f5da4953119f0ab63c20e690c237ff46633c",
+    "after_sha256": "6e390426f5c67051c1dc885cb2e12c0aa746c92e741824286b1ee1dda57e061a",
+    "before_bytes": 692,
+    "after_bytes": 1276,
+    "translated": 5
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx04.btxt",
+    "before_sha256": "7a11cb65bf1a18b4a8ddf3ae71206d1c297c35cd130dbd702fa7b0e158899651",
+    "after_sha256": "42e8632b344c2ca5bf491a421944eda8dc2fc861503077df744365c2e068202d",
+    "before_bytes": 452,
+    "after_bytes": 892,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx05.btxt",
+    "before_sha256": "80c720a29dcb8c619e5f7b30ae799e02feeb6793568967a63dd0e437ed679185",
+    "after_sha256": "bca97d15e98f94ba08603f71db4b822a12d1905af2141e8b5e7fffc5be8d15c7",
+    "before_bytes": 856,
+    "after_bytes": 1522,
+    "translated": 5
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx06.btxt",
+    "before_sha256": "f7f733d8c2499df8260a74f93522a02a404c28d52b316aa6e79e82fa3ea6573c",
+    "after_sha256": "4d87523e6f6c44f34b87a03476706f2ae890e8e15608132161e12552e2e0f368",
+    "before_bytes": 288,
+    "after_bytes": 520,
+    "translated": 4
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx07.btxt",
+    "before_sha256": "54366f88977d789dd133c47774e2a4677bf449cee731557e0b6c64ca9d64cf50",
+    "after_sha256": "3a7bdcfa65199e2167a0aa31f15b83f3a782f29541d4541dba1641a8deda18ff",
+    "before_bytes": 584,
+    "after_bytes": 1070,
+    "translated": 4
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx09.btxt",
+    "before_sha256": "9ea4ab96a7f3608162a87367a5dcb88270f16b46e3b92f9b7e7068f64e23287e",
+    "after_sha256": "439cdd420a23fad631ecffb7c9cabf7b4ecf73e8fc53d3853e7d062ddb2d389d",
+    "before_bytes": 492,
+    "after_bytes": 894,
+    "translated": 4
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx10.btxt",
+    "before_sha256": "709f30384438d94c8f3c936760281426da16df9905e746b4def0ce6e192f99db",
+    "after_sha256": "d6e33f6d563157befeff8e16fe5c46b87fa62b77c59140192d356912320517b2",
+    "before_bytes": 372,
+    "after_bytes": 678,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx11.btxt",
+    "before_sha256": "a8fce9cacb7623fab3a91b429793e4105a651aa9b7c0488300aad17936321a52",
+    "after_sha256": "d884c33f54404032c143cb1e71c0af1c36733a860fc2cd4bea3d4bd5d81677c5",
+    "before_bytes": 404,
+    "after_bytes": 714,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx12.btxt",
+    "before_sha256": "c58abdfe5893bd60cb314b0996acf02ac6c39c11ae88d8396bd1fd301ff17d9d",
+    "after_sha256": "fc00550c01ca521762b8e26d9af77eb7b74b22e92bff0dbbb20c63b02fe268d7",
+    "before_bytes": 588,
+    "after_bytes": 1008,
+    "translated": 5
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx13.btxt",
+    "before_sha256": "e0cf91e8946d80f88e6a28c5a5115aa3424cb30382d55c67e402746d9b02d51c",
+    "after_sha256": "8de97c13d3432f999a093f8c665aa1ae52abe1b29ce3a863989a3c487e4376b0",
+    "before_bytes": 448,
+    "after_bytes": 814,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx14.btxt",
+    "before_sha256": "163a6c84fa61b4d93929d3cc6f9fc070c4f170ae77ae9f4c8b406de86e1c2c0e",
+    "after_sha256": "6987bc287c6ea17a82e692456bb29e7262002968806cf61b58ea365d34b6dc29",
+    "before_bytes": 728,
+    "after_bytes": 1278,
+    "translated": 5
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx15.btxt",
+    "before_sha256": "2dbbb7a29675c6a39e16dd1724ceb181ddf35e9670bdd68fbfb14b8ffb6cde0d",
+    "after_sha256": "b24b7805bd4dc7524579868777387f1f73e25896a3f35754b0b19593780d0592",
+    "before_bytes": 376,
+    "after_bytes": 704,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx17.btxt",
+    "before_sha256": "80885f8a41cda8d2a8da4742203131ff5cc891c3f2f14026d71d875fe9a80738",
+    "after_sha256": "d3c09d95cd010a75b52f7fdd2357d565a0d447ac9e8ae83b1a52a3cace264ce4",
+    "before_bytes": 564,
+    "after_bytes": 1052,
+    "translated": 4
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx19.btxt",
+    "before_sha256": "2f165bc3cf65df4f09bbda45d144b5af3756537faf3a7fbaf658fac2095bc9c6",
+    "after_sha256": "782916335bb0874fb54116ac124fa7d48aef9347019618d0ce8a0b0182a4a773",
+    "before_bytes": 596,
+    "after_bytes": 1178,
+    "translated": 5
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx20.btxt",
+    "before_sha256": "59eddb8bcaf58f5b7e57ff5a6da5540fc1144553433123a704fced5b878bc9ec",
+    "after_sha256": "297d91207420bb8af23e8a8db6eb331b75438e3e4e0bfed7b68a72d97be23b70",
+    "before_bytes": 580,
+    "after_bytes": 1078,
+    "translated": 5
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx21.btxt",
+    "before_sha256": "9ad3ef5d8b4604ac858435f7ec6af7a461242c546bd1703b05e8abcf817cbfc7",
+    "after_sha256": "96462611592780f5cdf147caaf38af550158ab41fa5b94512484bfdf6ffb34de",
+    "before_bytes": 1004,
+    "after_bytes": 1880,
+    "translated": 7
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MGEx22.btxt",
+    "before_sha256": "682eeccc673c5405c6a839aca8488f5d557f66249551ff46cd31514fa6732f26",
+    "after_sha256": "504a8c9f3fdb5908b49880b2f0a397ec784aeb08d450e35802e9166c25b26cfc",
+    "before_bytes": 1060,
+    "after_bytes": 2086,
+    "translated": 6
+  },
+  {
+    "file": "/data/Text/MiniGameExplain/MiniGameExplain.btxt",
+    "before_sha256": "89d19e1ff85a27f9ccecdd125035d03f093febd50edee67e9001f503f2d33fc2",
+    "after_sha256": "44af2f04cb12a641ac302a47534b3f1ead40f7d92b5da4ae077029d5ff0878ab",
+    "before_bytes": 104,
+    "after_bytes": 158,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/MinigameName.btxt",
+    "before_sha256": "e49178c57ab52a59a554cca820dc11f2dc79c07de2e5f3d936adb72c2c1bea85",
+    "after_sha256": "cb1ec897a83113ed6f906bccc0264bd669f7159a994560256ea64785ed678ec9",
+    "before_bytes": 2024,
+    "after_bytes": 3400,
+    "translated": 25
+  },
+  {
+    "file": "/data/Text/ModeSelectText.btxt",
+    "before_sha256": "b319c4a6ada62ccd7371e1e63dbb0d7de93cc87751b7b3e085eb74c714b3f52b",
+    "after_sha256": "a5041f2efbfd1e4dfc6150f63ecd552b97cf891de3ff460ecad74c66c627149e",
+    "before_bytes": 368,
+    "after_bytes": 604,
+    "translated": 4
+  },
+  {
+    "file": "/data/Text/SkillSelectText.btxt",
+    "before_sha256": "f8331a74f07c42a86549e4e182128a276505a059e22e6be0448ec266e5fe0993",
+    "after_sha256": "8becc464f1abad23337dce6b914e76aa2b5a7d1c8e97dc7e2f3832da3855e576",
+    "before_bytes": 1380,
+    "after_bytes": 2222,
+    "translated": 15
+  },
+  {
+    "file": "/data/Text/StaffRoll/StaffRollText.btxt",
+    "before_sha256": "c56c3d2214287983c9064b9c3d3585486e2053ea0b0572e623933f2e20a96cef",
+    "after_sha256": "c1e1f5b224f5f3e062ecc39274edc2ff3d9c3f01b354d871dff8e91840f54988",
+    "before_bytes": 3512,
+    "after_bytes": 6928,
+    "translated": 28
+  },
+  {
+    "file": "/data/Text/System/AchievementText.btxt",
+    "before_sha256": "1fee11422681b4d7b791de4894baef0357b872ae94743f85e7e63572f4ef0112",
+    "after_sha256": "8c99bfd2851ac9d00e0cb207a88f77b3d4f5bfa6cd52eeddfcc347544c72a578",
+    "before_bytes": 1108,
+    "after_bytes": 1900,
+    "translated": 9
+  },
+  {
+    "file": "/data/Text/System/CoinText.btxt",
+    "before_sha256": "6944ad4359e4aceec11c17b38cb0ab0783fe737d75bdc6ac038c1e98acabad4c",
+    "after_sha256": "ce0e8231e2d64dc2b4fcb1e247428b4658c9a3c9806594eea2dca92dd6962875",
+    "before_bytes": 136,
+    "after_bytes": 232,
+    "translated": 1
+  },
+  {
+    "file": "/data/Text/System/DataSelectText.btxt",
+    "before_sha256": "9c18d4912090c9065e3e09ed76aaeb6e3e78a1a4cf614d0b90dd1f8b171468c0",
+    "after_sha256": "f0939464c4836fbadcf4c7b2259ad4c6cfb19cbe69828ed5950a0238f204251d",
+    "before_bytes": 232,
+    "after_bytes": 484,
+    "translated": 3
+  },
+  {
+    "file": "/data/Text/TurnSelectText.btxt",
+    "before_sha256": "337dadfbceffc253a786b7715570d2f0a8be3d90cede7a92a307f5b6c5a89390",
+    "after_sha256": "b7ab330787918bdb89b255dfd0c32889699b8156ad6aacccc92f2a7cc56ef8d6",
+    "before_bytes": 1956,
+    "after_bytes": 3354,
+    "translated": 14
+  }
+]

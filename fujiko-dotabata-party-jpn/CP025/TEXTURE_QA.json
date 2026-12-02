@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "FFF-IMG-0008",
+    "vi": "Xúc xắc",
+    "size": [
+      70,
+      20
+    ],
+    "font_pixels": 17,
+    "references": 1,
+    "source_sha256": "462e162eb5accf211d217609abef129529b77e93d22257a801e0a76f872cb16e",
+    "result_sha256": "fc08ca83a5ddd9717100794c6b415669d486e9bdeba5085a4a6ff6c8aff26f68",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0011",
+    "vi": "Vật phẩm",
+    "size": [
+      68,
+      20
+    ],
+    "font_pixels": 13,
+    "references": 1,
+    "source_sha256": "cca90c1a7cf97b705e69ae40f6608bd6d3ee8a3af8c397fe36f9b87892c73787",
+    "result_sha256": "56fe337eb383c4e6d9386f3068559a581acc4c8c1a2a5b77f19a79e0443cf9fc",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0013",
+    "vi": "Đồng đội",
+    "size": [
+      58,
+      20
+    ],
+    "font_pixels": 12,
+    "references": 1,
+    "source_sha256": "07111f2bc009c2ab49d6aa039cf751a4c5a10fb331eff505fc6a9f20637b05f2",
+    "result_sha256": "614bcadc22cdd49b5b9b5944ae071090b95db556fb38ae422687e78c5225324d",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0014",
+    "vi": "Khác",
+    "size": [
+      52,
+      20
+    ],
+    "font_pixels": 17,
+    "references": 1,
+    "source_sha256": "96f792788a404d939f7772f974bf0bb89b21f6c5c17f22af7d45f9e0a22a929d",
+    "result_sha256": "cebdd268c6bd1c71ff8a1b45233829d4c4a0e9e8f9adac64f6f77ef10626169e",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0023",
+    "vi": "Combo",
+    "size": [
+      48,
+      18
+    ],
+    "font_pixels": 12,
+    "references": 1,
+    "source_sha256": "a32765b574a083227cb977a9ed7e309e38e7efc3fbbf0b0fd6957e7f4cd00c09",
+    "result_sha256": "cdaf308a4ae610f75ff6c9e6850b5261093da3dbc2d44e8f1ee3a72c8a0de400",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0037",
+    "vi": "Đôrêmon",
+    "size": [
+      132,
+      32
+    ],
+    "font_pixels": 28,
+    "references": 1,
+    "source_sha256": "b23ea60b13aad8ec4a72401da3026f16f596a1db9ba4a2a0b57d9f5071d53762",
+    "result_sha256": "0f56450f94effff52cd6bd0a5a8db1b1031cbef8007fb80febf3432a644afe7a",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0038",
+    "vi": "Pacman",
+    "size": [
+      132,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "ef2ca0b325ccb8b51f524d3f712bcf5c4792e9588fce5a40ad1055af1b3a9df2",
+    "result_sha256": "a5c5e0e96bac2711382989328cc78672e60aafb167896778e63ff2f8e2aa1e34",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0039",
+    "vi": "Kiteretsu",
+    "size": [
+      132,
+      32
+    ],
+    "font_pixels": 28,
+    "references": 1,
+    "source_sha256": "4ae037bbf67f43f88c6b72f9d2efb62ef770799d3999804885853b6e876b0a97",
+    "result_sha256": "04b032c5d60b9f8a68bba2cf822d370aa8c9675ea095d317a54af8671fd9f304",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0040",
+    "vi": "Siêu nhân Mami",
+    "size": [
+      132,
+      32
+    ],
+    "font_pixels": 16,
+    "references": 1,
+    "source_sha256": "5c635ed4937747c68e19a12b60437ee9b0b803349fc73ae613f983f73c2a6a67",
+    "result_sha256": "a72310f6296781e19a073c7ee4678b41c15d1fe76edd8cdd286462ce8b52ea9b",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0041",
+    "vi": "Chinba",
+    "size": [
+      132,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "0187dce2d00754c95d295692bfcad9213e290f774e27ddd397e1083abc92e8a3",
+    "result_sha256": "3ca10cebb508e219d717f90b0051e341347665cf8753b6bb955b1e136d7aaffa",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0042",
+    "vi": "21Emon",
+    "size": [
+      132,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "d176a40c4cc16dff0539d55dfe5fd6f1c8b00a80823ab28d28d9eba6fb3e86e6",
+    "result_sha256": "037455b1d1b2ece8a253cf119239696ae26ff6d8229908698afe98b2fcf2d8c0",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0043",
+    "vi": "Sắp đủ!",
+    "size": [
+      92,
+      30
+    ],
+    "font_pixels": 24,
+    "references": 1,
+    "source_sha256": "7d7099d1c7bd652b0a087f78a8873a36bfdcd5a752c9a62e148519289ec0df60",
+    "result_sha256": "600e536f7a44979e8463215b689c19fa3de41f1082190df981c169adcc33e24d",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0044",
+    "vi": "Hoàn thành!",
+    "size": [
+      84,
+      42
+    ],
+    "font_pixels": 13,
+    "references": 1,
+    "source_sha256": "67f3019e64658f50c29b255f65baf8632dacccfac0539d04738d4cdc7d34abf1",
+    "result_sha256": "b6528ce5390a68981fe4c55e97ef57316d86f98ea692a70ff6de21a68d309834",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0046",
+    "vi": "Phản đòn!",
+    "size": [
+      84,
+      20
+    ],
+    "font_pixels": 16,
+    "references": 1,
+    "source_sha256": "d2358b3f9c51bee77edf950dee78ca28c3eb002f2c3934870a6b17d018d1868f",
+    "result_sha256": "01149a33316c4a97ab77efa33d55610918d281e7d4e850cdfb4856537f7b7b5c",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0052",
+    "vi": "Đồng đội lấp lánh",
+    "size": [
+      118,
+      30
+    ],
+    "font_pixels": 13,
+    "references": 1,
+    "source_sha256": "4a05b1ebaab0a68b8a659a3f0c1a8c7b01346ca698737aacf2589a4ff56e436b",
+    "result_sha256": "98c15e1e0d3791f42f873aa8368dc67dc2bb9362df796458c156c8fbf8e5fe63",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0053",
+    "vi": "Tăng sức mạnh xúc xắc!",
+    "size": [
+      240,
+      28
+    ],
+    "font_pixels": 20,
+    "references": 1,
+    "source_sha256": "90d7dc66bf19d00ccd2bca13748ae0c270f92af937ebc8af92a2bdfdedf6f10e",
+    "result_sha256": "25a7853d6efe08dd77059a14fa8d83572aec7acec8d8c612a3456cd5f6126505",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0668",
+    "vi": "Trò chơi chung kết!",
+    "size": [
+      293,
+      55
+    ],
+    "font_pixels": 30,
+    "references": 1,
+    "source_sha256": "c0e4caacf6ae51ad3a92978a9552e01cf707a919c9c9b63eeba1f113f3e18b71",
+    "result_sha256": "21f8de3dee1a77141f65aaaa348d51f01346cfedf1a6fdb35a0e95505fdac7e0",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0673",
+    "vi": "Cơn sốt vàng!!",
+    "size": [
+      128,
+      128
+    ],
+    "font_pixels": 33,
+    "references": 1,
+    "source_sha256": "075c4c4996f50d495dcba5a9e225b0a18e63079c7fa5f6b699fd4e93da4bea5b",
+    "result_sha256": "d649005f6a4607cc4491c23ec1aebce738b00709be062934e9f4248b31c732b6",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0690",
+    "vi": "Có thể xem lại bất cứ lúc nào trong Khác → Hướng dẫn.",
+    "size": [
+      288,
+      32
+    ],
+    "font_pixels": 10,
+    "references": 1,
+    "source_sha256": "43b40112fef702aeb7738fd2caade90a5a0a49afb28b51f25ee9263cf7ee20bc",
+    "result_sha256": "6588d1fe8c87d6a7473b8e2a852ff07917b9f4765b14bfb6768872f35254bdc1",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0718",
+    "vi": "Tiến lên! Thành phố Hành tinh",
+    "size": [
+      256,
+      144
+    ],
+    "font_pixels": 44,
+    "references": 1,
+    "source_sha256": "433945420ed34a80ed135f067321961983b673ea98ef5d3e54e49124340597e3",
+    "result_sha256": "0e43477dadf1e6ea47b9e182929ab40c815c2016eeb396083d258c77cba4cdf1",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0719",
+    "vi": "Bay lên! Du hành Thời gian",
+    "size": [
+      256,
+      144
+    ],
+    "font_pixels": 42,
+    "references": 1,
+    "source_sha256": "8ce74a5ab22b6f60fd9cf266d1e72c2757614d93a6d4e08a6509bc5b8c17a984",
+    "result_sha256": "22b4860eed47ff64f3c42310f42ced688e2f2052cd7f45fc1e0d5ac54c4e1810",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0720",
+    "vi": "Tìm kiếm! Phiêu lưu Rừng Xanh",
+    "size": [
+      256,
+      144
+    ],
+    "font_pixels": 41,
+    "references": 1,
+    "source_sha256": "980a08ff37c550b678183dfb1d4d57f23006b745474622c6f5fe118ad5e49a31",
+    "result_sha256": "44496c5106b45fec57377dc12d114783a6068fea2f217a97664659c24a40e0d4",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0721",
+    "vi": "Vận chuyển! Nhà máy Robot",
+    "size": [
+      256,
+      144
+    ],
+    "font_pixels": 33,
+    "references": 1,
+    "source_sha256": "25b835fa12f7ec0b9b1d2b93b992bc5745e3e3992c08cf13609bbfb8668e6adf",
+    "result_sha256": "9c3e8ad12feaecead93b44a43644241cb61b8016b2d1bb0c707cb09e7d723175",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0722",
+    "vi": "Tụ họp! Thị trấn Bạn bè",
+    "size": [
+      256,
+      144
+    ],
+    "font_pixels": 33,
+    "references": 1,
+    "source_sha256": "aafa08c85d5c3a76927d7b9d52ec0f9f53c06d0f844dbca99c9353207cdd80a4",
+    "result_sha256": "7a5db42fcb214f46a3e2071a237a2921a4c59a1106a1eb82f1de4d9604dd2079",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0723",
+    "vi": "Đánh bại! Thị trấn Kẻ xấu",
+    "size": [
+      256,
+      144
+    ],
+    "font_pixels": 34,
+    "references": 1,
+    "source_sha256": "5a0717a4ade3dd8c1e07b594e67c4509923124f209ae07a70b158aebd5aa80fe",
+    "result_sha256": "056e9181eed1bd8b1ecd5caec57d8b6dfadb5539e67e39793141115a24250c12",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0728",
+    "vi": "Thưởng dừng đúng ô!",
+    "size": [
+      200,
+      32
+    ],
+    "font_pixels": 18,
+    "references": 1,
+    "source_sha256": "97ff0cd561c02c3ec369c65d473be22923722093e5501a8f119616505f345545",
+    "result_sha256": "896b39a3ca3fba77af778b63334ea358444ca3b8dd110caf991223aad9315a74",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0741",
+    "vi": "Sức mạnh đồng đội",
+    "size": [
+      98,
+      18
+    ],
+    "font_pixels": 10,
+    "references": 1,
+    "source_sha256": "36870abcd309043db8ec5370e6544e5eff561a154d20a9622affa9af98b90b5e",
+    "result_sha256": "fa5ffaeefc479c97671a91394e34485d1cf0d81bce5e544af9150fc6f2a927ee",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0757",
+    "vi": "Hỗ trợ",
+    "size": [
+      70,
+      22
+    ],
+    "font_pixels": 16,
+    "references": 1,
+    "source_sha256": "16e58e288231e3f0239ee2d9b64ea5e760c1fd9646d0e678c4b3c5ae96979622",
+    "result_sha256": "a73c3b50a4e8db256ef7437ad6509b35a5a09f18dd743aaeebc894647e287442",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0758",
+    "vi": "Cơ hội!",
+    "size": [
+      64,
+      16
+    ],
+    "font_pixels": 11,
+    "references": 1,
+    "source_sha256": "9ea66e5024817dc86b8de4ebadb846cc9f02775bdd03016a815ee697e3be7751",
+    "result_sha256": "826be48691f9e9c161d328dd063ddfccaba80704db1aba974b9e15a264917403",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0764",
+    "vi": "Phản đòn!",
+    "size": [
+      124,
+      28
+    ],
+    "font_pixels": 24,
+    "references": 1,
+    "source_sha256": "90b29e02142e6e73d3aa533a58aa670194a997e2d3adef8116b544259da6a343",
+    "result_sha256": "7c9f5a88ae0ee93a92f1b0bc71cfbcdfe5cdd1c561ee3b325fed367b20db1094",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0765",
+    "vi": "Phản đòn",
+    "size": [
+      64,
+      16
+    ],
+    "font_pixels": 13,
+    "references": 1,
+    "source_sha256": "a2086829584cff74dec34a2ee87c2625023a2eefd9fddafe3da7b4053584e7d5",
+    "result_sha256": "456b13e35f9e0bbeb070ffc33b591b1486ec98f5057843b9c1f2fb823fe2dcd7",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0770",
+    "vi": "Xúc xắc +1",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "161572fa9bfcebd9915eca55e712cb7e67e850c44f168da3ba4d70889db39a16",
+    "result_sha256": "c45b9c36da90101486a7362b006253a1e60dbbd974dcfecbcd6402ca82535fe8",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0771",
+    "vi": "Xúc xắc +2",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "63d0380aef07ba88b837ddfec008a3b2cddb9521c5013eceb74e14b21fdd8f59",
+    "result_sha256": "7204508759cffdbc472c65045dadc971e07f0771250e91b7f8551e2878154c35",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0772",
+    "vi": "Tiến 1 ô",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "8cd41542e635480356f0e7be3421a66e9cc42e0f46cfe1d1b78693909f33064f",
+    "result_sha256": "4f87f669f3614e61f587196d105068911727d91dc7c4cb0d35045a65a33b8bfd",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0773",
+    "vi": "Tiến 2 ô",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "b0498389051abd3d468db553762f0b611816e0d931a3f77df63d8807064195c7",
+    "result_sha256": "5174adad5fd84dd354930be9dfe2f40b2a47bb1806b4370125627c2ee54f3889",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0774",
+    "vi": "Tiến 3 ô",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "3ef8736bdd2bbfa6996b473564ae45b26056327e1c038c395ffa33f49bacad2f",
+    "result_sha256": "258142cd918123a8879a1e1d1fd615a41de9910a051faf4253f5543e4144adf9",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0775",
+    "vi": "Tiến 4 ô",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "f816fd88eb051f5647695b4e1bb6b892c6179fba014172a2b20df42f72ea8c02",
+    "result_sha256": "c05c97204fa20c69b97a96058706deb45ca97f7d24f3f9c90983e95e9b5a6025",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0776",
+    "vi": "Tiến 5 ô",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "a0fe5ae360ab564f40b197d8f4b2b95509297c0b439d62034e5ae904b29713c6",
+    "result_sha256": "60e6f556986f91a50ad397eca5f9b62adebe59d9e76a307d3af8488788f3a9be",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0777",
+    "vi": "Tiến 6 ô",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "c83f95adb87ac339022ba973ac14315eacce5bbe5888d1ec957671ca35806b52",
+    "result_sha256": "be7738896cf0befbf9c307ca9c73c16ad86f4477c4d8ba4736922dd721f85d62",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0778",
+    "vi": "Tiến 7 ô",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "06a5d3a5cc15c03d23996a4fab070aa121f217fb7a95fac96b0a561c6a611ea9",
+    "result_sha256": "931e2b37091570781a88f0ca40db69a5a19a8628ac1f15cb41f0816f5526bbf4",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0779",
+    "vi": "Tiến 8 ô",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "f718b5dbf1be1330eb00e36fac996e9a31c9270c2de00f2fb48984eb5d7457e7",
+    "result_sha256": "d7628f6820b11d7d99fd392ca0fab017bcc4591ccfa40dffc286c1f86e3fe8ff",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0780",
+    "vi": "Tiến 9 ô",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "c0df2cc7a61476e6cfee70f53fef6876b53851c79d3bbd9739b0e08209553646",
+    "result_sha256": "f3690fc6abd282cf6a7bde4434ba9d9d2421ff33831ea70b867515070682b77b",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0781",
+    "vi": "Tiến 10 ô",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "5ae3dbe5d4d3949612ebd55622afe34ef9e653bb8a7f66ff87a1a3eef1a32718",
+    "result_sha256": "46450909eaa6bad4eb8be303c7cfb18c2ef6a350a43e2eecfb021be1ac000d78",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0782",
+    "vi": "Tung lại xúc xắc",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 26,
+    "references": 1,
+    "source_sha256": "4294f9deb46c68371b34cc3c24d9e23921e6829245fff53b379645146ea384ce",
+    "result_sha256": "b70379c1f99c42ca0cc264655e8be913b9b21b507e8922dde872342f0ae256d4",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0783",
+    "vi": "Nhận điểm F",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 26,
+    "references": 1,
+    "source_sha256": "1881440e92123cfca1cfce07ce679a42c893d80820bc3e1f9ba6ec3cd4c592e0",
+    "result_sha256": "ef49bf782f47d29501741b6ee241fb31cf0e40d2393d704dea6a9ac0e01a6860",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0784",
+    "vi": "Cửa hàng nửa giá",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 26,
+    "references": 1,
+    "source_sha256": "04ab8c48642f3b8c84c838f3ad486c2a61e8748e2edec8f4473443304474e37e",
+    "result_sha256": "6e1269e208fbc5df8d685346e800eda668e0f6d709c4b64156ab96cd8c83cf9e",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0785",
+    "vi": "Nhận vật phẩm",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 26,
+    "references": 1,
+    "source_sha256": "0bf1610f5e74ad4190b6ae1a0d61ae5c3b495fb22605e106652d7ed51d00f71d",
+    "result_sha256": "cb527d3ec3fafce6a9e7a27b255e1426841c33997ee471ac403dec5b26ae8480",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0786",
+    "vi": "Nhận thêm vật phẩm",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 24,
+    "references": 1,
+    "source_sha256": "f26855d885c865b584f7ca49230d78421f7009db49da63333f10a3e8c9fa8c12",
+    "result_sha256": "96d9b1fbffc812fd3d11f27e0b355642032bdcb75b8661ba4bd5da5cead60400",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0787",
+    "vi": "Đến ô Đồng đội",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 26,
+    "references": 1,
+    "source_sha256": "6d9e7207109afade578b2395342de202bdd6b3c47281d6fb71531201231fd9b4",
+    "result_sha256": "183269f0cb794ebba2ab4d0851e89c37d07b2c4eb150e89246a970dd84ed232c",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0788",
+    "vi": "Nhận đồng đội lấp lánh",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 22,
+    "references": 1,
+    "source_sha256": "d799a552013b67932290a0dcbae6fd3cc69d5845523255e995ae27ec68c0a533",
+    "result_sha256": "040ebaf2b3395e1d5b0d228537cf79f239dd6d2f787e4f4e638e30c94b357713",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0789",
+    "vi": "Đến ô Sự kiện",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 27,
+    "references": 1,
+    "source_sha256": "0e44a4a679401211753b73eab5aad13d7a1c085190f3fefd5e07c0f59e4c088c",
+    "result_sha256": "fe1a467a1be1effc14f19d531c63593bde170607f06902ea515d91616d29a22a",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0790",
+    "vi": "Trao đổi đồng đội",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 26,
+    "references": 1,
+    "source_sha256": "c97929ba8a47c443feb759a8cb6bdd422db35c3a9530cc96696fd538ff4003dd",
+    "result_sha256": "aa4ea41254ca9a27bf12e1346a93107c123804880259ce8b06369b5d6315f39b",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0791",
+    "vi": "Bắn Pháo không khí",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 25,
+    "references": 1,
+    "source_sha256": "56317688cf7626afe9997fd6b46944d00f14f1e38bb6c484c4596c971e3c3521",
+    "result_sha256": "a8163fb7581e0c3956bfa95e9ead5c3c9dccb55cb63cc91f9d317a96a41a4732",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0792",
+    "vi": "Giảm nửa điểm F",
+    "size": [
+      256,
+      32
+    ],
+    "font_pixels": 29,
+    "references": 1,
+    "source_sha256": "1b82a5391a37fa105030cb9166b1596665a892c2b56bfb2064136e6a25b45bbf",
+    "result_sha256": "ccb4008ce19e0d2c04f8f22ba4a023408f56f80daad04be734c2048fb34ebf7a",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0797",
+    "vi": "Thất bại…",
+    "size": [
+      92,
+      42
+    ],
+    "font_pixels": 18,
+    "references": 1,
+    "source_sha256": "46bf5cd7ebb5ac538f232647930001715003de24410b683b0ff4efa569eb43f6",
+    "result_sha256": "3d3fb80dc9bf879b804a86078e42739fe1dd9d9350e87cc540bbb58545272923",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0802",
+    "vi": "Menu Khác",
+    "size": [
+      128,
+      22
+    ],
+    "font_pixels": 19,
+    "references": 1,
+    "source_sha256": "a75aed053a178a9915ae2b52cc4a22eb8581af6d5ca034228570cb888a39d58a",
+    "result_sha256": "d8a3dd38310d8e21d17c7d9e2fef6e8574e2d8786ec9772d3478c0858a97941b",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0816",
+    "vi": "Hoàn thành!",
+    "size": [
+      64,
+      42
+    ],
+    "font_pixels": 10,
+    "references": 1,
+    "source_sha256": "f3a328784248cdf39c85e5fed99afadd59baa522b3a43fe9476419f199bab13f",
+    "result_sha256": "02c0c4d0bc5de2c5e74b9fb7fa21b2555df37ca90d9ed9cce4af1161c5cc9b13",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0817",
+    "vi": "Hoàn thành!!",
+    "size": [
+      94,
+      48
+    ],
+    "font_pixels": 14,
+    "references": 1,
+    "source_sha256": "e873a4fefac3e4151a625d5907aa6b475f6dfc203622487aec79ceedc946b3c8",
+    "result_sha256": "c6df347c6897898d8ebf7d0da491651499e3f7d9c37eed3ffac4df7fd48720f2",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0824",
+    "vi": "Robot",
+    "size": [
+      128,
+      36
+    ],
+    "font_pixels": 33,
+    "references": 1,
+    "source_sha256": "28242e50e9d2786b70dfd1b228a6aa0d4518a4b8419507d3fb8fe0168d35775d",
+    "result_sha256": "b4d540939f263f8e53a815cf967eeb1f55f61f54e6ce16b6477df4fde96559f2",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0826",
+    "vi": "Robot SF",
+    "size": [
+      108,
+      36
+    ],
+    "font_pixels": 24,
+    "references": 1,
+    "source_sha256": "cc3e1f621247bbe120d96f14cc28a03606b992b3cdd54d04a215c25323b1942c",
+    "result_sha256": "9f16621e8563dd572e1b348a74c9fc600e24ed44fc38225c520c826f0df43352",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0834",
+    "vi": "Linh kiện",
+    "size": [
+      42,
+      16
+    ],
+    "font_pixels": 8,
+    "references": 1,
+    "source_sha256": "0292ff3fe582a8a17a5914a570bf1a3fed978de3f84bc9ef358ac6984aecda55",
+    "result_sha256": "467901247869c61d5851b7bbfa4ce5225e022c871654a361f38851cca84980a9",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0875",
+    "vi": "Nôbita",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 25,
+    "references": 1,
+    "source_sha256": "5eeb27023a92130381d98363cae0f1361c388dbb7499fbc4782883b3d937421b",
+    "result_sha256": "2f20ee1d5f7105425c8f63b619bdf0c6e9b6eed106203fb64b2701f3cae8a477",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0877",
+    "vi": "Xuka",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 25,
+    "references": 1,
+    "source_sha256": "284ae8ebfe70f786b8e63bae2f6d327a3c3cc4fb20fb5f125969a8674c63c2ec",
+    "result_sha256": "403badd148b0b8762bc239b25e3e604bd523fc54b1981876fcfc560ea420c70c",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0879",
+    "vi": "Xêkô",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 25,
+    "references": 1,
+    "source_sha256": "412a62e36f33836a5621b14ab070468e053110a1c2b25d803a432f181b5c349d",
+    "result_sha256": "7dacb4c9921e101c8e93850ece3144df8f3eae6e1aa65897bf1852d2d6899e94",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0881",
+    "vi": "Chaien",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 25,
+    "references": 1,
+    "source_sha256": "d8b0212e418640eea27f894d51ba4eb3bc8817dd4abaeabdc9d1305a7e80d8b0",
+    "result_sha256": "f75aa8fea6610fd53040378b885368e80c9620b404360846be79eb9aef5bc26c",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0883",
+    "vi": "Bố Nôbita",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 18,
+    "references": 1,
+    "source_sha256": "abd0aaf5d875767da2558aafae7ce6302ee33712003cec38ab97a081338d2769",
+    "result_sha256": "a42b667c5fbd0bb1e3bddd0123a55ba27c4394b880f3cbd3f16ebc8168c96c8c",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0885",
+    "vi": "Mẹ Nôbita",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 17,
+    "references": 1,
+    "source_sha256": "2bf296629527d85c2bcbab5a16e6b38d1934b2141aac0e6446ef248d6bf8a4b7",
+    "result_sha256": "67f83cd81ad9b65e8ac1f79bce45bf41d52ea5da4b6a5474c78e0b92680f3f60",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0887",
+    "vi": "Đôrêmi",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 24,
+    "references": 1,
+    "source_sha256": "91c374df991b78f43fb03ac45586e925eb562be7d46d63f8fc93e19828370966",
+    "result_sha256": "2e73ee2ccfae1c1cef6808843fa5c07e2b19a5600aba6682cd01e067acf6e0d6",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0889",
+    "vi": "Sewashi",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 22,
+    "references": 1,
+    "source_sha256": "12f3747984b4ec6f2be10126211e5c9a5a817a8a7ceccd5da0b7771b11f0e90a",
+    "result_sha256": "c6f2219440742b223c33fb3a058cf8db87b6285e4218b47398393330f75b512b",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0891",
+    "vi": "Đêkhi",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 25,
+    "references": 1,
+    "source_sha256": "98345ba2590c7612d5ecc1d3e560b6ec689df9533bd07a5caec5cf72e4512630",
+    "result_sha256": "ce6fd426fad55c409c36b513d978409846d815cb4349fb2cb1f8377aeaf152f8",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0893",
+    "vi": "Thầy giáo",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 18,
+    "references": 1,
+    "source_sha256": "cfdede03b1c857991f43e4fa39942ddfc7c1a9537b0520f00b60d2e61b9bd9cb",
+    "result_sha256": "f341681d4d3b8428269df9beae94da971eee719ffed747e500d1cd9b9ef66606",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0895",
+    "vi": "Ông Kaminari",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 13,
+    "references": 1,
+    "source_sha256": "51fb4ac6f46465c6df8982edc91265029ee19c3b3700b3eabe05685af90b9cc9",
+    "result_sha256": "71a875070b5df3e50cd62469d88ce6f6dd86165b75c708d5d8f2a592dc68818a",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0897",
+    "vi": "Chaikô",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 25,
+    "references": 1,
+    "source_sha256": "ec9fbf0dc9b40d441aabc0fa049d3af3efcc79a0a373d8c898f0013af8d5935f",
+    "result_sha256": "b1779f4dfa5c6661fd497c6dc09546a48f5c9e3543732997e36199aafa5df032",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0899",
+    "vi": "Mẹ Xuka",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 21,
+    "references": 1,
+    "source_sha256": "d03e3673694e827b6a625e5953f832fa8ce88b7f98d743ddd9e831019125f824",
+    "result_sha256": "38660f8f12b64577aab76928dd8a8d097d3808cf3d7ba2a0d04ab5656be84079",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0901",
+    "vi": "Mẹ Xêkô",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 21,
+    "references": 1,
+    "source_sha256": "8185471e74e91ea17fe4ec7d78e6082d724dbe8b0971cc3e476aad20f6c089e9",
+    "result_sha256": "1d0e99fc0dbb4698c2daaaa4c44c8aff377fa51835befbdc7e8f2b79553e2d5a",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0903",
+    "vi": "Mẹ Chaien",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 17,
+    "references": 1,
+    "source_sha256": "bbba7607baa60c500f0a055ccdcc5735743162113652f33b07f56bfbe3a31b56",
+    "result_sha256": "1e92bcdd7511f48b3c85fe04ccb66d61bf1d89d5380fcb3ade02310477849d18",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0905",
+    "vi": "Pisu",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 25,
+    "references": 1,
+    "source_sha256": "20fb56de0e503e345a825bc07dc7ca3851e575db8096bcecc4ba4f5365083183",
+    "result_sha256": "3d00caf2ca98dd99daef1fd61fa2bfb929e4f2c9a3ef84626ed2de25512ffe9f",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  },
+  {
+    "id": "FFF-IMG-0907",
+    "vi": "Peko",
+    "size": [
+      92,
+      28
+    ],
+    "font_pixels": 25,
+    "references": 1,
+    "source_sha256": "e35df65b895963950bb84a717be6ddfbbbe8c89617a37e738d2388ec6f27bf8d",
+    "result_sha256": "8cf3b1f8a2d74aa290da7571a5596181bd3575876baeec0bec29749ebd107ae1",
+    "readback_exact": true,
+    "format_dimensions_padding_unchanged": true,
+    "runtime_verified": false
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "checkpoint": "CP025",
+  "base": "a4f5473b0eb26ae21240c4a45412397e5edbfe97",
+  "source_verified_files": 2319,
+  "runtime_verified": false,
+  "hardware_verified": false,
+  "share_ready": false,
+  "main": {
+    "records": 2358,
+    "numeric_differences": []
+  },
+  "manual": {
+    "records": 1671,
+    "numeric_differences": [],
+    "layouts_rebuilt": 62,
+    "readback_exact": true,
+    "buffers_requiring_relocation": 1438,
+    "packaged": false,
+    "font_dependency": "cbf_std.bcfnt system font; local-font route unverified"
+  },
+  "images": {
+    "DA_CHEP_VA_DICH": 617,
+    "KHONG_CO_CHU": 2129,
+    "GIU_NGUYEN_KY_HIEU": 486,
+    "CAN_KIEM_NGU_CANH": 123
+  },
+  "btxt": {
+    "files_checked": 486,
+    "strings_checked": 2504,
+    "translated": 2358,
+    "preserved_test_or_empty": 146,
+    "patched_files": 485,
+    "no_op_byte_exact": true,
+    "readback_exact": true
+  }
+}

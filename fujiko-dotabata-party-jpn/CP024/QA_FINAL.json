@@ -1,0 +1,56 @@
+{
+  "checkpoint": "CP024",
+  "state": "translation_data_consolidated_not_playable",
+  "base_commit": "a4f5473b0eb26ae21240c4a45412397e5edbfe97",
+  "main": {
+    "count": 2358,
+    "unique": 2358,
+    "applied_overlay_records": 39,
+    "id_fingerprint": "630e5eff",
+    "control_fingerprint": "1b87d8ce",
+    "numeric_nfkc_fingerprint": "0a2201a1",
+    "source_match": true
+  },
+  "manual": {
+    "count": 1671,
+    "unique": 1671,
+    "id_fingerprint": "8fcaf2bf",
+    "control_fingerprint": "8078c9e5",
+    "numeric_nfkc_fingerprint": "696283ee",
+    "trailing_newline_fingerprint": "d701471d",
+    "source_match": true,
+    "allowed_blank": [
+      "FFF-MANUAL::JPN_ja_large/blyt/Page_016_large_0.bclyt@0000213c",
+      "FFF-MANUAL::JPN_ja_large/blyt/Page_016_large_0.bclyt@00002458",
+      "FFF-MANUAL::JPN_ja_small/blyt/Page_016_small_0.bclyt@000025d8",
+      "FFF-MANUAL::JPN_ja_small/blyt/Page_016_small_0.bclyt@0000287c"
+    ]
+  },
+  "images": {
+    "count": 3355,
+    "unique": 3355,
+    "id_fingerprint": "f1afc4c5",
+    "id_png_fingerprint": "a16be448",
+    "translated": 617,
+    "pending": 123,
+    "no_text": 2129,
+    "keep_symbol": 486,
+    "source_match": true
+  },
+  "review": {
+    "count": 419,
+    "conditional_layout": 8,
+    "code_xref": 11,
+    "auto_patch_allowed": false
+  },
+  "fingerprint": "FNV-1a 32-bit over sorted ID/signature text (Unicode code points, UTF-8 source records decoded); source comparison is not runtime validation",
+  "source_hashes": {
+    "KY_THUAT/BTXT_SOURCE.jsonl": "2111d8445229cb5e2b8b9b6f79717413bc4a37e28ddbc15d8260ef837a220208",
+    "KY_THUAT/MANUAL_SOURCE.jsonl": "dfe0af61c9b97adf08df4afc978894893c5a83af5d76136e153b214a8c2fce96",
+    "DICH_ANH/IMAGE_REVIEW.jsonl": "b325d118922d03fcca7da2b0554a0d15cd5beb42ce8f18350c329d63deb44cc5"
+  },
+  "runtime_verified": false,
+  "repacked": false,
+  "font_patched": false,
+  "texture_patched": false
+}
