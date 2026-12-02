@@ -1,0 +1,74 @@
+{
+  "checkpoint": "CP063",
+  "parent": "CP062",
+  "script_changes": [
+    {
+      "kind": "base",
+      "parent_sha256": "720500ea704baaed77e14c516bb4700a220bb38affc0b57132abcf8a62095270",
+      "sha256": "eb4cf19c71fc0f911086acdf237a49275375ba349c4cb0a7f2053315663ae190",
+      "all_selected_and_unselected_payloads_verified": true,
+      "changes": [
+        {
+          "path": "seq/prog_common_0.03.16.xq",
+          "entry": 13886,
+          "source_sha256": "772ef173a3890f996b57d60d5facd66e7bf93b3dcad7fd84ac11a98d5ab3a309",
+          "candidate_sha256": "2da0c3ebb95c8955d97569fdc9e8d8cd6430b3847980a91a67524653e0bc5b53",
+          "source_bytes": 63784,
+          "candidate_bytes": 145656
+        }
+      ],
+      "script_changes": [
+        {
+          "function": 382,
+          "instruction": 3838,
+          "argument": 7828,
+          "old": 20.0,
+          "new": 32.0
+        },
+        {
+          "function": 382,
+          "instruction": 3848,
+          "argument": 7846,
+          "old": 6.0,
+          "new": -6.0
+        }
+      ]
+    },
+    {
+      "kind": "update",
+      "parent_sha256": "a529279fc8ed8812bacfe1f11149cfbadd1e16ef0b04623ad15e6f8828ee183a",
+      "sha256": "62e73e848032d730319990f76155676285ab1b9678695b6c56d8e072d4da3347",
+      "all_selected_and_unselected_payloads_verified": true,
+      "changes": [
+        {
+          "path": "seq/prog_common_0.03.16.xq",
+          "entry": 4116,
+          "source_sha256": "b7117e8f308189e83503e7a947b9bb3153f7be552c77592df30c51f265b8aaa3",
+          "candidate_sha256": "71d83e8cca1788bf32f5d9fc80107daedc150fdc6ce08b6d621f8db9cff96579",
+          "source_bytes": 65052,
+          "candidate_bytes": 148276
+        }
+      ],
+      "script_changes": [
+        {
+          "function": 386,
+          "instruction": 3842,
+          "argument": 7842,
+          "old": 20.0,
+          "new": 32.0
+        },
+        {
+          "function": 386,
+          "instruction": 3852,
+          "argument": 7860,
+          "old": 6.0,
+          "new": -6.0
+        }
+      ]
+    }
+  ],
+  "font_unchanged": true,
+  "text_unchanged": true,
+  "images_unchanged": true,
+  "runtime_verified": false
+}

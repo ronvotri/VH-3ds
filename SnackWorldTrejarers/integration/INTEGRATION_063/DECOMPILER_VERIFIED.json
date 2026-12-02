@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "base",
+    "only_two_float_expressions_changed": true,
+    "diff": [
+      "- \t$temp4 = $local18 - 20f;",
+      "+ \t$temp4 = $local18 - 32f;",
+      "- \t$temp5 = $temp7 - 6f;",
+      "+ \t$temp5 = $temp7 - -6f;"
+    ]
+  },
+  {
+    "kind": "update",
+    "only_two_float_expressions_changed": true,
+    "diff": [
+      "- \t$temp4 = $local18 - 20f;",
+      "+ \t$temp4 = $local18 - 32f;",
+      "- \t$temp5 = $temp7 - 6f;",
+      "+ \t$temp5 = $temp7 - -6f;"
+    ]
+  }
+]

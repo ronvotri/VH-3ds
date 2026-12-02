@@ -1,0 +1,51 @@
+{
+  "records_read_back": 32067,
+  "changed_cfg_files": 1387,
+  "changed_text_records": 9098,
+  "unchanged_payloads_verified": 17335,
+  "cfg_pointer_key_and_non_text_metadata_verified": true,
+  "all_other_controls_preserved": true,
+  "words_preserved_except_one_shortened_lyric": true,
+  "native_page_tags_added": 0,
+  "font_hashes": [
+    {
+      "kind": "base",
+      "path": "fnt/ft_nrm.xf",
+      "sha256": "a54c5462741093d5e1cb2db033c0f47a3130d26ca12657db1c491e9f947e1098",
+      "approved_font_exact": true
+    },
+    {
+      "kind": "base",
+      "path": "fnt/ft_sml.xf",
+      "sha256": "c495c63fd80bc7cbfc6c4dee26deb1fa3accefc6541c5b7c8afdd15ad2c436a2",
+      "approved_font_exact": true
+    },
+    {
+      "kind": "update",
+      "path": "fnt/ft_nrm.xf",
+      "sha256": "f381ddd986bdd3c754c0f732a6a193b243e968b39a7c743ad1ef18d5380b186a",
+      "approved_font_exact": true
+    },
+    {
+      "kind": "update",
+      "path": "fnt/ft_sml.xf",
+      "sha256": "899df227f614f9acd67cff9b5b0622ccc41cb677ddc747125d9f3f7145e1461f",
+      "approved_font_exact": true
+    }
+  ],
+  "all_four_approved_fonts_byte_identical": true,
+  "all_images_including_title_credit_byte_identical": true,
+  "executable_patch_unchanged": true,
+  "layout_cases_checked": 15925,
+  "runtime_verified": false,
+  "hardware_verified": false,
+  "checkpoint": "CP063",
+  "parent": "CP062",
+  "nameplate_top_shift_pixels": -12,
+  "nameplate_lower_fallback_shift_pixels": 12,
+  "shared_scripts_changed": 2,
+  "script_float_operands_changed": 4,
+  "all_script_functions_jumps_and_instructions_byte_identical": true,
+  "all_other_archive_payloads_byte_identical": true,
+  "archive_payloads_read_back": 18722
+}
