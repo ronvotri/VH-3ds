@@ -1,0 +1,22 @@
+{
+  "new_image_payloads": 106,
+  "changed_image_members": 142,
+  "unchanged_nonimage_xpck_members": 4230,
+  "formats": {
+    "28": 133,
+    "0": 4,
+    "1": 1,
+    "27": 4
+  },
+  "labels_rendered": 614,
+  "glyph_coverage": true,
+  "NFC": true,
+  "fonts_unchanged_from_CP056": true,
+  "code_ips_unchanged": true,
+  "all_selected_unselected_arc0_payloads_verified": true,
+  "all_images_read_back_from_archives": true,
+  "runtime_verified": false,
+  "images": 106,
+  "final_stage_hashes_verified": 106,
+  "approved_title_credit_preserved_in_built_archive": true
+}

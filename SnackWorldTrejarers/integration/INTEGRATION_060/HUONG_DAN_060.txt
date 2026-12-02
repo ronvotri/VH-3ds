@@ -1,0 +1,18 @@
+SNACK WORLD — VIỆT HÓA VOTRI VALLEY — CP060
+
+Dùng bản English + update English v3.2 của dự án, Title ID 00040000001C1800.
+Font đã nhúng sẵn. Không cần cài CIA font hay Shared Font Tool.
+
+3DS / 2DS (Luma):
+1. Tắt máy. Thay thư mục patch cũ của riêng game trong luma/titles/00040000001C1800.
+2. Chép thư mục luma trong ZIP vào gốc thẻ SD.
+3. Giữ SELECT khi bật máy, bật Enable game patching, nhấn START lưu. Mở game.
+
+Azahar:
+1. Nhấp phải game, mở thư mục mod (Open Mods Location).
+2. Chép code.ips và romfs từ luma/titles/00040000001C1800 trong ZIP vào đó, thay patch cũ.
+3. Thoát hẳn rồi mở lại game. Tải save trong game; không nạp save state cũ.
+
+Đã tích hợp 32.067 bản ghi, bổ sung menu/ảnh hướng dẫn, đồng bộ tên boss tiếng Anh.
+Giữ nguyên font đã duyệt và credit “Việt hóa bởi Votri Valley” ở tiêu đề.
+Chưa kiểm thử trọn game trên máy 3DS thật.

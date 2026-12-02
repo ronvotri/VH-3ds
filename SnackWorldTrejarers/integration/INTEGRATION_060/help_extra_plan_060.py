@@ -1,0 +1,41 @@
+"""Final image-caption pass. Indices bind to the frozen first CP060 OCR snapshot.
+
+Tiny illustrative sample-item names are identified by their field role where the
+corresponding item is immaterial to the instruction. Actual game nouns are intact.
+"""
+P={
+'hlp_0030_001':{4:'Xin chào!',7:'Nhiệm vụ'},
+'hlp_2060_001':{5:'Bạn'},
+'hlp_0020_001':{1:'Cửa hàng',4:'Nhiệm vụ',9:'Túi đồ'},
+'hlp_2050_001':{1:'Mimic',3:'Nhiệm vụ'},
+'hlp_0010_001':{4:'Túi đồ'},
+'hlp_1130_001':{3:'Thêm nội dung'},
+'hlp_2180_001':{6:'Jara Skill',8:'Tăng mạnh tỉ lệ đồ hiếm',11:'Jara Burst'},
+'hlp_2040_001':{3:'Snack'},
+'hlp_1080_001':{5:'JP Boost',9:'Trao đổi'},
+'hlp_2020_001':{1:'Nhiệm vụ'},
+'hlp_0025_002':{1:'Tăng hạng!'},
+'hlp_1090_001':{0:'Snack',3:'Party Snack',4:'Fairy Pon',5:'Snack'},
+'hlp_2030_001':{8:'Thương hiệu',9:'Vũ khí'},
+'hlp_0025_001':{5:'Cửa hàng vũ khí',12:'Healing Tonic'},
+'hlp_0070_001':{7:'Chuyển thành Mana Drop nhé?'},
+'hlp_2010_002':{3:'Healing Tonic',7:'Giáp',9:'Pink Juice'},
+'hlp_0040_001':{1:'Cảm ơn!'},
+'hlp_2210_001':{2:'Báo động truy nã!',3:'Đang phát lệnh',8:'Dao'},
+'hlp_2010_001':{0:'Đang tuyển',1:'Nhiệm vụ'},
+'hlp_2110_002':{3:'Đã bất tỉnh'},
+'hlp_1060_001':{1:'Fairy Pon Portal'},
+'hlp_2100_001':{1:'Hồi HP!'},
+'hlp_1070_001':{1:'Tutti-Frutti Castle',4:'Thợ làm bánh',6:'Thông điệp hồ sơ',9:'Thể thao'},
+'hlp_1015_001':{11:'Bonus Power'},
+'hlp_0030_003':{2:'Tự chọn trang bị',6:'Madusa',12:'Snack'},
+'hlp_1050_001':{9:'Lịch sự'},
+'hlp_2060_003':{0:'Nhiệm vụ',2:'Quest Level',6:'Đến Gorgonzola Ruins!'},
+'hlp_1030_001':{0:'Item List',2:'Kiếm'},
+'hlp_1030_002':{2:'Kiếm',4:'Kinda Rare'},
+'hlp_2150_002':{5:'Luôn luôn',6:'Lắc Maracas',10:'SnaPedia'},
+'hlp_2170_001':{5:'Snack'},
+'hlp_2160_002':{2:'Pocket Snack'},
+'hlp_1150_001':{2:'Giáp',3:'Clan Metal'},
+'hlp_1010_001':{1:'My Set'},
+}

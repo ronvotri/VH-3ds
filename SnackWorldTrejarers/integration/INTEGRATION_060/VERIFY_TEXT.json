@@ -1,0 +1,130 @@
+{
+  "records_read_back": 32067,
+  "cfg_files": 1868,
+  "all_effective_targets_exact": true,
+  "prior_UI_polish_differences": [
+    {
+      "id": "base::data/txt/ja/gamedata/menu/config_menu_text.cfg.bin@pool00000013",
+      "canonical": "Chat",
+      "effective": "Trò chuyện"
+    },
+    {
+      "id": "base::data/txt/ja/gamedata/menu/config_menu_text.cfg.bin@pool0000003a",
+      "canonical": "Camera",
+      "effective": "Góc nhìn"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002490",
+      "canonical": "Elegant",
+      "effective": "Thanh lịch"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002498",
+      "canonical": "Casual",
+      "effective": "Đời thường"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool0000249f",
+      "canonical": "Cool",
+      "effective": "Cá tính"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024a4",
+      "canonical": "Sporty",
+      "effective": "Thể thao"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024ab",
+      "canonical": "Smart",
+      "effective": "Lịch lãm"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024b1",
+      "canonical": "Natural",
+      "effective": "Tự nhiên"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024b9",
+      "canonical": "Formal",
+      "effective": "Trang trọng"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024c0",
+      "canonical": "Futuristic",
+      "effective": "Tương lai"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024cb",
+      "canonical": "Pop",
+      "effective": "Sôi động"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool000024cf",
+      "canonical": "Work",
+      "effective": "Lao động"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a4e",
+      "canonical": "Poison",
+      "effective": "Nhiễm độc"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a55",
+      "canonical": "Dizzy",
+      "effective": "Choáng váng"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a5b",
+      "canonical": "Paralysis",
+      "effective": "Tê liệt"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a65",
+      "canonical": "Sleep",
+      "effective": "Ngủ"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a6b",
+      "canonical": "Petrified",
+      "effective": "Hóa đá"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a75",
+      "canonical": "Blinded",
+      "effective": "Mù"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a7d",
+      "canonical": "Chaos",
+      "effective": "Hỗn loạn"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a83",
+      "canonical": "Farts",
+      "effective": "Xì hơi"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a89",
+      "canonical": "Spirited ♪",
+      "effective": "Hứng khởi ♪"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a96",
+      "canonical": "Slimey",
+      "effective": "Nhớt nháp"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002a9d",
+      "canonical": "Germs",
+      "effective": "Vi khuẩn"
+    },
+    {
+      "id": "update::data/txt/ja/gamedata/system_text.cfg.bin@pool00002aa3",
+      "canonical": "Masochistic",
+      "effective": "Khổ dâm"
+    }
+  ],
+  "preserved_development_placeholders": 37,
+  "unchanged_long_english_targets": [],
+  "runtime_verified": false
+}
