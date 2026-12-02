@@ -1,0 +1,26 @@
+{
+  "checkpoint": "CP062",
+  "parent": "CP060",
+  "records": 32067,
+  "layout_checked": 15925,
+  "changed_records": 9098,
+  "by_category": {
+    "dialogue": 8704,
+    "choice": 379,
+    "phase_notice": 8,
+    "intro": 7
+  },
+  "extra_native_pages": 0,
+  "source_malformed_tags_repaired": [
+    "base::data/txt/ja/gamedata/ev/ev01_0600_ja.cfg.bin@pool00000a73",
+    "base::data/txt/ja/gamedata/ev/ev08_5000_ja.cfg.bin@pool000003b3"
+  ],
+  "held": 0,
+  "archives_built": 2,
+  "font_family": "Be Vietnam Pro SemiBold",
+  "approved_fonts_byte_identical": true,
+  "native_line_height": 16,
+  "dialogue_speaker_padding_rows": 0,
+  "executable_unchanged": true,
+  "runtime_verified": false
+}
