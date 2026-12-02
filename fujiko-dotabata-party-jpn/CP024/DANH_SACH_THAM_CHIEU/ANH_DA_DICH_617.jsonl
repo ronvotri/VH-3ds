@@ -1,0 +1,617 @@
+{"id":"FFF-IMG-0000","png":"PNG/IMG_0000.png","source_text":"加速","vi":"Tăng tốc","status":"DA_CHEP_VA_DICH","position":"Chữ giữa nút; giữ Y bên phải."}
+{"id":"FFF-IMG-0008","png":"PNG/IMG_0008.png","source_text":"サイコロ","vi":"Xúc xắc","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0011","png":"PNG/IMG_0011.png","source_text":"アイテム","vi":"Vật phẩm","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0012","png":"PNG/IMG_0012.png","source_text":"マップを見る","vi":"Xem bản đồ","status":"DA_CHEP_VA_DICH","position":"Chữ trên nút; giữ X."}
+{"id":"FFF-IMG-0013","png":"PNG/IMG_0013.png","source_text":"なかま","vi":"Đồng đội","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0014","png":"PNG/IMG_0014.png","source_text":"そのた","vi":"Khác","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0023","png":"PNG/IMG_0023.png","source_text":"コンボ","vi":"Combo","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0037","png":"PNG/IMG_0037.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0038","png":"PNG/IMG_0038.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Nhãn nhân vật trong ComboComp_00; dùng tên Pacman đã chốt theo quy chuẩn tuổi thơ, không dùng tên bộ truyện ở nhãn nhân vật."}
+{"id":"FFF-IMG-0039","png":"PNG/IMG_0039.png","source_text":"キテレツ","vi":"Kiteretsu","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0040","png":"PNG/IMG_0040.png","source_text":"エスパー魔美","vi":"Siêu nhân Mami","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0041","png":"PNG/IMG_0041.png","source_text":"チンプイ","vi":"Chinba","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0042","png":"PNG/IMG_0042.png","source_text":"21エモン","vi":"21Emon","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0043","png":"PNG/IMG_0043.png","source_text":"リーチ！","vi":"Sắp đủ!","status":"DA_CHEP_VA_DICH","position":"ComboComp_00, đối chiếu BGHelpInfo03Text: thu thập đủ 4 loại đồng đội lấp lánh cùng biểu tượng tác phẩm. Giữ nghĩa báo sắp hoàn thành, chưa xác nhận số còn thiếu bằng runtime."}
+{"id":"FFF-IMG-0044","png":"PNG/IMG_0044.png","source_text":"完成！","vi":"Hoàn thành!","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0046","png":"PNG/IMG_0046.png","source_text":"カウンター！","vi":"Phản đòn!","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0050","png":"PNG/IMG_0050.png","source_text":"あと／マス","vi":"Còn／ô","status":"DA_CHEP_VA_DICH","position":"Giữ khoảng trống ở giữa để game chèn số."}
+{"id":"FFF-IMG-0052","png":"PNG/IMG_0052.png","source_text":"キラなかま","vi":"Đồng đội lấp lánh","status":"DA_CHEP_VA_DICH","position":"DiceAdd_00; đối chiếu thuật ngữ và hiệu ứng tăng xúc xắc trong BGHelpInfo03/04Text."}
+{"id":"FFF-IMG-0053","png":"PNG/IMG_0053.png","source_text":"サイコロパワーアップ！","vi":"Tăng sức mạnh xúc xắc!","status":"DA_CHEP_VA_DICH","position":"Toàn bộ nhãn."}
+{"id":"FFF-IMG-0058","png":"PNG/IMG_0058.png","source_text":"説明をかくす","vi":"Ẩn hướng dẫn","status":"DA_CHEP_VA_DICH","position":"Chữ trên nút, giữ X."}
+{"id":"FFF-IMG-0059","png":"PNG/IMG_0059.png","source_text":"説明をかくす","vi":"Ẩn hướng dẫn","status":"DA_CHEP_VA_DICH","position":"Biến thể nút tối, giữ X."}
+{"id":"FFF-IMG-0072","png":"PNG/IMG_0072.png","source_text":"それまで ぼくのへやに いていいよ。／アリガトデス。／地球人ノ生活 キョウミアルデス。","vi":"Cậu cứ ở phòng tớ đến lúc đó nhé.／Xin cảm ơn.／Tôi rất tò mò về cuộc sống của người Trái Đất.","status":"DA_CHEP_VA_DICH","position":"Ba bong bóng phải, giữa, trái; đối chiếu hình Hyonhyoro và cảnh 001, giữ giọng nói hơi máy móc; không gán tên người nói chưa xác nhận."}
+{"id":"FFF-IMG-0083","png":"PNG/IMG_0083.png","source_text":"ぼくが見つけたんです！／ぐうぜん このあき地で！","vi":"Chính tôi tìm thấy đấy!／Tình cờ ngay ở bãi đất trống này!","status":"DA_CHEP_VA_DICH","position":"Cảnh 002 tìm Tsuchinoko, đối chiếu IMG_0080/0084/0085 và BGEEvent002Text. Chọn xưng hô trung tính vì lời kể có です, chưa chốt vai đối thoại."}
+{"id":"FFF-IMG-0092","png":"PNG/IMG_0092.png","source_text":"説明をかくす","vi":"Ẩn hướng dẫn","status":"DA_CHEP_VA_DICH","position":"Nhãn xanh phía dưới bên phải; giữ X và các khung layout."}
+{"id":"FFF-IMG-0101","png":"PNG/IMG_0101.png","source_text":"よかった！／ほんとによかった!!","vi":"May quá!／Thật sự may quá!!","status":"DA_CHEP_VA_DICH","position":"Bong bóng phải / trái."}
+{"id":"FFF-IMG-0127","png":"PNG/IMG_0127.png","source_text":"まるで関係ないけど、／つまり、それほどあわててるってこと。／こまった。こまった。","vi":"Chẳng liên quan gì cả, nhưng…／Tóm lại là đang cuống đến mức ấy đấy.／Gay rồi. Gay rồi.","status":"DA_CHEP_VA_DICH","position":"Ba bong bóng phải, giữa, trái; đối chiếu hình Đôrêmon/Nôbita trong IMG_0120/0121 và tên sự kiện 005; không gán người nói cụ thể."}
+{"id":"FFF-IMG-0141","png":"PNG/IMG_0141.png","source_text":"目がくらむ 足がすくむ たすけて!!","vi":"Hoa cả mắt, chân cứng đờ! Cứu với!!","status":"DA_CHEP_VA_DICH","position":"Một bong bóng góc phải."}
+{"id":"FFF-IMG-0142","png":"PNG/IMG_0142.png","source_text":"しっかりしてよ。Ｔ・Ｐが落っこちたらなにしに来たかわからないわ。","vi":"Cẩn thận chứ! T.P. mà rơi xuống thì chẳng biết đến đây làm gì nữa.","status":"DA_CHEP_VA_DICH","position":"Cảnh 006 Phi thuyền thời gian; IMG_0134/0141 xác nhận tình huống sợ ngã, ruby タイムパトロール cho T.P.; giữ T.P. là tên gọi đội tuần tra, không đổi thành tựa truyện."}
+{"id":"FFF-IMG-0162","png":"PNG/IMG_0162.png","source_text":"チョロ","vi":"VỤT!","status":"DA_CHEP_VA_DICH","position":"Cảnh 008 có chuột IMG_0166 và phản ứng hoảng sợ IMG_0158/0163. Tiếng động chạy vụt, không phải tiếng nước róc rách; kiểm thời điểm xuất hiện khi tích hợp."}
+{"id":"FFF-IMG-0163","png":"PNG/IMG_0163.png","source_text":"ギャア","vi":"Áaaa!","status":"DA_CHEP_VA_DICH","position":"Chữ tượng thanh dọc; giữ bố cục của hiệu ứng."}
+{"id":"FFF-IMG-0164","png":"PNG/IMG_0164.png","source_text":"こわい、こわい。","vi":"Sợ quá, sợ quá.","status":"DA_CHEP_VA_DICH","position":"Hai cột dọc, đọc từ phải sang trái."}
+{"id":"FFF-IMG-0176","png":"PNG/IMG_0176.png","source_text":"入れて。","vi":"Cho chơi cùng với.","status":"DA_CHEP_VA_DICH","position":"Cảnh 009 có nhóm bạn IMG_0181/0184/0185 và thưởng thêm đồng đội trong BGEEvent009Text. Dùng nghĩa xin tham gia, không phải cho đồ vào."}
+{"id":"FFF-IMG-0192","png":"PNG/IMG_0192.png","source_text":"これからは死ぬも生きるもいっしょだ。","vi":"Từ giờ sống chết có nhau!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc."}
+{"id":"FFF-IMG-0193","png":"PNG/IMG_0193.png","source_text":"オー、おとうとたちよ！","vi":"Ôi, các em của anh ơi!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc, cảnh 011."}
+{"id":"FFF-IMG-0194","png":"PNG/IMG_0194.png","source_text":"オニイサン！","vi":"Anh ơi!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; nhân vật gọi anh."}
+{"id":"FFF-IMG-0228","png":"PNG/IMG_0228.png","source_text":"見当はついた。","vi":"Có manh mối rồi.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; giữ nghĩa suy đoán."}
+{"id":"FFF-IMG-0229","png":"PNG/IMG_0229.png","source_text":"では出発!!","vi":"Vậy thì xuất phát!!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc."}
+{"id":"FFF-IMG-0246","png":"PNG/IMG_0246.png","source_text":"だらだらするな、かけ足！","vi":"Đừng có lề mề, chạy mau!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc, cảnh 015; đọc phải sang trái."}
+{"id":"FFF-IMG-0285","png":"PNG/IMG_0285.png","source_text":"おうい、うちは、こっちだよう。","vi":"Này! Nhà mình ở bên này cơ!","status":"DA_CHEP_VA_DICH","position":"Cảnh 020 có khu phố và Nôbita/Đôrêmon (IMG_0284/0286/0293); dùng nhà mình để không áp ngôi xưng khi chưa rõ người nói."}
+{"id":"FFF-IMG-0320","png":"PNG/IMG_0320.png","source_text":"ドカン","vi":"ẦM!","status":"DA_CHEP_VA_DICH","position":"Chữ rõ, cảnh 022 quyết đấu; đồng nhất hiệu ứng MODEL_0410 và IMG_1325. Vị trí/animation vẫn cần test bình thường."}
+{"id":"FFF-IMG-0321","png":"PNG/IMG_0321.png","source_text":"バカン","vi":"RẦM!","status":"DA_CHEP_VA_DICH","position":"Chữ rõ, cảnh 022 quyết đấu; dùng tiếng động mạnh, giữ bố cục nghiêng."}
+{"id":"FFF-IMG-0359","png":"PNG/IMG_0359.png","source_text":"手足がかってにはずんでいくよ。","vi":"Tay chân cứ tự nảy lên ấy!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; đọc phải sang trái."}
+{"id":"FFF-IMG-0375","png":"PNG/IMG_0375.png","source_text":"もはや、のがれることはできんぞ。","vi":"Giờ ngươi hết đường thoát rồi!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; giọng phản diện."}
+{"id":"FFF-IMG-0389","png":"PNG/IMG_0389.png","source_text":"もっとなかまをつれてくるからね。","vi":"Tớ sẽ dẫn thêm đồng đội tới nhé.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; giữ xưng hô tạm tới khi xem cảnh."}
+{"id":"FFF-IMG-0390","png":"PNG/IMG_0390.png","source_text":"さきにはじめててくれ。","vi":"Cứ bắt đầu trước đi nhé.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc."}
+{"id":"FFF-IMG-0398","png":"PNG/IMG_0398.png","source_text":"↓二時間後のドラえもん","vi":"↓ Đôrêmon 2 tiếng sau","status":"DA_CHEP_VA_DICH","position":"Chú thích cạnh hình, giữ mũi tên; ruby không cần vẽ lại."}
+{"id":"FFF-IMG-0399","png":"PNG/IMG_0399.png","source_text":"スッキリなおった!!","vi":"Khỏi hẳn rồi!!","status":"DA_CHEP_VA_DICH","position":"Bong bóng bị cắt mép theo bố cục; giữ vùng nền và chữ dọc hoặc dàn dòng ngang vừa khung."}
+{"id":"FFF-IMG-0415","png":"PNG/IMG_0415.png","source_text":"ビリ","vi":"TÊ TÊ!","status":"DA_CHEP_VA_DICH","position":"Hai ký tự ビリ đọc được; đối chiếu BGEEvent029Text 電気ビリビリ và IMG_0417 tia điện. Giữ kiểu chữ nghiêng."}
+{"id":"FFF-IMG-0416","png":"PNG/IMG_0416.png","source_text":"ビリ","vi":"TÊ TÊ!","status":"DA_CHEP_VA_DICH","position":"Biến thể hiệu ứng điện của IMG_0415; giữ màu và dáng chữ, không tách thành chữ B."}
+{"id":"FFF-IMG-0420","png":"PNG/IMG_0420.png","source_text":"今からおまえは、おれの親友だ！心の友だ！","vi":"Từ giờ mày là bạn chí cốt của tao! Bạn tâm giao của tao!","status":"DA_CHEP_VA_DICH","position":"Bong bóng lớn; giọng Chaien, đại từ theo câu gốc; cần kiểm người nói trong cảnh."}
+{"id":"FFF-IMG-0421","png":"PNG/IMG_0421.png","source_text":"剛田くん！","vi":"Chaien ơi!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; Gouda là họ của Chaien, ưu tiên tên tuổi thơ."}
+{"id":"FFF-IMG-0432","png":"PNG/IMG_0432.png","source_text":"ぼく だけど。","vi":"Tớ đây mà.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc nhỏ."}
+{"id":"FFF-IMG-0433","png":"PNG/IMG_0433.png","source_text":"気にさわったかしら。","vi":"Không biết có làm cậu phật ý không nhỉ.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; cần xem người nói để chốt xưng hô."}
+{"id":"FFF-IMG-0445","png":"PNG/IMG_0445.png","source_text":"ワッ","vi":"OÁI!","status":"DA_CHEP_VA_DICH","position":"Chữ tượng thanh; kiểm ngữ cảnh giật mình."}
+{"id":"FFF-IMG-0450","png":"PNG/IMG_0450.png","source_text":"そばについててあげないとあぶなくて見てられないから。","vi":"Không ở bên trông chừng cậu thì nguy hiểm quá, tớ không yên tâm được.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc, giữ ý lo lắng; dàn chữ vừa khung khi repack."}
+{"id":"FFF-IMG-0454","png":"PNG/IMG_0454.png","source_text":"あ、あ、ありがとう!!","vi":"C-cảm ơn cậu!!","status":"DA_CHEP_VA_DICH","position":"Chữ dọc, giữ nói lắp."}
+{"id":"FFF-IMG-0464","png":"PNG/IMG_0464.png","source_text":"あ……。","vi":"À……","status":"DA_CHEP_VA_DICH","position":"Bong bóng nhỏ; giữ ngập ngừng."}
+{"id":"FFF-IMG-0471","png":"PNG/IMG_0471.png","source_text":"家出スルダ。","vi":"Tui bỏ nhà đi đây.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; giọng Gonsuke dự kiến, đối chiếu người nói."}
+{"id":"FFF-IMG-0475","png":"PNG/IMG_0475.png","source_text":"ぼくらがなんのためにここまでつれてきたと思うんだ。","vi":"Cậu nghĩ bọn tớ đưa cậu tới tận đây để làm gì hả?","status":"DA_CHEP_VA_DICH","position":"Cảnh 035 chia tay Pisu; đối chiếu IMG_0474/0476/0487 và BGEEvent035Text. Dùng cậu/bọn tớ theo ngôi bạn bè; không gán tên người nói."}
+{"id":"FFF-IMG-0476","png":"PNG/IMG_0476.png","source_text":"来ちゃだめ!!","vi":"Đừng tới đây!!","status":"DA_CHEP_VA_DICH","position":"Bong bóng gấp; giữ dấu chấm than."}
+{"id":"FFF-IMG-0477","png":"PNG/IMG_0477.png","source_text":"ピューイ。","vi":"Píu-í!","status":"DA_CHEP_VA_DICH","position":"Cảnh 035 có Pisu IMG_0487; đây là tiếng kêu của sinh vật, thống nhất kiểu Píu trong bộ đồng đội."}
+{"id":"FFF-IMG-0502","png":"PNG/IMG_0502.png","source_text":"もちろん逃げるしたくですねん。","vi":"Tất nhiên là chuẩn bị chuồn rồi chớ!","status":"DA_CHEP_VA_DICH","position":"Cảnh 036 có nhóm Mojako IMG_0503, đuôi câu ですねん mang khẩu khí địa phương; giữ giọng dí dỏm, không tự gán người nói."}
+{"id":"FFF-IMG-0509","png":"PNG/IMG_0509.png","source_text":"ヘソ曲がりめっ クックク……。","vi":"Đồ cứng đầu! Khục khục khục…","status":"DA_CHEP_VA_DICH","position":"Cảnh 037 Điện hạ Umeboshi, đối chiếu bong bóng IMG_0509/0510. Âm cười クックク là cười khục khục; không nhầm thành hí hí."}
+{"id":"FFF-IMG-0510","png":"PNG/IMG_0510.png","source_text":"また遊びにくるねーっ。","vi":"Lần sau tớ lại đến chơi nhaaa!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc, giữ giọng kéo dài."}
+{"id":"FFF-IMG-0521","png":"PNG/IMG_0521.png","source_text":"０点も、みんなでとればこわくない。","vi":"0 điểm cũng chẳng sợ, miễn là cả đám cùng ăn 0!","status":"DA_CHEP_VA_DICH","position":"Bong bóng răng cưa; giữ điểm 0 và ý cả nhóm cùng bị điểm kém."}
+{"id":"FFF-IMG-0543","png":"PNG/IMG_0543.png","source_text":"うん。","vi":"Ừ.","status":"DA_CHEP_VA_DICH","position":"Bong bóng nhỏ."}
+{"id":"FFF-IMG-0544","png":"PNG/IMG_0544.png","source_text":"友だちだろ！仲間だろ!!／おまえの物はおれの物、おれの物もおれの物…な!!","vi":"Bạn bè mà! Cùng một hội mà!!／Đồ của mày là của tao, đồ của tao cũng là của tao… nhá!!","status":"DA_CHEP_VA_DICH","position":"Hai bong bóng phải/trái; câu cửa miệng Chaien, giữ giọng gốc."}
+{"id":"FFF-IMG-0558","png":"PNG/IMG_0558.png","source_text":"ビュッ","vi":"VÚT!","status":"DA_CHEP_VA_DICH","position":"Cảnh 041 dây thừng hoán đổi, đối chiếu IMG_0554 và BGEEvent041Text; chữ chỉ chuyển động nhanh."}
+{"id":"FFF-IMG-0559","png":"PNG/IMG_0559.png","source_text":"いいわ！自分の幸運は自分で見つける!!／この手で巨万の富をつかみとってみせるわ!!","vi":"Được thôi! Vận may của mình thì tự mình tìm!!／Chính tay mình sẽ kiếm được cả gia tài cho mà xem!!","status":"DA_CHEP_VA_DICH","position":"Hai bong bóng, phải/trái; giữ xưng hô trung tính."}
+{"id":"FFF-IMG-0581","png":"PNG/IMG_0581.png","source_text":"ここに宝が埋まってるのね。","vi":"Kho báu được chôn ngay đây nhỉ.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc, cảnh 044."}
+{"id":"FFF-IMG-0592","png":"PNG/IMG_0592.png","source_text":"すみごこちのいい世界にしようじゃないか。","vi":"Ta cùng biến nơi này thành một thế giới đáng sống nhé.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc, cảnh 045; chưa xác minh người nói."}
+{"id":"FFF-IMG-0593","png":"PNG/IMG_0593.png","source_text":"じゃまものはけしてしまえ。","vi":"Xóa sổ hết những kẻ cản đường đi.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; giữ sắc thái ra lệnh."}
+{"id":"FFF-IMG-0594","png":"PNG/IMG_0594.png","source_text":"な、かんたんだろ。","vi":"Đấy, dễ ợt đúng không?","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc, cảnh 045."}
+{"id":"FFF-IMG-0618","png":"PNG/IMG_0618.png","source_text":"パッ","vi":"BỤP!","status":"DA_CHEP_VA_DICH","position":"Cảnh 047 dịch chuyển, hình tia sáng/biến mất và BGEEvent047Text; dùng tiếng bật xuất hiện thay cho chuyển động dài VỤT."}
+{"id":"FFF-IMG-0620","png":"PNG/IMG_0620.png","source_text":"モンガー","vi":"MONGER!","status":"DA_CHEP_VA_DICH","position":"Cảnh 047 có Monger IMG_0614, tiếng kêu theo tên nhân vật đã thống nhất CP007/008."}
+{"id":"FFF-IMG-0627","png":"PNG/IMG_0627.png","source_text":"お友だちになれてうれしいわ。","vi":"Tớ vui vì được làm bạn với cậu.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc, cảnh 048."}
+{"id":"FFF-IMG-0640","png":"PNG/IMG_0640.png","source_text":"げーぷ！ほんとに天国みたいな星だよ。","vi":"Ợ! Hành tinh này đúng là thiên đường!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; đọc từ phải sang trái."}
+{"id":"FFF-IMG-0641","png":"PNG/IMG_0641.png","source_text":"いくら食べてもただなんだから。","vi":"Ăn bao nhiêu cũng miễn phí mà.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc."}
+{"id":"FFF-IMG-0653","png":"PNG/IMG_0653.png","source_text":"「タイムマシン」で取りよせたの。","vi":"Tớ dùng Cỗ máy thời gian lấy về đấy.","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; giữ tên bảo bối thống nhất."}
+{"id":"FFF-IMG-0654","png":"PNG/IMG_0654.png","source_text":"こんなごちそう、きみが作ったの？","vi":"Cậu làm cả bữa tiệc thịnh soạn này à?","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc."}
+{"id":"FFF-IMG-0668","png":"PNG/IMG_0668.png","source_text":"ファイナルゲーム！","vi":"Trò chơi chung kết!","status":"DA_CHEP_VA_DICH","position":"Logo chữ lớn, giữ viền và hiệu ứng gradient."}
+{"id":"FFF-IMG-0673","png":"PNG/IMG_0673.png","source_text":"ゴールドラッシュ!!","vi":"Cơn sốt vàng!!","status":"DA_CHEP_VA_DICH","position":"Reference GoldRush_00.nwlyt xác nhận tên hiệu ứng; phân biệt ゴールデンタイム là kỹ năng Giờ vàng. Không thêm giả định về cơ chế."}
+{"id":"FFF-IMG-0690","png":"PNG/IMG_0690.png","source_text":"「そのた」のヘルプからいつでも確認できます","vi":"Có thể xem lại bất cứ lúc nào trong Khác → Hướng dẫn.","status":"DA_CHEP_VA_DICH","position":"Dòng chú thích ngang; giữ khớp nhãn menu."}
+{"id":"FFF-IMG-0706","png":"PNG/IMG_0706.png","source_text":"なかまマス／ショップマス／フレンドメーカーマス／チェックポイント","vi":"Ô Đồng đội／Ô Cửa hàng／Ô Kết bạn／Điểm kiểm tra","status":"DA_CHEP_VA_DICH","position":"Bốn ô theo thứ tự trên trái, trên phải, dưới trái, dưới phải; giữ biểu tượng."}
+{"id":"FFF-IMG-0717","png":"PNG/IMG_0717.png","source_text":"Bボタン：早送り","vi":"Nút B: Tua nhanh","status":"DA_CHEP_VA_DICH","position":"Nhãn thao tác; giữ biểu tượng B."}
+{"id":"FFF-IMG-0718","png":"PNG/IMG_0718.png","source_text":"進め！プラネットシティ","vi":"Tiến lên! Thành phố Hành tinh","status":"DA_CHEP_VA_DICH","position":"Logo màn 1; thống nhất OpeningStage01, giữ màu và bố cục."}
+{"id":"FFF-IMG-0719","png":"PNG/IMG_0719.png","source_text":"飛べ！タイムトラベラーズ","vi":"Bay lên! Du hành Thời gian","status":"DA_CHEP_VA_DICH","position":"Logo màn 2; thống nhất OpeningStage02."}
+{"id":"FFF-IMG-0720","png":"PNG/IMG_0720.png","source_text":"探せ！ジャングルアドベンチャー","vi":"Tìm kiếm! Phiêu lưu Rừng Xanh","status":"DA_CHEP_VA_DICH","position":"Logo màn 3; giữ viền trắng và bố cục."}
+{"id":"FFF-IMG-0721","png":"PNG/IMG_0721.png","source_text":"運べ！メカメカファクトリー","vi":"Vận chuyển! Nhà máy Robot","status":"DA_CHEP_VA_DICH","position":"Logo màn 4; giữ viền trắng và bố cục."}
+{"id":"FFF-IMG-0722","png":"PNG/IMG_0722.png","source_text":"集まれ！フレンドタウン","vi":"Tụ họp! Thị trấn Bạn bè","status":"DA_CHEP_VA_DICH","position":"Logo màn 5; giữ viền trắng và bố cục."}
+{"id":"FFF-IMG-0723","png":"PNG/IMG_0723.png","source_text":"倒せ！ワルモノタウン","vi":"Đánh bại! Thị trấn Kẻ xấu","status":"DA_CHEP_VA_DICH","position":"Logo màn 6; giữ viền trắng và bố cục."}
+{"id":"FFF-IMG-0725","png":"PNG/IMG_0725.png","source_text":"バトル！","vi":"Đối đầu!","status":"DA_CHEP_VA_DICH","position":"Chữ hiệu ứng, giữ gradient và viền."}
+{"id":"FFF-IMG-0728","png":"PNG/IMG_0728.png","source_text":"ピッタリボーナス！","vi":"Thưởng dừng đúng ô!","status":"DA_CHEP_VA_DICH","position":"Chữ hiệu ứng; khớp hướng dẫn bàn cờ."}
+{"id":"FFF-IMG-0729","png":"PNG/IMG_0729.png","source_text":"STOP","vi":"DỪNG!","status":"DA_CHEP_VA_DICH","position":"Biển hiệu chữ; giữ nền sao tím."}
+{"id":"FFF-IMG-0730","png":"PNG/IMG_0730.png","source_text":"アシスト","vi":"Hỗ trợ","status":"DA_CHEP_VA_DICH","position":"Nhãn phía trên mũi tên; giữ mũi tên."}
+{"id":"FFF-IMG-0731","png":"PNG/IMG_0731.png","source_text":"カウンター","vi":"Phản đòn","status":"DA_CHEP_VA_DICH","position":"Nhãn phía trên mũi tên; giữ mũi tên."}
+{"id":"FFF-IMG-0735","png":"PNG/IMG_0735.png","source_text":"決定","vi":"Xác nhận","status":"DA_CHEP_VA_DICH","position":"Nút cam; giữ biểu tượng A và nền nút."}
+{"id":"FFF-IMG-0739","png":"PNG/IMG_0739.png","source_text":"戻る","vi":"Quay lại","status":"DA_CHEP_VA_DICH","position":"Nút xanh; giữ biểu tượng B và nền nút."}
+{"id":"FFF-IMG-0740","png":"PNG/IMG_0740.png","source_text":"戻る","vi":"Quay lại","status":"DA_CHEP_VA_DICH","position":"Nút xanh không có biểu tượng B; giữ nền."}
+{"id":"FFF-IMG-0741","png":"PNG/IMG_0741.png","source_text":"なかまパワー","vi":"Sức mạnh đồng đội","status":"DA_CHEP_VA_DICH","position":"Nhãn ngang; khớp thuật ngữ chính."}
+{"id":"FFF-IMG-0742","png":"PNG/IMG_0742.png","source_text":"なかまパワーを使う！","vi":"Dùng sức mạnh đồng đội!","status":"DA_CHEP_VA_DICH","position":"Nút cam; giữ biểu tượng A, kiểm độ dài chữ."}
+{"id":"FFF-IMG-0757","png":"PNG/IMG_0757.png","source_text":"アシスト","vi":"Hỗ trợ","status":"DA_CHEP_VA_DICH","position":"Chữ hồng viền trắng."}
+{"id":"FFF-IMG-0758","png":"PNG/IMG_0758.png","source_text":"チャンス！","vi":"Cơ hội!","status":"DA_CHEP_VA_DICH","position":"Chữ đen viền trắng."}
+{"id":"FFF-IMG-0764","png":"PNG/IMG_0764.png","source_text":"カウンター！","vi":"Phản đòn!","status":"DA_CHEP_VA_DICH","position":"Chữ đỏ viền trắng."}
+{"id":"FFF-IMG-0765","png":"PNG/IMG_0765.png","source_text":"カウンター","vi":"Phản đòn","status":"DA_CHEP_VA_DICH","position":"Chữ đen viền trắng."}
+{"id":"FFF-IMG-0770","png":"PNG/IMG_0770.png","source_text":"サイコロ+1","vi":"Xúc xắc +1","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ +1 và viền đỏ."}
+{"id":"FFF-IMG-0771","png":"PNG/IMG_0771.png","source_text":"サイコロ+2","vi":"Xúc xắc +2","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ +2 và viền đỏ."}
+{"id":"FFF-IMG-0772","png":"PNG/IMG_0772.png","source_text":"1マス進む","vi":"Tiến 1 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0773","png":"PNG/IMG_0773.png","source_text":"2マス進む","vi":"Tiến 2 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0774","png":"PNG/IMG_0774.png","source_text":"3マス進む","vi":"Tiến 3 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0775","png":"PNG/IMG_0775.png","source_text":"4マス進む","vi":"Tiến 4 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0776","png":"PNG/IMG_0776.png","source_text":"5マス進む","vi":"Tiến 5 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0777","png":"PNG/IMG_0777.png","source_text":"6マス進む","vi":"Tiến 6 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0778","png":"PNG/IMG_0778.png","source_text":"7マス進む","vi":"Tiến 7 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0779","png":"PNG/IMG_0779.png","source_text":"8マス進む","vi":"Tiến 8 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0780","png":"PNG/IMG_0780.png","source_text":"9マス進む","vi":"Tiến 9 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0781","png":"PNG/IMG_0781.png","source_text":"10マス進む","vi":"Tiến 10 ô","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ số ô và màu viền."}
+{"id":"FFF-IMG-0782","png":"PNG/IMG_0782.png","source_text":"サイコロふりなおし","vi":"Tung lại xúc xắc","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ màu viền."}
+{"id":"FFF-IMG-0783","png":"PNG/IMG_0783.png","source_text":"ポイントゲット","vi":"Nhận điểm F","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ màu viền."}
+{"id":"FFF-IMG-0784","png":"PNG/IMG_0784.png","source_text":"ショップ半額","vi":"Cửa hàng nửa giá","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; khớp hiệu ứng giảm giá."}
+{"id":"FFF-IMG-0785","png":"PNG/IMG_0785.png","source_text":"アイテムゲット","vi":"Nhận vật phẩm","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ màu viền."}
+{"id":"FFF-IMG-0786","png":"PNG/IMG_0786.png","source_text":"さらにアイテムゲット","vi":"Nhận thêm vật phẩm","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ màu viền."}
+{"id":"FFF-IMG-0787","png":"PNG/IMG_0787.png","source_text":"なかまマスへ","vi":"Đến ô Đồng đội","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; khớp tên ô."}
+{"id":"FFF-IMG-0788","png":"PNG/IMG_0788.png","source_text":"キラなかまゲット","vi":"Nhận đồng đội lấp lánh","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; khớp thuật ngữ chính."}
+{"id":"FFF-IMG-0789","png":"PNG/IMG_0789.png","source_text":"イベントマスへ","vi":"Đến ô Sự kiện","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; khớp tên ô."}
+{"id":"FFF-IMG-0790","png":"PNG/IMG_0790.png","source_text":"なかま交換","vi":"Trao đổi đồng đội","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; giữ màu viền."}
+{"id":"FFF-IMG-0791","png":"PNG/IMG_0791.png","source_text":"空気砲バトル","vi":"Bắn Pháo không khí","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; khớp tên minigame."}
+{"id":"FFF-IMG-0792","png":"PNG/IMG_0792.png","source_text":"ポイント半減","vi":"Giảm nửa điểm F","status":"DA_CHEP_VA_DICH","position":"Nhãn sức mạnh; không đổi tỷ lệ."}
+{"id":"FFF-IMG-0797","png":"PNG/IMG_0797.png","source_text":"失敗…","vi":"Thất bại…","status":"DA_CHEP_VA_DICH","position":"Chữ hiệu ứng; giữ gradient tím."}
+{"id":"FFF-IMG-0802","png":"PNG/IMG_0802.png","source_text":"そのたメニュー","vi":"Menu Khác","status":"DA_CHEP_VA_DICH","position":"Tiêu đề menu, giữ chữ trắng."}
+{"id":"FFF-IMG-0804","png":"PNG/IMG_0804.png","source_text":"なかま情報／ヘルプ／セーブして中断","vi":"Thông tin đồng đội／Hướng dẫn／Lưu và tạm dừng","status":"DA_CHEP_VA_DICH","position":"Ba nhãn từ trên xuống; giữ từng vùng UV, không dồn chữ."}
+{"id":"FFF-IMG-0812","png":"PNG/IMG_0812.png","source_text":"あなた","vi":"Bạn","status":"DA_CHEP_VA_DICH","position":"Nhãn người chơi trên thẻ; giữ nền và viền."}
+{"id":"FFF-IMG-0815","png":"PNG/IMG_0815.png","source_text":"ボーナスゲット！","vi":"Nhận thưởng!","status":"DA_CHEP_VA_DICH","position":"Bong bóng hai dòng; giữ viền xanh/vàng."}
+{"id":"FFF-IMG-0816","png":"PNG/IMG_0816.png","source_text":"完成！","vi":"Hoàn thành!","status":"DA_CHEP_VA_DICH","position":"Chữ hiệu ứng; giữ màu xanh/trắng."}
+{"id":"FFF-IMG-0817","png":"PNG/IMG_0817.png","source_text":"完成！！","vi":"Hoàn thành!!","status":"DA_CHEP_VA_DICH","position":"Chữ hiệu ứng; giữ màu xanh/vàng."}
+{"id":"FFF-IMG-0824","png":"PNG/IMG_0824.png","source_text":"ロボット","vi":"Robot","status":"DA_CHEP_VA_DICH","position":"Nhãn chữ, giữ viền xanh."}
+{"id":"FFF-IMG-0826","png":"PNG/IMG_0826.png","source_text":"SFロボ","vi":"Robot SF","status":"DA_CHEP_VA_DICH","position":"Nhãn chữ, giữ SF và viền xanh."}
+{"id":"FFF-IMG-0834","png":"PNG/IMG_0834.png","source_text":"パーツ","vi":"Linh kiện","status":"DA_CHEP_VA_DICH","position":"Nhãn linh kiện robot; kiểm độ dài chữ."}
+{"id":"FFF-IMG-0867","png":"PNG/IMG_0867.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Nhãn dọc nền tím; giữ nền, kiểm bố cục dọc."}
+{"id":"FFF-IMG-0868","png":"PNG/IMG_0868.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Nhãn dọc nền vàng; giữ nền, kiểm bố cục dọc."}
+{"id":"FFF-IMG-0870","png":"PNG/IMG_0870.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Nhãn dọc nền hồng; giữ nền, kiểm bố cục dọc."}
+{"id":"FFF-IMG-0871","png":"PNG/IMG_0871.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Nhãn dọc nền xanh; giữ nền, kiểm bố cục dọc."}
+{"id":"FFF-IMG-0872","png":"PNG/IMG_0872.png","source_text":"ターン","vi":"Lượt","status":"DA_CHEP_VA_DICH","position":"Nhãn bên phải thanh tím; giữ vùng trống bên trái cho số lượt."}
+{"id":"FFF-IMG-0875","png":"PNG/IMG_0875.png","source_text":"のび太","vi":"Nôbita","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0877","png":"PNG/IMG_0877.png","source_text":"しずか","vi":"Xuka","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0879","png":"PNG/IMG_0879.png","source_text":"スネ夫","vi":"Xêkô","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0881","png":"PNG/IMG_0881.png","source_text":"ジャイアン","vi":"Chaien","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0883","png":"PNG/IMG_0883.png","source_text":"のび太のパパ","vi":"Bố Nôbita","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0885","png":"PNG/IMG_0885.png","source_text":"のび太のママ","vi":"Mẹ Nôbita","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0887","png":"PNG/IMG_0887.png","source_text":"ドラミ","vi":"Đôrêmi","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0889","png":"PNG/IMG_0889.png","source_text":"セワシ","vi":"Sewashi","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0891","png":"PNG/IMG_0891.png","source_text":"出木杉くん","vi":"Đêkhi","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0893","png":"PNG/IMG_0893.png","source_text":"先生","vi":"Thầy giáo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0895","png":"PNG/IMG_0895.png","source_text":"神成さん","vi":"Ông Kaminari","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0897","png":"PNG/IMG_0897.png","source_text":"ジャイ子","vi":"Chaikô","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0899","png":"PNG/IMG_0899.png","source_text":"しずかのママ","vi":"Mẹ Xuka","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0901","png":"PNG/IMG_0901.png","source_text":"スネ夫のママ","vi":"Mẹ Xêkô","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0903","png":"PNG/IMG_0903.png","source_text":"武の母ちゃん","vi":"Mẹ Chaien","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0905","png":"PNG/IMG_0905.png","source_text":"ピー助","vi":"Pisu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0907","png":"PNG/IMG_0907.png","source_text":"ペコ","vi":"Peko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0909","png":"PNG/IMG_0909.png","source_text":"美夜子","vi":"Miyoko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0911","png":"PNG/IMG_0911.png","source_text":"リルル","vi":"Riruru","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0913","png":"PNG/IMG_0913.png","source_text":"パオパオ","vi":"Paopao","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0915","png":"PNG/IMG_0915.png","source_text":"ブービー","vi":"Booby","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0917","png":"PNG/IMG_0917.png","source_text":"パー子","vi":"Perko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0919","png":"PNG/IMG_0919.png","source_text":"パーやん","vi":"Peryan","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0921","png":"PNG/IMG_0921.png","source_text":"バードマン","vi":"Birdman","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0923","png":"PNG/IMG_0923.png","source_text":"みつ夫","vi":"Mitsuo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0925","png":"PNG/IMG_0925.png","source_text":"ガン子","vi":"Ganko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0927","png":"PNG/IMG_0927.png","source_text":"カバオ","vi":"Kabao","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0929","png":"PNG/IMG_0929.png","source_text":"サブ","vi":"Sabu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0931","png":"PNG/IMG_0931.png","source_text":"魔土災炎","vi":"Mado Saien","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0933","png":"PNG/IMG_0933.png","source_text":"キテレツ","vi":"Kiteretsu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0935","png":"PNG/IMG_0935.png","source_text":"みよちゃん","vi":"Miyo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0937","png":"PNG/IMG_0937.png","source_text":"トンガリ","vi":"Tongari","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0939","png":"PNG/IMG_0939.png","source_text":"ブタゴリラ","vi":"Butagorilla","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0941","png":"PNG/IMG_0941.png","source_text":"勉三さん","vi":"Anh Benzo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0943","png":"PNG/IMG_0943.png","source_text":"キテレツ斎","vi":"Kiteretsusai","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0945","png":"PNG/IMG_0945.png","source_text":"高畑さん","vi":"Takahata","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0947","png":"PNG/IMG_0947.png","source_text":"コンポコ","vi":"Konpoko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0949","png":"PNG/IMG_0949.png","source_text":"魔美のパパ","vi":"Bố Mami","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0951","png":"PNG/IMG_0951.png","source_text":"魔美のママ","vi":"Mẹ Mami","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0953","png":"PNG/IMG_0953.png","source_text":"エリちゃん","vi":"Eri","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0955","png":"PNG/IMG_0955.png","source_text":"ワンダユウ","vi":"Wandayu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0957","png":"PNG/IMG_0957.png","source_text":"内木くん","vi":"Uchiki","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0959","png":"PNG/IMG_0959.png","source_text":"ダルーサ","vi":"Darusa","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0961","png":"PNG/IMG_0961.png","source_text":"モンガー","vi":"Monger","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0963","png":"PNG/IMG_0963.png","source_text":"ゴンスケ","vi":"Gonsuke","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0965","png":"PNG/IMG_0965.png","source_text":"オナベ","vi":"Onabe","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0967","png":"PNG/IMG_0967.png","source_text":"ルナ","vi":"Luna","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0969","png":"PNG/IMG_0969.png","source_text":"モジャ公","vi":"Mojako","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0971","png":"PNG/IMG_0971.png","source_text":"ドンモ","vi":"Donmo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0973","png":"PNG/IMG_0973.png","source_text":"空夫","vi":"Sorao","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0975","png":"PNG/IMG_0975.png","source_text":"オットー","vi":"Otto","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0977","png":"PNG/IMG_0977.png","source_text":"タコペッティ","vi":"Takopetti","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0979","png":"PNG/IMG_0979.png","source_text":"ポコニャン","vi":"Poko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0981","png":"PNG/IMG_0981.png","source_text":"並平凡","vi":"Namihira Bon","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0983","png":"PNG/IMG_0983.png","source_text":"リーム","vi":"Ream","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0985","png":"PNG/IMG_0985.png","source_text":"ユミ子","vi":"Yumiko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0987","png":"PNG/IMG_0987.png","source_text":"ブヨヨン","vi":"Buyoyon","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0989","png":"PNG/IMG_0989.png","source_text":"デンカ","vi":"Điện hạ","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0991","png":"PNG/IMG_0991.png","source_text":"王さま","vi":"Nhà vua","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0993","png":"PNG/IMG_0993.png","source_text":"おきさきさま","vi":"Hoàng hậu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0995","png":"PNG/IMG_0995.png","source_text":"ベニショーガ","vi":"Benishoga","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0997","png":"PNG/IMG_0997.png","source_text":"モッコロ","vi":"Mokkoro","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-0999","png":"PNG/IMG_0999.png","source_text":"バケル","vi":"Bakeru","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-1001","png":"PNG/IMG_1001.png","source_text":"ユメ代","vi":"Yumeyo","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-1003","png":"PNG/IMG_1003.png","source_text":"トロン","vi":"Toron","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-1005","png":"PNG/IMG_1005.png","source_text":"バウバウ","vi":"Baubau","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-1007","png":"PNG/IMG_1007.png","source_text":"ミウミウ","vi":"Miumiu","status":"DA_CHEP_VA_DICH","position":"Nhãn tên đồng đội 92x28; khớp CP008, giữ viền xanh. Tên phụ chưa xác minh ấn bản cũ giữ theo quy chuẩn hiện tại."}
+{"id":"FFF-IMG-1024","png":"PNG/IMG_1024.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm; giữ màu xanh và chi tiết trang trí."}
+{"id":"FFF-IMG-1025","png":"PNG/IMG_1025.png","source_text":"パーマン","vi":"Siêu nhân Pacman","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm, không phải tên nhân vật; giữ màu đỏ/vàng."}
+{"id":"FFF-IMG-1026","png":"PNG/IMG_1026.png","source_text":"キテレツ大百科","vi":"Cuốn từ điển kỳ bí","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm; tên dài cần bố trí lại trong khung gốc."}
+{"id":"FFF-IMG-1027","png":"PNG/IMG_1027.png","source_text":"エスパー魔美","vi":"Siêu nhân Mami","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm; giữ màu hồng/đỏ."}
+{"id":"FFF-IMG-1028","png":"PNG/IMG_1028.png","source_text":"チンプイ","vi":"Chuột Chinba","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm; tên tuổi thơ đã thống nhất."}
+{"id":"FFF-IMG-1029","png":"PNG/IMG_1029.png","source_text":"21エモン","vi":"21Emon","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm; giữ số 21 và viền xanh."}
+{"id":"FFF-IMG-1031","png":"PNG/IMG_1031.png","source_text":"なかまゲット！","vi":"Nhận đồng đội!","status":"DA_CHEP_VA_DICH","position":"Hai đoạn chữ trong atlas; nối theo UV gốc, giữ viền xanh."}
+{"id":"FFF-IMG-1032","png":"PNG/IMG_1032.png","source_text":"キラなかまゲット！","vi":"Nhận đồng đội lấp lánh!","status":"DA_CHEP_VA_DICH","position":"Hai đoạn chữ trong atlas; nối theo UV gốc, giữ viền hồng."}
+{"id":"FFF-IMG-1063","png":"PNG/IMG_1063.png","source_text":"古代ローマ時代についた！","vi":"Đã tới thời La Mã cổ đại!","status":"DA_CHEP_VA_DICH","position":"Nhãn thông báo điểm đến; giữ viền xanh."}
+{"id":"FFF-IMG-1064","png":"PNG/IMG_1064.png","source_text":"西部開拓時代についた！","vi":"Đã tới thời khai phá miền Tây!","status":"DA_CHEP_VA_DICH","position":"Nhãn thông báo điểm đến; giữ viền vàng."}
+{"id":"FFF-IMG-1065","png":"PNG/IMG_1065.png","source_text":"恐竜の時代についた！","vi":"Đã tới thời khủng long!","status":"DA_CHEP_VA_DICH","position":"Nhãn thông báo điểm đến; giữ viền cam."}
+{"id":"FFF-IMG-1074","png":"PNG/IMG_1074.png","source_text":"ターン！","vi":"Lượt!","status":"DA_CHEP_VA_DICH","position":"Nhãn bắt đầu lượt; cần ghép với tên nhân vật và IMG_1072 khi kiểm layout."}
+{"id":"FFF-IMG-1086","png":"PNG/IMG_1086.png","source_text":"ワーッ、アステロイドだ!!","vi":"Áaaa, tiểu hành tinh kìa!!","status":"DA_CHEP_VA_DICH","position":"Ảnh mẫu có một bong bóng, đối chiếu trực tiếp IMG_1088. Giữ nguyên hình và dàn lại đúng bong bóng khi xử lý."}
+{"id":"FFF-IMG-1087","png":"PNG/IMG_1087.png","source_text":"ワーッ 鉄の死神だー！","vi":"Áaaa! Tử thần sắt thép kìa!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; giữ viền răng cưa và giọng hoảng hốt."}
+{"id":"FFF-IMG-1088","png":"PNG/IMG_1088.png","source_text":"ワーッ、アステロイドだ!!","vi":"Áaaa, tiểu hành tinh kìa!!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc; giữ viền răng cưa."}
+{"id":"FFF-IMG-1120","png":"PNG/IMG_1120.png","source_text":"1回 C×10","vi":"1 lượt C×10","status":"DA_CHEP_VA_DICH","position":"Nhãn trên thân máy; giữ 1, C, ×10 và toàn bộ hình máy."}
+{"id":"FFF-IMG-1124","png":"PNG/IMG_1124.png","source_text":"マシンを回す","vi":"Quay thưởng","status":"DA_CHEP_VA_DICH","position":"Nút đỏ; giữ biểu tượng A."}
+{"id":"FFF-IMG-1125","png":"PNG/IMG_1125.png","source_text":"戻る","vi":"Quay lại","status":"DA_CHEP_VA_DICH","position":"Nút cam; giữ biểu tượng B."}
+{"id":"FFF-IMG-1126","png":"PNG/IMG_1126.png","source_text":"NEWの確率","vi":"Tỷ lệ nhận món mới","status":"DA_CHEP_VA_DICH","position":"Giữ ô số động và ký hiệu %; không thêm tỷ lệ cụ thể."}
+{"id":"FFF-IMG-1127","png":"PNG/IMG_1127.png","source_text":"コインが足りません","vi":"Không đủ xu","status":"DA_CHEP_VA_DICH","position":"Thông báo thiếu xu C; giữ viền trắng."}
+{"id":"FFF-IMG-1134","png":"PNG/IMG_1134.png","source_text":"コイン投入数","vi":"Số xu đã nạp","status":"DA_CHEP_VA_DICH","position":"Giữ khung số động bên dưới."}
+{"id":"FFF-IMG-1138","png":"PNG/IMG_1138.png","source_text":"NEW","vi":"MỚI","status":"DA_CHEP_VA_DICH","position":"Nhãn đồ mới; giữ gradient vàng và viền tím."}
+{"id":"FFF-IMG-1140","png":"PNG/IMG_1140.png","source_text":"次へ","vi":"Tiếp theo","status":"DA_CHEP_VA_DICH","position":"Nút đỏ; giữ biểu tượng A."}
+{"id":"FFF-IMG-1148","png":"PNG/IMG_1148.png","source_text":"イベントマスプレビューを見る","vi":"Xem trước ô Sự kiện","status":"DA_CHEP_VA_DICH","position":"Hai đoạn chữ trong atlas; nối theo UV gốc."}
+{"id":"FFF-IMG-1149","png":"PNG/IMG_1149.png","source_text":"カプセルマシン","vi":"Máy quay thưởng","status":"DA_CHEP_VA_DICH","position":"Nhãn menu; giữ màu hồng."}
+{"id":"FFF-IMG-1150","png":"PNG/IMG_1150.png","source_text":"コレクション辞典","vi":"Từ điển bộ sưu tập","status":"DA_CHEP_VA_DICH","position":"Nhãn menu; giữ màu xanh nhạt."}
+{"id":"FFF-IMG-1152","png":"PNG/IMG_1152.png","source_text":"作品別に辞典を見る","vi":"Xem từ điển theo tác phẩm","status":"DA_CHEP_VA_DICH","position":"Hai đoạn chữ trong atlas; nối theo UV gốc."}
+{"id":"FFF-IMG-1156","png":"PNG/IMG_1156.png","source_text":"NEW","vi":"MỚI","status":"DA_CHEP_VA_DICH","position":"Nhãn đồ mới; giữ gradient vàng và viền tím."}
+{"id":"FFF-IMG-1157","png":"PNG/IMG_1157.png","source_text":"作品を選択してください","vi":"Hãy chọn tác phẩm","status":"DA_CHEP_VA_DICH","position":"Hai phần dải tiêu đề ghép lại; giữ nền đỏ và mép UV."}
+{"id":"FFF-IMG-1170","png":"PNG/IMG_1170.png","source_text":"イベントマスプレビュー","vi":"Xem trước ô Sự kiện","status":"DA_CHEP_VA_DICH","position":"Hai phần dải tiêu đề ghép lại; giữ nền đỏ và mép UV."}
+{"id":"FFF-IMG-1177","png":"PNG/IMG_1177.png","source_text":"決定","vi":"Xác nhận","status":"DA_CHEP_VA_DICH","position":"Nút đỏ; giữ biểu tượng A."}
+{"id":"FFF-IMG-1178","png":"PNG/IMG_1178.png","source_text":"戻る","vi":"Quay lại","status":"DA_CHEP_VA_DICH","position":"Nút xanh; giữ biểu tượng B."}
+{"id":"FFF-IMG-1179","png":"PNG/IMG_1179.png","source_text":"説明をかくす","vi":"Ẩn hướng dẫn","status":"DA_CHEP_VA_DICH","position":"Nút đỏ; giữ biểu tượng X."}
+{"id":"FFF-IMG-1180","png":"PNG/IMG_1180.png","source_text":"説明をかくす","vi":"Ẩn hướng dẫn","status":"DA_CHEP_VA_DICH","position":"Biến thể nút đỏ; giữ biểu tượng X."}
+{"id":"FFF-IMG-1196","png":"PNG/IMG_1196.png","source_text":"1位","vi":"Hạng 1","status":"DA_CHEP_VA_DICH","position":"Giữ số 1, màu vàng và viền."}
+{"id":"FFF-IMG-1197","png":"PNG/IMG_1197.png","source_text":"2位","vi":"Hạng 2","status":"DA_CHEP_VA_DICH","position":"Giữ số 2, màu xanh ngọc và viền."}
+{"id":"FFF-IMG-1198","png":"PNG/IMG_1198.png","source_text":"3位","vi":"Hạng 3","status":"DA_CHEP_VA_DICH","position":"Giữ số 3, màu cam và viền."}
+{"id":"FFF-IMG-1199","png":"PNG/IMG_1199.png","source_text":"4位","vi":"Hạng 4","status":"DA_CHEP_VA_DICH","position":"Giữ số 4, màu tím/xanh và viền."}
+{"id":"FFF-IMG-1209","png":"PNG/IMG_1209.png","source_text":"Fポイント","vi":"Điểm F","status":"DA_CHEP_VA_DICH","position":"Nhãn kết quả; giữ F."}
+{"id":"FFF-IMG-1210","png":"PNG/IMG_1210.png","source_text":"総Fポイント","vi":"Tổng điểm F","status":"DA_CHEP_VA_DICH","position":"Nhãn kết quả; phân biệt điểm hiện có và tổng điểm."}
+{"id":"FFF-IMG-1211","png":"PNG/IMG_1211.png","source_text":"コンボ","vi":"Combo","status":"DA_CHEP_VA_DICH","position":"Nhãn kết quả; khớp thuật ngữ chính."}
+{"id":"FFF-IMG-1212","png":"PNG/IMG_1212.png","source_text":"フレンドメーカーマス","vi":"Ô Kết bạn","status":"DA_CHEP_VA_DICH","position":"Nhãn kết quả; giữ tên ô."}
+{"id":"FFF-IMG-1213","png":"PNG/IMG_1213.png","source_text":"なかま使用","vi":"Dùng đồng đội","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê số lần dùng sức mạnh đồng đội."}
+{"id":"FFF-IMG-1214","png":"PNG/IMG_1214.png","source_text":"アシスト使用","vi":"Dùng Hỗ trợ","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê số lần kích hoạt Hỗ trợ."}
+{"id":"FFF-IMG-1215","png":"PNG/IMG_1215.png","source_text":"カウンター使用","vi":"Dùng Phản đòn","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê số lần kích hoạt Phản đòn."}
+{"id":"FFF-IMG-1216","png":"PNG/IMG_1216.png","source_text":"アイテム使用","vi":"Dùng vật phẩm","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê."}
+{"id":"FFF-IMG-1217","png":"PNG/IMG_1217.png","source_text":"移動したマス","vi":"Số ô đã đi","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê."}
+{"id":"FFF-IMG-1218","png":"PNG/IMG_1218.png","source_text":"プラスマス","vi":"Ô Cộng điểm","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê."}
+{"id":"FFF-IMG-1219","png":"PNG/IMG_1219.png","source_text":"マイナスマス","vi":"Ô Trừ điểm","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê."}
+{"id":"FFF-IMG-1220","png":"PNG/IMG_1220.png","source_text":"なかまマス","vi":"Ô Đồng đội","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê."}
+{"id":"FFF-IMG-1221","png":"PNG/IMG_1221.png","source_text":"イベントマス","vi":"Ô Sự kiện","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê."}
+{"id":"FFF-IMG-1222","png":"PNG/IMG_1222.png","source_text":"バトルマス","vi":"Ô Đối đầu","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê."}
+{"id":"FFF-IMG-1223","png":"PNG/IMG_1223.png","source_text":"ショップマス","vi":"Ô Cửa hàng","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê."}
+{"id":"FFF-IMG-1224","png":"PNG/IMG_1224.png","source_text":"チェックポイントマス","vi":"Điểm kiểm tra","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê; khớp CP009."}
+{"id":"FFF-IMG-1225","png":"PNG/IMG_1225.png","source_text":"特殊マス","vi":"Ô đặc biệt","status":"DA_CHEP_VA_DICH","position":"Nhãn thống kê."}
+{"id":"FFF-IMG-1258","png":"PNG/IMG_1258.png","source_text":"タイム","vi":"Thời gian","status":"DA_CHEP_VA_DICH","position":"Nhãn đồng hồ; giữ viền đỏ."}
+{"id":"FFF-IMG-1323","png":"PNG/IMG_1323.png","source_text":"ミニドラえもん ウォッシュ！","vi":"Đôrêmini: Tắm sạch nào!","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1327","png":"PNG/IMG_1327.png","source_text":"フライング","vi":"Bấm quá sớm!","status":"DA_CHEP_VA_DICH","position":"Ảnh hướng dẫn; khớp hiệu ứng IMG_1591, chụp lại sau khi vá."}
+{"id":"FFF-IMG-1328","png":"PNG/IMG_1328.png","source_text":"早撃ち！空気砲バトル","vi":"Bắn Pháo không khí","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1332","png":"PNG/IMG_1332.png","source_text":"あたふた！ハッピー鬼ごっこ","vi":"Hết hồn! Trốn tìm cùng Happy","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1335","png":"PNG/IMG_1335.png","source_text":"得点アイテム／加速アイテム","vi":"Vật phẩm điểm／Vật phẩm tăng tốc","status":"DA_CHEP_VA_DICH","position":"Hai bảng từ trên xuống; giữ số 10, 50 và mũi tên."}
+{"id":"FFF-IMG-1336","png":"PNG/IMG_1336.png","source_text":"飛んで集めて！大空中レース","vi":"Bay và thu thập! Đua trên không","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1338","png":"PNG/IMG_1338.png","source_text":"メーター","vi":"Thanh đo","status":"DA_CHEP_VA_DICH","position":"Nhãn dưới ảnh minh họa; giữ thanh 5 đoạn."}
+{"id":"FFF-IMG-1341","png":"PNG/IMG_1341.png","source_text":"画像準備中…","vi":"Đang chuẩn bị ảnh…","status":"DA_CHEP_VA_DICH","position":"Nhãn giữa khung xám; giữ nền."}
+{"id":"FFF-IMG-1342","png":"PNG/IMG_1342.png","source_text":"バシュっと押し出し！ふくろづめ台風","vi":"Đẩy văng! Bão đóng túi","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1346","png":"PNG/IMG_1346.png","source_text":"一発勝負！ヒョンヒョロを探せ！！","vi":"Một cơ hội! Tìm Hyonhyoro","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame; theo tên trong MinigameName, giữ bố cục."}
+{"id":"FFF-IMG-1350","png":"PNG/IMG_1350.png","source_text":"透視で見ぬけ！エスパー訓練","vi":"Nhìn xuyên thấu! Luyện siêu năng lực","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1351","png":"PNG/IMG_1351.png","source_text":"2位","vi":"Hạng 2","status":"DA_CHEP_VA_DICH","position":"Ảnh hướng dẫn; thay nhãn xếp hạng khi chụp lại."}
+{"id":"FFF-IMG-1354","png":"PNG/IMG_1354.png","source_text":"進め！ボクらの重力ボード！！","vi":"Tiến lên! Ván trọng lực của chúng ta!!","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1358","png":"PNG/IMG_1358.png","source_text":"かけろ！ウマタケグランプリ","vi":"Phi nước đại! Umatake Grand Prix","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1362","png":"PNG/IMG_1362.png","source_text":"ジャスト3分！おいしいカップ麺コンテスト","vi":"Canh đúng 3 phút! Thi nấu mì ly ngon","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ số 3."}
+{"id":"FFF-IMG-1366","png":"PNG/IMG_1366.png","source_text":"チッポくんを救え！ノビールハンド！！","vi":"Cứu Chippo! Tay kéo dài!!","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1370","png":"PNG/IMG_1370.png","source_text":"大会議！宇宙人カウンター","vi":"Đại hội! Đếm người ngoài hành tinh","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1374","png":"PNG/IMG_1374.png","source_text":"ワン／ポコニャン／コンポコ","vi":"Wan／Poko／Konpoko","status":"DA_CHEP_VA_DICH","position":"Ba thẻ theo vị trí trên trái, trên phải, dưới; giữ Y/A/B và tên CP007."}
+{"id":"FFF-IMG-1375","png":"PNG/IMG_1375.png","source_text":"ワン","vi":"Wan","status":"DA_CHEP_VA_DICH","position":"Tên dưới hình bên phải; giữ nút Y."}
+{"id":"FFF-IMG-1376","png":"PNG/IMG_1376.png","source_text":"暗記バトル！ウメ星粘土でスッパッパ","vi":"Đấu trí nhớ! Đất sét sao Ume Suppappa","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1378","png":"PNG/IMG_1378.png","source_text":"ゴロ","vi":"LỘC CỘC","status":"DA_CHEP_VA_DICH","position":"Tiếng lăn tuyết trong ảnh hướng dẫn; giữ nút A, kiểm hiệu ứng khi chụp lại."}
+{"id":"FFF-IMG-1380","png":"PNG/IMG_1380.png","source_text":"チーム対抗！雪だるま遊び","vi":"Đấu đội! Làm người tuyết","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1384","png":"PNG/IMG_1384.png","source_text":"キテレツスイッチ！発明を完成させろ！！","vi":"Công tắc Kiteretsu! Hoàn thành phát minh!!","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1388","png":"PNG/IMG_1388.png","source_text":"ドラえもん／パーマン","vi":"Đôrêmon／Siêu nhân Pacman","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm trên bảng điểm và thẻ; giữ +5 và hình nhân vật."}
+{"id":"FFF-IMG-1389","png":"PNG/IMG_1389.png","source_text":"タッグで挑戦！ペア合わせ！！","vi":"Thử thách đồng đội! Ghép cặp!!","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1395","png":"PNG/IMG_1395.png","source_text":"スタコラ！オットー大追跡！！","vi":"Chạy mau! Truy đuổi Otto!!","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1402","png":"PNG/IMG_1402.png","source_text":"ラジコン宇宙人で危機一髪！","vi":"Thoát hiểm cùng người ngoài hành tinh điều khiển từ xa!","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; kiểm độ dài."}
+{"id":"FFF-IMG-1409","png":"PNG/IMG_1409.png","source_text":"響け！ジャイアンリサイタル！！","vi":"Vang lên! Liveshow Chaien!!","status":"DA_CHEP_VA_DICH","position":"Tiêu đề minigame, khớp MinigameName; giữ chữ trắng và bóng đổ."}
+{"id":"FFF-IMG-1410","png":"PNG/IMG_1410.png","source_text":"それまで！","vi":"Hết giờ!","status":"DA_CHEP_VA_DICH","position":"Thanh thông báo kết thúc, giữ màu xanh."}
+{"id":"FFF-IMG-1411","png":"PNG/IMG_1411.png","source_text":"はじめ！","vi":"Bắt đầu!","status":"DA_CHEP_VA_DICH","position":"Thanh thông báo bắt đầu, giữ màu đỏ."}
+{"id":"FFF-IMG-1436","png":"PNG/IMG_1436.png","source_text":"1位","vi":"Hạng 1","status":"DA_CHEP_VA_DICH","position":"Nhãn xếp hạng; giữ số 1 và gradient vàng."}
+{"id":"FFF-IMG-1437","png":"PNG/IMG_1437.png","source_text":"2位","vi":"Hạng 2","status":"DA_CHEP_VA_DICH","position":"Nhãn xếp hạng; giữ số 2 và gradient xanh ngọc."}
+{"id":"FFF-IMG-1438","png":"PNG/IMG_1438.png","source_text":"3位","vi":"Hạng 3","status":"DA_CHEP_VA_DICH","position":"Nhãn xếp hạng; giữ số 3 và gradient cam."}
+{"id":"FFF-IMG-1439","png":"PNG/IMG_1439.png","source_text":"4位","vi":"Hạng 4","status":"DA_CHEP_VA_DICH","position":"Nhãn xếp hạng; giữ số 4 và gradient tím xanh."}
+{"id":"FFF-IMG-1440","png":"PNG/IMG_1440.png","source_text":"あたり","vi":"Trúng!","status":"DA_CHEP_VA_DICH","position":"Nhãn kết quả; giữ viền đỏ."}
+{"id":"FFF-IMG-1441","png":"PNG/IMG_1441.png","source_text":"引き分け","vi":"Hòa","status":"DA_CHEP_VA_DICH","position":"Nhãn kết quả; giữ viền đỏ."}
+{"id":"FFF-IMG-1442","png":"PNG/IMG_1442.png","source_text":"負け","vi":"Thua","status":"DA_CHEP_VA_DICH","position":"Nhãn kết quả; giữ gradient tím."}
+{"id":"FFF-IMG-1443","png":"PNG/IMG_1443.png","source_text":"勝ち","vi":"Thắng","status":"DA_CHEP_VA_DICH","position":"Nhãn kết quả; giữ gradient vàng."}
+{"id":"FFF-IMG-1467","png":"PNG/IMG_1467.png","source_text":"ジャンプ中に A","vi":"Khi đang nhảy: A","status":"DA_CHEP_VA_DICH","position":"Nhãn thao tác; giữ hình nút A."}
+{"id":"FFF-IMG-1468","png":"PNG/IMG_1468.png","source_text":"ジャンプ中に B","vi":"Khi đang nhảy: B","status":"DA_CHEP_VA_DICH","position":"Nhãn thao tác; giữ hình nút B."}
+{"id":"FFF-IMG-1469","png":"PNG/IMG_1469.png","source_text":"ルール","vi":"Luật chơi","status":"DA_CHEP_VA_DICH","position":"Tiêu đề hướng dẫn; giữ chữ xanh."}
+{"id":"FFF-IMG-1470","png":"PNG/IMG_1470.png","source_text":"アドバイス","vi":"Mẹo chơi","status":"DA_CHEP_VA_DICH","position":"Tiêu đề hướng dẫn; giữ chữ xanh."}
+{"id":"FFF-IMG-1471","png":"PNG/IMG_1471.png","source_text":"そうさ","vi":"Điều khiển","status":"DA_CHEP_VA_DICH","position":"Tiêu đề hướng dẫn; giữ chữ xanh."}
+{"id":"FFF-IMG-1472","png":"PNG/IMG_1472.png","source_text":"コンボパワー","vi":"Sức mạnh Combo","status":"DA_CHEP_VA_DICH","position":"Tiêu đề hướng dẫn; giữ chữ xanh."}
+{"id":"FFF-IMG-1478","png":"PNG/IMG_1478.png","source_text":"最終決戦！","vi":"Trận chung kết!","status":"DA_CHEP_VA_DICH","position":"Nhãn chữ vàng; giữ màu và khung."}
+{"id":"FFF-IMG-1479","png":"PNG/IMG_1479.png","source_text":"戻る","vi":"Quay lại","status":"DA_CHEP_VA_DICH","position":"Nút xanh; giữ B."}
+{"id":"FFF-IMG-1495","png":"PNG/IMG_1495.png","source_text":"練習 START","vi":"Tập luyện START","status":"DA_CHEP_VA_DICH","position":"Nút vàng; giữ biểu tượng START."}
+{"id":"FFF-IMG-1496","png":"PNG/IMG_1496.png","source_text":"シチュエーション","vi":"Tình huống","status":"DA_CHEP_VA_DICH","position":"Nút tím; giữ X, kiểm chức năng khi chạy."}
+{"id":"FFF-IMG-1504","png":"PNG/IMG_1504.png","source_text":"の勝利！","vi":"thắng rồi!","status":"DA_CHEP_VA_DICH","position":"Hậu tố ghép sau tên nhân vật; kiểm khoảng cách và thứ tự trong layout."}
+{"id":"FFF-IMG-1505","png":"PNG/IMG_1505.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh."}
+{"id":"FFF-IMG-1506","png":"PNG/IMG_1506.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh."}
+{"id":"FFF-IMG-1508","png":"PNG/IMG_1508.png","source_text":"START 練習をやめる","vi":"START Dừng tập luyện","status":"DA_CHEP_VA_DICH","position":"Giữ biểu tượng START và vị trí chữ bên phải."}
+{"id":"FFF-IMG-1518","png":"PNG/IMG_1518.png","source_text":"1位","vi":"Hạng 1","status":"DA_CHEP_VA_DICH","position":"Nhãn xếp hạng; giữ số 1 và màu."}
+{"id":"FFF-IMG-1519","png":"PNG/IMG_1519.png","source_text":"2位","vi":"Hạng 2","status":"DA_CHEP_VA_DICH","position":"Nhãn xếp hạng; giữ số 2 và màu."}
+{"id":"FFF-IMG-1520","png":"PNG/IMG_1520.png","source_text":"3位","vi":"Hạng 3","status":"DA_CHEP_VA_DICH","position":"Nhãn xếp hạng; giữ số 3 và màu."}
+{"id":"FFF-IMG-1521","png":"PNG/IMG_1521.png","source_text":"4位","vi":"Hạng 4","status":"DA_CHEP_VA_DICH","position":"Nhãn xếp hạng; giữ số 4 và màu."}
+{"id":"FFF-IMG-1522","png":"PNG/IMG_1522.png","source_text":"選択中…","vi":"Đang chọn…","status":"DA_CHEP_VA_DICH","position":"Nhãn chờ; giữ viền cam."}
+{"id":"FFF-IMG-1531","png":"PNG/IMG_1531.png","source_text":"ファイナルゲームで使う特殊技を選んでください","vi":"Hãy chọn kỹ năng đặc biệt dùng trong trò chơi chung kết","status":"DA_CHEP_VA_DICH","position":"Nhãn hướng dẫn trắng; dàn lại 3 dòng trong khung."}
+{"id":"FFF-IMG-1542","png":"PNG/IMG_1542.png","source_text":"スーパースプレー","vi":"Siêu xịt","status":"DA_CHEP_VA_DICH","position":"Tên kỹ năng, khớp SkillSelectText; giữ viền đỏ."}
+{"id":"FFF-IMG-1543","png":"PNG/IMG_1543.png","source_text":"スピードアップ","vi":"Tăng tốc","status":"DA_CHEP_VA_DICH","position":"Tên kỹ năng, khớp SkillSelectText; giữ viền đỏ."}
+{"id":"FFF-IMG-1544","png":"PNG/IMG_1544.png","source_text":"バブルプッシュ","vi":"Bọt đẩy lùi","status":"DA_CHEP_VA_DICH","position":"Tên kỹ năng, khớp SkillSelectText; giữ viền đỏ."}
+{"id":"FFF-IMG-1545","png":"PNG/IMG_1545.png","source_text":"バウンドショック","vi":"Sóng chấn động","status":"DA_CHEP_VA_DICH","position":"Tên kỹ năng, khớp SkillSelectText; giữ viền đỏ."}
+{"id":"FFF-IMG-1546","png":"PNG/IMG_1546.png","source_text":"ゴールデンタイム","vi":"Giờ vàng","status":"DA_CHEP_VA_DICH","position":"Tên kỹ năng, khớp SkillSelectText; giữ viền đỏ."}
+{"id":"FFF-IMG-1547","png":"PNG/IMG_1547.png","source_text":"パニックワールド","vi":"Thế giới hỗn loạn","status":"DA_CHEP_VA_DICH","position":"Tên kỹ năng, khớp SkillSelectText; giữ viền đỏ."}
+{"id":"FFF-IMG-1548","png":"PNG/IMG_1548.png","source_text":"つかう！","vi":"Dùng!","status":"DA_CHEP_VA_DICH","position":"Nhãn kích hoạt kỹ năng; giữ viền đỏ."}
+{"id":"FFF-IMG-1551","png":"PNG/IMG_1551.png","source_text":"コンボをもっていません","vi":"Chưa có Combo","status":"DA_CHEP_VA_DICH","position":"Nhãn trạng thái xám; giữ nền."}
+{"id":"FFF-IMG-1552","png":"PNG/IMG_1552.png","source_text":"キテレツコンボ","vi":"Combo Kiteretsu","status":"DA_CHEP_VA_DICH","position":"Nhãn Combo; giữ nền xanh lam."}
+{"id":"FFF-IMG-1553","png":"PNG/IMG_1553.png","source_text":"21エモンコンボ","vi":"Combo 21Emon","status":"DA_CHEP_VA_DICH","position":"Nhãn Combo; giữ nền xanh lá."}
+{"id":"FFF-IMG-1559","png":"PNG/IMG_1559.png","source_text":"つかう","vi":"Dùng","status":"DA_CHEP_VA_DICH","position":"Nhãn kích hoạt; giữ viền đỏ."}
+{"id":"FFF-IMG-1582","png":"PNG/IMG_1582.png","source_text":"スーパースプレー","vi":"Siêu xịt","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng kỹ năng, khớp SkillSelectText; giữ bố cục hai dòng và màu."}
+{"id":"FFF-IMG-1583","png":"PNG/IMG_1583.png","source_text":"スピードアップ","vi":"Tăng tốc","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng kỹ năng, khớp SkillSelectText; giữ bố cục hai dòng và màu."}
+{"id":"FFF-IMG-1584","png":"PNG/IMG_1584.png","source_text":"バブルプッシュ","vi":"Bọt đẩy lùi","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng kỹ năng, khớp SkillSelectText; giữ bố cục hai dòng và màu."}
+{"id":"FFF-IMG-1585","png":"PNG/IMG_1585.png","source_text":"バウンドショック","vi":"Sóng chấn động","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng kỹ năng, khớp SkillSelectText; giữ bố cục hai dòng và màu."}
+{"id":"FFF-IMG-1586","png":"PNG/IMG_1586.png","source_text":"ゴールデンタイム","vi":"Giờ vàng","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng kỹ năng, khớp SkillSelectText; giữ bố cục hai dòng và màu."}
+{"id":"FFF-IMG-1587","png":"PNG/IMG_1587.png","source_text":"パニックワールド","vi":"Thế giới hỗn loạn","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng kỹ năng, khớp SkillSelectText; giữ bố cục hai dòng và màu."}
+{"id":"FFF-IMG-1591","png":"PNG/IMG_1591.png","source_text":"フライング","vi":"Bấm quá sớm!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng phạm lỗi bấm sớm, giữ hình sao cam tím."}
+{"id":"FFF-IMG-1593","png":"PNG/IMG_1593.png","source_text":"かまえ！","vi":"Chuẩn bị!","status":"DA_CHEP_VA_DICH","position":"Nhãn báo chuẩn bị, giữ nền và màu cam."}
+{"id":"FFF-IMG-1597","png":"PNG/IMG_1597.png","source_text":"がでたら A ボタンをおせ！","vi":"xuất hiện thì nhấn nút A!","status":"DA_CHEP_VA_DICH","position":"Mệnh đề ghép sau ký hiệu báo hiệu; giữ biểu tượng A, kiểm thứ tự trong layout."}
+{"id":"FFF-IMG-1598","png":"PNG/IMG_1598.png","source_text":"じかんぎれ・・","vi":"Hết giờ…","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng hết thời gian, giữ viền xanh."}
+{"id":"FFF-IMG-1601","png":"PNG/IMG_1601.png","source_text":"しない／えらぶ／やっぱやめ／決定","vi":"Không cổ vũ／Chọn／Thôi／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Nhãn giữa, dưới trái, dưới giữa, dưới phải; giữ hai ô trống, D-pad, B và A."}
+{"id":"FFF-IMG-1602","png":"PNG/IMG_1602.png","source_text":"どっちを応援する？","vi":"Bạn cổ vũ cho ai?","status":"DA_CHEP_VA_DICH","position":"Nhãn câu hỏi, giữ viền xanh."}
+{"id":"FFF-IMG-1611","png":"PNG/IMG_1611.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật, giữ viền hồng xanh."}
+{"id":"FFF-IMG-1612","png":"PNG/IMG_1612.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật, giữ viền hồng xanh."}
+{"id":"FFF-IMG-1613","png":"PNG/IMG_1613.png","source_text":"コロ助","vi":"Korosuke","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật, giữ viền hồng xanh."}
+{"id":"FFF-IMG-1614","png":"PNG/IMG_1614.png","source_text":"佐倉魔美","vi":"Sakura Mami","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật, giữ viền hồng xanh."}
+{"id":"FFF-IMG-1615","png":"PNG/IMG_1615.png","source_text":"チンプイ","vi":"Chinba","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật, giữ viền hồng xanh."}
+{"id":"FFF-IMG-1616","png":"PNG/IMG_1616.png","source_text":"21エモン","vi":"21Emon","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật, giữ viền hồng xanh và số 21."}
+{"id":"FFF-IMG-1617","png":"PNG/IMG_1617.png","source_text":"コノ部屋ニアルデスカ！／ハヤク、ヒョンヒョロヲ探シテクダサイ／デナイト誘拐ヲ実行ニウツシマス／わかった！いま探すからちょっと待って","vi":"Ở trong phòng này à!／Mau tìm Hyonhyoro giúp tôi!／Không thì tôi sẽ tiến hành bắt cóc.／Biết rồi! Tôi tìm ngay đây, chờ chút!","status":"DA_CHEP_VA_DICH","position":"Bốn bong bóng theo thứ tự phải sang trái; giữ nguyên nhân vật và nền, dàn chữ Việt theo từng bóng."}
+{"id":"FFF-IMG-1618","png":"PNG/IMG_1618.png","source_text":"イタダキマース。","vi":"Xin nhận nhé!","status":"DA_CHEP_VA_DICH","position":"Bong bóng dọc, giọng thỏ Hyonhyoro; dàn chữ gọn."}
+{"id":"FFF-IMG-1619","png":"PNG/IMG_1619.png","source_text":"誘拐ヲ実行スル！","vi":"Tiến hành bắt cóc!","status":"DA_CHEP_VA_DICH","position":"Bong bóng răng cưa bên phải; giữ sắc thái đe dọa và viền."}
+{"id":"FFF-IMG-1622","png":"PNG/IMG_1622.png","source_text":"シ～ン・・・・","vi":"IM RE…","status":"DA_CHEP_VA_DICH","position":"Chữ tượng thanh chỉ sự im lặng; giữ màu xanh và dáng chữ kéo dài."}
+{"id":"FFF-IMG-1624","png":"PNG/IMG_1624.png","source_text":"シュン","vi":"XỊU…","status":"DA_CHEP_VA_DICH","position":"Chữ tượng thanh dọc; diễn tả cụt hứng, giữ màu đỏ."}
+{"id":"FFF-IMG-1664","png":"PNG/IMG_1664.png","source_text":"/3回目","vi":"/3 lượt","status":"DA_CHEP_VA_DICH","position":"Hậu tố ghép sau số lượt hiện tại; giữ số 3, kiểm bố cục ghép."}
+{"id":"FFF-IMG-1669","png":"PNG/IMG_1669.png","source_text":"2回目","vi":"Lượt 2","status":"DA_CHEP_VA_DICH","position":"Nhãn lượt; giữ số và gradient cam."}
+{"id":"FFF-IMG-1670","png":"PNG/IMG_1670.png","source_text":"3回目","vi":"Lượt 3","status":"DA_CHEP_VA_DICH","position":"Nhãn lượt; giữ số và gradient cam."}
+{"id":"FFF-IMG-1671","png":"PNG/IMG_1671.png","source_text":"同じ絵を当てよう!!","vi":"Đoán đúng hình giống nhau!!","status":"DA_CHEP_VA_DICH","position":"Hướng dẫn trò luyện siêu năng lực; giữ viền đen."}
+{"id":"FFF-IMG-1703","png":"PNG/IMG_1703.png","source_text":"スピード","vi":"Tốc độ","status":"DA_CHEP_VA_DICH","position":"Nhãn 50x16; giữ màu xanh và viền trắng."}
+{"id":"FFF-IMG-1720","png":"PNG/IMG_1720.png","source_text":"A フタをあける","vi":"A Mở nắp","status":"DA_CHEP_VA_DICH","position":"Nhãn thao tác; giữ biểu tượng nút A, không vẽ lại ký hiệu."}
+{"id":"FFF-IMG-1725","png":"PNG/IMG_1725.png","source_text":"3:00.00でフタをあけよう","vi":"Mở nắp đúng 3:00.00","status":"DA_CHEP_VA_DICH","position":"Giữ mốc thời gian chính xác, viền đen và gradient cam."}
+{"id":"FFF-IMG-1727","png":"PNG/IMG_1727.png","source_text":"時間ぎれ!!","vi":"Hết giờ!!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng hết thời gian, giữ gradient xanh."}
+{"id":"FFF-IMG-1761","png":"PNG/IMG_1761.png","source_text":"時間ぎれ!!","vi":"Hết giờ!!","status":"DA_CHEP_VA_DICH","position":"Biến thể hiệu ứng hết thời gian, giữ gradient xanh."}
+{"id":"FFF-IMG-1764","png":"PNG/IMG_1764.png","source_text":"ああ、たすかった。／ごめんごめん。","vi":"A, được cứu rồi.／Xin lỗi, xin lỗi nhé.","status":"DA_CHEP_VA_DICH","position":"Hai bong bóng từ phải sang trái; giữ khung truyện, kiểm người nói khi tích hợp."}
+{"id":"FFF-IMG-1765","png":"PNG/IMG_1765.png","source_text":"グイ","vi":"GIẬT!","status":"DA_CHEP_VA_DICH","position":"Chữ tượng thanh động tác kéo; giữ nét hồng và bố cục."}
+{"id":"FFF-IMG-1766","png":"PNG/IMG_1766.png","source_text":"チッポくんを助けろ！","vi":"Cứu Chippo nào!","status":"DA_CHEP_VA_DICH","position":"Hướng dẫn minigame, thống nhất tên Chippo từ MinigameName."}
+{"id":"FFF-IMG-1769","png":"PNG/IMG_1769.png","source_text":"答え","vi":"Đáp án","status":"DA_CHEP_VA_DICH","position":"Nhãn đáp án; giữ màu và viền."}
+{"id":"FFF-IMG-1780","png":"PNG/IMG_1780.png","source_text":"手を上げている宇宙人を A ボタンで数えよう！","vi":"Nhấn nút A để đếm người ngoài hành tinh đang giơ tay!","status":"DA_CHEP_VA_DICH","position":"Hướng dẫn hai dòng; giữ biểu tượng A và đầy đủ điều kiện giơ tay."}
+{"id":"FFF-IMG-1782","png":"PNG/IMG_1782.png","source_text":"答えあわせ","vi":"Đối chiếu đáp án","status":"DA_CHEP_VA_DICH","position":"Nhãn xác nhận kết quả; giữ gradient cam."}
+{"id":"FFF-IMG-1803","png":"PNG/IMG_1803.png","source_text":"モジャ公","vi":"Mojako","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật, khớp bộ sưu tập."}
+{"id":"FFF-IMG-1804","png":"PNG/IMG_1804.png","source_text":"モンガー","vi":"Monger","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật, khớp bộ sưu tập."}
+{"id":"FFF-IMG-1805","png":"PNG/IMG_1805.png","source_text":"モッコロ","vi":"Mokkoro","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật, khớp bộ sưu tập."}
+{"id":"FFF-IMG-1806","png":"PNG/IMG_1806.png","source_text":"チャミー","vi":"Chamy","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật, khớp bộ sưu tập."}
+{"id":"FFF-IMG-1807","png":"PNG/IMG_1807.png","source_text":"ポンチ","vi":"Ponchi","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật, khớp bộ sưu tập."}
+{"id":"FFF-IMG-1808","png":"PNG/IMG_1808.png","source_text":"トッピ","vi":"Toppi","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật, khớp bộ sưu tập."}
+{"id":"FFF-IMG-1809","png":"PNG/IMG_1809.png","source_text":"ポコニャン","vi":"Poko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật, khớp bộ sưu tập."}
+{"id":"FFF-IMG-1810","png":"PNG/IMG_1810.png","source_text":"コンポコ","vi":"Konpoko","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật, khớp bộ sưu tập."}
+{"id":"FFF-IMG-1811","png":"PNG/IMG_1811.png","source_text":"ワン","vi":"Wan","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật, khớp bộ sưu tập."}
+{"id":"FFF-IMG-1814","png":"PNG/IMG_1814.png","source_text":"/3問目","vi":"/3 câu","status":"DA_CHEP_VA_DICH","position":"Hậu tố ghép sau số câu; giữ số 3 và kiểm bố cục."}
+{"id":"FFF-IMG-1820","png":"PNG/IMG_1820.png","source_text":"問目","vi":"Câu","status":"DA_CHEP_VA_DICH","position":"Nhãn ghép với số thứ tự; tiếng Việt đặt trước số, cần chỉnh vị trí pane khi tích hợp."}
+{"id":"FFF-IMG-1827","png":"PNG/IMG_1827.png","source_text":"順番をおぼえよう！","vi":"Hãy nhớ thứ tự!","status":"DA_CHEP_VA_DICH","position":"Hướng dẫn trò ghi nhớ, giữ viền đen và gradient cam."}
+{"id":"FFF-IMG-1828","png":"PNG/IMG_1828.png","source_text":"順番どおりにボタンを押そう！","vi":"Nhấn nút theo đúng thứ tự!","status":"DA_CHEP_VA_DICH","position":"Hướng dẫn thao tác, giữ viền đen và gradient cam."}
+{"id":"FFF-IMG-1829","png":"PNG/IMG_1829.png","source_text":"そこまで!","vi":"Dừng lại!","status":"DA_CHEP_VA_DICH","position":"Thông báo kết thúc, giữ gradient cam."}
+{"id":"FFF-IMG-1844","png":"PNG/IMG_1844.png","source_text":"からだを作ろう！","vi":"Làm thân nào!","status":"DA_CHEP_VA_DICH","position":"Hướng dẫn làm người tuyết, giữ viền đen."}
+{"id":"FFF-IMG-1845","png":"PNG/IMG_1845.png","source_text":"あたまとくっつけたら完成","vi":"Ghép với đầu là xong","status":"DA_CHEP_VA_DICH","position":"Hướng dẫn hoàn thành thân người tuyết."}
+{"id":"FFF-IMG-1846","png":"PNG/IMG_1846.png","source_text":"あたまを作ろう！","vi":"Làm đầu nào!","status":"DA_CHEP_VA_DICH","position":"Hướng dẫn làm người tuyết, giữ viền đen."}
+{"id":"FFF-IMG-1847","png":"PNG/IMG_1847.png","source_text":"からだとくっつけたら完成","vi":"Ghép với thân là xong","status":"DA_CHEP_VA_DICH","position":"Hướng dẫn hoàn thành đầu người tuyết."}
+{"id":"FFF-IMG-1853","png":"PNG/IMG_1853.png","source_text":"コロ 1","vi":"Koro 1","status":"DA_CHEP_VA_DICH","position":"Nhãn tròn 32x32, viết tắt Korosuke; giữ số 1 và kiểm độ vừa chữ."}
+{"id":"FFF-IMG-1854","png":"PNG/IMG_1854.png","source_text":"コロ 2","vi":"Koro 2","status":"DA_CHEP_VA_DICH","position":"Nhãn tròn 32x32, viết tắt Korosuke; giữ số 2 và kiểm độ vừa chữ."}
+{"id":"FFF-IMG-1855","png":"PNG/IMG_1855.png","source_text":"マミ 1","vi":"Mami 1","status":"DA_CHEP_VA_DICH","position":"Nhãn tròn 32x32; giữ số 1 và kiểm độ vừa chữ."}
+{"id":"FFF-IMG-1856","png":"PNG/IMG_1856.png","source_text":"マミ 2","vi":"Mami 2","status":"DA_CHEP_VA_DICH","position":"Nhãn tròn 32x32; giữ số 2 và kiểm độ vừa chữ."}
+{"id":"FFF-IMG-1857","png":"PNG/IMG_1857.png","source_text":"チンプイ 1","vi":"Chinba 1","status":"DA_CHEP_VA_DICH","position":"Nhãn tròn 32x32; giữ số 1, cần cỡ chữ nhỏ phù hợp."}
+{"id":"FFF-IMG-1858","png":"PNG/IMG_1858.png","source_text":"チンプイ 2","vi":"Chinba 2","status":"DA_CHEP_VA_DICH","position":"Nhãn tròn 32x32; giữ số 2, cần cỡ chữ nhỏ phù hợp."}
+{"id":"FFF-IMG-1859","png":"PNG/IMG_1859.png","source_text":"エモン 1","vi":"Emon 1","status":"DA_CHEP_VA_DICH","position":"Nhãn tròn 32x32, viết tắt 21Emon; giữ số 1 và kiểm độ vừa chữ."}
+{"id":"FFF-IMG-1860","png":"PNG/IMG_1860.png","source_text":"エモン 2","vi":"Emon 2","status":"DA_CHEP_VA_DICH","position":"Nhãn tròn 32x32, viết tắt 21Emon; giữ số 2 và kiểm độ vừa chữ."}
+{"id":"FFF-IMG-1868","png":"PNG/IMG_1868.png","source_text":"ふたりのきょり","vi":"Khoảng cách hai người","status":"DA_CHEP_VA_DICH","position":"Nhãn thanh khoảng cách, giữ gradient vàng; kiểm độ dài ở 92x20."}
+{"id":"FFF-IMG-1869","png":"PNG/IMG_1869.png","source_text":"完成！","vi":"Hoàn thành!","status":"DA_CHEP_VA_DICH","position":"Nhãn hiệu ứng; giữ khung bông tuyết và màu cam."}
+{"id":"FFF-IMG-1888","png":"PNG/IMG_1888.png","source_text":"+10／のび太","vi":"+10／Nôbita","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +10 và hình nhân vật, chỉ thay tên."}
+{"id":"FFF-IMG-1889","png":"PNG/IMG_1889.png","source_text":"+5／しずか","vi":"+5／Xuka","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +5 và hình nhân vật, chỉ thay tên."}
+{"id":"FFF-IMG-1890","png":"PNG/IMG_1890.png","source_text":"+10／ブービー","vi":"+10／Booby","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +10 và hình nhân vật, chỉ thay tên."}
+{"id":"FFF-IMG-1891","png":"PNG/IMG_1891.png","source_text":"+5／パー子","vi":"+5／Perko","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +5 và hình nhân vật, chỉ thay tên."}
+{"id":"FFF-IMG-1892","png":"PNG/IMG_1892.png","source_text":"+10／キテレツ","vi":"+10／Kiteretsu","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +10, ký hiệu K và hình nhân vật."}
+{"id":"FFF-IMG-1893","png":"PNG/IMG_1893.png","source_text":"+5／みよちゃん","vi":"+5／Miyo","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +5 và hình nhân vật, chỉ thay tên."}
+{"id":"FFF-IMG-1894","png":"PNG/IMG_1894.png","source_text":"+10／高畑さん","vi":"+10／Takahata","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +10 và hình nhân vật, chỉ thay tên."}
+{"id":"FFF-IMG-1895","png":"PNG/IMG_1895.png","source_text":"+5／コンポコ","vi":"+5／Konpoko","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +5 và hình nhân vật, chỉ thay tên."}
+{"id":"FFF-IMG-1896","png":"PNG/IMG_1896.png","source_text":"+10／エリちゃん","vi":"+10／Eri","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +10 và hình nhân vật, chỉ thay tên."}
+{"id":"FFF-IMG-1897","png":"PNG/IMG_1897.png","source_text":"+5／ワンダユウ","vi":"+5／Wandayu","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +5 và hình nhân vật, chỉ thay tên."}
+{"id":"FFF-IMG-1898","png":"PNG/IMG_1898.png","source_text":"+10／モンガー","vi":"+10／Monger","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +10 và hình nhân vật, chỉ thay tên."}
+{"id":"FFF-IMG-1899","png":"PNG/IMG_1899.png","source_text":"+5／ゴンスケ","vi":"+5／Gonsuke","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ +5 và hình nhân vật, chỉ thay tên."}
+{"id":"FFF-IMG-1900","png":"PNG/IMG_1900.png","source_text":"-10／魔土災炎","vi":"-10／Mado Saien","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ -10, nền xám và hình nhân vật."}
+{"id":"FFF-IMG-1901","png":"PNG/IMG_1901.png","source_text":"-5／オットー","vi":"-5／Otto","status":"DA_CHEP_VA_DICH","position":"Thẻ ghép cặp; giữ -5, nền xám và hình nhân vật."}
+{"id":"FFF-IMG-1902","png":"PNG/IMG_1902.png","source_text":"エスパー魔美","vi":"Siêu nhân Mami","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm trên bảng điểm; giữ màu và viền."}
+{"id":"FFF-IMG-1903","png":"PNG/IMG_1903.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm trên bảng điểm; giữ màu và viền."}
+{"id":"FFF-IMG-1904","png":"PNG/IMG_1904.png","source_text":"パーマン","vi":"Siêu nhân Pacman","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm trên bảng điểm; giữ màu và viền."}
+{"id":"FFF-IMG-1905","png":"PNG/IMG_1905.png","source_text":"キテレツ大百科","vi":"Cuốn từ điển kỳ bí","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm trên bảng điểm; tên dài cần kiểm bố cục."}
+{"id":"FFF-IMG-1906","png":"PNG/IMG_1906.png","source_text":"チンプイ","vi":"Chuột Chinba","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm trên bảng điểm; giữ màu và viền."}
+{"id":"FFF-IMG-1907","png":"PNG/IMG_1907.png","source_text":"21エモン","vi":"21Emon","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm trên bảng điểm; giữ số 21, màu và viền."}
+{"id":"FFF-IMG-1909","png":"PNG/IMG_1909.png","source_text":"ジャジャーン","vi":"TA-DAAA!","status":"DA_CHEP_VA_DICH","position":"Chữ tượng thanh bất ngờ; giữ bố cục nghiêng và màu cam."}
+{"id":"FFF-IMG-1910","png":"PNG/IMG_1910.png","source_text":"ガーン","vi":"TOANG…","status":"DA_CHEP_VA_DICH","position":"Chữ tượng thanh thất vọng; giữ màu xanh và nét cách điệu."}
+{"id":"FFF-IMG-1913","png":"PNG/IMG_1913.png","source_text":"ジャーン","vi":"TA-DA!","status":"DA_CHEP_VA_DICH","position":"Chữ tượng thanh công bố; giữ màu đỏ và họa tiết ô vuông."}
+{"id":"FFF-IMG-1931","png":"PNG/IMG_1931.png","source_text":"21エモン","vi":"21Emon","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; giữ số 21, màu và viền."}
+{"id":"FFF-IMG-1932","png":"PNG/IMG_1932.png","source_text":"チンプイ","vi":"Chuột Chinba","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; giữ màu đỏ, kiểm độ vừa tên Việt."}
+{"id":"FFF-IMG-1933","png":"PNG/IMG_1933.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; giữ màu xanh và trang trí."}
+{"id":"FFF-IMG-1934","png":"PNG/IMG_1934.png","source_text":"キテレツ大百科","vi":"Cuốn từ điển kỳ bí","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; cần bố trí lại chữ hoặc điều chỉnh pane, không tự cắt tên."}
+{"id":"FFF-IMG-1935","png":"PNG/IMG_1935.png","source_text":"エスパー魔美","vi":"Siêu nhân Mami","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; giữ màu hồng đỏ, kiểm độ vừa chữ."}
+{"id":"FFF-IMG-1936","png":"PNG/IMG_1936.png","source_text":"パーマン","vi":"Siêu nhân Pacman","status":"DA_CHEP_VA_DICH","position":"Logo tác phẩm 58x28; giữ màu đỏ vàng, kiểm độ vừa chữ."}
+{"id":"FFF-IMG-1937","png":"PNG/IMG_1937.png","source_text":"/8ターン","vi":"/8 lượt","status":"DA_CHEP_VA_DICH","position":"Hậu tố bộ đếm lượt; giữ số 8 và dấu gạch chéo."}
+{"id":"FFF-IMG-1938","png":"PNG/IMG_1938.png","source_text":"/3ターン","vi":"/3 lượt","status":"DA_CHEP_VA_DICH","position":"Hậu tố bộ đếm lượt; giữ số 3 và dấu gạch chéo."}
+{"id":"FFF-IMG-1939","png":"PNG/IMG_1939.png","source_text":"のターン","vi":"tới lượt rồi!","status":"DA_CHEP_VA_DICH","position":"Nhãn ghép sau tên nhân vật; kiểm khoảng cách và thứ tự trong layout."}
+{"id":"FFF-IMG-1940","png":"PNG/IMG_1940.png","source_text":"が先攻！","vi":"đi trước!","status":"DA_CHEP_VA_DICH","position":"Nhãn ghép sau tên nhân vật, xác định người lật thẻ trước; giữ gradient cam."}
+{"id":"FFF-IMG-1941","png":"PNG/IMG_1941.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh."}
+{"id":"FFF-IMG-1942","png":"PNG/IMG_1942.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh."}
+{"id":"FFF-IMG-1943","png":"PNG/IMG_1943.png","source_text":"コロ助","vi":"Korosuke","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh."}
+{"id":"FFF-IMG-1944","png":"PNG/IMG_1944.png","source_text":"佐倉魔美","vi":"Sakura Mami","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh, bỏ ruby khi vẽ chữ Việt."}
+{"id":"FFF-IMG-1945","png":"PNG/IMG_1945.png","source_text":"チンプイ","vi":"Chinba","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ viền hồng xanh."}
+{"id":"FFF-IMG-1946","png":"PNG/IMG_1946.png","source_text":"２１エモン","vi":"21Emon","status":"DA_CHEP_VA_DICH","position":"Tên nhân vật; giữ số 21 và viền hồng xanh."}
+{"id":"FFF-IMG-1947","png":"PNG/IMG_1947.png","source_text":"後攻／後でカードがひけるよ","vi":"Đi sau／Bạn sẽ lật thẻ sau.","status":"DA_CHEP_VA_DICH","position":"Hai vùng chữ ở đầu và cuối thẻ xanh; giữ nền sọc và phân biệt thứ tự lật thẻ."}
+{"id":"FFF-IMG-1948","png":"PNG/IMG_1948.png","source_text":"先攻／先にカードがひけるよ","vi":"Đi trước／Bạn sẽ lật thẻ trước.","status":"DA_CHEP_VA_DICH","position":"Hai vùng chữ ở đầu và cuối thẻ đỏ; giữ nền sọc và phân biệt thứ tự lật thẻ."}
+{"id":"FFF-IMG-2184","png":"PNG/IMG_2184.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; giữ màu xanh đậm."}
+{"id":"FFF-IMG-2185","png":"PNG/IMG_2185.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; giữ màu xanh đậm."}
+{"id":"FFF-IMG-2186","png":"PNG/IMG_2186.png","source_text":"コロスケ","vi":"Korosuke","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; giữ màu xanh đậm."}
+{"id":"FFF-IMG-2187","png":"PNG/IMG_2187.png","source_text":"佐倉魔美","vi":"Sakura Mami","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; cần kiểm độ vừa chữ, không vẽ lại ruby."}
+{"id":"FFF-IMG-2188","png":"PNG/IMG_2188.png","source_text":"チンプイ","vi":"Chinba","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; giữ màu xanh đậm."}
+{"id":"FFF-IMG-2189","png":"PNG/IMG_2189.png","source_text":"21エモン","vi":"21Emon","status":"DA_CHEP_VA_DICH","position":"Nhãn tên màn chọn nhân vật 64x24; giữ số 21 và màu xanh đậm."}
+{"id":"FFF-IMG-2191","png":"PNG/IMG_2191.png","source_text":"キャラクターを選んでください","vi":"Hãy chọn nhân vật","status":"DA_CHEP_VA_DICH","position":"Tiêu đề màn chọn nhân vật; giữ chữ trắng viền đen."}
+{"id":"FFF-IMG-2208","png":"PNG/IMG_2208.png","source_text":"コロ助","vi":"Korosuke","status":"DA_CHEP_VA_DICH","position":"Nhãn tên biến thể màn chọn nhân vật 64x24; giữ màu xanh đậm."}
+{"id":"FFF-IMG-2210","png":"PNG/IMG_2210.png","source_text":"キャラクターを選んでください","vi":"Hãy chọn nhân vật","status":"DA_CHEP_VA_DICH","position":"Tiêu đề biến thể màn chọn nhân vật; giữ chữ trắng viền đen."}
+{"id":"FFF-IMG-2211","png":"PNG/IMG_2211.png","source_text":"戻る","vi":"Quay lại","status":"DA_CHEP_VA_DICH","position":"Nút xanh 66x28; giữ biểu tượng B, kiểm độ vừa chữ."}
+{"id":"FFF-IMG-2213","png":"PNG/IMG_2213.png","source_text":"決定","vi":"Xác nhận","status":"DA_CHEP_VA_DICH","position":"Nút đỏ 66x28; giữ biểu tượng A, kiểm độ vừa chữ."}
+{"id":"FFF-IMG-2216","png":"PNG/IMG_2216.png","source_text":"なかまパワー","vi":"Sức mạnh đồng đội","status":"DA_CHEP_VA_DICH","position":"Nhãn 84x28; giữ nền xanh ngọc, kiểm khả năng dàn chữ thành hai dòng."}
+{"id":"FFF-IMG-2217","png":"PNG/IMG_2217.png","source_text":"いいえ","vi":"Không","status":"DA_CHEP_VA_DICH","position":"Nút xanh 74x26; giữ biểu tượng B."}
+{"id":"FFF-IMG-2229","png":"PNG/IMG_2229.png","source_text":"はい","vi":"Có","status":"DA_CHEP_VA_DICH","position":"Nút đỏ; giữ biểu tượng A và nền."}
+{"id":"FFF-IMG-2230","png":"PNG/IMG_2230.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Nhãn người nói; giữ chữ trắng viền xám."}
+{"id":"FFF-IMG-2237","png":"PNG/IMG_2237.png","source_text":"もう一度遊ぶ","vi":"Chơi lại","status":"DA_CHEP_VA_DICH","position":"Nhãn menu sau trận; giữ bố cục."}
+{"id":"FFF-IMG-2247","png":"PNG/IMG_2247.png","source_text":"続けて遊ぶ","vi":"Chơi tiếp","status":"DA_CHEP_VA_DICH","position":"Nhãn menu sau trận; phân biệt chơi tiếp và chơi lại."}
+{"id":"FFF-IMG-2250","png":"PNG/IMG_2250.png","source_text":"他のゲームで遊ぶ","vi":"Chơi trò khác","status":"DA_CHEP_VA_DICH","position":"Nhãn hai dòng; giữ khung."}
+{"id":"FFF-IMG-2251","png":"PNG/IMG_2251.png","source_text":"他のモードで遊ぶ","vi":"Chơi chế độ khác","status":"DA_CHEP_VA_DICH","position":"Nhãn hai dòng; giữ khung."}
+{"id":"FFF-IMG-2252","png":"PNG/IMG_2252.png","source_text":"他のモードで遊ぶ","vi":"Chơi chế độ khác","status":"DA_CHEP_VA_DICH","position":"Biến thể nhãn ngang; giữ khung."}
+{"id":"FFF-IMG-2253","png":"PNG/IMG_2253.png","source_text":"ご注意／ゲームソフトを権利者の許諾なく、インターネットを通じて配信、配布する行為、また、違法なインターネット配信と知りながらダウンロードする行為は法律で固く禁じられております。／みなさまのご理解とご協力をお願いいたします。","vi":"LƯU Ý／Pháp luật nghiêm cấm việc phát hành, phân phối phần mềm trò chơi qua Internet khi chưa được chủ sở hữu quyền cho phép, cũng như việc tải xuống khi biết nội dung được phân phối trái phép qua Internet.／Rất mong mọi người thông cảm và hợp tác.","status":"DA_CHEP_VA_DICH","position":"Màn cảnh báo 400x240; giữ tiêu đề đỏ, đầy đủ nội dung pháp lý và dàn chữ vừa màn hình, không lược bỏ."}
+{"id":"FFF-IMG-2257","png":"PNG/IMG_2257.png","source_text":"80th／藤子・F・不二雄 生誕80周年","vi":"80th／Kỷ niệm 80 năm ngày sinh Fujiko F. Fujio","status":"DA_CHEP_VA_DICH","position":"Logo kỷ niệm; giữ hình 80th vàng và số 80, chỉ thay phần chú thích nếu được duyệt."}
+{"id":"FFF-IMG-2265","png":"PNG/IMG_2265.png","source_text":"よわい","vi":"Dễ","status":"DA_CHEP_VA_DICH","position":"Mức độ khó COM; giữ kiểu chữ đen."}
+{"id":"FFF-IMG-2266","png":"PNG/IMG_2266.png","source_text":"ふつう","vi":"Thường","status":"DA_CHEP_VA_DICH","position":"Mức độ khó COM."}
+{"id":"FFF-IMG-2267","png":"PNG/IMG_2267.png","source_text":"つよい","vi":"Khó","status":"DA_CHEP_VA_DICH","position":"Mức độ khó COM."}
+{"id":"FFF-IMG-2268","png":"PNG/IMG_2268.png","source_text":"げきむず","vi":"Cực khó","status":"DA_CHEP_VA_DICH","position":"Mức độ khó COM cao nhất."}
+{"id":"FFF-IMG-2269","png":"PNG/IMG_2269.png","source_text":"COMの強さを選んでください","vi":"Hãy chọn độ khó COM","status":"DA_CHEP_VA_DICH","position":"Tiêu đề, giữ COM."}
+{"id":"FFF-IMG-2275","png":"PNG/IMG_2275.png","source_text":"はじめから","vi":"Từ đầu","status":"DA_CHEP_VA_DICH","position":"Lựa chọn bắt đầu truyện."}
+{"id":"FFF-IMG-2276","png":"PNG/IMG_2276.png","source_text":"主人公","vi":"Nhân vật chính","status":"DA_CHEP_VA_DICH","position":"Nhãn 48x32; kiểm dàn hai dòng."}
+{"id":"FFF-IMG-2278","png":"PNG/IMG_2278.png","source_text":"2ゲーム目から","vi":"Từ trận 2","status":"DA_CHEP_VA_DICH","position":"Giữ số 2."}
+{"id":"FFF-IMG-2279","png":"PNG/IMG_2279.png","source_text":"3ゲーム目から","vi":"Từ trận 3","status":"DA_CHEP_VA_DICH","position":"Giữ số 3."}
+{"id":"FFF-IMG-2280","png":"PNG/IMG_2280.png","source_text":"ストーリーを選んでください","vi":"Hãy chọn cốt truyện","status":"DA_CHEP_VA_DICH","position":"Tiêu đề chọn truyện."}
+{"id":"FFF-IMG-2283","png":"PNG/IMG_2283.png","source_text":"あり","vi":"Có","status":"DA_CHEP_VA_DICH","position":"Tùy chọn bật giới thiệu màn."}
+{"id":"FFF-IMG-2284","png":"PNG/IMG_2284.png","source_text":"ステージ説明","vi":"Giới thiệu màn","status":"DA_CHEP_VA_DICH","position":"Nhãn tùy chọn; khớp TurnSelectText."}
+{"id":"FFF-IMG-2287","png":"PNG/IMG_2287.png","source_text":"なし","vi":"Không","status":"DA_CHEP_VA_DICH","position":"Tùy chọn tắt giới thiệu màn."}
+{"id":"FFF-IMG-2289","png":"PNG/IMG_2289.png","source_text":"設定を選んでください","vi":"Hãy chọn thiết lập","status":"DA_CHEP_VA_DICH","position":"Tiêu đề cài đặt."}
+{"id":"FFF-IMG-2292","png":"PNG/IMG_2292.png","source_text":"ボタンでホームメニューにもどります","vi":"Nhấn nút HOME để về menu HOME","status":"DA_CHEP_VA_DICH","position":"Giữ biểu tượng hình ngôi nhà phía trước câu và nền xanh; tên nút HOME không dịch."}
+{"id":"FFF-IMG-2312","png":"PNG/IMG_2312.png","source_text":"進め！プラネットシティ","vi":"Tiến lên! Thành phố Hành tinh","status":"DA_CHEP_VA_DICH","position":"Tên màn 1 hai dòng; khớp CP009 IMG_0718."}
+{"id":"FFF-IMG-2313","png":"PNG/IMG_2313.png","source_text":"飛べ！タイムトラベラーズ","vi":"Bay lên! Du hành Thời gian","status":"DA_CHEP_VA_DICH","position":"Tên màn 2 hai dòng; khớp CP009 IMG_0719."}
+{"id":"FFF-IMG-2314","png":"PNG/IMG_2314.png","source_text":"探せ！ジャングルアドベンチャー","vi":"Tìm kiếm! Phiêu lưu Rừng Xanh","status":"DA_CHEP_VA_DICH","position":"Tên màn 3 hai dòng; khớp CP010 IMG_0720."}
+{"id":"FFF-IMG-2315","png":"PNG/IMG_2315.png","source_text":"運べ！メカメカファクトリー","vi":"Vận chuyển! Nhà máy Robot","status":"DA_CHEP_VA_DICH","position":"Tên màn 4 hai dòng; khớp CP010 IMG_0721."}
+{"id":"FFF-IMG-2316","png":"PNG/IMG_2316.png","source_text":"集まれ！フレンドタウン","vi":"Tụ họp! Thị trấn Bạn bè","status":"DA_CHEP_VA_DICH","position":"Tên màn 5 hai dòng; khớp CP010 IMG_0722."}
+{"id":"FFF-IMG-2317","png":"PNG/IMG_2317.png","source_text":"倒せ！ワルモノタウン","vi":"Đánh bại! Thị trấn Kẻ xấu","status":"DA_CHEP_VA_DICH","position":"Tên màn 6 hai dòng; khớp CP010 IMG_0723."}
+{"id":"FFF-IMG-2322","png":"PNG/IMG_2322.png","source_text":"ターン","vi":"Lượt","status":"DA_CHEP_VA_DICH","position":"Nhãn bộ đếm; giữ vị trí số động."}
+{"id":"FFF-IMG-2328","png":"PNG/IMG_2328.png","source_text":"読み込み中…。","vi":"Đang tải…","status":"DA_CHEP_VA_DICH","position":"Nhãn màn chờ."}
+{"id":"FFF-IMG-2332","png":"PNG/IMG_2332.png","source_text":"ドタバタパーティーをクリアすると遊べるようになります","vi":"Hoàn thành Dotabata Party để mở khóa màn này.","status":"DA_CHEP_VA_DICH","position":"Nhãn màn bị khóa; giữ đủ điều kiện mở khóa."}
+{"id":"FFF-IMG-2338","png":"PNG/IMG_2338.png","source_text":"進め！プラネットシティ","vi":"Tiến lên! Thành phố Hành tinh","status":"DA_CHEP_VA_DICH","position":"Tên màn 1 ngang; khớp IMG_2312."}
+{"id":"FFF-IMG-2339","png":"PNG/IMG_2339.png","source_text":"飛べ！タイムトラベラーズ","vi":"Bay lên! Du hành Thời gian","status":"DA_CHEP_VA_DICH","position":"Tên màn 2 ngang; khớp IMG_2313."}
+{"id":"FFF-IMG-2340","png":"PNG/IMG_2340.png","source_text":"探せ！ジャングルアドベンチャー","vi":"Tìm kiếm! Phiêu lưu Rừng Xanh","status":"DA_CHEP_VA_DICH","position":"Tên màn 3 ngang; khớp IMG_2314."}
+{"id":"FFF-IMG-2341","png":"PNG/IMG_2341.png","source_text":"運べ！メカメカファクトリー","vi":"Vận chuyển! Nhà máy Robot","status":"DA_CHEP_VA_DICH","position":"Tên màn 4 ngang; khớp IMG_2315."}
+{"id":"FFF-IMG-2342","png":"PNG/IMG_2342.png","source_text":"集まれ！フレンドタウン","vi":"Tụ họp! Thị trấn Bạn bè","status":"DA_CHEP_VA_DICH","position":"Tên màn 5 ngang; khớp IMG_2316."}
+{"id":"FFF-IMG-2343","png":"PNG/IMG_2343.png","source_text":"倒せ！ワルモノタウン","vi":"Đánh bại! Thị trấn Kẻ xấu","status":"DA_CHEP_VA_DICH","position":"Tên màn 6 ngang; khớp IMG_2317."}
+{"id":"FFF-IMG-2345","png":"PNG/IMG_2345.png","source_text":"行きたいステージを選んでください","vi":"Hãy chọn màn muốn chơi","status":"DA_CHEP_VA_DICH","position":"Tiêu đề chọn bản đồ."}
+{"id":"FFF-IMG-2368","png":"PNG/IMG_2368.png","source_text":"遊びたいゲームを選んでください","vi":"Hãy chọn trò muốn chơi","status":"DA_CHEP_VA_DICH","position":"Tiêu đề ghép từ hai dải atlas, chữ nối ở mép; giữ vùng UV và mép trang sách."}
+{"id":"FFF-IMG-2372","png":"PNG/IMG_2372.png","source_text":"はい","vi":"Có","status":"DA_CHEP_VA_DICH","position":"Nút đỏ không có biểu tượng A."}
+{"id":"FFF-IMG-2373","png":"PNG/IMG_2373.png","source_text":"いいえ","vi":"Không","status":"DA_CHEP_VA_DICH","position":"Nút xanh không có biểu tượng B."}
+{"id":"FFF-IMG-2395","png":"PNG/IMG_2395.png","source_text":"決定","vi":"Xác nhận","status":"DA_CHEP_VA_DICH","position":"Nút đỏ; giữ biểu tượng A."}
+{"id":"FFF-IMG-2396","png":"PNG/IMG_2396.png","source_text":"SFコレクション","vi":"Bộ sưu tập SF","status":"DA_CHEP_VA_DICH","position":"Nhãn chế độ; giữ SF, bố trí hai dòng."}
+{"id":"FFF-IMG-2397","png":"PNG/IMG_2397.png","source_text":"ドタバタパーティー","vi":"Dotabata Party","status":"DA_CHEP_VA_DICH","position":"Nhãn chế độ cốt truyện; giữ tên riêng đã thống nhất."}
+{"id":"FFF-IMG-2398","png":"PNG/IMG_2398.png","source_text":"Fゲームス","vi":"Trò chơi F","status":"DA_CHEP_VA_DICH","position":"Tên nhóm minigame trên menu; giữ F, phân biệt nhãn ミニゲーム."}
+{"id":"FFF-IMG-2399","png":"PNG/IMG_2399.png","source_text":"フリーパーティー","vi":"Party tự do","status":"DA_CHEP_VA_DICH","position":"Nhãn chế độ tùy chỉnh; khớp CP009."}
+{"id":"FFF-IMG-2402","png":"PNG/IMG_2402.png","source_text":"ドタバタパーティー","vi":"Dotabata Party","status":"DA_CHEP_VA_DICH","position":"Logo chế độ đỏ/trắng, giữ tên riêng và bố cục."}
+{"id":"FFF-IMG-2403","png":"PNG/IMG_2403.png","source_text":"ミニゲーム","vi":"Minigame","status":"DA_CHEP_VA_DICH","position":"Logo chế độ xanh lá."}
+{"id":"FFF-IMG-2404","png":"PNG/IMG_2404.png","source_text":"フリーパーティー","vi":"Party tự do","status":"DA_CHEP_VA_DICH","position":"Logo chế độ vàng/trắng."}
+{"id":"FFF-IMG-2405","png":"PNG/IMG_2405.png","source_text":"コレクション","vi":"Bộ sưu tập","status":"DA_CHEP_VA_DICH","position":"Logo chế độ hồng."}
+{"id":"FFF-IMG-2406","png":"PNG/IMG_2406.png","source_text":"みんなで","vi":"Chơi cùng nhau","status":"DA_CHEP_VA_DICH","position":"Lựa chọn nhiều người chơi."}
+{"id":"FFF-IMG-2411","png":"PNG/IMG_2411.png","source_text":"1人で","vi":"Chơi 1 mình","status":"DA_CHEP_VA_DICH","position":"Lựa chọn một người; giữ số 1."}
+{"id":"FFF-IMG-2412","png":"PNG/IMG_2412.png","source_text":"プレイ人数を選んでください","vi":"Hãy chọn số người chơi","status":"DA_CHEP_VA_DICH","position":"Tiêu đề chọn số người."}
+{"id":"FFF-IMG-2431","png":"PNG/IMG_2431.png","source_text":"ドラえもん","vi":"Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật 80x22; giữ màu trắng/xám."}
+{"id":"FFF-IMG-2434","png":"PNG/IMG_2434.png","source_text":"パーマン","vi":"Pacman","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật 80x22; giữ màu trắng/xám."}
+{"id":"FFF-IMG-2437","png":"PNG/IMG_2437.png","source_text":"コロ助","vi":"Korosuke","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật 232x56; giữ viền hồng/xanh."}
+{"id":"FFF-IMG-2438","png":"PNG/IMG_2438.png","source_text":"コロ助","vi":"Korosuke","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật 80x22; giữ màu trắng/xám."}
+{"id":"FFF-IMG-2441","png":"PNG/IMG_2441.png","source_text":"佐倉魔美","vi":"Sakura Mami","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật 232x56; giữ viền hồng/xanh."}
+{"id":"FFF-IMG-2442","png":"PNG/IMG_2442.png","source_text":"佐倉魔美","vi":"Sakura Mami","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật 80x22; kiểm độ vừa chữ."}
+{"id":"FFF-IMG-2445","png":"PNG/IMG_2445.png","source_text":"チンプイ","vi":"Chinba","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật 80x22; giữ màu trắng/xám."}
+{"id":"FFF-IMG-2448","png":"PNG/IMG_2448.png","source_text":"21エモン","vi":"21Emon","status":"DA_CHEP_VA_DICH","position":"Nhãn tên nhân vật 80x22; giữ số 21."}
+{"id":"FFF-IMG-2456","png":"PNG/IMG_2456.png","source_text":"ゲーム開始！","vi":"Bắt đầu chơi!","status":"DA_CHEP_VA_DICH","position":"Nút đỏ; giữ nền và chữ trắng."}
+{"id":"FFF-IMG-2457","png":"PNG/IMG_2457.png","source_text":"決定","vi":"Xác nhận","status":"DA_CHEP_VA_DICH","position":"Nút đỏ; giữ biểu tượng A."}
+{"id":"FFF-IMG-2458","png":"PNG/IMG_2458.png","source_text":"決定","vi":"Xác nhận","status":"DA_CHEP_VA_DICH","position":"Biến thể nút xám; giữ biểu tượng A và trạng thái vô hiệu."}
+{"id":"FFF-IMG-2473","png":"PNG/IMG_2473.png","source_text":"/人","vi":"/ người","status":"DA_CHEP_VA_DICH","position":"Nhãn đơn vị ghép số người; giữ dấu /, kiểm dàn chữ."}
+{"id":"FFF-IMG-2475","png":"PNG/IMG_2475.png","source_text":"グループを選んでください","vi":"Hãy chọn nhóm","status":"DA_CHEP_VA_DICH","position":"Tiêu đề kết nối nhiều người."}
+{"id":"FFF-IMG-2477","png":"PNG/IMG_2477.png","source_text":"新しくグループを作る","vi":"Tạo nhóm mới","status":"DA_CHEP_VA_DICH","position":"Nhãn nhỏ ở dưới thẻ nhóm; giữ khung."}
+{"id":"FFF-IMG-2483","png":"PNG/IMG_2483.png","source_text":"募集中です…","vi":"Đang tìm thành viên…","status":"DA_CHEP_VA_DICH","position":"Trạng thái tuyển người; kiểm độ vừa chữ 96x24."}
+{"id":"FFF-IMG-2486","png":"PNG/IMG_2486.png","source_text":"完了！","vi":"Hoàn tất!","status":"DA_CHEP_VA_DICH","position":"Trạng thái tuyển thành viên."}
+{"id":"FFF-IMG-2493","png":"PNG/IMG_2493.png","source_text":"メンバー募集","vi":"Tuyển thành viên","status":"DA_CHEP_VA_DICH","position":"Tiêu đề sảnh kết nối."}
+{"id":"FFF-IMG-2515","png":"PNG/IMG_2515.png","source_text":"ステージの詳しい説明","vi":"Giới thiệu chi tiết màn","status":"DA_CHEP_VA_DICH","position":"Nhãn thiết lập; giữ màu xanh."}
+{"id":"FFF-IMG-2516","png":"PNG/IMG_2516.png","source_text":"ステージ","vi":"Màn chơi","status":"DA_CHEP_VA_DICH","position":"Nhãn thiết lập; giữ màu xanh."}
+{"id":"FFF-IMG-2517","png":"PNG/IMG_2517.png","source_text":"あり","vi":"Có","status":"DA_CHEP_VA_DICH","position":"Tùy chọn màu hồng, khớp IMG_2283."}
+{"id":"FFF-IMG-2518","png":"PNG/IMG_2518.png","source_text":"なし","vi":"Không","status":"DA_CHEP_VA_DICH","position":"Tùy chọn màu tím, khớp IMG_2287."}
+{"id":"FFF-IMG-2519","png":"PNG/IMG_2519.png","source_text":"この設定に決まりました","vi":"Đã chốt thiết lập này","status":"DA_CHEP_VA_DICH","position":"Hai dải atlas ghép câu; giữ vùng UV và mép trang sách."}
+{"id":"FFF-IMG-2520","png":"PNG/IMG_2520.png","source_text":"探せ！ジャングルアドベンチャー","vi":"Tìm kiếm! Phiêu lưu Rừng Xanh","status":"DA_CHEP_VA_DICH","position":"Tên màn 3; khớp IMG_2314."}
+{"id":"FFF-IMG-2521","png":"PNG/IMG_2521.png","source_text":"運べ！メカメカファクトリー","vi":"Vận chuyển! Nhà máy Robot","status":"DA_CHEP_VA_DICH","position":"Tên màn 4; khớp IMG_2315."}
+{"id":"FFF-IMG-2522","png":"PNG/IMG_2522.png","source_text":"ターンの数","vi":"Số lượt","status":"DA_CHEP_VA_DICH","position":"Nhãn thiết lập."}
+{"id":"FFF-IMG-2523","png":"PNG/IMG_2523.png","source_text":"セーブ中…。","vi":"Đang lưu…","status":"DA_CHEP_VA_DICH","position":"Nhãn trạng thái lưu game."}
+{"id":"FFF-IMG-2535","png":"PNG/IMG_2535.png","source_text":"お守り","vi":"Bùa bình an","status":"DA_CHEP_VA_DICH","position":"Đối chiếu MODEL_0090 và Item02.btxt; đây là cùng vật phẩm bùa bình an giao thông, chỉ dịch nhãn ngắn trong icon 26x26, cần kiểm độ vừa chữ."}
+{"id":"FFF-IMG-2544","png":"PNG/IMG_2544.png","source_text":"なかまを みるには キャラをタッチ！","vi":"Chạm vào nhân vật để xem đồng đội!","status":"DA_CHEP_VA_DICH","position":"Hai dải chữ trên nền xanh xám; phần mép cắt do atlas, kiểm UV và bố cục."}
+{"id":"FFF-IMG-2547","png":"PNG/IMG_2547.png","source_text":"1位","vi":"Hạng 1","status":"DA_CHEP_VA_DICH","position":"Nhãn 36x24; giữ số và màu vàng."}
+{"id":"FFF-IMG-2548","png":"PNG/IMG_2548.png","source_text":"2位","vi":"Hạng 2","status":"DA_CHEP_VA_DICH","position":"Nhãn 36x24; giữ số và màu xanh ngọc."}
+{"id":"FFF-IMG-2549","png":"PNG/IMG_2549.png","source_text":"3位","vi":"Hạng 3","status":"DA_CHEP_VA_DICH","position":"Nhãn 36x24; giữ số và màu cam."}
+{"id":"FFF-IMG-2550","png":"PNG/IMG_2550.png","source_text":"4位","vi":"Hạng 4","status":"DA_CHEP_VA_DICH","position":"Nhãn 36x24; giữ số và màu tím."}
+{"id":"FFF-IMG-2551","png":"PNG/IMG_2551.png","source_text":"ターン","vi":"Lượt","status":"DA_CHEP_VA_DICH","position":"Nhãn bộ đếm; giữ vị trí số."}
+{"id":"FFF-IMG-2570","png":"PNG/IMG_2570.png","source_text":"おうえん","vi":"Cổ vũ","status":"DA_CHEP_VA_DICH","position":"Nhãn chọn đội cổ vũ."}
+{"id":"FFF-IMG-2572","png":"PNG/IMG_2572.png","source_text":"チーム分けを選んでください","vi":"Hãy chọn cách chia đội","status":"DA_CHEP_VA_DICH","position":"Tiêu đề chọn đội chơi."}
+{"id":"FFF-IMG-2587","png":"PNG/IMG_2587.png","source_text":"Aボタンをおしてください","vi":"Hãy nhấn nút A","status":"DA_CHEP_VA_DICH","position":"Nhãn màn tiêu đề; giữ chữ A."}
+{"id":"FFF-IMG-2590","png":"PNG/IMG_2590.png","source_text":"通信中…。","vi":"Đang kết nối…","status":"DA_CHEP_VA_DICH","position":"Nhãn kết nối không dây."}
+{"id":"FFF-IMG-2594","png":"PNG/IMG_2594.png","source_text":"ターン数","vi":"Số lượt","status":"DA_CHEP_VA_DICH","position":"Nhãn thiết lập số lượt."}
+{"id":"FFF-MANUAL-IMG-001","png":"MANUAL_PNG/MANUAL_001.png","source_text":"そのたメニュー／なかま情報／ヘルプ／セーブして中断／戻る／決定","vi":"Menu Khác／Thông tin đồng đội／Hướng dẫn／Lưu và tạm dừng／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot menu Khác; tái sử dụng nhãn CP010, chụp lại sau khi vá, giữ A/B."}
+{"id":"FFF-MANUAL-IMG-004","png":"MANUAL_PNG/MANUAL_004.png","source_text":"キラなかま／サイコロパワーアップ！／戻る","vi":"Đồng đội lấp lánh／Nâng cấp xúc xắc!／Quay lại","status":"DA_CHEP_VA_DICH","position":"Screenshot nâng cấp; giữ số trên xúc xắc và biểu tượng nút B."}
+{"id":"FFF-MANUAL-IMG-005","png":"MANUAL_PNG/MANUAL_005.png","source_text":"なんだよ やろうって言うのか！","vi":"Gì hả?! Muốn đấu với tao à!","status":"DA_CHEP_VA_DICH","position":"Thoại Chaien khớp Sub04Cutin.btxt; chụp lại cảnh kích hoạt."}
+{"id":"FFF-MANUAL-IMG-006","png":"MANUAL_PNG/MANUAL_006.png","source_text":"ふみきりセットの遮断機を操作できます。閉じているふみきりを切り替えます。／戻る／決定","vi":"Điều khiển rào chắn đường sắt, đổi trạng thái các rào chắn đang đóng.／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Tooltip khớp Item09.btxt; chụp lại và giữ A/B."}
+{"id":"FFF-MANUAL-IMG-007","png":"MANUAL_PNG/MANUAL_007.png","source_text":"そのたメニュー／なかま情報／ヘルプ／セーブして中断／戻る／決定","vi":"Menu Khác／Thông tin đồng đội／Hướng dẫn／Lưu và tạm dừng／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Biến thể screenshot menu Khác; chụp lại sau khi vá, giữ A/B."}
+{"id":"FFF-MANUAL-IMG-009","png":"MANUAL_PNG/MANUAL_009.png","source_text":"アシスト／サイコロ+2","vi":"Hỗ trợ／Xúc xắc +2","status":"DA_CHEP_VA_DICH","position":"Screenshot kích hoạt Hỗ trợ; giữ +2 và hình Xuka/Nôbita."}
+{"id":"FFF-MANUAL-IMG-011","png":"MANUAL_PNG/MANUAL_011.png","source_text":"完成！／ドラえもんコンボ","vi":"Hoàn thành!／Combo Đôrêmon","status":"DA_CHEP_VA_DICH","position":"Screenshot hoàn thành Combo; chụp lại, giữ bốn thẻ nhân vật."}
+{"id":"FFF-MANUAL-IMG-019","png":"MANUAL_PNG/MANUAL_019.png","source_text":"Cコインを100枚手に入れた！ コレクションで使えます。／OK","vi":"Nhận được 100 xu C! Có thể dùng trong Bộ sưu tập.／OK","status":"DA_CHEP_VA_DICH","position":"Screenshot thông báo, khớp CoinText.btxt; giữ tổng 108, số thưởng 100 và A."}
+{"id":"FFF-MANUAL-IMG-020","png":"MANUAL_PNG/MANUAL_020.png","source_text":"Cコインを5枚手に入れた！ コレクションで使えます。／OK","vi":"Nhận được 5 xu C! Có thể dùng trong Bộ sưu tập.／OK","status":"DA_CHEP_VA_DICH","position":"Screenshot thông báo, khớp CoinText.btxt; giữ tổng 205, số thưởng 5 và A."}
+{"id":"FFF-MANUAL-IMG-035","png":"MANUAL_PNG/MANUAL_035.png","source_text":"グループを選んでください／新しくグループを作る／戻る／決定","vi":"Hãy chọn nhóm／Tạo nhóm mới／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot chọn nhóm trống; chụp lại, giữ A/B và bốn khung nhóm."}
+{"id":"FFF-MANUAL-IMG-038","png":"MANUAL_PNG/MANUAL_038.png","source_text":"コイン投入数／1回 C×10／NEWの確率／戻る／マシンを回す","vi":"Số xu đã nạp／1 lượt C×10／Tỷ lệ nhận món mới／Quay lại／Quay thưởng","status":"DA_CHEP_VA_DICH","position":"Screenshot máy quay thưởng; giữ 70, 0010, 100%, biểu tượng xu C và A/B. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-041","png":"MANUAL_PNG/MANUAL_041.png","source_text":"全3戦のゲーム大会で優勝しよう！／ドタバタパーティー／フリーパーティー／ミニゲーム／コレクション／戻る／決定","vi":"Vô địch giải đấu gồm 3 trận!／Dotabata Party／Party tự do／Minigame／Bộ sưu tập／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot menu chế độ; khớp ModeSelectText và CP015, giữ số 3 và A/B. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-042","png":"MANUAL_PNG/MANUAL_042.png","source_text":"ファイナルゲーム！","vi":"Trò chơi chung kết!","status":"DA_CHEP_VA_DICH","position":"Screenshot hiệu ứng chung kết, khớp IMG_0668; chụp lại đúng cảnh."}
+{"id":"FFF-MANUAL-IMG-044","png":"MANUAL_PNG/MANUAL_044.png","source_text":"3/7 ターン／4位／2位／3位／1位／なかまをみるにはキャラをタッチ！","vi":"3/7 lượt／Hạng 4／Hạng 2／Hạng 3／Hạng 1／Chạm vào nhân vật để xem đồng đội!","status":"DA_CHEP_VA_DICH","position":"Screenshot bảng thứ hạng; giữ mọi số điểm, thứ tự 4/2/3/1, số lượt 3/7. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-045","png":"MANUAL_PNG/MANUAL_045.png","source_text":"もう一度遊ぶ／他のモードで遊ぶ／決定","vi":"Chơi lại／Chơi chế độ khác／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot menu sau trận, khớp IMG_2237/2252. Giữ A, chụp lại."}
+{"id":"FFF-MANUAL-IMG-046","png":"MANUAL_PNG/MANUAL_046.png","source_text":"もう一度遊ぶ／他のゲームで遊ぶ／他のモードで遊ぶ／決定","vi":"Chơi lại／Chơi trò khác／Chơi chế độ khác／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot menu sau minigame, khớp IMG_2237/2250/2251. Giữ A, chụp lại."}
+{"id":"FFF-MANUAL-IMG-047","png":"MANUAL_PNG/MANUAL_047.png","source_text":"なかまの情報を確認できます。／のび太のパパ／なかまパワー／サイコロをふった後に一度だけふりなおせます。／カウンター／戻る","vi":"Bạn có thể xem thông tin đồng đội.／Bố Nôbita／Sức mạnh đồng đội／Sau khi tung xúc xắc, có thể tung lại một lần.／Phản đòn／Quay lại","status":"DA_CHEP_VA_DICH","position":"Screenshot thông tin Bố Nôbita; khớp Sub05Ability.btxt và SubCharaDownCtrl.btxt. Chụp lại."}
+{"id":"FFF-MANUAL-IMG-048","png":"MANUAL_PNG/MANUAL_048.png","source_text":"響け！ジャイアンリサイタル！！／ルール／1人対3人のゲームです。1人側はジャイアンに変身して他の3人に歌声を飛ばしシビレさせます。／練習","vi":"Vang lên! Liveshow Chaien!!／Luật chơi／Trò chơi 1 chọi 3. Phe 1 người biến thành Chaien và dùng giọng hát làm 3 người còn lại tê liệt.／Tập luyện","status":"DA_CHEP_VA_DICH","position":"Screenshot hướng dẫn, đối chiếu MGEx22.btxt; giữ 1/6, L/R, START, OK? và A, chụp lại."}
+{"id":"FFF-MANUAL-IMG-049","png":"MANUAL_PNG/MANUAL_049.png","source_text":"響け！ジャイアンリサイタル！！／そうさ／カーソル移動／練習","vi":"Vang lên! Liveshow Chaien!!／Điều khiển／Di chuyển con trỏ／Tập luyện","status":"DA_CHEP_VA_DICH","position":"Screenshot điều khiển, khớp MGEx22.btxt; giữ 4/6, D-pad, L/R, START, OK? và A, chụp lại."}
+{"id":"FFF-MANUAL-IMG-051","png":"MANUAL_PNG/MANUAL_051.png","source_text":"コレクション辞典／作品別に辞典を見る／イベントマスプレビューを見る／戻る／決定","vi":"Từ điển bộ sưu tập／Xem từ điển theo tác phẩm／Xem trước ô Sự kiện／Quay lại／Xác nhận","status":"DA_CHEP_VA_DICH","position":"Screenshot menu bộ sưu tập, khớp CP011; giữ A/B, chụp lại."}
+{"id":"FFF-MODEL-0001","png":"MODEL_PNG/MODEL_0001.png","source_text":"ボワーン","vi":"BÙM…","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng xúc xắc xuất hiện, giữ màu cam và hướng dọc."}
+{"id":"FFF-MODEL-0007","png":"MODEL_PNG/MODEL_0007.png","source_text":"ニュッ","vi":"NHÔ!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng rào chắn nhô lên, giữ màu vàng cam."}
+{"id":"FFF-MODEL-0008","png":"MODEL_PNG/MODEL_0008.png","source_text":"ニュッ","vi":"NHÔ!","status":"DA_CHEP_VA_DICH","position":"Biến thể xanh của hiệu ứng rào chắn."}
+{"id":"FFF-MODEL-0010","png":"MODEL_PNG/MODEL_0010.png","source_text":"ガックリ…","vi":"XỊU…","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng thất vọng; giữ màu tím và viền trắng."}
+{"id":"FFF-MODEL-0011","png":"MODEL_PNG/MODEL_0011.png","source_text":"ジャーン","vi":"TA-DAAA!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng nhận/mua vật phẩm; giữ nét cách điệu và viền."}
+{"id":"FFF-MODEL-0012","png":"MODEL_PNG/MODEL_0012.png","source_text":"ヒューン","vi":"VÚT!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng di chuyển; giữ đường chữ kéo dài."}
+{"id":"FFF-MODEL-0016","png":"MODEL_PNG/MODEL_0016.png","source_text":"パラ","vi":"SOẠT!","status":"DA_CHEP_VA_DICH","position":"Tiếng lật trang, giữ bố cục dọc xanh lá."}
+{"id":"FFF-MODEL-0023","png":"MODEL_PNG/MODEL_0023.png","source_text":"ポン","vi":"BỘP!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng đi qua; giữ hướng dọc."}
+{"id":"FFF-MODEL-0026","png":"MODEL_PNG/MODEL_0026.png","source_text":"ペタ","vi":"DÍNH!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng dán huy hiệu, giữ chữ cam."}
+{"id":"FFF-MODEL-0028","png":"MODEL_PNG/MODEL_0028.png","source_text":"ピュン","vi":"VÚT!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng dịch chuyển bằng huy hiệu, giữ màu xanh và hướng dọc."}
+{"id":"FFF-MODEL-0039","png":"MODEL_PNG/MODEL_0039.png","source_text":"ガサ","vi":"SỘT SOẠT","status":"DA_CHEP_VA_DICH","position":"Tiếng động trong sương mù; giữ màu xanh lá, kiểm độ vừa chữ."}
+{"id":"FFF-MODEL-0049","png":"MODEL_PNG/MODEL_0049.png","source_text":"ダダ／ダダダ","vi":"RẦM RẬP／RẦM RẦM RẬP","status":"DA_CHEP_VA_DICH","position":"Hai cụm nhịp lắp robot, giữ từng vùng atlas và kiểm nhịp animation."}
+{"id":"FFF-MODEL-0052","png":"MODEL_PNG/MODEL_0052.png","source_text":"コンカン／ギリッ／カチ","vi":"CỘP CẠP／KÍT!／TÁCH!","status":"DA_CHEP_VA_DICH","position":"Ba nhóm âm thanh cải tiến xe, giữ vùng UV và nhịp hiệu ứng."}
+{"id":"FFF-MODEL-0065","png":"MODEL_PNG/MODEL_0065.png","source_text":"1ばん","vi":"Thứ 1","status":"DA_CHEP_VA_DICH","position":"Bong bóng thứ tự, giữ số và màu riêng."}
+{"id":"FFF-MODEL-0066","png":"MODEL_PNG/MODEL_0066.png","source_text":"2ばん","vi":"Thứ 2","status":"DA_CHEP_VA_DICH","position":"Bong bóng thứ tự, giữ số và màu riêng."}
+{"id":"FFF-MODEL-0067","png":"MODEL_PNG/MODEL_0067.png","source_text":"3ばん","vi":"Thứ 3","status":"DA_CHEP_VA_DICH","position":"Bong bóng thứ tự, giữ số và màu riêng."}
+{"id":"FFF-MODEL-0068","png":"MODEL_PNG/MODEL_0068.png","source_text":"4ばん","vi":"Thứ 4","status":"DA_CHEP_VA_DICH","position":"Bong bóng thứ tự, giữ số và màu riêng."}
+{"id":"FFF-MODEL-0069","png":"MODEL_PNG/MODEL_0069.png","source_text":"Fポイント","vi":"Điểm F","status":"DA_CHEP_VA_DICH","position":"Nhãn điểm trên bàn cờ; giữ viền trắng và chữ F."}
+{"id":"FFF-MODEL-0087","png":"MODEL_PNG/MODEL_0087.png","source_text":"80／Event Collection","vi":"80／Bộ sưu tập sự kiện","status":"DA_CHEP_VA_DICH","position":"Đọc rõ chữ Event Collection trên gáy sách khi phóng to MODEL_0087; giữ logo 80, kiểm vùng UV chữ dọc."}
+{"id":"FFF-MODEL-0090","png":"MODEL_PNG/MODEL_0090.png","source_text":"お守り","vi":"Bùa bình an","status":"DA_CHEP_VA_DICH","position":"Bùa item02Omamori, chữ đen dọc trên nền đỏ; khớp tên vật phẩm CP009, chỉ thay vùng chữ."}
+{"id":"FFF-MODEL-0117","png":"MODEL_PNG/MODEL_0117.png","source_text":"アステロイドラリー！／ゴール!!","vi":"Đua qua tiểu hành tinh!／ĐÍCH!!","status":"DA_CHEP_VA_DICH","position":"Hai vùng chữ trên mũi tên và biển đích, không thay hình mũi tên hay vùng UV."}
+{"id":"FFF-MODEL-0289","png":"MODEL_PNG/MODEL_0289.png","source_text":"ゴゴゴ!／ゴゴゴゴ","vi":"ẦM ẦM!／ẦM ẦM ẦM","status":"DA_CHEP_VA_DICH","position":"Hai cụm tiếng sương mù, giữ vùng hình sương bên trái và UV chữ tím."}
+{"id":"FFF-MODEL-0348","png":"MODEL_PNG/MODEL_0348.png","source_text":"+10／-5／+1／ハズレ","vi":"+10／-5／+1／TRƯỢT","status":"DA_CHEP_VA_DICH","position":"Atlas vòng quay phi tiêu; chỉ đổi chữ dọc ハズレ, giữ số và biểu tượng F/đồng đội."}
+{"id":"FFF-MODEL-0395","png":"MODEL_PNG/MODEL_0395.png","source_text":"パッ","vi":"BỤP!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng biến hình đất sét, giữ chữ vàng dọc."}
+{"id":"FFF-MODEL-0404","png":"MODEL_PNG/MODEL_0404.png","source_text":"ズシン","vi":"ẦM!","status":"DA_CHEP_VA_DICH","position":"Sóng chấn động, giữ màu xanh và độ dày viền."}
+{"id":"FFF-MODEL-0405","png":"MODEL_PNG/MODEL_0405.png","source_text":"ワーッ","vi":"HOAN HÔ!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng cổ vũ đỏ; giữ hướng dọc và kiểm vừa chữ."}
+{"id":"FFF-MODEL-0406","png":"MODEL_PNG/MODEL_0406.png","source_text":"パチ","vi":"BỐP!","status":"DA_CHEP_VA_DICH","position":"Tiếng vỗ tay, giữ màu vàng cam."}
+{"id":"FFF-MODEL-0407","png":"MODEL_PNG/MODEL_0407.png","source_text":"ワーッ","vi":"HOAN HÔ!","status":"DA_CHEP_VA_DICH","position":"Biến thể cổ vũ hồng, đồng nhất 0405."}
+{"id":"FFF-MODEL-0408","png":"MODEL_PNG/MODEL_0408.png","source_text":"パチ","vi":"BỐP!","status":"DA_CHEP_VA_DICH","position":"Biến thể vỗ tay, đồng nhất 0406."}
+{"id":"FFF-MODEL-0409","png":"MODEL_PNG/MODEL_0409.png","source_text":"チュー","vi":"CHỤT!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng tiếng chụt, giữ nét chữ đỏ và hướng dọc."}
+{"id":"FFF-MODEL-0410","png":"MODEL_PNG/MODEL_0410.png","source_text":"ドカン","vi":"ẦM!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng va chạm, khớp CP012."}
+{"id":"FFF-MODEL-0411","png":"MODEL_PNG/MODEL_0411.png","source_text":"ドダッ","vi":"BỊCH!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng ngã, giữ màu xanh."}
+{"id":"FFF-MODEL-0412","png":"MODEL_PNG/MODEL_0412.png","source_text":"ムク","vi":"BẬT DẬY!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng đứng dậy, giữ màu vàng xanh, kiểm vừa chữ."}
+{"id":"FFF-MODEL-0413","png":"MODEL_PNG/MODEL_0413.png","source_text":"ゴロ","vi":"LỘC CỘC","status":"DA_CHEP_VA_DICH","position":"Tiếng lăn, khớp CP012 IMG_1378."}
+{"id":"FFF-MODEL-0414","png":"MODEL_PNG/MODEL_0414.png","source_text":"ギャ～","vi":"ÁAAA!","status":"DA_CHEP_VA_DICH","position":"Tiếng hét, giữ màu tím và nét kéo dài."}
+{"id":"FFF-MODEL-0415","png":"MODEL_PNG/MODEL_0415.png","source_text":"シ～ン…","vi":"IM RE…","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng im lặng, khớp CP013 IMG_1622."}
+{"id":"FFF-MODEL-0416","png":"MODEL_PNG/MODEL_0416.png","source_text":"シ～ン…","vi":"IM RE…","status":"DA_CHEP_VA_DICH","position":"Biến thể 0415, giữ nhịp kéo dài và màu."}
+{"id":"FFF-MODEL-0417","png":"MODEL_PNG/MODEL_0417.png","source_text":"キーン","vi":"VÚT!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng tăng tốc, giữ nét chữ cam."}
+{"id":"FFF-MODEL-0418","png":"MODEL_PNG/MODEL_0418.png","source_text":"ギューン","vi":"VÈO!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng tăng tốc mạnh, giữ dáng chữ ngang."}
+{"id":"FFF-MODEL-0419","png":"MODEL_PNG/MODEL_0419.png","source_text":"スカッ","vi":"HỤT!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng đánh hụt, giữ trắng và alpha."}
+{"id":"FFF-MODEL-0420","png":"MODEL_PNG/MODEL_0420.png","source_text":"ブン","vi":"VÙ!","status":"DA_CHEP_VA_DICH","position":"Tiếng vung, giữ viền trắng và nét cam."}
+{"id":"FFF-MODEL-0422","png":"MODEL_PNG/MODEL_0422.png","source_text":"パカ","vi":"CỘP!","status":"DA_CHEP_VA_DICH","position":"Tiếng vó ngựa, giữ nét cam."}
+{"id":"FFF-MODEL-0424","png":"MODEL_PNG/MODEL_0424.png","source_text":"カッ","vi":"CẠCH!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng vó ngựa ngắn, giữ màu hồng."}
+{"id":"FFF-MODEL-0425","png":"MODEL_PNG/MODEL_0425.png","source_text":"パカパッ","vi":"CỘP CỘP!","status":"DA_CHEP_VA_DICH","position":"Tiếng vó ngựa liên tiếp, giữ nhịp chữ."}
+{"id":"FFF-MODEL-0426","png":"MODEL_PNG/MODEL_0426.png","source_text":"ワーッ","vi":"ÁAAA!","status":"DA_CHEP_VA_DICH","position":"Tiếng hét, phân biệt cổ vũ 0405/0407 theo reference Yell."}
+{"id":"FFF-MODEL-0455","png":"MODEL_PNG/MODEL_0455.png","source_text":"ジャジャーン","vi":"TA-DAAA!","status":"DA_CHEP_VA_DICH","position":"Hiệu ứng người tuyết hoàn thành, khớp CP013."}
+{"id":"FFF-MODEL-0571","png":"MODEL_PNG/MODEL_0571.png","source_text":"ゴール","vi":"ĐÍCH","status":"DA_CHEP_VA_DICH","position":"Biển đích đường đua ngựa; chỉ thay vùng chữ trắng trên mái xanh."}
+{"id":"FFF-MODEL-0617","png":"MODEL_PNG/MODEL_0617.png","source_text":"おてほん","vi":"MẪU","status":"DA_CHEP_VA_DICH","position":"Biển mẫu người tuyết; giữ nền gỗ."}
+{"id":"FFF-MODEL-0655","png":"MODEL_PNG/MODEL_0655.png","source_text":"ジャイアン リサイタル","vi":"LIVESHOW CHAIEN","status":"DA_CHEP_VA_DICH","position":"Banner sân khấu, giữ bố cục hai dòng, màu vàng cam và xanh, sao và đinh góc."}
