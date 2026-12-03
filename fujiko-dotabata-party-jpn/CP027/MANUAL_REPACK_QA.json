@@ -1,0 +1,38 @@
+{
+  "source_sha256": "edb9c341a7e788c5d4600a42583b596b3de3cfd5f2f0688e0073b3c8922978bf",
+  "result_sha256": "3d85c323fc74c9ec38dfd3be88113321d252fc5b60c0d8526ee9af555ac551cc",
+  "bytes": 1922904,
+  "archives": [
+    {
+      "archive": "./BcmaInfo.arc",
+      "changed_members": 1,
+      "decompressed_bytes": 2404
+    },
+    {
+      "archive": "./JPN_ja_index.arc",
+      "changed_members": 1,
+      "decompressed_bytes": 14404
+    },
+    {
+      "archive": "./JPN_ja_large.arc",
+      "changed_members": 30,
+      "decompressed_bytes": 743812
+    },
+    {
+      "archive": "./JPN_ja_small.arc",
+      "changed_members": 27,
+      "decompressed_bytes": 696968
+    },
+    {
+      "archive": "./JPN_ja_texture.arc",
+      "changed_members": 36,
+      "decompressed_bytes": 2268968
+    }
+  ],
+  "members_readback": 236,
+  "supplied_resources_consumed": 98,
+  "font_dependency": "cbf_std.bcfnt shared system font; private embedding not verified",
+  "packaged_in_luma": false,
+  "runtime_verified": false,
+  "install_cfa_verified": false
+}

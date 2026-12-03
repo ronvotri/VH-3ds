@@ -25,7 +25,10 @@ nhúng và ba thành phần logo Tinh Hoa Hội Tụ giữ nguyên từng byte s
 ## Giới hạn chưa được đóng
 
 Manual là content riêng, không được nạp bằng thư mục romfs Luma của game chính.
-62 layout/1.671 ô đã xử lý trong tài nguyên riêng, nhưng đường nhúng font riêng
+62 layout/1.671 ô và 36 ảnh đã được repack vào Manual.bcma riêng, đọc lại đủ
+236 thành phần từ năm DARC nén LZ10. Đã kiểm decoder độc lập cho năm archive
+và sáu ca biên/overlap/dữ liệu ngẫu nhiên. Không đưa file này vào gói Luma.
+Đường nhúng font riêng
 và cài manual chưa được xác minh. Hai ảnh FFF-MANUAL-IMG-000 và 012 còn chữ rất
 nhỏ từ prototype; chỉ dịch phần xác định chắc, giữ phần chưa đọc được thay vì
 bịa câu hoặc đổi sang ảnh nhân vật khác.
@@ -41,3 +44,8 @@ Chạy build_cp027.py vào thư mục mới, sau đó audit_cp027.py. Candidate 
 CP027_FINAL_NATIVE_QA.json, INTEGRATION_STATUS.json và LUMA_MANIFEST.json.
 Các báo cáo chỉ phản ánh đúng cấp độ kiểm tra đã thực hiện. Không đưa CIA/CXI,
 khóa máy, font game gốc, ảnh nguồn, hồ sơ giả lập hoặc save lên repository.
+
+Phần manual được tạo bởi repack_manual_private.py, không thay font hệ thống.
+Tham khảo đường CFA riêng trong [bcmatools](https://github.com/LiquidFenrir/bcmatools#usage).
+Phim có thể nghiên cứu tiếp bằng [MoflexTool](https://github.com/koori0831/MoflexTool);
+chưa thực hiện encode thay phim, không suy ra tương thích Fujiko từ game khác.

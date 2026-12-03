@@ -3,7 +3,7 @@ import argparse,subprocess,sys
 from pathlib import Path
 
 STAGES=['localize_effect_groups.py','localize_context_comic_models.py','localize_shop_signs.py',
-'localize_instruction_shots.py','localize_final_illustrations.py','localize_manual_approved.py','localize_manual_context.py','localize_compact_buttons.py']
+'localize_instruction_shots.py','localize_final_illustrations.py','localize_manual_approved.py','localize_manual_context.py','localize_compact_buttons.py','repack_manual_private.py']
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--project',required=True);ap.add_argument('--out',required=True)
