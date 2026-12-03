@@ -1,0 +1,130 @@
+[
+  {
+    "id": "FFF-IMG-0169",
+    "decision": "UNBOUND_LAYOUT_GUIDE",
+    "reason": "Owning CLYT has no pic1 texture-window reference to base.bclim; preserve technical guide",
+    "source_pixels_sha256": "4ed6863697cea4d2ddda905f82c5b7804aa514fdbf9fe653b3ecd98ce0241267",
+    "binary_modified": false,
+    "owning_layout_pic1_bindings": []
+  },
+  {
+    "id": "FFF-IMG-0255",
+    "decision": "UNBOUND_LAYOUT_GUIDE",
+    "reason": "Owning CLYT has no pic1 texture-window reference to eventillust_UIguide.bclim; preserve technical guide",
+    "source_pixels_sha256": "adc6e7da53831d59eb8b0d950818805990328269f3f5a02a51bc8055aace00a5",
+    "binary_modified": false,
+    "owning_layout_pic1_bindings": []
+  },
+  {
+    "id": "FFF-IMG-0253",
+    "decision": "NO_LEGIBLE_WORDS",
+    "reason": "Building facade illustration; no legible caption in native image",
+    "source_pixels_sha256": "ccd5dfee4e8dcf937ba8a95174f8172bfa65ef595ca73664a3ffc8d0c91784f8",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-0507",
+    "decision": "NO_LEGIBLE_WORDS",
+    "reason": "Monochrome foliage/dust drawing, no readable linguistic inscription",
+    "source_pixels_sha256": "c6f2e6906ec3ebe53719aa59f3f975c0ed3421b70524c1972aaf46672d4ece65",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-0759",
+    "decision": "DECORATIVE_PATTERN",
+    "reason": "Repeated comic motion/background marks; no sentence",
+    "source_pixels_sha256": "a723eb040d055a5fda2beea76e6d45ecb14410cd606cfc7e4c5786c9f30633b7",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-1356",
+    "decision": "NO_LEGIBLE_WORDS",
+    "reason": "Running characters, court and numeric HUD; no readable Japanese caption",
+    "source_pixels_sha256": "026c0089d7fc52b1d70377f00ad92315c3cdb00ef65e56db03dc1c3272368046",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-1360",
+    "decision": "PICTOGRAMS",
+    "reason": "Cup/animal pictures; no caption",
+    "source_pixels_sha256": "da88de4e1ecf96807f1b69cb9a7f82ef4b6f9a38b75be04da4af4a07e4cb5b55",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-2152",
+    "decision": "ENVIRONMENT_ART",
+    "reason": "Futuristic buildings; minute environmental marks are not readable words",
+    "source_pixels_sha256": "937731deceb7f93b7d72f7e12bed757677f38cc9111aee6aac6526a1016bec25",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-2153",
+    "decision": "ENVIRONMENT_ART",
+    "reason": "Town buildings/windows/foliage; no legible caption",
+    "source_pixels_sha256": "aaee75bf7af6ed4193cf23c963142ee799dee9d57c3bc766725c2c321d187ad6",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-2309",
+    "decision": "ENVIRONMENT_ART",
+    "reason": "Planet-city overview without legible caption",
+    "source_pixels_sha256": "9ff619b3f778d55fa6e01230bbdd716a847f95193834315c2c0de7446ac487df",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-2310",
+    "decision": "ENVIRONMENT_ART",
+    "reason": "Town overview without legible caption",
+    "source_pixels_sha256": "442e26ce604592c2afa61a8c15c8e53a0054c9f50142757eed42f793542e968c",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-2311",
+    "decision": "ENVIRONMENT_ART",
+    "reason": "Town overview without legible caption",
+    "source_pixels_sha256": "d6762da45d076c95642071a8b29b0527a51efbb24a60f41dab47ee9eecf8cd22",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-2335",
+    "decision": "LOW_RES_ENVIRONMENT_ART",
+    "reason": "Night-town overview; subpixel signage kept as illustration, interactive model signs separately localized",
+    "source_pixels_sha256": "3bec2fe3ac4e105eb423124471723e8501c8f2ddc872867d0f355e292e61a503",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-2424",
+    "decision": "ENVIRONMENT_ART",
+    "reason": "Small planet-city card without legible caption",
+    "source_pixels_sha256": "3eb7511df727e4f8e6dd969a1128652fee45d7bf7e6972e43ca99929bf99e76d",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-2425",
+    "decision": "ENVIRONMENT_ART",
+    "reason": "Small town card without legible caption",
+    "source_pixels_sha256": "5cc004eaa2fa756f8ea3af6a3d17ec3f1ef54fa48208da0e77ab386f2c92d6ee",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-2499",
+    "decision": "ENVIRONMENT_ART",
+    "reason": "Planet-city card/closeups without legible caption",
+    "source_pixels_sha256": "18075755a5dc4ba7b8e206efe24f15889b8f89273bd3b061af265325bc0618ec",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-IMG-2500",
+    "decision": "ENVIRONMENT_ART",
+    "reason": "Town card/closeups without legible caption",
+    "source_pixels_sha256": "8ccf2c419217f7f501b3648baa6efbc85032af3c5392fad43cb23b42fa6f8b0c",
+    "binary_modified": false
+  },
+  {
+    "id": "FFF-MODEL-0098",
+    "decision": "KEEP_LOGO_DATE_AND_ART",
+    "reason": "80 anniversary mark, date/copyright microprint and acorn illustration; no legible Japanese prose",
+    "source_pixels_sha256": "d4c3746515900542e076d8188f08630f6652c89778b5f36b412440fcdc2733e7",
+    "binary_modified": false
+  }
+]

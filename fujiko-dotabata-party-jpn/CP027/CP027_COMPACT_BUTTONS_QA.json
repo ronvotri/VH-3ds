@@ -1,0 +1,248 @@
+[
+  {
+    "id": "FFF-IMG-0735",
+    "method": "single-line-confirm-button",
+    "vi": "Xác nhận",
+    "original_png_sha256": "db0bdb13d4548a07b6502d7450a6a86b0ca3feed5c77f560a0d24785bb274464",
+    "edited_png_sha256": "46abdef4b0adc36784196c35e888c2fdd131d7a05715d48daf7eca0f6a91d25e",
+    "size": [
+      169,
+      28
+    ],
+    "runtime_verified": false,
+    "caption_rectangle": [
+      111,
+      2,
+      146,
+      25
+    ],
+    "input_icon_rectangle": [
+      147,
+      3,
+      168,
+      25
+    ],
+    "input_icon_and_pixels_outside_caption_exact": true,
+    "fill": "#ffffff",
+    "outline": "#000000",
+    "outline_native_pixels": 1,
+    "style": "white_black_outline",
+    "font_pixels": 8,
+    "lines": [
+      "Xác nhận"
+    ],
+    "font_face": "NotoSansCondensed-SemiBold.ttf",
+    "format": 8,
+    "changed_units": 697,
+    "changed_compressed_blocks": 0,
+    "dimensions_format_footer_unchanged": true,
+    "source_sha256": "429827ac380b387da454ef4db733601a4455570168f14ff5bb0a023283fa141b",
+    "result_sha256": "3c091e1106627f819356703018d4dc45f9e13a96739d3a2404d1456570ba979e",
+    "readback_png_sha256": "19a792c4f981e13ade6bb9d08c28b464612b25c109edf455dc0871f7930e01ca"
+  },
+  {
+    "id": "FFF-IMG-1177",
+    "method": "single-line-confirm-button",
+    "vi": "Xác nhận",
+    "original_png_sha256": "b6aab0592ea3e73ef5a6719efc8f44255ac0916f80127e08f7dcfb107746acb7",
+    "edited_png_sha256": "844578759bd90502f6e9350c7c7df5434c4aa6069118c296b61331e05968333d",
+    "size": [
+      66,
+      26
+    ],
+    "runtime_verified": false,
+    "caption_rectangle": [
+      3,
+      2,
+      39,
+      23
+    ],
+    "input_icon_rectangle": [
+      40,
+      2,
+      62,
+      24
+    ],
+    "input_icon_and_pixels_outside_caption_exact": true,
+    "fill": "#ffffff",
+    "outline": "#000000",
+    "outline_native_pixels": 1,
+    "style": "white_black_outline",
+    "font_pixels": 9,
+    "lines": [
+      "Xác nhận"
+    ],
+    "font_face": "NotoSansExtraCondensed-SemiBold.ttf",
+    "format": 8,
+    "changed_units": 688,
+    "changed_compressed_blocks": 0,
+    "dimensions_format_footer_unchanged": true,
+    "source_sha256": "91459d451f283a07bb0cb45f4462763e5ebb617df5fdc8ec40f351974fa40b88",
+    "result_sha256": "3f1b418f00cf7dddafbfe54cac7c753d6f327e7a0039b89e99c3224d4988c4f8",
+    "readback_png_sha256": "7bcf90ac9063ca2e3944ab64a2623856b5f8d2ed6b2723749b51ca3185c4139a"
+  },
+  {
+    "id": "FFF-IMG-2213",
+    "method": "single-line-confirm-button",
+    "vi": "Xác nhận",
+    "original_png_sha256": "f6e4d3a5222cdda635c8865721a342a30c595495e89b1baf8018fb03cb7119b0",
+    "edited_png_sha256": "4bd1198f363b956a35ac1c332e4c1c4333741620fb3c11223d7b3087d11720e7",
+    "size": [
+      66,
+      28
+    ],
+    "runtime_verified": false,
+    "caption_rectangle": [
+      3,
+      2,
+      39,
+      25
+    ],
+    "input_icon_rectangle": [
+      40,
+      3,
+      65,
+      25
+    ],
+    "input_icon_and_pixels_outside_caption_exact": true,
+    "fill": "#ffffff",
+    "outline": "#000000",
+    "outline_native_pixels": 1,
+    "style": "white_black_outline",
+    "font_pixels": 9,
+    "lines": [
+      "Xác nhận"
+    ],
+    "font_face": "NotoSansExtraCondensed-SemiBold.ttf",
+    "format": 8,
+    "changed_units": 749,
+    "changed_compressed_blocks": 0,
+    "dimensions_format_footer_unchanged": true,
+    "source_sha256": "20cb947dd6ced5dc635c0eef18a3ccb29ebca33e097a99c6c8f599663155176c",
+    "result_sha256": "593b17a7509f5b000e7b2be67d057446480dc1634aa4f1d00c5741ce286284b1",
+    "readback_png_sha256": "a3b0bccda0c78e4a25a129272b0882d623784abcfd68770cd381fb4d33bcd1c0"
+  },
+  {
+    "id": "FFF-IMG-2395",
+    "method": "single-line-confirm-button",
+    "vi": "Xác nhận",
+    "original_png_sha256": "e9e7f60d5078a86e17a7f541212de30f197a56f811d37e61a797f05455df977b",
+    "edited_png_sha256": "61e165d56be74c91345aec71bce230d3f3f2ca9ba16bf0412601acd1e50e97f8",
+    "size": [
+      66,
+      28
+    ],
+    "runtime_verified": false,
+    "caption_rectangle": [
+      3,
+      2,
+      39,
+      25
+    ],
+    "input_icon_rectangle": [
+      40,
+      3,
+      65,
+      25
+    ],
+    "input_icon_and_pixels_outside_caption_exact": true,
+    "fill": "#ffffff",
+    "outline": "#000000",
+    "outline_native_pixels": 1,
+    "style": "white_black_outline",
+    "font_pixels": 9,
+    "lines": [
+      "Xác nhận"
+    ],
+    "font_face": "NotoSansExtraCondensed-SemiBold.ttf",
+    "format": 8,
+    "changed_units": 740,
+    "changed_compressed_blocks": 0,
+    "dimensions_format_footer_unchanged": true,
+    "source_sha256": "b5f58ca084a07d84bbd774a3937cd500671f3c886ef966502e971c618e5e6bb5",
+    "result_sha256": "dd096c8d1cab36c217272cb89a37201bcc458e86edbaa942df2b8d7676a7b171",
+    "readback_png_sha256": "7d04491dec984ab0e870f0a690dbe191160ab60baf65134f3c0bbad209650f87"
+  },
+  {
+    "id": "FFF-IMG-2457",
+    "method": "single-line-confirm-button",
+    "vi": "Xác nhận",
+    "original_png_sha256": "20a2acb39a52b396fd647d8a6395d918c6eff43262fc874553b1fc879a85fd65",
+    "edited_png_sha256": "a60f1703579296b522be40738f9264b6226507e4ca0762e6c2c095e3e21759ea",
+    "size": [
+      66,
+      28
+    ],
+    "runtime_verified": false,
+    "caption_rectangle": [
+      3,
+      2,
+      39,
+      25
+    ],
+    "input_icon_rectangle": [
+      40,
+      3,
+      65,
+      25
+    ],
+    "input_icon_and_pixels_outside_caption_exact": true,
+    "fill": "#ffffff",
+    "outline": "#000000",
+    "outline_native_pixels": 1,
+    "style": "white_black_outline",
+    "font_pixels": 9,
+    "lines": [
+      "Xác nhận"
+    ],
+    "font_face": "NotoSansExtraCondensed-SemiBold.ttf",
+    "format": 8,
+    "changed_units": 740,
+    "changed_compressed_blocks": 0,
+    "dimensions_format_footer_unchanged": true,
+    "source_sha256": "30bc9df9acd64f89884e19329cba3abc5fb3c5d6ea4259ba4e9740f0b16fa930",
+    "result_sha256": "30b007d11e87fbdcf41ed694f16c771af27a58c8bf3433001bb71af33ea25a4b",
+    "readback_png_sha256": "86d3fcf5ab0c0c7fc1b3f88515d37ed729d0dd5c783fe1c702006a0cd3f997dc"
+  },
+  {
+    "id": "FFF-IMG-2458",
+    "method": "single-line-confirm-button",
+    "vi": "Xác nhận",
+    "original_png_sha256": "bdc5e97e1c1916af020f28ecfa251fc77ced1b026c69aebb69874ccf0be565ee",
+    "edited_png_sha256": "1326dbc3c2180cd6e577f5a1cc14817617edd497543255c73967d75a721f6cae",
+    "size": [
+      66,
+      28
+    ],
+    "runtime_verified": false,
+    "caption_rectangle": [
+      3,
+      2,
+      39,
+      25
+    ],
+    "input_icon_rectangle": [
+      40,
+      3,
+      65,
+      25
+    ],
+    "input_icon_and_pixels_outside_caption_exact": true,
+    "fill": "#ffffff",
+    "outline": "#000000",
+    "outline_native_pixels": 1,
+    "style": "white_black_outline",
+    "font_pixels": 9,
+    "lines": [
+      "Xác nhận"
+    ],
+    "font_face": "NotoSansExtraCondensed-SemiBold.ttf",
+    "format": 8,
+    "changed_units": 762,
+    "changed_compressed_blocks": 0,
+    "dimensions_format_footer_unchanged": true,
+    "source_sha256": "278252eaf57d8de22b05c6f80874487a19f5425aa9a74fb185b509366391d243",
+    "result_sha256": "4902eb425ebc95213d5fddfe5553bb8684f93d67ac390064bb1aac5ae77be391",
+    "readback_png_sha256": "a0f4b181fe79e1ba002d13b97aabd3010876dc60a31ae9038d1e8ee0bed784b8"
+  }
+]

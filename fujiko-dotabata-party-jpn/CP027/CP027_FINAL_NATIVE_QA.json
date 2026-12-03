@@ -1,0 +1,98 @@
+{
+  "game_images_native_readback": 681,
+  "manual_images_private_readback": 36,
+  "partial_manual_images": [
+    "FFF-MANUAL-IMG-000",
+    "FFF-MANUAL-IMG-012"
+  ],
+  "unchanged_game_layout_members": 223,
+  "unchanged_game_animation_members": 770,
+  "model_files_checked": 50,
+  "main_text_records": 2358,
+  "all_btxt_strings_checked": 2504,
+  "menu_bindings": [
+    {
+      "layout": "blyt/OtherMenu_00.bclyt",
+      "pane": "title_00",
+      "rectangle": [
+        0,
+        0,
+        128,
+        32
+      ],
+      "pane_size": [
+        128.0,
+        32.0
+      ],
+      "material": 12
+    },
+    {
+      "layout": "blyt/OtherMenu_00.bclyt",
+      "pane": "title_01",
+      "rectangle": [
+        0,
+        32,
+        128,
+        64
+      ],
+      "pane_size": [
+        128.0,
+        32.0
+      ],
+      "material": 13
+    },
+    {
+      "layout": "blyt/OtherMenu_00.bclyt",
+      "pane": "title_02",
+      "rectangle": [
+        0,
+        64,
+        128,
+        96
+      ],
+      "pane_size": [
+        128.0,
+        32.0
+      ],
+      "material": 14
+    }
+  ],
+  "menu_screenshot_checks": [
+    {
+      "id": "FFF-MANUAL-IMG-001",
+      "ordered_labels": [
+        "Thông tin đồng đội",
+        "Hướng dẫn",
+        "Lưu và tạm dừng"
+      ],
+      "original_icons_pixel_exact": true
+    },
+    {
+      "id": "FFF-MANUAL-IMG-007",
+      "ordered_labels": [
+        "Thông tin đồng đội",
+        "Hướng dẫn",
+        "Lưu và tạm dừng"
+      ],
+      "original_icons_pixel_exact": true
+    },
+    {
+      "id": "FFF-IMG-0712",
+      "ordered_labels": [
+        "Thông tin đồng đội",
+        "Hướng dẫn",
+        "Lưu và tạm dừng"
+      ],
+      "original_icons_pixel_exact": true
+    }
+  ],
+  "white_black_outline_fields": 222,
+  "approved_title_and_three_fonts_unchanged": true,
+  "context_unresolved": [
+    "FFF-MANUAL-IMG-000",
+    "FFF-MANUAL-IMG-012"
+  ],
+  "explicitly_preserved_art_or_guides": 20,
+  "runtime_verified": false,
+  "hardware_verified": false
+}

@@ -1,0 +1,23 @@
+{
+  "emulator": "Azahar 2126.2, isolated portable profile",
+  "observed": [
+    "Opening movie rendered",
+    "Approved title logo and Votri Valley credit rendered",
+    "Main menu rendered in Vietnamese",
+    "Character-selection menu rendered in Vietnamese"
+  ],
+  "not_verified": [
+    "Gameplay after character selection",
+    "All 6 boards and 24 minigames",
+    "Save/load",
+    "Multiplayer",
+    "3DS hardware",
+    "Manual embedded font/install route"
+  ],
+  "input_limitation": "Mouse actions worked; repeated key actions were not reliably captured, including control-rebind key capture. Do not infer a game crash from this tooling limitation.",
+  "new_finding": "Movie/3DS01.moflex has Japanese lettering baked into video; not modified.",
+  "runtime_verified": false,
+  "hardware_verified": false,
+  "share_ready": false,
+  "tested_before_final_six_button_retouch": true
+}

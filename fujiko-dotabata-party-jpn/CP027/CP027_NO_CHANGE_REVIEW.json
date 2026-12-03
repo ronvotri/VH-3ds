@@ -1,0 +1,16 @@
+[
+  {
+    "id": "FFF-MODEL-0217",
+    "decision": "KEEP_NUMERAL_AND_ART",
+    "visible_text": "2112",
+    "reason": "Native atlas contains no legible 消火栓 inscription; do not invent one",
+    "source_pixel_sha256": "738d433f12d837e8362ff5328b8f7241dec6b1185573423e793735551daa037a"
+  },
+  {
+    "id": "FFF-MODEL-0241",
+    "decision": "KEEP_NUMERAL_AND_ART",
+    "visible_text": "2112",
+    "reason": "Native atlas contains no legible 消火栓 inscription; do not invent one",
+    "source_pixel_sha256": "ea187f457eb93206f96caedbbb2f4948f3dc004c7ab42459aa2976be50e1962a"
+  }
+]

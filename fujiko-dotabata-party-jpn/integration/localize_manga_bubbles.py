@@ -59,7 +59,7 @@ def run_interval(row):
 
 def fit_polygon(text,mask,fontpath,minimum=8,padding=2):
     # Padding is inside the bubble, so accents can never hit the border.
-    safe=np.asarray(Image.fromarray(mask.astype('uint8')*255).filter(ImageFilter.MinFilter(padding*2+1)))>0
+    safe=(np.asarray(Image.fromarray(mask.astype('uint8')*255).filter(ImageFilter.MinFilter(padding*2+1)))>0)if padding else mask.copy()
     yy,xx=np.where(safe)
     if len(yy)==0:raise ValueError('No bubble interior')
     y0,y1=int(yy.min()),int(yy.max())+1
